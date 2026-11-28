@@ -1,1 +1,218 @@
-{"en":["Check photos, videos, links and domains in your browser, nothing uploaded: real file type and SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (read only), error-level analysis.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Verifică fotografii, clipuri, linkuri și domenii în browser, fără să încarci nimic: tipul real al fișierului și SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (doar citite), analiza nivelului de eroare.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Vérifiez photos, vidéos, liens et domaines dans le navigateur, sans rien envoyer : vrai type de fichier et SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (lus seulement), analyse du niveau d’erreur.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Controlla foto, video, link e domini nel browser, senza caricare nulla: tipo reale del file e SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (solo lette), analisi del livello di errore.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Comprueba fotos, vídeos, enlaces y dominios en el navegador, sin subir nada: tipo real del archivo y SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (solo lectura), análisis del nivel de error.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Verifique fotos, vídeos, links e domínios no navegador, sem enviar nada: tipo real do ficheiro e SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (só leitura), análise do nível de erro.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Prüfen Sie Fotos, Videos, Links und Domains im Browser, ohne etwas hochzuladen: echter Dateityp und SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (nur gelesen), Error-Level-Analyse.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Fényképek, videók, linkek és domainek ellenőrzése a böngészőben, feltöltés nélkül: valódi fájltípus és SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (csak olvasva), hibaszint-elemzés.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Check photos, videos, links and domains in your browser, nothing uploaded: real file type and SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (read only), error-level analysis.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Verifică fotografii, clipuri, linkuri și domenii în browser, fără să încarci nimic: tipul real al fișierului și SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (doar citite), analiza nivelului de eroare.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Vérifiez photos, vidéos, liens et domaines dans le navigateur, sans rien envoyer : vrai type de fichier et SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (lus seulement), analyse du niveau d’erreur.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Controlla foto, video, link e domini nel browser, senza caricare nulla: tipo reale del file e SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (solo lette), analisi del livello di errore.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Comprueba fotos, vídeos, enlaces y dominios en el navegador, sin subir nada: tipo real del archivo y SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (solo lectura), análisis del nivel de error.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Verifique fotos, vídeos, links e domínios no navegador, sem enviar nada: tipo real do ficheiro e SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (só leitura), análise do nível de erro.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Prüfen Sie Fotos, Videos, Links und Domains im Browser, ohne etwas hochzuladen: echter Dateityp und SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (nur gelesen), Error-Level-Analyse.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Fényképek, videók, linkek és domainek ellenőrzése a böngészőben, feltöltés nélkül: valódi fájltípus és SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (csak olvasva), hibaszint-elemzés.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Проверявайте снимки, видео, връзки и домейни в браузъра, без качване: истински тип файл и SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (само четене), анализ на нивото на грешка.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Foto, video, bağlantı ve domenlerni brauzeriñizde teşkeriñiz, hiç bir şey yüklenmey: aqiqiy fayl türü ve SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (faqat oquv), hata daracası tahlili.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Zkontrolujte fotky, videa, odkazy a domény v prohlížeči, nic se nenahrává: skutečný typ souboru a SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (jen čtení), analýza chybové úrovně.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Ελέγξτε φωτογραφίες, βίντεο, συνδέσμους και domain στο πρόγραμμα περιήγησης, χωρίς μεταφόρτωση: πραγματικός τύπος αρχείου και SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (μόνο ανάγνωση), ανάλυση επιπέδου σφάλματος.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Kontrolu fotojn, filmojn, ligilojn kaj domajnojn en la retumilo, nenio alŝutata: dosiertipo kaj SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (nur legado), analizo de erarnivelo.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Provjerite fotografije, videe, poveznice i domene u pregledniku, ništa se ne prenosi: stvarna vrsta datoteke i SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (samo čitanje), analiza razine pogreške.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Ստուգեք լուսանկարներ, տեսանյութեր, հղումներ և դոմեններ բրաուզերում, ոչինչ չի վերբեռնվում․ ֆայլի իրական տեսակ և SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (միայն ընթերցում), սխալի մակարդակի վերլուծություն։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Photographias, video, nexus et dominia in navigatro inspice: SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials, analysis gradus erroris.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Проверете фотографии, видеа, врски и домени во прелистувачот, ништо не се качува: тип, SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials, анализа на грешки.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Sprawdź zdjęcia, filmy, linki i domeny w przeglądarce, nic nie jest wysyłane: typ pliku, SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (tylko odczyt), analiza poziomu błędów.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Dikh fotografie, videuri, linkuri thaj domenura ando browseri, ništo na si čhordo: čačo file-tipo thaj SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (numa genipe), analiza e greša-nivelosqi.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Проверка фото, видео, ссылок и доменов в браузере, без загрузки: тип файла, SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (только чтение), ELA.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Перевірьте фотосы, відео, посиланя і домены в проглядачі, ничо не ся не загружат: справжнїй тіп файла і SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (лем читаня), аналіз рівня помылок.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Skontrolujte fotografie, videá, odkazy a domény v prehliadači, nič sa nenahráva: skutočný typ súboru a SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (len čítanie), analýza chybovej úrovne.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Kontrolloni foto, video, lidhje e domene në shfletues, asgjë e ngarkuar: lloji real i skedarit dhe SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (vetëm lexim), analizë e nivelit të gabimit.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Проверите фотографије, видео, везе и домене у прегледачу, без отпремања: прави тип датотеке и SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (само читање), анализа нивоа грешке.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Fotoğrafları, videoları, bağlantıları ve alan adlarını tarayıcınızda denetleyin, hiçbir şey yüklenmez: gerçek dosya türü ve SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (salt okunur), hata düzeyi analizi.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Перевіряйте фото, відео, посилання й домени в браузері, без завантаження: справжній тип файлу й SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (лише читання), аналіз рівня помилок.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "קאָנטראָלירט בילדער, װידעאָס, לינקס און דאָמענען אין אײַער בראַוזער, גאָרנישט אַרױפֿגעלאָדן: װירקלעכער טעקע־סאָרט און SHA-256, EXIF/GPS, XMP/IPTC, Content Credentials (נאָר לײענען), error-level analysis.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

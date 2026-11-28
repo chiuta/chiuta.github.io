@@ -1,1 +1,218 @@
-{"en":["Bean divination with 41 beans (3×3 method, Oltenian variant) and 12 traditional charms, as an object of folklore study.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Dat în bobi cu 41 de boabe (metoda 3×3, varianta oltenească) și 12 descântece tradiționale, ca obiect de studiu folcloric.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Divination aux 41 haricots (méthode 3×3, variante d’Olténie) et 12 incantations traditionnelles, comme objet d’étude folklorique.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Divinazione con 41 fagioli (metodo 3×3, variante dell’Oltenia) e 12 incantesimi tradizionali, come oggetto di studio folclorico.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Adivinación con 41 frijoles (método 3×3, variante de Oltenia) y 12 ensalmos tradicionales, como objeto de estudio folclórico.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Adivinhação com 41 feijões (método 3×3, variante da Oltênia) e 12 benzeduras tradicionais, como objeto de estudo folclórico.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Bohnenorakel mit 41 Bohnen (3×3-Methode, oltenische Variante) und 12 traditionelle Sprüche, als Gegenstand der Volkskunde.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Babavetés 41 babbal (3×3 módszer, olténiai változat) és 12 hagyományos ráolvasás, népszokás-kutatási tárgyként.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Bean divination with 41 beans (3×3 method, Oltenian variant) and 12 traditional charms, as an object of folklore study.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Dat în bobi cu 41 de boabe (metoda 3×3, varianta oltenească) și 12 descântece tradiționale, ca obiect de studiu folcloric.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Divination aux 41 haricots (méthode 3×3, variante d’Olténie) et 12 incantations traditionnelles, comme objet d’étude folklorique.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Divinazione con 41 fagioli (metodo 3×3, variante dell’Oltenia) e 12 incantesimi tradizionali, come oggetto di studio folclorico.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Adivinación con 41 frijoles (método 3×3, variante de Oltenia) y 12 ensalmos tradicionales, como objeto de estudio folclórico.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Adivinhação com 41 feijões (método 3×3, variante da Oltênia) e 12 benzeduras tradicionais, como objeto de estudo folclórico.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Bohnenorakel mit 41 Bohnen (3×3-Methode, oltenische Variante) und 12 traditionelle Sprüche, als Gegenstand der Volkskunde.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Babavetés 41 babbal (3×3 módszer, olténiai változat) és 12 hagyományos ráolvasás, népszokás-kutatási tárgyként.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Гадаене с 41 боба (метод 3×3, олтенски вариант) и 12 традиционни заклинания, като обект на фолклорно изследване.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "41 bobli bobi falı (3×3 usulı, Olten çeşiti) ve 12 ananeviy descântec, folklor tedqiqatı mevzusı olaraq.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Věštění z 41 bobů (metoda 3×3, olténská varianta) a 12 tradičních zaříkadel, jako předmět studia folkloru.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Μαντεία με 41 φασόλια (μέθοδος 3×3, παραλλαγή Oltenia) και 12 παραδοσιακά ξόρκια, ως αντικείμενο λαογραφικής μελέτης.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Divenado per 41 fazeoloj (metodo 3×3, olteneca varianto) kaj 12 tradiciaj sorĉoj, kiel folklora studo.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Gatanje grahom s 41 zrnom (metoda 3×3, oltenijska inačica) i 12 tradicionalnih čarolija, kao predmet folklorne studije.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Բոբերով գուշակություն 41 բոբով (3×3 մեթոդ, Օլտենիայի տարբերակ) և 12 ավանդական կախարդանք՝ որպես ֆոլկլորի ուսումնասիրության օբյեկտ։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Divinatio fabarum cum 41 fabis (3×3, variatio Oltenica) et 12 incantamentis, ut studium folkloricae.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Гатање со 41 зрно (метод 3×3, олтенска варијанта) и 12 бајања, како фолклорен предмет.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Wróżenie z 41 ziaren fasoli (metoda 3×3, wariant z Oltenii) i 12 tradycyjnych zaklęć, jako przedmiot badań folklorystycznych.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Dat ande bobi e 41 bobi (3×3, Oltenia) thaj 12 tradicionalone descântece, sar folkloriko studia.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Гадание на 41 бобе (метод 3×3, вариант Олтении) и 12 традиционных заговоров как предмет фольклористики.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Ворожіня з бобів: 41 боб (метод 3×3, олтеньскый варіант) і 12 традічных чарів, як об'єкт фолклорного студія.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Veštenie z fazule so 41 fazuľami (metóda 3×3, olténsky variant) a 12 tradičných zaklínadiel, ako predmet folklórneho štúdia.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Fall me fasule me 41 kokrra (metoda 3×3, varianti i Oltenias) dhe 12 magji tradicionale, si objekt studimi folklorik.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Гатање пасуљем са 41 зрном (метод 3×3, олтенска варијанта) и 12 традиционалних басми, као предмет проучавања фолклора.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "41 baklayla bakla falı (3×3 yöntemi, Oltenia varyantı) ve 12 geleneksel büyü, bir halk kültürü inceleme nesnesi olarak.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Ворожіння на 41 бобі (метод 3×3, олтенський варіант) і 12 традиційних замовлянь як об'єкт вивчення фольклору.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "באָבן־װײַסאָגונג מיט 41 באָבן (3×3־אופֿן, אָלטענישע װאַריאַנט) און 12 טראַדיציאָנעלע באַשװערונגען, װי פֿאָלקלאָר־לערנאָביעקט.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

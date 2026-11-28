@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:07.700
+LegatorOCR zamienia surowe skany książek w przeszukiwalny PDF.
+
+00:00:08.400 --> 00:00:16.700
+Podziel, wyprostuj, przytnij, wyczyść, zbinaryzuj, potem eksportuj z warstwą tekstu OCR.
+
+00:00:17.400 --> 00:00:25.700
+Mierzy pochylenie linii tekstu i obraca stronę z powrotem.
+
+00:00:26.400 --> 00:00:34.700
+Tryby mieszany i hybrydowy zachowują ostry tekst i zmniejszają kolorowe strony do ok. 60–100 KB.
+
+00:00:35.400 --> 00:00:43.700
+Sam czyta zeskanowane PDF: JPEG 2000, JBIG2, CCITT i pliki szyfrowane.
+
+00:00:44.400 --> 00:00:52.700
+Sprawdzone z OpenJPEG, poppler i qpdf oraz fuzzowane wrogimi danymi.
+
+00:00:53.400 --> 00:01:01.700
+Jedno polecenie w terminalu lub interfejs graficzny w 8 językach.
+
+00:01:02.400 --> 00:01:09.700
+Darmowe, lokalne, bez kont. Licencja MIT. Kod na GitHub.

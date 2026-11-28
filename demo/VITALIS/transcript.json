@@ -1,1 +1,218 @@
-{"en":["A private health, longevity and biohacking companion: nine evidence-ranked pillars, calculators, a lifestyle score and a daily ritual.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Companion privat pentru sănătate, longevitate și biohacking: nouă piloni ordonați după dovezi, calculatoare, scor de stil de viață și ritual zilnic.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Un compagnon privé pour la santé, la longévité et le biohacking : neuf piliers classés par niveau de preuve, calculateurs, score de mode de vie et rituel quotidien.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Un compagno privato per salute, longevità e biohacking: nove pilastri ordinati per prove, calcolatori, punteggio di stile di vita e rituale quotidiano.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Un compañero privado de salud, longevidad y biohacking: nueve pilares ordenados por evidencia, calculadoras, puntuación de estilo de vida y ritual diario.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Um companheiro privado de saúde, longevidade e biohacking: nove pilares ordenados por evidência, calculadoras, pontuação de estilo de vida e ritual diário.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Ein privater Begleiter für Gesundheit, Langlebigkeit und Biohacking: neun nach Evidenz geordnete Säulen, Rechner, Lebensstil-Score und tägliches Ritual.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Privát társ az egészséghez, hosszú élethez és biohackinghez: kilenc bizonyíték szerint rangsorolt pillér, számológépek, életmódpontszám és napi rituálé.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "A private health, longevity and biohacking companion: nine evidence-ranked pillars, calculators, a lifestyle score and a daily ritual.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Companion privat pentru sănătate, longevitate și biohacking: nouă piloni ordonați după dovezi, calculatoare, scor de stil de viață și ritual zilnic.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Un compagnon privé pour la santé, la longévité et le biohacking : neuf piliers classés par niveau de preuve, calculateurs, score de mode de vie et rituel quotidien.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Un compagno privato per salute, longevità e biohacking: nove pilastri ordinati per prove, calcolatori, punteggio di stile di vita e rituale quotidiano.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Un compañero privado de salud, longevidad y biohacking: nueve pilares ordenados por evidencia, calculadoras, puntuación de estilo de vida y ritual diario.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Um companheiro privado de saúde, longevidade e biohacking: nove pilares ordenados por evidência, calculadoras, pontuação de estilo de vida e ritual diário.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Ein privater Begleiter für Gesundheit, Langlebigkeit und Biohacking: neun nach Evidenz geordnete Säulen, Rechner, Lebensstil-Score und tägliches Ritual.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Privát társ az egészséghez, hosszú élethez és biohackinghez: kilenc bizonyíték szerint rangsorolt pillér, számológépek, életmódpontszám és napi rituálé.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Личен спътник за здраве, дълголетие и биохакинг: девет стълба по доказателства, калкулатори, оценка на начина на живот и дневен ритуал.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Şahsiy sağlıq, uzun ömür ve biohacking yoldaşı: ispat ile sıralanğan doquz dayanıq, esaplayıcılar, yaşam uslüpı baası ve künlük ritual.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Soukromý společník pro zdraví, dlouhověkost a biohacking: devět pilířů seřazených podle důkazů, kalkulátory, skóre životního stylu a denní rituál.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Ιδιωτικός σύντροφος υγείας, μακροζωίας και biohacking: εννέα πυλώνες κατά τεκμηρίωση, υπολογιστές, βαθμολογία τρόπου ζωής και καθημερινό τελετουργικό.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Privata kunulo pri sano, longviveco kaj biohakado: naŭ pilieroj, kalkuliloj, vivstila poentaro kaj ĉiutaga rito.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Privatni pratilac za zdravlje, dugovječnost i biohacking: devet stupova rangiranih prema dokazima, kalkulatori, ocjena stila života i dnevni ritual.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Անձնական առողջության, երկարակեցության և բիոհաքինգի ուղեկից՝ ինը սյուն՝ դասակարգված ըստ ապացույցների, հաշվիչներ, ապրելակերպի գնահատական և օրական ծես։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Comes privatus salutis, longaevitatis et biohackingis: novem columnae, calculatores, punctum vitae et ritus cotidianus.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Приватен придружник за здравје, долговечност и биохакинг: девет столба, калкулатори, оценка и дневен ритуал.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Prywatny towarzysz zdrowia, długowieczności i biohackingu: dziewięć filarów według dowodów, kalkulatory, wynik stylu życia i dzienny rytuał.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Privato ažutitori vaš e sastipe, lungo dživdipe thaj biohacking: nou stuburja e dokazenca, kalkulatura, skoro e dživdipnasqo thaj sako diveskero ritualo.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Личный помощник по здоровью, долголетию и биохакингу: девять столпов, калькуляторы, балл образа жизни и ритуал.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Приватный супутник про здоровля, довголітя і біохакінґ: девять рейтінґованых по доказах стовпів, калькуляторы, оцінка стилю жывота і денный ритуал.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Súkromný spoločník pre zdravie, dlhovekosť a biohacking: deväť pilierov zoradených podľa dôkazov, kalkulačky, skóre životného štýlu a denný rituál.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Shoqërues privat shëndeti, jetëgjatësie dhe biohacking: nëntë shtylla sipas dëshmive, kalkulatorë, rezultat stili jetese dhe ritual ditor.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Приватни пратилац за здравље, дуговечност и биохакинг: девет стубова рангираних по доказима, калкулатори, оцена начина живота и дневни ритуал.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Özel bir sağlık, uzun ömür ve biyohacking arkadaşı: kanıta göre sıralanmış dokuz sütun, hesaplayıcılar, yaşam tarzı puanı ve günlük ritüel.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Приватний помічник зі здоров'я, довголіття й біохакінгу: дев'ять опорних галузей за доказами, калькулятори, оцінка способу життя й щоденний ритуал.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אַ פּריװאַטער געזונט־, לאַנג־לעבן־ און ביאָהאַקינג־באַגלײטער: נײַן פּילאַרן געראַנגלט לױט באַװײַזן, רעכענער, לעבנס־שטײגער־אַסעסמענט און טעגלעכער ריטואַל.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+"ui":{
+"apps":"aplikácií",
+"reel":"Zostrih sekcie",
+"h1":"Ukážkové videá",
+"lead":"Krátke nemé nahrávky obrazovky rozhrania každej aplikácie, s titulkami v 27 jazykoch. Hostené tu, bez prehrávača tretej strany, nič sa nikam neodosiela.",
+"lang":"Jazyk",
+"search":"Hľadať aplikácie…",
+"all":"Všetky kategórie",
+"open":"Otvoriť aplikáciu",
+"readme":"README",
+"transcript":"Prepis",
+"none":"Žiadna aplikácia nevyhovuje.",
+"foot":"Osobné projekty, nie oficiálne služby.",
+"dur":"s",
+"native":"Natívne programy: ukážky v termináli s titulkami a voliteľným syntetickým hlasom →"
+},
+"intros":{
+"recomandate":"Výber na začiatok: overovanie zdrojov, preklad, učenie a pracovné nástroje.",
+"verificare":"Nástroje na overenie, odkiaľ informácia pochádza, čo sa od zverejnenia zmenilo a či je odkaz ešte živý. Každý v README uvádza, aké požiadavky posiela tretím stranám.",
+"confidentialitate":"Odstraňujú metadáta súborov, šifrujú lokálne a overujú poverenia pôvodu. Nie sú nezávisle auditované: nespoliehajte sa na ne ako na jedinú ochranu skutočne citlivých údajov.",
+"educatie":"Učebné materiály a pracovné nástroje pre rádioamatérstvo, prístupnosť, organizáciu podujatí a prácu s textom a dátami. Neoficiálne nástroje: nenahrádzajú žiadny úrad.",
+"literatura":"Slovníky, abecedy a kódy, príslovia a pôvodná beletria: nástroje pre slová, písanie a čítanie. Sú to učebné pomôcky, nie normatívne zdroje.",
+"stiinta":"Vizualizácie a encyklopédie postavené na verejných dátach. Kde sú údaje približné, aplikácia to uvádza.",
+"teren":"Stopy GPS, terénne denníky, turistickí a prežívací sprievodcovia. Všetko beží lokálne; nič nenahrádza mapu, sprievodcu ani miestne úrady a nič tu nie je navigačným ani bezpečnostným zariadením.",
+"sunet":"Meranie, generovanie a analýza zvuku, plus hudba a atmosféra generované v prehliadači. Merač hladiny zvuku a testy sluchu sú orientačné, nie certifikované ani zdravotnícke pomôcky.",
+"gospodarie":"Kalendár, rozpočet, rodokmeň, poznámky a čas: nástroje na každodenné veci, s dátami uloženými v tomto prehliadači, bez účtu. Nie je to finančné, právne ani daňové poradenstvo.",
+"jocuri":"Každá hra má engine oddelený od rozhrania, heuristického súpera AI bez prístupu ku skrytým informáciám a vlastné sady testov (napríklad belot: vyše 450 000 automatických kontrol).",
+"ai":"Rozhrania, ktoré nechávajú používateľa rozhodnúť, čo odíde a kam. Kľúče API zostávajú v prehliadači, len „zahmlené“, nie šifrované: pred použitím si prečítajte README.",
+"utilitare":"Malé nástroje, postavené tak, aby vydržali: jeden súbor, bez účtu.",
+"cultura":"Tieto aplikácie opisujú praktiky bez vedeckých dôkazov o účinnosti (astrológia, tarot, numerológia, reiki, rádioestézia atď.) ako predmet kultúrneho štúdia, nie ako odporúčanie. Nenahrádzajú lekárske, právne ani finančné poradenstvo.",
+"rust":"Projekty napísané v jazyku Rust, ktoré nie sú aplikácie HTML v jednom súbore: OSATURA (animačný engine, alpha), VERIGA (kontrolór odkazov), TEZAUR (výskumný asistent pre záverečné práce, verzia 0.x) a LegatorOCR (skeny → PDF s vyhľadávaním, verzia 0.x)."
+}
+}

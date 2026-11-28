@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "aplikacione",
+  "reel": "Rrjedha e seksionit",
+  "h1": "Video demonstrative",
+  "lead": "Regjistrime të shkurtra e pa zë të ekranit me ndërfaqen e çdo aplikacioni, me nëntitra në 27 gjuhë. Të pritura këtu, pa lojtar të palës së tretë, asgjë nuk dërgohet askund.",
+  "lang": "Gjuha",
+  "search": "Kërko aplikacione…",
+  "all": "Të gjitha kategoritë",
+  "open": "Hap aplikacionin",
+  "readme": "README",
+  "transcript": "Transkript",
+  "none": "Asnjë aplikacion nuk përputhet.",
+  "foot": "Projekte personale, jo shërbime zyrtare.",
+  "dur": "s",
+  "native": "Programe vendase: demonstrime në terminal me nëntitra dhe zë sintetik opsional →"
+ },
+ "intros": {
+  "recomandate": "Një përzgjedhje për të nisur: kontroll burimesh, përkthim, mësim dhe mjete pune.",
+  "verificare": "Mjete për të kontrolluar nga vjen një informacion, çfarë ka ndryshuar pas botimit dhe nëse një lidhje është ende e gjallë. Secili deklaron në README çfarë kërkesash bën te palë të treta.",
+  "confidentialitate": "Hiqni metadatat e skedarëve, enkriptoni lokalisht dhe kontrolloni kredencialet e prejardhjes. Nuk janë audituar në mënyrë të pavarur: mos u mbështetni te ato si e vetmja mbrojtje për të dhëna vërtet të ndjeshme.",
+  "educatie": "Material mësimor dhe mjete pune për radioamatorizmin, aksesueshmërinë, organizimin e ngjarjeve dhe punën me tekst e të dhëna. Mjete jozyrtare: nuk zëvendësojnë asnjë autoritet.",
+  "literatura": "Fjalorë, alfabete e kode, proverba dhe fiksion origjinal: mjete për fjalët, shkrimin dhe leximin. Janë ndihmesa mësimore, jo referenca normative.",
+  "stiinta": "Vizualizime dhe enciklopedi të ndërtuara mbi të dhëna publike. Kur të dhënat janë të përafërta, aplikacioni e thotë.",
+  "teren": "Gjurmë GPS, ditarë terreni, udhëzues ecjeje e mbijetese. Gjithçka punon lokalisht; asgjë nuk zëvendëson një hartë, një udhërrëfyes ose autoritetet lokale, dhe asgjë këtu nuk është pajisje navigimi apo sigurie.",
+  "sunet": "Matje, gjenerim e analizë tingujsh, plus muzikë e ambient të gjeneruar në shfletues. Matësi i nivelit të zërit dhe testet e dëgjimit janë orientuese, jo pajisje të çertifikuara ose mjekësore.",
+  "gospodarie": "Kalendar, buxhet, pemë familjare, shënime dhe kohë: mjete për çështjet e përditshme, me të dhëna të mbajtura në këtë shfletues, pa llogari. Jo këshillë financiare, juridike apo tatimore.",
+  "jocuri": "Çdo lojë ka motor të ndarë nga ndërfaqja, kundërshtar AI heuristik pa akses te informacioni i fshehur dhe suita testesh të veta (për shembull, Belot: mbi 450,000 kontrolle të automatizuara).",
+  "ai": "Ndërfaqe që e lënë përdoruesin të vendosë çfarë del dhe ku shkon. Çelësat API mbeten në shfletues, vetëm “të errësuar”, jo të enkriptuar: lexoni README para se t’i përdorni.",
+  "utilitare": "Mjete të vogla, ndërtuar të zgjasin: një skedar, pa llogari.",
+  "cultura": "Këto aplikacione përshkruajnë praktika pa dëshmi shkencore efikasiteti (astrologji, tarot, numerologji, reiki, radiestezi etj.) si objekt studimi kulturor, jo si rekomandim. Nuk zëvendësojnë këshillën mjekësore, juridike ose financiare.",
+  "rust": "Projekte të shkruara në Rust që nuk janë aplikacione HTML me një skedar: OSATURA (motor animacioni, alfa), VERIGA (kontrollues lidhjesh), TEZAUR (asistent kërkimi për teza, version 0.x) dhe LegatorOCR (skanime → PDF i kërkueshëm, version 0.x)."
+ }
+}

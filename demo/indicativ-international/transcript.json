@@ -1,1 +1,218 @@
-{"en":["Practise amateur-radio exam questions with a five-box repetition schedule and timed mock exams; import question packs in one shared JSON format.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Exersează întrebări de examen de radioamator cu un program de repetare în cinci cutii și examene de probă cronometrate; importă pachete de întrebări într-un format JSON comun.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Exercez-vous aux questions d’examen de radioamateur avec un programme de répétition en cinq boîtes et des examens blancs chronométrés ; importez des paquets de questions dans un format JSON commun.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Esercitati con le domande d’esame da radioamatore con uno schema di ripetizione a cinque scatole e simulazioni d’esame a tempo; importa pacchetti di domande in un formato JSON comune.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Practica las preguntas del examen de radioaficionado con un esquema de repetición en cinco cajas y simulacros cronometrados; importa paquetes de preguntas en un formato JSON común.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Pratique as perguntas do exame de radioamador com um esquema de repetição em cinco caixas e simulacros cronometrados; importe pacotes de perguntas num formato JSON comum.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Übe Prüfungsfragen für den Amateurfunk mit einem Fünf-Fächer-Wiederholungsplan und Probeprüfungen auf Zeit; importiere Fragenpakete in einem gemeinsamen JSON-Format.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Gyakorold a rádióamatőr-vizsgakérdéseket ötdobozos ismétlési renddel és időzített próbavizsgákkal; importálj kérdéscsomagokat egy közös JSON-formátumban.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Practise amateur-radio exam questions with a five-box repetition schedule and timed mock exams; import question packs in one shared JSON format.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Exersează întrebări de examen de radioamator cu un program de repetare în cinci cutii și examene de probă cronometrate; importă pachete de întrebări într-un format JSON comun.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Exercez-vous aux questions d’examen de radioamateur avec un programme de répétition en cinq boîtes et des examens blancs chronométrés ; importez des paquets de questions dans un format JSON commun.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Esercitati con le domande d’esame da radioamatore con uno schema di ripetizione a cinque scatole e simulazioni d’esame a tempo; importa pacchetti di domande in un formato JSON comune.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Practica las preguntas del examen de radioaficionado con un esquema de repetición en cinco cajas y simulacros cronometrados; importa paquetes de preguntas en un formato JSON común.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Pratique as perguntas do exame de radioamador com um esquema de repetição em cinco caixas e simulacros cronometrados; importe pacotes de perguntas num formato JSON comum.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Übe Prüfungsfragen für den Amateurfunk mit einem Fünf-Fächer-Wiederholungsplan und Probeprüfungen auf Zeit; importiere Fragenpakete in einem gemeinsamen JSON-Format.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Gyakorold a rádióamatőr-vizsgakérdéseket ötdobozos ismétlési renddel és időzített próbavizsgákkal; importálj kérdéscsomagokat egy közös JSON-formátumban.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Упражнявайте въпроси за радиолюбителския изпит с график на повторение в пет кутии и изпитни проби на време; импортирайте пакети въпроси в общ JSON формат.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Radioamator imtihan suallerini beş qutulı tekrarlav cedveli ve vaqıtlı deneme imtihanları ile talim etiñiz; sual paketlerini bir ortaq JSON formatında ithal etiñiz.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Procvičujte otázky ke zkoušce radioamatérů s pětiboxovým rozvrhem opakování a časovanými zkouškami nanečisto; importujte balíčky otázek v jednom společném formátu JSON.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Εξασκηθείτε σε ερωτήσεις εξετάσεων ραδιοερασιτέχνη με πρόγραμμα επανάληψης πέντε κουτιών και χρονομετρημένες δοκιμαστικές εξετάσεις· εισαγάγετε πακέτα ερωτήσεων σε κοινή μορφή JSON.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Ekzercu demandojn de amatora radio per kvinkesta ripeto kaj tempigitaj provekzamenoj; importu demandpakojn en komuna JSON.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Vježbajte pitanja za ispit za radioamatere uz raspored ponavljanja s pet kutija i probne ispite s vremenskim ograničenjem; uvezite pakete pitanja u jednom zajedničkom JSON formatu.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Վարժվեք սիրողական ռադիոյի քննության հարցերով՝ հինգ տուփանոց կրկնության ժամանակացույցով և ժամանակավոր փորձնական քննություններով․ ներմուծեք հարցերի փաթեթներ մեկ ընդհանուր JSON ձևաչափով։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Quaestiones examinis radiotelegraphiae exerce cum schemate quinque cistularum et examinibus temporatis; fasciculos JSON importa.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Вежбајте прашања за радиоаматерски испит со распоред од пет кутии и пробни испити; увезувајте пакети во еден JSON-формат.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Ćwicz pytania egzaminu radioamatorskiego z harmonogramem powtórek w pięciu pudełkach i próbnymi egzaminami na czas; importuj paczki pytań we wspólnym formacie JSON.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Probin pučipena vaš o radioamatoresko ispiti jek pandž-kutijengero programosa e pale-phendipnasqo thaj e vramaqe probe-ispitenca; importin paka e pučipnenqe ande jek ekhetano JSON format.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Вопросы экзамена радиолюбителя: пять коробок повторения и пробные экзамены на время; импорт пакетов в общем формате JSON.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Тренуйте питаня на іспыт радіолюбителів з пятёма скриньками повторёваня і часовыма пробныма іспытами; імпортуйте пакеты питаній в єдным спілным форматї JSON.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Precvičujte otázky zo skúšky rádioamatérov s päťškatuľkovým rozvrhom opakovania a časovanými skúškami nanečisto; importujte balíky otázok v jednom spoločnom formáte JSON.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Stërvituni me pyetjet e provimit të radioamatorit me plan përsëritjeje me pesë kuti dhe provime të simuluara me kohë; importoni paketa pyetjesh në një format të përbashkët JSON.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Вежбајте питања за испит радио-аматера уз распоред понављања са пет кутија и пробне испите на време; увезите пакете питања у једном заједничком JSON формату.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Amatör telsiz sınav sorularıyla beş kutulu tekrar programı ve süreli deneme sınavlarıyla çalışın; soru paketlerini ortak bir JSON biçiminde içe aktarın.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Тренуйте питання іспиту радіоаматорів із розкладом повторень у п'яти скриньках і пробними іспитами на час; імпортуйте набори питань в одному спільному форматі JSON.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "פּראַקטיצירט אַמאַטאָר־ראַדיאָ־עקזאַמען־פֿראַגן מיט אַ פֿינף־קעסטלעך װיעדערהאָלונג־פּלאַן און צײַטיקע פּראָבע־עקזאַמענס; אימפּאָרטירט פֿראַגע־פּעקלעך אין איין געמײנזאַמען JSON־פֿאָרמאַט.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

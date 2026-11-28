@@ -1,0 +1,34 @@
+{
+"ui":{
+"apps":"aplikacji",
+"reel":"Zwiastun działu",
+"h1":"Filmy demonstracyjne",
+"lead":"Krótkie ciche nagrania ekranu interfejsu każdej aplikacji, z napisami w 27 językach. Hostowane tutaj, bez odtwarzacza zewnętrznego, nic nie jest nigdzie wysyłane.",
+"lang":"Język",
+"search":"Szukaj aplikacji…",
+"all":"Wszystkie kategorie",
+"open":"Otwórz aplikację",
+"readme":"README",
+"transcript":"Transkrypcja",
+"none":"Żadna aplikacja nie pasuje.",
+"foot":"Projekty osobiste, nie oficjalne usługi.",
+"dur":"s",
+"native":"Programy natywne: demonstracje w terminalu z napisami i opcjonalnym głosem syntetycznym →"
+},
+"intros":{
+"recomandate":"Wybór na początek: sprawdzanie źródeł, tłumaczenie, nauka i narzędzia pracy.",
+"verificare":"Narzędzia do sprawdzania, skąd pochodzi informacja, co zmieniło się od publikacji i czy link nadal działa. Każde deklaruje w README, jakie żądania wysyła do stron trzecich.",
+"confidentialitate":"Usuwaj metadane plików, szyfruj lokalnie i sprawdzaj poświadczenia pochodzenia. Nie zostały niezależnie zaudytowane: nie polegaj na nich jako jedynym zabezpieczeniu naprawdę wrażliwych danych.",
+"educatie":"Materiały do nauki i narzędzia pracy dla krótkofalarstwa, dostępności, organizacji wydarzeń oraz pracy z tekstem i danymi. Narzędzia nieoficjalne: nie zastępują żadnego organu.",
+"literatura":"Słowniki, alfabety i kody, przysłowia i oryginalna proza: narzędzia do słów, pisania i czytania. To pomoce dydaktyczne, nie odniesienia normatywne.",
+"stiinta":"Wizualizacje i encyklopedie oparte na danych publicznych. Gdy dane są przybliżone, aplikacja o tym mówi.",
+"teren":"Ślady GPS, dzienniki terenowe, przewodniki turystyczne i survivalowe. Wszystko działa lokalnie; nic nie zastępuje mapy, przewodnika ani władz lokalnych, a nic tu nie jest urządzeniem nawigacyjnym ani zabezpieczającym.",
+"sunet":"Mierzenie, generowanie i analiza dźwięku oraz muzyka i ambient generowane w przeglądarce. Miernik poziomu dźwięku i testy słuchu są orientacyjne, nie są certyfikowanymi ani medycznymi wyrobami.",
+"gospodarie":"Kalendarz, budżet, drzewo genealogiczne, notatki i czas: narzędzia do codziennych spraw, z danymi trzymanymi w tej przeglądarce, bez konta. Nie jest poradą finansową, prawną ani podatkową.",
+"jocuri":"Każda gra ma silnik oddzielony od interfejsu, heurystycznego przeciwnika AI bez dostępu do ukrytych informacji i własne zestawy testów (na przykład belot: ponad 450 000 automatycznych kontroli).",
+"ai":"Interfejsy, które pozwalają użytkownikowi zdecydować, co wychodzi i dokąd trafia. Klucze API zostają w przeglądarce, tylko „zaciemnione”, nie zaszyfrowane: przeczytaj README przed użyciem.",
+"utilitare":"Małe narzędzia, zbudowane na lata: jeden plik, bez konta.",
+"cultura":"Te aplikacje opisują praktyki bez naukowych dowodów skuteczności (astrologia, tarot, numerologia, reiki, różdżkarstwo itd.) jako przedmiot badań kulturowych, nie jako rekomendację. Nie zastępują porady medycznej, prawnej ani finansowej.",
+"rust":"Projekty napisane w Rust, które nie są aplikacjami HTML w jednym pliku: OSATURA (silnik animacji, alfa), VERIGA (sprawdzacz linków), TEZAUR (asystent badawczy do pracy dyplomowej, wersja 0.x) i LegatorOCR (skany → przeszukiwalny PDF, wersja 0.x)."
+}
+}

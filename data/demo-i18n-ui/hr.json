@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "aplikacija",
+  "reel": "Filmska vrpca odjeljka",
+  "h1": "Demo videi",
+  "lead": "Kratke nijeme snimke zaslona sučelja svake aplikacije, s titlovima na 27 jezika. Smješteno ovdje, bez playera treće strane, ništa se nigdje ne šalje.",
+  "lang": "Jezik",
+  "search": "Pretraži aplikacije…",
+  "all": "Sve kategorije",
+  "open": "Otvori aplikaciju",
+  "readme": "README",
+  "transcript": "Transkript",
+  "none": "Nijedna aplikacija ne odgovara.",
+  "foot": "Osobni projekti, a ne službene usluge.",
+  "dur": "s",
+  "native": "Nativni programi: demo videi iz terminala s titlovima i neobaveznim sintetičkim glasom →"
+ },
+ "intros": {
+  "recomandate": "Izbor za početak: provjera izvora, prevođenje, učenje i radni alati.",
+  "verificare": "Alati za provjeru odakle informacija dolazi, što se promijenilo od objave i radi li poveznica još uvijek. Svaki u svom README-u navodi koje zahtjeve šalje trećim stranama.",
+  "confidentialitate": "Uklonite metapodatke datoteka, šifrirajte lokalno i provjerite vjerodajnice podrijetla. Nije neovisno revidirano: nemojte se na njih osloniti kao na jedinu zaštitu uistinu osjetljivih podataka.",
+  "educatie": "Materijali za učenje i radni alati za radioamaterizam, pristupačnost, organizaciju događaja te rad s tekstom i podacima. Neslužbeni alati: ne zamjenjuju nijedno tijelo.",
+  "literatura": "Rječnici, abecede i kodovi, poslovice i izvorna proza: alati za riječi, pisanje i čitanje. Pomagala su za učenje, a ne normativne reference.",
+  "stiinta": "Vizualizacije i enciklopedije izrađene na javnim podacima. Gdje su podaci približni, aplikacija to kaže.",
+  "teren": "GPS staze, terenski dnevnici, vodiči za planinarenje i preživljavanje. Sve radi lokalno; ništa ne zamjenjuje kartu, vodiča ni lokalne vlasti, a ništa ovdje nije uređaj za navigaciju ili sigurnost.",
+  "sunet": "Mjerenje, generiranje i analiza zvuka, plus glazba i ambijent generirani u pregledniku. Mjerač razine zvuka i testovi sluha su okvirni, nisu certificirani ni medicinski uređaji.",
+  "gospodarie": "Kalendar, proračun, obiteljsko stablo, bilješke i vrijeme: alati za svakodnevne stvari, s podacima u ovom pregledniku, bez računa. Nije financijski, pravni ni porezni savjet.",
+  "jocuri": "Svaka igra ima pogon odvojen od sučelja, heurističkog AI protivnika bez pristupa skrivenim informacijama i vlastite skupove testova (na primjer, Belot: preko 450.000 automatiziranih provjera).",
+  "ai": "Sučelja koja korisniku daju odluku o tome što izlazi i kamo ide. API ključevi ostaju u pregledniku, samo „zamućeni“, ne šifrirani: pročitajte README prije upotrebe.",
+  "utilitare": "Mali alati, izrađeni da traju: jedna datoteka, bez računa.",
+  "cultura": "Ove aplikacije opisuju prakse bez znanstvenih dokaza o djelotvornosti (astrologija, tarot, numerologija, reiki, radiestezija itd.) kao predmet kulturne studije, a ne kao preporuku. Ne zamjenjuju medicinski, pravni ni financijski savjet.",
+  "rust": "Projekti napisani u Rustu koji nisu HTML aplikacije u jednoj datoteci: OSATURA (pogon za animaciju, alpha), VERIGA (provjera poveznica), TEZAUR (istraživački asistent za radove, inačica 0.x) i LegatorOCR (skenovi → PDF za pretraživanje, inačica 0.x)."
+ }
+}

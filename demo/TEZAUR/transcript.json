@@ -70,5 +70,176 @@
   "A demó modellje egy rögzített választ adó helyettesítő: a számokat nézd, ne a szöveget.",
   "A TEZAUR jelzi, amit nem tud alátámasztani: itt egy nem létező [9] hivatkozást, pirossal áthúzva.",
   "A válasz alatt a felhasznált szövegrészek láthatók forrással, évvel és a lekérdezés lefedett szavainak arányával."
+ ],
+ "bg": [
+  "TEZAUR: задавайте въпроси към собствената си библиотека и получавайте отговори с проверими цитати.",
+  "Вляво е вашата библиотека: четири документа, вече индексирани. Нищо не напуска този компютър.",
+  "Изберете раздела Ask и напишете въпрос.",
+  "Натиснете Run. Отговорът цитира само пасажи, наистина намерени във вашите документи.",
+  "Демо моделът е заместител с готов отговор, така че гледайте числата, не текста.",
+  "TEZAUR отбелязва какво не може да подкрепи: тук цитат [9], който не съществува, задраскан в червено.",
+  "Под отговора са използваните пасажи, с източник, година и дела на покритите термини от запитването."
+ ],
+ "crh": [
+  "TEZAUR: öz kitaphañızğa sual beriñiz ve teşkerile bilgen alıntılı cevaplar alıñız.",
+  "Solda kitaphañız: dört hüjet, evelden indekslengen. Bu kompüterden hiç bir şey çıqmay.",
+  "Ask sekmesini saylañız ve sual yazıñız.",
+  "Run basıñız. Cevap faqat hüjetleriñizde aqiqatan tapılğan parçalarnı alıntılay.",
+  "Demo model hazır cevaplı vekil, onıñ içün metinge degil, sanlarğa baqıñız.",
+  "TEZAUR destekley almağanını işaretley: mında yoq [9] alıntısı, qırmızı çizilgen.",
+  "Cevap altında qullanılğan parçalar bar: menba, yıl ve soraunıñ sözlerini qaplav payı ile."
+ ],
+ "cs": [
+  "TEZAUR: ptejte se své vlastní knihovny a získejte odpovědi s ověřitelnými citacemi.",
+  "Vlevo je vaše knihovna: čtyři dokumenty, již zaindexované. Nic neopouští tento počítač.",
+  "Zvolte kartu Ask a napište otázku.",
+  "Stiskněte Run. Odpověď cituje jen pasáže skutečně nalezené ve vašich dokumentech.",
+  "Demo model je náhražka s předpřipravenou odpovědí, takže sledujte čísla, ne prózu.",
+  "TEZAUR označí, co nemůže podložit: zde citaci [9], která neexistuje, přeškrtnutou červeně.",
+  "Pod odpovědí jsou použité pasáže se zdrojem, rokem a podílem pokrytých výrazů dotazu."
+ ],
+ "el": [
+  "TEZAUR: κάντε ερωτήσεις στη δική σας βιβλιοθήκη και λάβετε απαντήσεις με ελέγξιμες παραθέσεις.",
+  "Αριστερά είναι η βιβλιοθήκη σας: τέσσερα έγγραφα, ήδη ευρετηριασμένα. Τίποτα δεν φεύγει από αυτόν τον υπολογιστή.",
+  "Επιλέξτε την καρτέλα Ask και γράψτε μια ερώτηση.",
+  "Πατήστε Run. Η απάντηση παραθέτει μόνο αποσπάσματα που βρέθηκαν πράγματι στα έγγραφά σας.",
+  "Το μοντέλο demo είναι αντικαταστάτης με έτοιμη απάντηση, οπότε κοιτάξτε τους αριθμούς, όχι το κείμενο.",
+  "Το TEZAUR επισημαίνει ό,τι δεν μπορεί να στηρίξει: εδώ μια παραπομπή [9] που δεν υπάρχει, διαγραμμένη με κόκκινο.",
+  "Κάτω από την απάντηση είναι τα αποσπάσματα που χρησιμοποιήθηκαν, με πηγή, έτος και ποσοστό όρων του ερωτήματος που καλύπτουν."
+ ],
+ "eo": [
+  "TEZAUR: demandu vian bibliotekon kaj ricevu respondojn kun kontroleblaj citaĵoj.",
+  "Maldekstre estas via biblioteko: kvar dokumentoj, jam indeksitaj. Nenio forlasas ĉi tiun komputilon.",
+  "Elektu la langeton Ask kaj tajpu demandon.",
+  "Premu Run. La respondo citas nur pasaĝojn trovitajn en viaj dokumentoj.",
+  "La demonstra modelo donas pretan respondon, do rigardu la nombrojn, ne la prozon.",
+  "TEZAUR markas tion, kion ĝi ne povas subteni: jen citaĵo [9], kiu ne ekzistas, ruĝe trastrekita.",
+  "Sub la respondo estas la uzitaj pasaĝoj, kun fonto, jaro kaj parto de kovritaj demandovortoj."
+ ],
+ "hr": [
+  "TEZAUR: postavljajte pitanja svojoj knjižnici i dobijte odgovore s provjerljivim citatima.",
+  "Lijevo je vaša knjižnica: četiri dokumenta, već indeksirana. Ništa ne napušta ovo računalo.",
+  "Odaberite karticu Ask i upišite pitanje.",
+  "Pritisnite Run. Odgovor citira samo odlomke stvarno pronađene u vašim dokumentima.",
+  "Demo model je zamjena s gotovim odgovorom, pa gledajte brojke, a ne tekst.",
+  "TEZAUR označava ono što ne može potkrijepiti: ovdje citat [9] koji ne postoji, precrtan crveno.",
+  "Ispod odgovora su korišteni odlomci, s izvorom, godinom i udjelom pokrivenih pojmova upita."
+ ],
+ "hy": [
+  "TEZAUR․ հարցեր տվեք ձեր սեփական գրադարանին և ստացեք պատասխաններ ստուգելի հղումներով։",
+  "Ձախում ձեր գրադարանն է՝ չորս փաստաթուղթ, արդեն ինդեքսավորված։ Ոչինչ չի լքում այս համակարգիչը։",
+  "Ընտրեք Ask ներդիրը և գրեք հարց։",
+  "Սեղմեք Run։ Պատասխանը մեջբերում է միայն ձեր փաստաթղթերում իրոք գտնված հատվածները։",
+  "Դեմո մոդելը փոխարինող է՝ պատրաստի պատասխանով, ուստի նայեք թվերին, ոչ թե տեքստին։",
+  "TEZAUR-ը նշում է այն, ինչը չի կարող հիմնավորել․ այստեղ գոյություն չունեցող [9] հղումը՝ կարմրով ջնջված։",
+  "Պատասխանի տակ օգտագործված հատվածներն են՝ աղբյուրով, տարեթվով և հարցման եզրույթների ծածկած մասնաբաժնով։"
+ ],
+ "la": [
+  "TEZAUR: bibliothecam tuam interroga et responsa cum citationibus inspiciendis accipe.",
+  "Sinistra bibliotheca tua est: quattuor documenta, iam indicata. Nihil computatrum relinquit.",
+  "Tabulam Ask elige et quaestionem scribe.",
+  "Preme Run. Responsum tantum locos in documentis tuis inventos citat.",
+  "Exemplar demonstrativum vicarium est cum responso praeparato: numeros specta, non verba.",
+  "TEZAUR notat quod sustinere non potest: hic citatio [9] quae non exstat, rubro deleta.",
+  "Sub responso loci adhibiti sunt, cum fonte, anno et parte verborum quaestionis quam tegunt."
+ ],
+ "mk": [
+  "TEZAUR: поставувајте прашања на вашата библиотека и добијте одговори со проверливи цитати.",
+  "Лево е вашата библиотека: четири индексирани документи. Ништо не го напушта компјутерот.",
+  "Изберете го табот Ask и впишете прашање.",
+  "Притиснете Run. Одговорот цитира само пасуси навистина пронајдени во документите.",
+  "Демо-моделот е замена со готов одговор, па гледајте ги броевите, не прозата.",
+  "TEZAUR означува што не може да поддржи: цитат [9] што не постои, прецртан со црвено.",
+  "Под одговорот се употребените пасуси, со извор, година и дел од покриени термини."
+ ],
+ "pl": [
+  "TEZAUR: zadawaj pytania własnej bibliotece i dostawaj odpowiedzi ze sprawdzalnymi cytowaniami.",
+  "Po lewej Twoja biblioteka: cztery dokumenty, już zaindeksowane. Nic nie opuszcza tego komputera.",
+  "Wybierz kartę Ask i wpisz pytanie.",
+  "Naciśnij Run. Odpowiedź cytuje tylko fragmenty naprawdę znalezione w Twoich dokumentach.",
+  "Model demo to zastępnik z gotową odpowiedzią, więc patrz na liczby, nie na prozę.",
+  "TEZAUR oznacza to, czego nie może poprzeć: tu cytowanie [9], które nie istnieje, przekreślone na czerwono.",
+  "Pod odpowiedzią są użyte fragmenty ze źródłem, rokiem i odsetkiem pokrytych terminów zapytania."
+ ],
+ "rmy": [
+  "TEZAUR: pučh pučipena tiri korkori biblioteka thaj lel ginavipa e kontrolime citaturenca.",
+  "Ko čavo si tiri biblioteka: štar dokumenturi, gata indeksime. Ništo na džal avri katar kava kompjuteri.",
+  "Alosar o tab Ask thaj ramo jek pučipe.",
+  "Žmin Run. O ginavipe lel numa e pasaži so si čače ande tire dokumenturi.",
+  "O demo model si jek zamjena e dindo ginavipaça, vašoleske dikh e numera, na o teksto.",
+  "TEZAUR markinel so našti te sikavel: adaj jek citatura [9] so naj, čhindi e lolo.",
+  "Tele katar o ginavipe si e pasaži so si ižutime, e sursa, o berš thaj o kotor e pučipnenqe vorbenqo so len."
+ ],
+ "ru": [
+  "TEZAUR: задавайте вопросы своей библиотеке и получайте ответы с проверяемыми цитатами.",
+  "Слева ваша библиотека: четыре документа, уже проиндексированы. Ничто не покидает компьютер.",
+  "Откройте вкладку Ask и введите вопрос.",
+  "Нажмите Run. Ответ цитирует только фрагменты, реально найденные в ваших документах.",
+  "Демо-модель — заглушка с готовым ответом, смотрите на цифры, а не на текст.",
+  "TEZAUR отмечает то, что не может подтвердить: здесь цитата [9] не существует, зачёркнута красным.",
+  "Под ответом использованные фрагменты: источник, год и доля охваченных слов запроса."
+ ],
+ "rue": [
+  "TEZAUR: питайте свою бібліотеку і достаньте одповіди з цітованями, што можно перевірити.",
+  "Ліворуч є ваша бібліотека: чотыри документы, уж індексованы. Ничо не опущат цей компʼютер.",
+  "Выберте закладку Ask і напишьте питаня.",
+  "Тисните Run. Одповідь цітує лем пасажі, реално найдены у ваших документах.",
+  "Демо модель є заступник з готовов одповідёв, тому дивте ся на чісла, не на прозу.",
+  "TEZAUR познашат, што не може підперти: ту цітат [9], што не істнує, перечеркнёна червено.",
+  "Під одповідёв суть хосновані пасажі, з жерелом, роком і долёв слів запыту, котры покрывають."
+ ],
+ "sk": [
+  "TEZAUR: kladte otázky svojej vlastnej knižnici a získajte odpovede s overiteľnými citáciami.",
+  "Vľavo je vaša knižnica: štyri dokumenty, už indexované. Nič neopúšťa tento počítač.",
+  "Vyberte kartu Ask a napíšte otázku.",
+  "Stlačte Run. Odpoveď cituje len pasáže skutočne nájdené vo vašich dokumentoch.",
+  "Demo model je náhrada s vopred pripravenou odpoveďou, preto sledujte čísla, nie text.",
+  "TEZAUR označí, čo nevie podložiť: tu citáciu [9], ktorá neexistuje, preškrtnutú červenou.",
+  "Pod odpoveďou sú použité pasáže so zdrojom, rokom a podielom pokrytých slov dopytu."
+ ],
+ "sq": [
+  "TEZAUR: bëjini pyetje bibliotekës suaj dhe merrni përgjigje me citime të kontrollueshme.",
+  "Majtas është biblioteka juaj: katër dokumente, tashmë të indeksuara. Asgjë nuk del nga ky kompjuter.",
+  "Zgjidhni skedën Ask dhe shkruani një pyetje.",
+  "Shtypni Run. Përgjigjja cilëson vetëm pasazhe të gjetura vërtet në dokumentet tuaja.",
+  "Modeli demonstrues është zëvendësues me përgjigje të gatshme, ndaj shikoni numrat, jo prozën.",
+  "TEZAUR shënon çfarë nuk mund ta mbështesë: këtu një citim [9] që nuk ekziston, i kryqëzuar me të kuqe.",
+  "Nën përgjigje janë pasazhet e përdorura, me burim, vit dhe pjesën e termave të kërkimit që mbulojnë."
+ ],
+ "sr": [
+  "TEZAUR: постављајте питања својој библиотеци и добијајте одговоре са проверљивим цитатима.",
+  "Лево је ваша библиотека: четири документа, већ индексирана. Ништа не напушта овај рачунар.",
+  "Изаберите картицу Ask и укуцајте питање.",
+  "Притисните Run. Одговор цитира само одломке заиста нађене у вашим документима.",
+  "Демо модел је замена са готовим одговором, зато гледајте бројеве, а не текст.",
+  "TEZAUR означава оно што не може да поткрепи: овде цитат [9] који не постоји, прецртан црвеном.",
+  "Испод одговора су коришћени одломци, са извором, годином и уделом термина упита које покривају."
+ ],
+ "tr": [
+  "TEZAUR: kendi kitaplığınıza sorular sorun ve kontrol edilebilir alıntılarla yanıtlar alın.",
+  "Solda kitaplığınız var: dört belge, zaten dizinlenmiş. Hiçbir şey bu bilgisayardan çıkmaz.",
+  "Sor sekmesini seçin ve bir soru yazın.",
+  "Çalıştır'a basın. Yanıt yalnızca belgelerinizde gerçekten bulunan pasajlara atıf yapar.",
+  "Demo modeli hazır yanıtlı bir yer tutucudur, bu yüzden metne değil sayılara bakın.",
+  "TEZAUR desteklenemeyenleri işaretler: burada var olmayan [9] alıntısı, kırmızıyla üstü çizili.",
+  "Yanıtın altında kullanılan pasajlar, kaynak, yıl ve kapsadıkları sorgu terimlerinin payıyla yer alır."
+ ],
+ "uk": [
+  "TEZAUR: ставте питання своїй бібліотеці й отримуйте відповіді з перевірними цитатами.",
+  "Ліворуч ваша бібліотека: чотири документи, вже проіндексовані. Нічого не покидає цей комп'ютер.",
+  "Оберіть вкладку Ask і введіть питання.",
+  "Натисніть Run. Відповідь цитує лише уривки, справді знайдені у ваших документах.",
+  "Демомодель — заглушка з готовою відповіддю, тож дивіться на числа, а не на текст.",
+  "TEZAUR позначає те, чого не може підтвердити: тут цитату [9], якої немає, закреслену червоним.",
+  "Під відповіддю наведено використані уривки: джерело, рік і частка охоплених слів запиту."
+ ],
+ "yi": [
+  "TEZAUR: שטעלט פֿראַגן צו אײַער אײגענער ביבליאָטעק און באַקומט ענטפֿערס מיט קאָנטראָלירבאַרע ציטאַטן.",
+  "לינקס איז אײַער ביבליאָטעק: פֿיר דאָקומענטן, שױן אינדעקסירט. גאָרנישט פֿאַרלאָזט דעם קאָמפּיוטער.",
+  "קלײַבט אױס דעם Ask־טאַב און שרײַבט אַ פֿראַגע.",
+  "דריקט Run. דער ענטפֿער ציטירט נאָר פּאַסאַזשן װאָס זענען טאַקע געפֿונען אין אײַערע דאָקומענטן.",
+  "דער דעמאָ־מאָדעל איז אַ פֿאַרטרעטער מיט אַן אײַנגעקאַנסערװירטן ענטפֿער, קוקט אױף די צאָלן, נישט אױפֿן טעקסט.",
+  "TEZAUR װײַזט װאָס עס קען נישט שטיצן: דאָ אַ ציטאַט [9] װאָס עקזיסטירט נישט, איבערגעשטראָכן אין רױט.",
+  "אונטער דעם ענטפֿער זענען די גענוצטע פּאַסאַזשן, מיט קװאַל, יאָר און דעם חלק פֿון פֿראַגע־װערטער װאָס זײ דעקן."
  ]
 }

@@ -54,5 +54,138 @@
   "A táblázat feltöltődik: állapot, kód, URL, típus, méret, cím, szint és válaszidő.",
   "A piros sorok törött hivatkozások, a zöldek működnek.",
   "Az állapotsor összegez: hány URL, hány törött, hány átirányítás."
+ ],
+ "bg": [
+  "Въведете адрес на сайт или локална папка в полето Start.",
+  "Натиснете Start. VERIGA обхожда страници, изображения, стилове и котви.",
+  "Таблицата се пълни: статус, код, URL, тип, размер, заглавие, ниво и време за отговор.",
+  "Червените редове са счупени връзки; зелените работят.",
+  "Лентата за състояние обобщава: колко URL, колко счупени, колко пренасочвания."
+ ],
+ "crh": [
+  "Start sahasına sayt adresini yaki yerli papkanı yazıñız.",
+  "Start basıñız. VERIGA saifelerni, resimlerni, stil cedvellerini ve ankerlerni tara.",
+  "Cedvel toldıra: vaziyet, kod, URL, tür, ölçü, başlıq, daraca ve cevap vaqtı.",
+  "Qırmızı satırlar bozuq bağlantılar; yeşil satırlar çalışqanlar.",
+  "Vaziyet satırı hulasa ete: qaç URL, qaçı bozuq, qaç yöneltme."
+ ],
+ "cs": [
+  "Do pole Start zadejte adresu webu nebo lokální složku.",
+  "Stiskněte Start. VERIGA projde stránky, obrázky, styly a kotvy.",
+  "Tabulka se plní: stav, kód, URL, typ, velikost, titulek, úroveň a doba odezvy.",
+  "Červené řádky jsou nefunkční odkazy; zelené fungují.",
+  "Stavový řádek shrnuje: kolik URL, kolik nefunkčních, kolik přesměrování."
+ ],
+ "el": [
+  "Γράψτε μια διεύθυνση ιστότοπου ή τοπικό φάκελο στο πεδίο Start.",
+  "Πατήστε Start. Το VERIGA σαρώνει σελίδες, εικόνες, φύλλα στυλ και άγκυρες.",
+  "Ο πίνακας γεμίζει: κατάσταση, κωδικός, URL, τύπος, μέγεθος, τίτλος, επίπεδο και χρόνος απόκρισης.",
+  "Κόκκινες γραμμές: χαλασμένοι σύνδεσμοι· πράσινες: ενεργοί.",
+  "Η γραμμή κατάστασης συνοψίζει: πόσα URL, πόσα χαλασμένα, πόσες ανακατευθύνσεις."
+ ],
+ "eo": [
+  "Tajpu retejan adreson aŭ lokan dosierujon en la kampo Start.",
+  "Premu Start. VERIGA trairas paĝojn, bildojn, stilfolojn kaj ankrojn.",
+  "La tabelo pleniĝas: stato, kodo, URL, tipo, grandeco, titolo, nivelo kaj respondtempo.",
+  "Ruĝaj vicoj estas rompitaj ligiloj; verdaj funkcias.",
+  "La statusbreto resumas: kiom da URL, kiom rompitaj, kiom alidirektoj."
+ ],
+ "hr": [
+  "Upišite adresu web-mjesta ili lokalnu mapu u polje Start.",
+  "Pritisnite Start. VERIGA obilazi stranice, slike, stilove i sidra.",
+  "Tablica se popunjava: status, kod, URL, vrsta, veličina, naslov, razina i vrijeme odgovora.",
+  "Crveni retci su pokvarene poveznice; zeleni rade.",
+  "Statusna traka sažima: koliko URL-ova, koliko pokvarenih, koliko preusmjeravanja."
+ ],
+ "hy": [
+  "Start դաշտում գրեք կայքի հասցե կամ տեղական թղթապանակ։",
+  "Սեղմեք Start։ VERIGA-ն անցնում է էջերով, պատկերներով, ոճաթերթերով և խարիսխներով։",
+  "Աղյուսակը լցվում է՝ կարգավիճակ, կոդ, URL, տեսակ, չափ, վերնագիր, մակարդակ և արձագանքի ժամանակ։",
+  "Կարմիր տողերը կոտրված հղումներ են․ կանաչները՝ աշխատող։",
+  "Կարգավիճակի գոտին ամփոփում է՝ քանի URL, քանի կոտրված, քանի վերահասցեավորում։"
+ ],
+ "la": [
+  "In campo Start adresam situs vel plicam localem scribe.",
+  "Preme Start. VERIGA paginas, imagines, stili et ancoras perlustrat.",
+  "Tabula impletur: status, codex, URL, genus, magnitudo, titulus, gradus et tempus responsi.",
+  "Lineae rubrae nexus fracti sunt; virides operantur.",
+  "Barra status summat: quot URL, quot fracti, quot redirectiones."
+ ],
+ "mk": [
+  "Впишете адреса на страница или локална папка во полето Start.",
+  "Притиснете Start. VERIGA ги обработува страниците, сликите, стиловите и сидрата.",
+  "Табелата се полни: статус, код, URL, тип, големина, наслов, ниво и време на одговор.",
+  "Црвените редови се расипани врски; зелените работат.",
+  "Статусната лента сумира: колку URL, колку расипани, колку пренасочувања."
+ ],
+ "pl": [
+  "Wpisz adres witryny lub folder lokalny w polu Start.",
+  "Naciśnij Start. VERIGA przegląda strony, obrazy, arkusze stylów i kotwice.",
+  "Tabela się wypełnia: status, kod, URL, typ, rozmiar, tytuł, poziom i czas odpowiedzi.",
+  "Czerwone wiersze to uszkodzone linki; zielone działają.",
+  "Pasek stanu podsumowuje: ile URL, ile uszkodzonych, ile przekierowań."
+ ],
+ "rmy": [
+  "Ramo jek sajtoskero adresa vaj jek lokalo direktorio ando than Start.",
+  "Žmin Start. O VERIGA dikhel pagine, fotografie, stiluri thaj angere.",
+  "E tabela pherel pes: than, kodo, URL, tipo, baripe, titlo, nivelo thaj vrama e ginavipaskoro.",
+  "E loli rjaturi si phagle linkuri; e zelene kerena buči.",
+  "O than e statusosqo sumirinel: sode URL, sode phagle, sode redirekturi."
+ ],
+ "ru": [
+  "Введите адрес сайта или локальную папку в поле Start.",
+  "Нажмите Start. VERIGA обходит страницы, изображения, стили и якоря.",
+  "Таблица заполняется: статус, код, URL, тип, размер, заголовок, уровень, время ответа.",
+  "Красные строки — битые ссылки; зелёные — рабочие.",
+  "Строка состояния подводит итог: сколько URL, сколько битых, сколько перенаправлений."
+ ],
+ "rue": [
+  "Напишьте адресу сайта або локалну папку в поли Start.",
+  "Тисните Start. VERIGA обходить сторінкы, образы, стилі і якорі.",
+  "Таблиця ся наповняє: статус, код, URL, тіп, розмір, назва, уровень і час одповіди.",
+  "Червены рядкы суть зломлены посиланя; зелены робочі.",
+  "Статусный рядок підсумує: кілько URL, кілько зломленых, кілько переадресацій."
+ ],
+ "sk": [
+  "Do poľa Start zadajte adresu webu alebo lokálny priečinok.",
+  "Stlačte Start. VERIGA prehľadá stránky, obrázky, štýly a kotvy.",
+  "Tabuľka sa napĺňa: stav, kód, URL, typ, veľkosť, názov, úroveň a čas odpovede.",
+  "Červené riadky sú pokazené odkazy; zelené fungujú.",
+  "Stavový riadok to zhŕňa: koľko URL, koľko pokazených, koľko presmerovaní."
+ ],
+ "sq": [
+  "Shkruani adresën e një faqeje ose një dosje lokale te fusha Start.",
+  "Shtypni Start. VERIGA kalon faqet, imazhet, fletët e stilit dhe spiancat.",
+  "Tabela mbushet: statusi, kodi, URL, lloji, madhësia, titulli, niveli dhe koha e përgjigjes.",
+  "Rreshtat e kuq janë lidhje të prishura; të gjelbrat punojnë.",
+  "Shiriti i statusit e përmbledh: sa URL, sa të prishura, sa ridrejtime."
+ ],
+ "sr": [
+  "Унесите адресу сајта или локални фолдер у поље Start.",
+  "Притисните Start. VERIGA обилази странице, слике, стилове и сидра.",
+  "Табела се пуни: статус, код, URL, тип, величина, наслов, ниво и време одзива.",
+  "Црвени редови су покидане везе; зелени раде.",
+  "Статусна трака сумира: колико URL-ова, колико покиданих, колико преусмерења."
+ ],
+ "tr": [
+  "Başlat alanına bir site adresi veya yerel bir klasör yazın.",
+  "Başlat'a basın. VERIGA sayfaları, görselleri, stil sayfalarını ve çapaları tarar.",
+  "Tablo dolar: durum, kod, URL, tür, boyut, başlık, düzey ve yanıt süresi.",
+  "Kırmızı satırlar bozuk bağlantı; yeşiller çalışıyor.",
+  "Durum çubuğu özetler: kaç URL, kaçı bozuk, kaç yönlendirme."
+ ],
+ "uk": [
+  "Введіть адресу сайту чи локальну теку в полі Start.",
+  "Натисніть Start. VERIGA обходить сторінки, зображення, стилі й якорі.",
+  "Таблиця заповнюється: статус, код, URL, тип, розмір, заголовок, рівень і час відповіді.",
+  "Червоні рядки — зламані посилання; зелені — робочі.",
+  "Рядок стану підсумовує: скільки URL, скільки зламаних, скільки переспрямувань."
+ ],
+ "yi": [
+  "שרײַבט אַ זײַט־אַדרעס אָדער אַ לאָקאַלן טעקע אין דעם Start־פֿעלד.",
+  "דריקט Start. VERIGA דורכגײט זײַטן, בילדער, סטיל־בלעטער און אַנקערס.",
+  "די טאַבעלע פֿילט זיך אָן: סטאַטוס, קאָד, URL, סאָרט, גרײס, טיטל, ניװאָ און ענטפֿער־צײַט.",
+  "רױטע שורות זענען צעבראָכענע לינקס; גרינע אַרבעטן.",
+  "די סטאַטוס־שורה פֿאַרגלײַכט: װיפֿל URLs, װיפֿל צעבראָכענע, װיפֿל װײַטערפֿירונגען."
  ]
 }

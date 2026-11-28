@@ -1,1 +1,218 @@
-{"en":["A catalogue of single-file HTML apps: the chiuta.github.io collection plus external resources, with search and tags.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Catalog al aplicațiilor HTML single-file: colecția de pe chiuta.github.io și resurse externe, cu căutare și etichete.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Catalogue d’applications HTML à fichier unique : la collection de chiuta.github.io et des ressources externes, avec recherche et étiquettes.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Catalogo di app HTML a file singolo: la collezione di chiuta.github.io e risorse esterne, con ricerca ed etichette.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Catálogo de aplicaciones HTML de archivo único: la colección de chiuta.github.io y recursos externos, con búsqueda y etiquetas.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Catálogo de aplicações HTML de ficheiro único: a coleção de chiuta.github.io e recursos externos, com pesquisa e etiquetas.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Katalog von Einzeldatei-HTML-Apps: die Sammlung von chiuta.github.io plus externe Ressourcen, mit Suche und Tags.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Katalógus egyfájlos HTML-alkalmazásokról: a chiuta.github.io gyűjtemény és külső források, kereséssel és címkékkel.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "A catalogue of single-file HTML apps: the chiuta.github.io collection plus external resources, with search and tags.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Catalog al aplicațiilor HTML single-file: colecția de pe chiuta.github.io și resurse externe, cu căutare și etichete.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Catalogue d’applications HTML à fichier unique : la collection de chiuta.github.io et des ressources externes, avec recherche et étiquettes.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Catalogo di app HTML a file singolo: la collezione di chiuta.github.io e risorse esterne, con ricerca ed etichette.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Catálogo de aplicaciones HTML de archivo único: la colección de chiuta.github.io y recursos externos, con búsqueda y etiquetas.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Catálogo de aplicações HTML de ficheiro único: a coleção de chiuta.github.io e recursos externos, com pesquisa e etiquetas.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Katalog von Einzeldatei-HTML-Apps: die Sammlung von chiuta.github.io plus externe Ressourcen, mit Suche und Tags.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Katalógus egyfájlos HTML-alkalmazásokról: a chiuta.github.io gyűjtemény és külső források, kereséssel és címkékkel.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Каталог на HTML приложения в един файл: колекцията chiuta.github.io и външни ресурси, с търсене и тагове.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Bir faylda HTML ilovalarnıñ kataloğı: chiuta.github.io kolleksiyası ve haricî menbalar, izlev ve etiketler ile.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Katalog aplikací v jediném souboru HTML: sbírka chiuta.github.io plus externí zdroje, s hledáním a štítky.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Κατάλογος εφαρμογών HTML σε ένα αρχείο: η συλλογή chiuta.github.io συν εξωτερικοί πόροι, με αναζήτηση και ετικέτες.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Katalogo de unudosieraj HTML-aplikaĵoj: kolekto chiuta.github.io plus eksteraj rimedoj, kun serĉo kaj etikedoj.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Katalog HTML aplikacija u jednoj datoteci: zbirka chiuta.github.io plus vanjski izvori, s pretraživanjem i oznakama.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մեկ HTML ֆայլով հավելվածների կատալոգ՝ chiuta.github.io հավաքածուն և արտաքին ռեսուրսներ՝ որոնմամբ և պիտակներով։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Catalogus applicationum HTML fasciculi unici: collectio chiuta.github.io et res externae, cum quaestione et etiquettis.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Каталог на HTML-апликации во една датотека: збирката chiuta.github.io плус надворешни ресурси.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Katalog aplikacji HTML w jednym pliku: kolekcja chiuta.github.io plus zasoby zewnętrzne, z wyszukiwaniem i tagami.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Katalogo e jek-file HTML aplikacienqo: e chiuta.github.io kolekcia thaj avrutne resursi, rodipnaça thaj tagenca.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Каталог HTML-приложений в одном файле: коллекция chiuta.github.io и внешние ресурсы, с поиском и тегами.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Каталоґ єдно-файловых HTML аплікацій: колекція chiuta.github.io плюс зовнішні ресурсы, з пошуком і тагами.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Katalóg aplikácií HTML v jednom súbore: zbierka chiuta.github.io plus externé zdroje, s vyhľadávaním a štítkami.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Katalog aplikacionesh HTML në një skedar: koleksioni chiuta.github.io plus burime të jashtme, me kërkim dhe etiketa.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Каталог HTML апликација у једној датотеци: збирка chiuta.github.io плус спољни ресурси, са претрагом и ознакама.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Tek dosyalık HTML uygulamaları kataloğu: chiuta.github.io koleksiyonu ve harici kaynaklar, aramalı ve etiketli.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Каталог односторінкових HTML-застосунків: колекція chiuta.github.io і зовнішні ресурси, з пошуком і тегами.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אַ קאַטאַלאָג פֿון איין־טעקע HTML־אַפּליקאַציעס: די chiuta.github.io־זאַמלונג פּלוס דרױסנדיקע רעסורסן, מיט זוך און טאַגס.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}
