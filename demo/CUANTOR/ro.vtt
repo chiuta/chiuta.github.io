@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.166
+CUANTOR este un simulator de calculator cuantic. Iată un circuit cu doi qubiți în OpenQASM: o poartă Hadamard, o poartă NOT controlată, apoi măsurarea.
+
+00:00:16.156 --> 00:00:25.974
+Comanda run îl execută de o mie de ori. Apar doar 00 și 11, cam jumătate fiecare: cei doi qubiți sunt încâlciți.
+
+00:00:30.580 --> 00:00:38.430
+Comanda state arată amplitudinile exacte, nu eșantioane: doi termeni egali, 00 și 11.
+
+00:00:41.668 --> 00:00:52.749
+Cu zgomot simulat, opțiunea depol2, apar și rezultate greșite, 01 și 10, câteva procente. Sămânța face rularea repetabilă.
+
+00:00:58.602 --> 00:01:08.406
+Aceeași unealtă merge și pe circuite mai mari: o stare GHZ pe opt qubiți. Iar circuitul se poate converti în OpenQASM 3.

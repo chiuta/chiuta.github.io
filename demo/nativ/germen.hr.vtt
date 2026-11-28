@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.603
+GERMEN trenira mali jezični model od nule, na običnom procesoru. Naredba info pokazuje računalo i veličine modela.
+
+00:00:13.259 --> 00:00:18.954
+Naredba demo-corpus zapisuje mali sintetički tekst na rumunjskom, jedan megabajt.
+
+00:00:21.956 --> 00:00:28.900
+Treniramo model nano tri stotine koraka. Gubitak počinje blizu pet cijelih pet i ravnomjerno pada.
+
+00:00:34.528 --> 00:00:42.200
+Naredba verify provjerava kontrolnu točku: svaka datoteka ima ispravan zbroj SHA-256.
+
+00:00:46.865 --> 00:00:56.832
+Naredba generate piše tekst iz novog modela. Nakon tako kratkog treniranja već tvori rumunjske riječi i rečenice, uz nekoliko pogrešaka.

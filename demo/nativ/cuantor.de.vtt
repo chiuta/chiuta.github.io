@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.161
+CUANTOR ist ein Simulator für Quantencomputer. Hier ist ein Schaltkreis mit zwei Qubits in OpenQASM: ein Hadamard-Gatter, ein gesteuertes NOT-Gatter, dann die Messung.
+
+00:00:16.156 --> 00:00:25.555
+Der Befehl run führt ihn tausendmal aus. Es erscheinen nur 00 und 11, je etwa die Hälfte: Die beiden Qubits sind verschränkt.
+
+00:00:30.580 --> 00:00:37.775
+Der Befehl state zeigt die exakten Amplituden statt Stichproben: zwei gleiche Terme, 00 und 11.
+
+00:00:41.668 --> 00:00:53.127
+Mit simuliertem Rauschen, der Option depol2, erscheinen auch falsche Ergebnisse, 01 und 10, einige Prozent. Der Startwert macht den Lauf wiederholbar.
+
+00:00:58.602 --> 00:01:09.229
+Dasselbe Werkzeug bewältigt größere Schaltkreise: einen GHZ-Zustand auf acht Qubits. Und der Schaltkreis lässt sich nach OpenQASM 3 umwandeln.

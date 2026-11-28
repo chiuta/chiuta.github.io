@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.121
+GERMEN küçük bir dil modelini sıfırdan, sıradan bir işlemcide eğitir. info komutu bilgisayarı ve model boyutlarını gösterir.
+
+00:00:13.259 --> 00:00:19.344
+demo-corpus komutu Romence, bir megabaytlık küçük bir sentetik metin yazar.
+
+00:00:21.956 --> 00:00:30.096
+Nano modeli üç yüz adım eğitiyoruz. Kayıp beş virgül beş civarında başlar ve düzenli olarak düşer.
+
+00:00:34.528 --> 00:00:42.255
+verify komutu kontrol noktasını denetler: her dosyanın SHA-256 toplamı doğrudur.
+
+00:00:46.865 --> 00:00:57.959
+generate komutu yeni modelden metin yazar. Bu kadar kısa bir eğitimden sonra bile Romence sözcükler ve cümleler kurar, birkaç hatayla.

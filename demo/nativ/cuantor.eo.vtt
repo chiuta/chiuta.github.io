@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.484
+CUANTOR estas simulilo de kvantuma komputilo. Jen cirkvito de du kubitoj en OpenQASM: pordo de Hadamard, kontrolita pordo NOT, poste mezurado.
+
+00:00:16.156 --> 00:00:25.388
+La komando run ruligas ĝin mil fojojn. Aperas nur 00 kaj 11, ĉirkaŭ duono por ĉiu: la du kubitoj estas implikitaj.
+
+00:00:30.580 --> 00:00:38.154
+La komando state montras la precizajn amplitudojn anstataŭ specimenoj: du egalaj terminoj, 00 kaj 11.
+
+00:00:41.668 --> 00:00:52.049
+Kun simulita bruo, per la opcio depol2, aperas malĝustaj rezultoj 01 kaj 10, kelkaj procentoj. La semo igas la ruladon ripetebla.
+
+00:00:58.602 --> 00:01:08.631
+La sama ilo traktas pli grandajn cirkvitojn: stato GHZ sur ok kubitoj. Kaj la cirkvito povas esti konvertita al OpenQASM 3.

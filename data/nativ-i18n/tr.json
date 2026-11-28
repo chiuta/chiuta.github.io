@@ -36,6 +36,26 @@
    "PORUMBEL fotoğrafları alır ve oturumlar halinde gruplar. Birbirine yakın fotoğraflar ilkinin adını taşıyan bir klasörü paylaşır; dört saniyeyi aşan bir duraklamadan sonra, demo ayarı, yeni bir oturum başlar.",
    "Sonuç: her biri fotoğraflarını çekim sırasıyla tutan iki oturum klasörü.",
    "doctor komutu tüm kurulumu denetler. Burada LegatorOCR kurulu değil, bu yüzden bunun yerine oturum klasörü açılır; hiçbir şey programı engellemez, program alpha aşamasındadır."
+  ],
+  "cuantor": [
+   "CUANTOR bir kuantum bilgisayar simülatörüdür. İşte OpenQASM ile iki kübitlik bir devre: bir Hadamard kapısı, bir kontrollü NOT kapısı, ardından ölçüm.",
+   "run komutu bunu bin kez çalıştırır. Yalnızca 00 ve 11 görünür, yaklaşık yarı yarıya: iki kübit dolanıktır.",
+   "state komutu örnekler yerine tam genlikleri gösterir: iki eşit terim, 00 ve 11.",
+   "Benzetilmiş gürültüyle, depol2 seçeneğiyle, yüzde birkaç oranında 01 ve 10 yanlış sonuçları belirir. Tohum çalıştırmayı tekrarlanabilir kılar.",
+   "Aynı araç daha büyük devreleri de işler: sekiz kübitte bir GHZ durumu. Ve devre OpenQASM 3'e dönüştürülebilir."
+  ],
+  "germen": [
+   "GERMEN küçük bir dil modelini sıfırdan, sıradan bir işlemcide eğitir. info komutu bilgisayarı ve model boyutlarını gösterir.",
+   "demo-corpus komutu Romence, bir megabaytlık küçük bir sentetik metin yazar.",
+   "Nano modeli üç yüz adım eğitiyoruz. Kayıp beş virgül beş civarında başlar ve düzenli olarak düşer.",
+   "verify komutu kontrol noktasını denetler: her dosyanın SHA-256 toplamı doğrudur.",
+   "generate komutu yeni modelden metin yazar. Bu kadar kısa bir eğitimden sonra bile Romence sözcükler ve cümleler kurar, birkaç hatayla."
+  ],
+  "polytabletop": [
+   "PolyTabletop terminal için bir masa oyunları koleksiyonudur. list komutu her oyunu kurallarıyla gösterir, langs ise arayüz dillerini listeler.",
+   "play komutu bilgisayara karşı bir oyun başlatır. Hamleyi kuralların gösterdiği biçimde yazarsınız, burada e2e4, ve bilgisayar yanıt verir.",
+   "hint yazarsanız bilgisayar bir hamle önerir. Burada f2f4 önerir.",
+   "arena komutu bilgisayarı kendisine karşı oynatır: iki ayar arasında dört satranç oyunu, her taraf için sonuçla."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Bağlantı denetleyicisi: bir siteyi tarar ve rapor yazar",
   "legatorocr": "Taranmış sayfalardan aranabilir PDF'e: temizleme, OCR, dışa aktarma",
   "osatura": "Komut satırında iskelet tabanlı 2D animasyon motoru",
-  "porumbel": "Telefon fotoğrafları kendiliğinden bilgisayarınıza ulaşır, LegatorOCR'ye hazır"
+  "porumbel": "Telefon fotoğrafları kendiliğinden bilgisayarınıza ulaşır, LegatorOCR'ye hazır",
+  "cuantor": "Komut satırında kuantum bilgisayar simülatörü",
+  "germen": "Küçük bir dil modelini sıfırdan, bir CPU'da eğitir",
+  "polytabletop": "Terminalde masa oyunları, bilgisayara karşı"
  },
  "ui": {
   "title": "Yerel programlar: terminal demoları",

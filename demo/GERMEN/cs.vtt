@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.752
+GERMEN trénuje malý jazykový model od nuly, na běžném procesoru. Příkaz info ukáže počítač a velikosti modelů.
+
+00:00:13.259 --> 00:00:19.741
+Příkaz demo-corpus zapíše malý syntetický text v rumunštině, o velikosti jednoho megabajtu.
+
+00:00:21.956 --> 00:00:29.053
+Trénujeme model nano po tři sta kroků. Ztráta začíná zhruba na pěti celých pěti a plynule klesá.
+
+00:00:34.528 --> 00:00:42.201
+Příkaz verify zkontroluje kontrolní bod: každý soubor má správný součet SHA-256.
+
+00:00:46.865 --> 00:00:56.241
+Příkaz generate napíše text z nového modelu. Po tak krátkém trénování už tvoří rumunská slova a věty, s několika chybami.

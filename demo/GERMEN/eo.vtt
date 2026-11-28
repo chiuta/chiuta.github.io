@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.373
+GERMEN trejnas malgrandan lingvan modelon de nulo, per ordinara procesoro. La komando info montras la komputilon kaj la grandecojn de la modeloj.
+
+00:00:13.259 --> 00:00:19.424
+La komando demo-corpus skribas malgrandan sintezan tekston en la rumana, unu megabajton.
+
+00:00:21.956 --> 00:00:29.909
+Ni trejnas la modelon nano dum tricent paŝoj. La perdo komencas proksime de kvin komo kvin kaj falas stabile.
+
+00:00:34.528 --> 00:00:42.251
+La komando verify kontrolas la kontrolpunkton: ĉiu dosiero havas la ĝustan sumon SHA-256.
+
+00:00:46.865 --> 00:00:57.209
+La komando generate skribas tekston el la nova modelo. Post tiel mallonga trejnado ĝi jam formas rumanajn vortojn kaj frazojn, kun kelkaj eraroj.

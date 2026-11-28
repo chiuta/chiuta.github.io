@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.573
+GERMEN trains a small language model from scratch, on an ordinary processor. The info command shows the computer and the model sizes.
+
+00:00:13.259 --> 00:00:18.812
+The demo-corpus command writes a small synthetic text in Romanian, one megabyte.
+
+00:00:21.956 --> 00:00:29.301
+We train the nano model for three hundred steps. The loss starts near five point five and falls steadily.
+
+00:00:34.528 --> 00:00:41.815
+The verify command checks the checkpoint: every file has the correct SHA-256 sum.
+
+00:00:46.865 --> 00:00:56.811
+The generate command writes text from the new model. After such short training it already forms Romanian words and sentences, with a few mistakes.

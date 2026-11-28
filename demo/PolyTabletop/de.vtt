@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.086
+PolyTabletop ist eine Sammlung von Brettspielen für das Terminal. Der Befehl list zeigt jedes Spiel mit seinen Regeln, und langs listet die Oberflächensprachen auf.
+
+00:00:15.566 --> 00:00:26.510
+Der Befehl play startet eine Partie gegen den Computer. Man tippt den Zug so, wie die Regeln ihn zeigen, hier e2e4, und der Computer antwortet.
+
+00:00:30.726 --> 00:00:37.635
+Wenn man hint eintippt, schlägt der Computer einen Zug vor. Hier schlägt er f2f4 vor.
+
+00:00:40.638 --> 00:00:49.928
+Der Befehl arena lässt den Computer gegen sich selbst spielen: vier Schachpartien zwischen zwei Einstellungen, mit dem Ergebnis jeder Seite.

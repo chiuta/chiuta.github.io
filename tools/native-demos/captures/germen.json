@@ -1,0 +1,41 @@
+{
+ "slug": "germen",
+ "version": "germen 0.6.0",
+ "scenes": [
+  [
+   {
+    "cmd": "germen info | head -n 9",
+    "out": "GERMEN 0.6.0\nMașina: linux/x86_64, 2 procesoare logice, 2 fire de lucru, AVX-512+AVX2+FMA\n\nmodel   parametri straturi capete d_model ponderi (f32)    ponderi+AdamW\nnano        0.85M       4      4     128         3 MiB           13 MiB\nmicro       2.76M       6      6     192        11 MiB           42 MiB\nmini       10.82M       6      6     384        41 MiB          165 MiB\nsmall      25.44M       8      8     512        97 MiB          388 MiB\nbase       85.35M      12     12     768       326 MiB         1302 MiB\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "germen demo-corpus --size-mb 1 --out demo.txt | head -n 4 | cutc 110",
+    "out": "Am scris demo.txt (1.00 MiB). Primele rânduri:\n\n  Croitoreasa găsește harta orașului seara. Ana vede o carte veche acasă. Păsările văd luna plină. Copilul des\n  Astronomul ascultă o scrisoare în parc. Pescarul citește pădurea întunecată. Inginerul desenează un cântec f\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "germen train --data demo.txt --preset nano --steps 300 --batch 8 --eval-every 150 --log-every 100 --save-every 0 --out model 2>&1 | cutc 110",
+    "out": "Corpus: 1.00 MiB → 1048603 de tokeni (1.00 octeți/token), pregătit în 0 s.\nGERMEN 0.6.0 · 0.85M parametri · vocabular 256 · 2048 tokeni/pas · pașii 0→300 · 996173 tokeni de antrenare · \nCalcul: 2 fire de lucru, 2 replici pe micro-lot (cel mult 2 deodată).\nPierdere la început, pentru un model neantrenat: ~5.545 nats/token (= ln 256). Ctrl-C salvează și oprește.\npas    100/300 · pierdere 3.3735 · lr 5.85e-4 · ‖g‖ 2.04 ·    9526 tok/s · scurs 21 s · rămas ~43 s\n  >> validare la pasul 150: 0.6153 nats/token (0.888 biți/octet)  ← cel mai bun până acum\npas    200/300 · pierdere 0.8002 · lr 2.87e-4 · ‖g‖ 2.25 ·    9302 tok/s · scurs 44 s · rămas ~22 s\npas    300/300 · pierdere 0.3249 · lr 6.00e-5 · ‖g‖ 0.90 ·    9840 tok/s · scurs 1 min 04 s · rămas ~0 s\n  >> validare la pasul 300: 0.3031 nats/token (0.437 biți/octet)  ← cel mai bun până acum\n  punct de control salvat în model (pasul 300)\n  --- eșantion la pasul 300 ---\n  | Păsările construiește pădurea întunecată pe munte. Pisica desenează o poveste lungă în fașteaptă o lampă a\n  ---\n\nGata: 300 pași în 1 min 04 s.\nValidare finală: 0.3031 nats/token (0.437 biți/octet).\nModelul e în model. Încercați: germen generate --model model\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "germen verify model",
+    "out": "model: punct de control întreg, la pasul 300 (0.85M parametri).\n  config.json              156 octeți  SHA-256 corect\n  optimizer.bpk        6833920 octeți  SHA-256 corect\n  tokenizer.json            44 octeți  SHA-256 corect\n  weights.bpk          3415040 octeți  SHA-256 corect\n  optimizator     starea AdamW aparține acestor ponderi\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "germen generate --model model --seed 5 --max-new 160 --temperature 0.7",
+    "out": "Copiii construiesc un cîntruiește un cântec frumos acasă. Păsările ascultă pădurea întunecată. Inginerul găsește o poveste lungă dimineaștă pe mu\nModel: 0.85M parametri, tokenizator byte (256 tokeni), context 256, antrenat 300 pași.\n",
+    "code": 0
+   }
+  ]
+ ]
+}

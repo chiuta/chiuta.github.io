@@ -36,6 +36,26 @@
    "PORUMBEL preuzima fotografije i grupira ih u sesije. Fotografije blizu jedna drugoj dijele mapu nazvanu po prvoj; nakon stanke dulje od četiri sekunde, što je demo postavka, počinje nova sesija.",
    "Rezultat: dvije mape sesija, svaka sa svojim fotografijama redoslijedom snimanja.",
    "Naredba doctor provjerava cijelu postavku. Ovdje LegatorOCR nije instaliran, pa bi se umjesto njega otvorila mapa sesije; ništa ne blokira program, koji je u alpha fazi."
+  ],
+  "cuantor": [
+   "CUANTOR je simulator kvantnog računala. Evo kruga s dva kubita u OpenQASM-u: Hadamardova vrata, kontrolirana vrata NOT, zatim mjerenje.",
+   "Naredba run izvršava ga tisuću puta. Pojavljuju se samo 00 i 11, otprilike po pola: dva kubita su isprepletena.",
+   "Naredba state pokazuje točne amplitude umjesto uzoraka: dva jednaka člana, 00 i 11.",
+   "Sa simuliranim šumom, opcijom depol2, pojavljuju se pogrešni rezultati 01 i 10, nekoliko posto. Sjeme čini izvođenje ponovljivim.",
+   "Isti alat obrađuje i veće krugove: GHZ stanje na osam kubita. A krug se može pretvoriti u OpenQASM 3."
+  ],
+  "germen": [
+   "GERMEN trenira mali jezični model od nule, na običnom procesoru. Naredba info pokazuje računalo i veličine modela.",
+   "Naredba demo-corpus zapisuje mali sintetički tekst na rumunjskom, jedan megabajt.",
+   "Treniramo model nano tri stotine koraka. Gubitak počinje blizu pet cijelih pet i ravnomjerno pada.",
+   "Naredba verify provjerava kontrolnu točku: svaka datoteka ima ispravan zbroj SHA-256.",
+   "Naredba generate piše tekst iz novog modela. Nakon tako kratkog treniranja već tvori rumunjske riječi i rečenice, uz nekoliko pogrešaka."
+  ],
+  "polytabletop": [
+   "PolyTabletop je zbirka stolnih igara za terminal. Naredba list prikazuje svaku igru s njezinim pravilima, a langs navodi jezike sučelja.",
+   "Naredba play pokreće igru protiv računala. Potez upisujete kako ga pokazuju pravila, ovdje e2e4, a računalo odgovara.",
+   "Ako upišete hint, računalo predlaže potez. Ovdje predlaže f2f4.",
+   "Naredba arena tjera računalo da igra protiv samog sebe: četiri šahovske partije između dvije postavke, s rezultatom za svaku stranu."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Provjera poveznica: obilazi web-mjesto i piše izvješća",
   "legatorocr": "Skenirane stranice u PDF za pretraživanje: čišćenje, OCR, izvoz",
   "osatura": "Skeletni 2D pogon za animaciju u naredbenom retku",
-  "porumbel": "Fotografije s telefona same stižu na računalo, spremne za LegatorOCR"
+  "porumbel": "Fotografije s telefona same stižu na računalo, spremne za LegatorOCR",
+  "cuantor": "Simulator kvantnog računala u naredbenom retku",
+  "germen": "Trenira mali jezični model od nule, na procesoru",
+  "polytabletop": "Stolne igre u terminalu, protiv računala"
  },
  "ui": {
   "title": "Nativni programi: demo videi iz terminala",

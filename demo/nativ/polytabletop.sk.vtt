@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.696
+PolyTabletop je zbierka stolových hier pre terminál. Príkaz list ukáže každú hru s jej pravidlami a langs vypíše jazyky rozhrania.
+
+00:00:15.566 --> 00:00:24.766
+Príkaz play spustí hru proti počítaču. Ťah napíšete tak, ako ho ukazujú pravidlá, tu e2e4, a počítač odpovie.
+
+00:00:30.726 --> 00:00:35.940
+Ak napíšete hint, počítač navrhne ťah. Tu navrhuje f2f4.
+
+00:00:40.638 --> 00:00:49.917
+Príkaz arena necháva počítač hrať sám proti sebe: štyri šachové partie medzi dvoma nastaveniami, s výsledkom pre každú stranu.

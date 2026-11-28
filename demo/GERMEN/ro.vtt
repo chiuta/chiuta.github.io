@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.300
+GERMEN antrenează de la zero un model de limbaj mic, pe un procesor obișnuit. Comanda info arată calculatorul și dimensiunile de model.
+
+00:00:13.259 --> 00:00:18.979
+Comanda demo-corpus scrie un text sintetic mic, în română, de un megaoctet.
+
+00:00:21.956 --> 00:00:30.490
+Antrenăm modelul nano timp de trei sute de pași. Pierderea pornește de la aproape cinci virgulă cinci și scade constant.
+
+00:00:34.528 --> 00:00:43.273
+Comanda verify controlează punctul de control: fiecare fișier are suma SHA-256 corectă.
+
+00:00:46.865 --> 00:00:57.820
+Comanda generate scrie text din modelul nou. După un antrenament atât de scurt, formează deja cuvinte și propoziții românești, cu câteva greșeli.

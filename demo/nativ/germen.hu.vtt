@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.626
+A GERMEN nulláról tanít be egy kis nyelvi modellt, egy hétköznapi processzoron. Az info parancs megmutatja a gépet és a modellméreteket.
+
+00:00:13.259 --> 00:00:19.064
+A demo-corpus parancs egy kis, egy megabájtos szintetikus szöveget ír románul.
+
+00:00:21.956 --> 00:00:31.433
+A nano modellt háromszáz lépésen át tanítjuk. A veszteség nagyjából ötöt egész öttel kezdődik, és folyamatosan csökken.
+
+00:00:34.528 --> 00:00:41.915
+A verify parancs ellenőrzi a mentési pontot: minden fájl SHA-256 összege helyes.
+
+00:00:46.865 --> 00:00:56.865
+A generate parancs szöveget ír az új modellel. Ilyen rövid tanítás után már román szavakat és mondatokat képez, néhány hibával.

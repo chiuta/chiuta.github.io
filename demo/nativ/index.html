@@ -297,6 +297,171 @@ IMG_20261114_141011.jpg
 
 Nothing blocks PORUMBEL.
 </pre></li></ul></li></ol></details>
+</section><section class="prog" id="cuantor" aria-labelledby="h-cuantor">
+<h2 id="h-cuantor">CUANTOR <small>cuantor 0.2.1</small></h2>
+<p class="pdesc" data-t="cuantor" lang="ro">Simulator de calculator cuantic în linia de comandă</p>
+<div class="player" data-slug="cuantor">
+<pre class="term" role="img" aria-label="Terminal (înregistrare): CUANTOR"></pre>
+<div class="subline empty" aria-hidden="true"></div>
+<div class="ctl"></div>
+<div class="scenes" role="group" aria-label="Scena"></div>
+<p class="nojs" data-ui="no_js">Pagina are nevoie de JavaScript pentru redare; transcrierea de mai jos funcționează fără.</p>
+</div>
+<p class="links"><a href="cuantor.cast" download data-ui="cast">Descarcă .cast</a> · <a data-vtt="cuantor" href="cuantor.ro.vtt" download data-ui="vtt">Subtitrări .vtt</a> · <a href="cuantor.mp4" download data-ui="video">Video MP4</a> · <a href="cuantor-offline.html" data-ui="offline">Pagină offline</a> · <a href="https://github.com/chiuta/CUANTOR" rel="noopener noreferrer" data-ui="gh">Cod sursă</a></p>
+<details class="vid"><summary data-ui="video">Video MP4</summary><video data-slug="cuantor" controls preload="none" playsinline poster="cuantor.jpg" src="cuantor.mp4"><track kind="subtitles" src="cuantor.ro.vtt" srclang="ro" label="RO"><track kind="subtitles" src="cuantor.en.vtt" srclang="en" label="EN"><track kind="subtitles" src="cuantor.fr.vtt" srclang="fr" label="FR"><track kind="subtitles" src="cuantor.it.vtt" srclang="it" label="IT"><track kind="subtitles" src="cuantor.es.vtt" srclang="es" label="ES"><track kind="subtitles" src="cuantor.pt.vtt" srclang="pt" label="PT"><track kind="subtitles" src="cuantor.de.vtt" srclang="de" label="DE"><track kind="subtitles" src="cuantor.hu.vtt" srclang="hu" label="HU"><track kind="subtitles" src="cuantor.bg.vtt" srclang="bg" label="BG"><track kind="subtitles" src="cuantor.crh.vtt" srclang="crh" label="CRH"><track kind="subtitles" src="cuantor.cs.vtt" srclang="cs" label="CS"><track kind="subtitles" src="cuantor.el.vtt" srclang="el" label="EL"><track kind="subtitles" src="cuantor.eo.vtt" srclang="eo" label="EO"><track kind="subtitles" src="cuantor.hr.vtt" srclang="hr" label="HR"><track kind="subtitles" src="cuantor.hy.vtt" srclang="hy" label="HY"><track kind="subtitles" src="cuantor.la.vtt" srclang="la" label="LA"><track kind="subtitles" src="cuantor.mk.vtt" srclang="mk" label="MK"><track kind="subtitles" src="cuantor.pl.vtt" srclang="pl" label="PL"><track kind="subtitles" src="cuantor.rmy.vtt" srclang="rmy" label="RMY"><track kind="subtitles" src="cuantor.ru.vtt" srclang="ru" label="RU"><track kind="subtitles" src="cuantor.rue.vtt" srclang="rue" label="RUE"><track kind="subtitles" src="cuantor.sk.vtt" srclang="sk" label="SK"><track kind="subtitles" src="cuantor.sq.vtt" srclang="sq" label="SQ"><track kind="subtitles" src="cuantor.sr.vtt" srclang="sr" label="SR"><track kind="subtitles" src="cuantor.tr.vtt" srclang="tr" label="TR"><track kind="subtitles" src="cuantor.uk.vtt" srclang="uk" label="UK"><track kind="subtitles" src="cuantor.yi.vtt" srclang="yi" label="YI"></video></details>
+<details class="transcript"><summary data-ui="transcript">Transcriere</summary><ol><li><p class="narr" lang="ro" data-n="cuantor:0">CUANTOR este un simulator de calculator cuantic. Iată un circuit cu doi qubiți în OpenQASM: o poartă Hadamard, o poartă NOT controlată, apoi măsurarea.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cat bell.qasm</code><pre class="out" tabindex="0">OPENQASM 2.0;
+include &quot;qelib1.inc&quot;;
+qreg q[2];
+creg c[2];
+h q[0];
+cx q[0],q[1];
+measure q -&gt; c;
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cuantor:1">Comanda run îl execută de o mie de ori. Apar doar 00 și 11, cam jumătate fiecare: cei doi qubiți sunt încâlciți.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cuantor run bell.qasm --shots 1000 --seed 7</code><pre class="out" tabindex="0">qubiți: 2 · motor: Vector de stare · măsurători: 1000 · 0.000s
+11      516   51.60%  █████████████████████
+00      484   48.40%  ███████████████████
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cuantor:2">Comanda state arată amplitudinile exacte, nu eșantioane: doi termeni egali, 00 și 11.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cuantor state bell.qasm</code><pre class="out" tabindex="0">motor: Vector de stare · qubiți: 2 · memorie ≈ 64 B
+|00&gt;  +0.70711+0.00000i   50.000%
+|11&gt;  +0.70711+0.00000i   50.000%
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cuantor:3">Cu zgomot simulat, opțiunea depol2, apar și rezultate greșite, 01 și 10, câteva procente. Sămânța face rularea repetabilă.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cuantor run bell.qasm --shots 1000 --seed 7 --depol2 0.05</code><pre class="out" tabindex="0">qubiți: 2 · motor: Vector de stare · măsurători: 1000 · 0.020s
+11      479   47.90%  ███████████████████
+00      431   43.10%  █████████████████
+01       47    4.70%  ██
+10       43    4.30%  ██
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cuantor:4">Aceeași unealtă merge și pe circuite mai mari: o stare GHZ pe opt qubiți. Iar circuitul se poate converti în OpenQASM 3.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cuantor ghz 8 --shots 100 --seed 3</code><pre class="out" tabindex="0">qubiți: 8 · motor: Vector de stare · măsurători: 100 · 0.000s
+11111111       55   55.00%  ██████████████████████
+00000000       45   45.00%  ██████████████████
+</pre></li><li><code class="cmd">$ cuantor convert bell.qasm --to qasm3 | head -n 8</code><pre class="out" tabindex="0">OPENQASM 3.0;
+include &quot;stdgates.inc&quot;;
+
+qubit[2] q;
+bit[2] c;
+
+h q[0];
+cx q[0], q[1];
+</pre></li></ul></li></ol></details>
+</section><section class="prog" id="germen" aria-labelledby="h-germen">
+<h2 id="h-germen">GERMEN <small>germen 0.6.0</small></h2>
+<p class="pdesc" data-t="germen" lang="ro">Antrenează de la zero un model de limbaj mic, pe procesor</p>
+<div class="player" data-slug="germen">
+<pre class="term" role="img" aria-label="Terminal (înregistrare): GERMEN"></pre>
+<div class="subline empty" aria-hidden="true"></div>
+<div class="ctl"></div>
+<div class="scenes" role="group" aria-label="Scena"></div>
+<p class="nojs" data-ui="no_js">Pagina are nevoie de JavaScript pentru redare; transcrierea de mai jos funcționează fără.</p>
+</div>
+<p class="links"><a href="germen.cast" download data-ui="cast">Descarcă .cast</a> · <a data-vtt="germen" href="germen.ro.vtt" download data-ui="vtt">Subtitrări .vtt</a> · <a href="germen.mp4" download data-ui="video">Video MP4</a> · <a href="germen-offline.html" data-ui="offline">Pagină offline</a> · <a href="https://github.com/chiuta/GERMEN" rel="noopener noreferrer" data-ui="gh">Cod sursă</a></p>
+<details class="vid"><summary data-ui="video">Video MP4</summary><video data-slug="germen" controls preload="none" playsinline poster="germen.jpg" src="germen.mp4"><track kind="subtitles" src="germen.ro.vtt" srclang="ro" label="RO"><track kind="subtitles" src="germen.en.vtt" srclang="en" label="EN"><track kind="subtitles" src="germen.fr.vtt" srclang="fr" label="FR"><track kind="subtitles" src="germen.it.vtt" srclang="it" label="IT"><track kind="subtitles" src="germen.es.vtt" srclang="es" label="ES"><track kind="subtitles" src="germen.pt.vtt" srclang="pt" label="PT"><track kind="subtitles" src="germen.de.vtt" srclang="de" label="DE"><track kind="subtitles" src="germen.hu.vtt" srclang="hu" label="HU"><track kind="subtitles" src="germen.bg.vtt" srclang="bg" label="BG"><track kind="subtitles" src="germen.crh.vtt" srclang="crh" label="CRH"><track kind="subtitles" src="germen.cs.vtt" srclang="cs" label="CS"><track kind="subtitles" src="germen.el.vtt" srclang="el" label="EL"><track kind="subtitles" src="germen.eo.vtt" srclang="eo" label="EO"><track kind="subtitles" src="germen.hr.vtt" srclang="hr" label="HR"><track kind="subtitles" src="germen.hy.vtt" srclang="hy" label="HY"><track kind="subtitles" src="germen.la.vtt" srclang="la" label="LA"><track kind="subtitles" src="germen.mk.vtt" srclang="mk" label="MK"><track kind="subtitles" src="germen.pl.vtt" srclang="pl" label="PL"><track kind="subtitles" src="germen.rmy.vtt" srclang="rmy" label="RMY"><track kind="subtitles" src="germen.ru.vtt" srclang="ru" label="RU"><track kind="subtitles" src="germen.rue.vtt" srclang="rue" label="RUE"><track kind="subtitles" src="germen.sk.vtt" srclang="sk" label="SK"><track kind="subtitles" src="germen.sq.vtt" srclang="sq" label="SQ"><track kind="subtitles" src="germen.sr.vtt" srclang="sr" label="SR"><track kind="subtitles" src="germen.tr.vtt" srclang="tr" label="TR"><track kind="subtitles" src="germen.uk.vtt" srclang="uk" label="UK"><track kind="subtitles" src="germen.yi.vtt" srclang="yi" label="YI"></video></details>
+<details class="transcript"><summary data-ui="transcript">Transcriere</summary><ol><li><p class="narr" lang="ro" data-n="germen:0">GERMEN antrenează de la zero un model de limbaj mic, pe un procesor obișnuit. Comanda info arată calculatorul și dimensiunile de model.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ germen info | head -n 9</code><pre class="out" tabindex="0">GERMEN 0.6.0
+Mașina: linux/x86_64, 2 procesoare logice, 2 fire de lucru, AVX-512+AVX2+FMA
+
+model   parametri straturi capete d_model ponderi (f32)    ponderi+AdamW
+nano        0.85M       4      4     128         3 MiB           13 MiB
+micro       2.76M       6      6     192        11 MiB           42 MiB
+mini       10.82M       6      6     384        41 MiB          165 MiB
+small      25.44M       8      8     512        97 MiB          388 MiB
+base       85.35M      12     12     768       326 MiB         1302 MiB
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="germen:1">Comanda demo-corpus scrie un text sintetic mic, în română, de un megaoctet.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ germen demo-corpus --size-mb 1 --out demo.txt | head -n 4 | cutc 110</code><pre class="out" tabindex="0">Am scris demo.txt (1.00 MiB). Primele rânduri:
+
+  Croitoreasa găsește harta orașului seara. Ana vede o carte veche acasă. Păsările văd luna plină. Copilul des
+  Astronomul ascultă o scrisoare în parc. Pescarul citește pădurea întunecată. Inginerul desenează un cântec f
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="germen:2">Antrenăm modelul nano timp de trei sute de pași. Pierderea pornește de la aproape cinci virgulă cinci și scade constant.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ germen train --data demo.txt --preset nano --steps 300 --batch 8 --eval-every 150 --log-every 100 --save-every 0 --out model 2&gt;&amp;1 | cutc 110</code><pre class="out" tabindex="0">Corpus: 1.00 MiB → 1048603 de tokeni (1.00 octeți/token), pregătit în 0 s.
+GERMEN 0.6.0 · 0.85M parametri · vocabular 256 · 2048 tokeni/pas · pașii 0→300 · 996173 tokeni de antrenare · 
+Calcul: 2 fire de lucru, 2 replici pe micro-lot (cel mult 2 deodată).
+Pierdere la început, pentru un model neantrenat: ~5.545 nats/token (= ln 256). Ctrl-C salvează și oprește.
+pas    100/300 · pierdere 3.3735 · lr 5.85e-4 · ‖g‖ 2.04 ·    9526 tok/s · scurs 21 s · rămas ~43 s
+  &gt;&gt; validare la pasul 150: 0.6153 nats/token (0.888 biți/octet)  ← cel mai bun până acum
+pas    200/300 · pierdere 0.8002 · lr 2.87e-4 · ‖g‖ 2.25 ·    9302 tok/s · scurs 44 s · rămas ~22 s
+pas    300/300 · pierdere 0.3249 · lr 6.00e-5 · ‖g‖ 0.90 ·    9840 tok/s · scurs 1 min 04 s · rămas ~0 s
+  &gt;&gt; validare la pasul 300: 0.3031 nats/token (0.437 biți/octet)  ← cel mai bun până acum
+  punct de control salvat în model (pasul 300)
+  --- eșantion la pasul 300 ---
+  | Păsările construiește pădurea întunecată pe munte. Pisica desenează o poveste lungă în fașteaptă o lampă a
+  ---
+
+Gata: 300 pași în 1 min 04 s.
+Validare finală: 0.3031 nats/token (0.437 biți/octet).
+Modelul e în model. Încercați: germen generate --model model
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="germen:3">Comanda verify controlează punctul de control: fiecare fișier are suma SHA-256 corectă.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ germen verify model</code><pre class="out" tabindex="0">model: punct de control întreg, la pasul 300 (0.85M parametri).
+  config.json              156 octeți  SHA-256 corect
+  optimizer.bpk        6833920 octeți  SHA-256 corect
+  tokenizer.json            44 octeți  SHA-256 corect
+  weights.bpk          3415040 octeți  SHA-256 corect
+  optimizator     starea AdamW aparține acestor ponderi
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="germen:4">Comanda generate scrie text din modelul nou. După un antrenament atât de scurt, formează deja cuvinte și propoziții românești, cu câteva greșeli.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ germen generate --model model --seed 5 --max-new 160 --temperature 0.7</code><pre class="out" tabindex="0">Copiii construiesc un cîntruiește un cântec frumos acasă. Păsările ascultă pădurea întunecată. Inginerul găsește o poveste lungă dimineaștă pe mu
+Model: 0.85M parametri, tokenizator byte (256 tokeni), context 256, antrenat 300 pași.
+</pre></li></ul></li></ol></details>
+</section><section class="prog" id="polytabletop" aria-labelledby="h-polytabletop">
+<h2 id="h-polytabletop">PolyTabletop <small>polytabletop 0.9.2</small></h2>
+<p class="pdesc" data-t="polytabletop" lang="ro">Jocuri de masă în terminal, împotriva calculatorului</p>
+<div class="player" data-slug="polytabletop">
+<pre class="term" role="img" aria-label="Terminal (înregistrare): PolyTabletop"></pre>
+<div class="subline empty" aria-hidden="true"></div>
+<div class="ctl"></div>
+<div class="scenes" role="group" aria-label="Scena"></div>
+<p class="nojs" data-ui="no_js">Pagina are nevoie de JavaScript pentru redare; transcrierea de mai jos funcționează fără.</p>
+</div>
+<p class="links"><a href="polytabletop.cast" download data-ui="cast">Descarcă .cast</a> · <a data-vtt="polytabletop" href="polytabletop.ro.vtt" download data-ui="vtt">Subtitrări .vtt</a> · <a href="polytabletop.mp4" download data-ui="video">Video MP4</a> · <a href="polytabletop-offline.html" data-ui="offline">Pagină offline</a> · <a href="https://github.com/chiuta/PolyTabletop" rel="noopener noreferrer" data-ui="gh">Cod sursă</a></p>
+<details class="vid"><summary data-ui="video">Video MP4</summary><video data-slug="polytabletop" controls preload="none" playsinline poster="polytabletop.jpg" src="polytabletop.mp4"><track kind="subtitles" src="polytabletop.ro.vtt" srclang="ro" label="RO"><track kind="subtitles" src="polytabletop.en.vtt" srclang="en" label="EN"><track kind="subtitles" src="polytabletop.fr.vtt" srclang="fr" label="FR"><track kind="subtitles" src="polytabletop.it.vtt" srclang="it" label="IT"><track kind="subtitles" src="polytabletop.es.vtt" srclang="es" label="ES"><track kind="subtitles" src="polytabletop.pt.vtt" srclang="pt" label="PT"><track kind="subtitles" src="polytabletop.de.vtt" srclang="de" label="DE"><track kind="subtitles" src="polytabletop.hu.vtt" srclang="hu" label="HU"><track kind="subtitles" src="polytabletop.bg.vtt" srclang="bg" label="BG"><track kind="subtitles" src="polytabletop.crh.vtt" srclang="crh" label="CRH"><track kind="subtitles" src="polytabletop.cs.vtt" srclang="cs" label="CS"><track kind="subtitles" src="polytabletop.el.vtt" srclang="el" label="EL"><track kind="subtitles" src="polytabletop.eo.vtt" srclang="eo" label="EO"><track kind="subtitles" src="polytabletop.hr.vtt" srclang="hr" label="HR"><track kind="subtitles" src="polytabletop.hy.vtt" srclang="hy" label="HY"><track kind="subtitles" src="polytabletop.la.vtt" srclang="la" label="LA"><track kind="subtitles" src="polytabletop.mk.vtt" srclang="mk" label="MK"><track kind="subtitles" src="polytabletop.pl.vtt" srclang="pl" label="PL"><track kind="subtitles" src="polytabletop.rmy.vtt" srclang="rmy" label="RMY"><track kind="subtitles" src="polytabletop.ru.vtt" srclang="ru" label="RU"><track kind="subtitles" src="polytabletop.rue.vtt" srclang="rue" label="RUE"><track kind="subtitles" src="polytabletop.sk.vtt" srclang="sk" label="SK"><track kind="subtitles" src="polytabletop.sq.vtt" srclang="sq" label="SQ"><track kind="subtitles" src="polytabletop.sr.vtt" srclang="sr" label="SR"><track kind="subtitles" src="polytabletop.tr.vtt" srclang="tr" label="TR"><track kind="subtitles" src="polytabletop.uk.vtt" srclang="uk" label="UK"><track kind="subtitles" src="polytabletop.yi.vtt" srclang="yi" label="YI"></video></details>
+<details class="transcript"><summary data-ui="transcript">Transcriere</summary><ol><li><p class="narr" lang="ro" data-n="polytabletop:0">PolyTabletop este o colecție de jocuri de masă pentru terminal. Comanda list arată fiecare joc cu regulile lui, iar langs listează limbile interfeței.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ polytabletop list &gt; jocuri.txt; head -n 6 jocuri.txt | cutc 100</code><pre class="out" tabindex="0">chess     Șah
+          Reguli complete: rocadă (mută regele două pătrate: e1g1 sau e1c1), en passant, promovare (
+
+draughts  Dame (8×8)
+          Dame engleze 8×8: piesele simple mută și capturează doar înainte, regele (piesa care ajung
+
+</pre></li><li><code class="cmd">$ polytabletop langs</code><pre class="out" tabindex="0">Limbi disponibile (curentă: ro):
+  en  English
+  ro  Română
+  fr  Français
+  it  Italiano
+  es  Español
+  pt  Português
+  de  Deutsch
+  hu  Magyar
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="polytabletop:1">Comanda play începe o partidă cu calculatorul. Scrii mutarea așa cum o arată regulile, aici e2e4, iar calculatorul răspunde.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ printf &quot;e2e4\nq\n&quot; | polytabletop play chess --seed 1 --level easy &gt; partida.txt; head -n 40 partida.txt | cutc 100</code><pre class="out" tabindex="0">(seed 1)
+Șah — Reguli complete: rocadă (mută regele două pătrate: e1g1 sau e1c1), en passant, promovare (obli
+
+    a b c d e f g h
+ 8  r n b q k b n r  8
+ 7  p p p p p p p p  7
+ 6  . . . . . . . .  6
+ 5  . . . . . . . .  5
+ 4  . . . . . . . .  4
+ 3  . . . . . . . .  3
+ 2  P P P P P P P P  2
+ 1  R N B Q K B N R  1
+    a b c d e f g h
+  Mută albul (mutarea 1)
+  MAJUSCULE = alb, minuscule = negru
+
+Jucător 1 &gt;     a b c d e f g h
+ 8  r n b q k b n r  8
+ 7  p p p p p p p p  7
+ 6  . . . . . . . .  6
+ 5  . . . . . . . .  5
+ 4  . . . . P . . .  4
+ 3  . . . . . . . .  3
+ 2  P P P P . P P P  2
+ 1  R N B Q K B N R  1
+    a b c d e f g h
+  Mută negrul (mutarea 1)
+  MAJUSCULE = alb, minuscule = negru
+
+Jucător 2 (calculator) joacă: c7c5
+
+    a b c d e f g h
+ 8  r n b q k b n r  8
+ 7  p p . p p p p p  7
+ 6  . . . . . . . .  6
+ 5  . . p . . . . .  5
+ 4  . . . . P . . .  4
+ 3  . . . . . . . .  3
+ 2  P P P P . P P P  2
+ 1  R N B Q K B N R  1
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="polytabletop:2">Dacă scrii hint, calculatorul îți sugerează o mutare. Aici propune f2f4.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ printf &quot;hint\nq\n&quot; | polytabletop play chess --seed 1 --level easy &gt; sugestie.txt; grep -n &quot;Sugestie&quot; sugestie.txt</code><pre class="out" tabindex="0">17:Jucător 1 &gt; Sugestie: f2f4
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="polytabletop:3">Comanda arena pune calculatorul să joace cu el însuși: patru partide de șah între două setări, cu rezultatul fiecărei părți.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ polytabletop arena chess --games 4 --ms 50:50 --level easy:normal --threads 2</code><pre class="out" tabindex="0">Șah (chess) — 4 partide, bugete pe locuri [50 ms | 50 ms], seed 1, 2 fire
+Locul 1 (A, 50 ms): 1 victorii | remize: 3 | Locul 2 (B): 0 victorii
+Lungime medie: 244.2 mutări | timp mediu/mutare: 45.2 ms | cea mai lentă mutare: 58 ms | total 29.4 s
+</pre></li></ul></li></ol></details>
 </section>
  <p class="note" data-ui="tts">Vocea este sintetizată local cu espeak-ng (GPL-3.0); sună mecanic, dar funcționează în toate cele 8 limbi.</p>
  <p class="note" data-ui="note">Ritmul este montat pentru a putea fi urmărit; textul de pe ecran este ieșirea reală a programelor, iar căile absolute sunt scurtate la /home/demo.</p>

@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.286
+PolyTabletop terminal için bir masa oyunları koleksiyonudur. list komutu her oyunu kurallarıyla gösterir, langs ise arayüz dillerini listeler.
+
+00:00:15.566 --> 00:00:27.683
+play komutu bilgisayara karşı bir oyun başlatır. Hamleyi kuralların gösterdiği biçimde yazarsınız, burada e2e4, ve bilgisayar yanıt verir.
+
+00:00:30.726 --> 00:00:37.042
+hint yazarsanız bilgisayar bir hamle önerir. Burada f2f4 önerir.
+
+00:00:40.638 --> 00:00:50.057
+arena komutu bilgisayarı kendisine karşı oynatır: iki ayar arasında dört satranç oyunu, her taraf için sonuçla.

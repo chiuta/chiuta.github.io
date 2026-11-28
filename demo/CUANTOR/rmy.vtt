@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.936
+CUANTOR si jek simulatori e kvantumsko kompjuteroskoro. Adaj si jek circuito e duje qubitenqo ando OpenQASM: jek Hadamard gate, jek kontrolimo NOT gate, pala kova o merimo.
+
+00:00:16.156 --> 00:00:23.906
+E komanda run kerel les jek mija drom. Avena numa 00 thaj 11, pašes o paš sakoi: e duj qubiti si phandle.
+
+00:00:30.580 --> 00:00:37.473
+E komanda state sikavel e exactone amplitude andar e primerura: duj jekhe kotora, 00 thaj 11.
+
+00:00:41.668 --> 00:00:52.132
+E simulime zgomotoça, e opcia depol2, aven e bilačhe rezultatura 01 thaj 10, nesave procenturi. O seed kerel o kerdipe te šaj te si ćirdo pale.
+
+00:00:58.602 --> 00:01:08.781
+Kodoleske instrumenteske si buči vi e maj bare circuituri: jek GHZ stavo pe oxto qubiti. Thaj o circuito šaj te si paruvdo ande OpenQASM 3.

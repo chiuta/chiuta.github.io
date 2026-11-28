@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.933
+CUANTOR je simulator kvantnog računala. Evo kruga s dva kubita u OpenQASM-u: Hadamardova vrata, kontrolirana vrata NOT, zatim mjerenje.
+
+00:00:16.156 --> 00:00:25.337
+Naredba run izvršava ga tisuću puta. Pojavljuju se samo 00 i 11, otprilike po pola: dva kubita su isprepletena.
+
+00:00:30.580 --> 00:00:37.412
+Naredba state pokazuje točne amplitude umjesto uzoraka: dva jednaka člana, 00 i 11.
+
+00:00:41.668 --> 00:00:52.080
+Sa simuliranim šumom, opcijom depol2, pojavljuju se pogrešni rezultati 01 i 10, nekoliko posto. Sjeme čini izvođenje ponovljivim.
+
+00:00:58.602 --> 00:01:06.779
+Isti alat obrađuje i veće krugove: GHZ stanje na osam kubita. A krug se može pretvoriti u OpenQASM 3.

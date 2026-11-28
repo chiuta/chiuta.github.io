@@ -36,6 +36,26 @@
    "PORUMBEL photographias sumit et in sessiones ordinat. Photographiae propinquae plicam communicant a prima nominatam; post pausam quattuor secundorum excedentem, optionem demonstrativam, nova sessio incipit.",
    "Eventus: duae plicae sessionum, quaeque photographias suas ordine captionis tenens.",
    "Mandatum doctor totam dispositionem inspicit. Hic LegatorOCR installatum non est, ergo plica sessionis loco eius aperietur; nihil programma impedit, quod in gradu alpha est."
+  ],
+  "cuantor": [
+   "CUANTOR est simulator computatri quantici. Hic est circuitus duorum qubits in OpenQASM: porta Hadamard, porta NOT moderata, deinde mensura.",
+   "Mandatum run eum millies exsequitur. Tantum 00 et 11 apparent, fere dimidium utrumque: duo qubits implicati sunt.",
+   "Mandatum state amplitudines exactas pro exemplis ostendit: duo termini aequales, 00 et 11.",
+   "Cum strepitu simulato, optione depol2, eventus falsi 01 et 10 apparent, paucis centesimis. Semen cursum repetibilem facit.",
+   "Idem instrumentum circuitus maiores tractat: statum GHZ in octo qubits. Et circuitus in OpenQASM 3 converti potest."
+  ],
+  "germen": [
+   "GERMEN exemplar linguae parvum a fundamentis in processore ordinario trahit. Mandatum info computatrum et magnitudines exemplaris ostendit.",
+   "Mandatum demo-corpus textum syntheticum parvum Romanice scribit, unius megabyte.",
+   "Exemplar nano trescentis gradibus trahimus. Damnum prope quinque et dimidium incipit et constanter decrescit.",
+   "Mandatum verify punctum servatum inspicit: omnis fasciculus summam SHA-256 rectam habet.",
+   "Mandatum generate textum ex exemplari novo scribit. Post tam brevem tractationem iam verba et sententias Romanicas format, cum paucis erroribus."
+  ],
+  "polytabletop": [
+   "PolyTabletop est collectio ludorum tabularium pro terminali. Mandatum list quemque ludum cum regulis suis ostendit, et langs linguas interfaciei enumerat.",
+   "Mandatum play ludum contra computatrum incipit. Motum scribis ut regulae ostendunt, hic e2e4, et computatrum respondet.",
+   "Si hint scribis, computatrum motum suggerit. Hic f2f4 proponit.",
+   "Mandatum arena computatrum contra se ipsum ludere facit: quattuor ludi scacchorum inter duas optiones, cum eventu pro utraque parte."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Inspector nexuum: situm perlustrat et relationes scribit",
   "legatorocr": "Paginae scansae in PDF quaerendum: purgatio, OCR, exportatio",
   "osatura": "Motor animationis sceletalis 2D in linea mandatorum",
-  "porumbel": "Photographiae telephoni sponte ad computatrum perveniunt, paratae pro LegatorOCR"
+  "porumbel": "Photographiae telephoni sponte ad computatrum perveniunt, paratae pro LegatorOCR",
+  "cuantor": "Simulator computatri quantici in linea mandatorum",
+  "germen": "Exemplar linguae parvum a fundamentis in CPU trahit",
+  "polytabletop": "Ludi tabulares in terminali, contra computatrum"
  },
  "ui": {
   "title": "Programmata nativa: demonstrationes terminales",

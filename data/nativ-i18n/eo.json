@@ -36,6 +36,26 @@
    "PORUMBEL prenas la fotojn kaj grupigas ilin en seancojn. Proksimaj fotoj dividas dosierujon nomitan laŭ la unua; post paŭzo de pli ol kvar sekundoj, la demonstra agordo, komenciĝas nova seanco.",
    "La rezulto: du seancaj dosierujoj, ĉiu kun siaj fotoj laŭ ordo de fotado.",
    "La komando doctor kontrolas la tutan aranĝon. Ĉi tie LegatorOCR ne estas instalita, do la seanca dosierujo estus malfermita anstataŭe; nenio blokas la programon, kiu estas en alfa-stadio."
+  ],
+  "cuantor": [
+   "CUANTOR estas simulilo de kvantuma komputilo. Jen cirkvito de du kubitoj en OpenQASM: pordo de Hadamard, kontrolita pordo NOT, poste mezurado.",
+   "La komando run ruligas ĝin mil fojojn. Aperas nur 00 kaj 11, ĉirkaŭ duono por ĉiu: la du kubitoj estas implikitaj.",
+   "La komando state montras la precizajn amplitudojn anstataŭ specimenoj: du egalaj terminoj, 00 kaj 11.",
+   "Kun simulita bruo, per la opcio depol2, aperas malĝustaj rezultoj 01 kaj 10, kelkaj procentoj. La semo igas la ruladon ripetebla.",
+   "La sama ilo traktas pli grandajn cirkvitojn: stato GHZ sur ok kubitoj. Kaj la cirkvito povas esti konvertita al OpenQASM 3."
+  ],
+  "germen": [
+   "GERMEN trejnas malgrandan lingvan modelon de nulo, per ordinara procesoro. La komando info montras la komputilon kaj la grandecojn de la modeloj.",
+   "La komando demo-corpus skribas malgrandan sintezan tekston en la rumana, unu megabajton.",
+   "Ni trejnas la modelon nano dum tricent paŝoj. La perdo komencas proksime de kvin komo kvin kaj falas stabile.",
+   "La komando verify kontrolas la kontrolpunkton: ĉiu dosiero havas la ĝustan sumon SHA-256.",
+   "La komando generate skribas tekston el la nova modelo. Post tiel mallonga trejnado ĝi jam formas rumanajn vortojn kaj frazojn, kun kelkaj eraroj."
+  ],
+  "polytabletop": [
+   "PolyTabletop estas kolekto de tabulaj ludoj por la terminalo. La komando list montras ĉiun ludon kun ĝiaj reguloj, kaj langs listigas la interfacajn lingvojn.",
+   "La komando play startas ludon kontraŭ la komputilo. Vi tajpas la movon kiel la reguloj montras, ĉi tie e2e4, kaj la komputilo respondas.",
+   "Se vi tajpas hint, la komputilo sugestas movon. Ĉi tie ĝi proponas f2f4.",
+   "La komando arena igas la komputilon ludi kontraŭ si mem: kvar ŝakludoj inter du agordoj, kun la rezulto por ĉiu flanko."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Kontrolilo de ligiloj: trairas retejon kaj skribas raportojn",
   "legatorocr": "Skanitaj paĝoj en serĉeblan PDF: purigo, OCR, eksporto",
   "osatura": "Dudimensia skeleta animada motoro en la komandlinio",
-  "porumbel": "Telefonaj fotoj alvenas en vian komputilon mem, pretaj por LegatorOCR"
+  "porumbel": "Telefonaj fotoj alvenas en vian komputilon mem, pretaj por LegatorOCR",
+  "cuantor": "Simulilo de kvantuma komputilo en la komandlinio",
+  "germen": "Trejnas malgrandan lingvan modelon de nulo, per CPU",
+  "polytabletop": "Tabulaj ludoj en la terminalo, kontraŭ la komputilo"
  },
  "ui": {
   "title": "Denaskaj programoj: terminalaj demonstroj",

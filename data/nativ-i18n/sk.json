@@ -36,6 +36,26 @@
    "PORUMBEL fotografie preberie a zoskupí do relácií. Fotografie blízko seba zdieľajú priečinok pomenovaný podľa prvej; po prestávke dlhšej ako štyri sekundy, čo je ukážkové nastavenie, sa začne nová relácia.",
    "Výsledok: dva priečinky relácií, každý s fotografiami v poradí snímania.",
    "Príkaz doctor skontroluje celé nastavenie. Tu LegatorOCR nie je nainštalovaný, takže by sa namiesto toho otvoril priečinok relácie; nič program neblokuje, je vo fáze alpha."
+  ],
+  "cuantor": [
+   "CUANTOR je simulátor kvantového počítača. Tu je dvojqubitový obvod v OpenQASM: Hadamardova brána, riadená brána NOT a potom meranie.",
+   "Príkaz run ho vykoná tisíckrát. Objavia sa len 00 a 11, približne polovica každého: oba qubity sú previazané.",
+   "Príkaz state ukáže namiesto vzoriek presné amplitúdy: dva rovnaké členy, 00 a 11.",
+   "So simulovaným šumom, voľbou depol2, sa objavia chybné výsledky 01 a 10, niekoľko percent. Seed robí beh opakovateľným.",
+   "Ten istý nástroj zvláda väčšie obvody: stav GHZ na ôsmich qubitoch. A obvod sa dá previesť do OpenQASM 3."
+  ],
+  "germen": [
+   "GERMEN trénuje malý jazykový model od nuly, na obyčajnom procesore. Príkaz info ukáže počítač a veľkosti modelov.",
+   "Príkaz demo-corpus zapíše malý syntetický text v rumunčine, jeden megabajt.",
+   "Trénujeme model nano tristo krokov. Strata začína okolo päť celé päť a stabilne klesá.",
+   "Príkaz verify skontroluje kontrolný bod: každý súbor má správny súčet SHA-256.",
+   "Príkaz generate píše text z nového modelu. Už po takom krátkom tréningu tvorí rumunské slová a vety, s niekoľkými chybami."
+  ],
+  "polytabletop": [
+   "PolyTabletop je zbierka stolových hier pre terminál. Príkaz list ukáže každú hru s jej pravidlami a langs vypíše jazyky rozhrania.",
+   "Príkaz play spustí hru proti počítaču. Ťah napíšete tak, ako ho ukazujú pravidlá, tu e2e4, a počítač odpovie.",
+   "Ak napíšete hint, počítač navrhne ťah. Tu navrhuje f2f4.",
+   "Príkaz arena necháva počítač hrať sám proti sebe: štyri šachové partie medzi dvoma nastaveniami, s výsledkom pre každú stranu."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Kontrolór odkazov: prehľadá web a zapíše správy",
   "legatorocr": "Skenované strany na PDF s vyhľadávaním: čistenie, OCR, export",
   "osatura": "Kostrový 2D animačný engine v príkazovom riadku",
-  "porumbel": "Fotografie z telefónu sa dostanú do počítača samy, pripravené pre LegatorOCR"
+  "porumbel": "Fotografie z telefónu sa dostanú do počítača samy, pripravené pre LegatorOCR",
+  "cuantor": "Simulátor kvantového počítača v príkazovom riadku",
+  "germen": "Trénuje malý jazykový model od nuly, na procesore",
+  "polytabletop": "Stolové hry v termináli, proti počítaču"
  },
  "ui": {
   "title": "Natívne programy: ukážky v termináli",

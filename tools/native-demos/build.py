@@ -28,8 +28,8 @@ for _l in CORE:
 TR_MARK = 'traducere: ' + ' '.join(f"{l}=" + (f"revizuit:{REVIEWS[l]['by'].replace(' ', '_')}:{REVIEWS[l]['date']}" if l in REVIEWS else 'automat') for l in MT)
 
 COLS, ROWS = 100, 26
-SLUGS = ['tezaur', 'veriga', 'legatorocr', 'osatura', 'porumbel']
-REPO = {'tezaur': 'TEZAUR', 'veriga': 'VERIGA', 'legatorocr': 'LegatorOCR', 'osatura': 'osatura', 'porumbel': 'PORUMBEL'}
+SLUGS = ['tezaur', 'veriga', 'legatorocr', 'osatura', 'porumbel', 'cuantor', 'germen', 'polytabletop']
+REPO = {'tezaur': 'TEZAUR', 'veriga': 'VERIGA', 'legatorocr': 'LegatorOCR', 'osatura': 'osatura', 'porumbel': 'PORUMBEL', 'cuantor': 'CUANTOR', 'germen': 'GERMEN', 'polytabletop': 'PolyTabletop'}
 ESPEAK = {'ro': 'ro', 'en': 'en-us', 'fr': 'fr', 'it': 'it', 'es': 'es', 'pt': 'pt', 'de': 'de', 'hu': 'hu', 'ru': 'ru', 'uk': 'uk', 'pl': 'pl', 'cs': 'cs', 'sk': 'sk', 'hr': 'hr', 'tr': 'tr', 'bg': 'bg', 'mk': 'mk', 'sq': 'sq', 'sr': 'sr', 'el': 'el', 'hy': 'hy', 'eo': 'eo', 'la': 'la'}
 # fără voce în espeak-ng (yi, rue, rmy, crh): doar subtitrări; durata de citire se estimează din lungimea textului
 SILENT = [l for l in LANGS if l not in ESPEAK]

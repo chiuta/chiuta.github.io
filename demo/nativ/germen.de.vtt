@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.872
+GERMEN trainiert ein kleines Sprachmodell von Grund auf, auf einem gewöhnlichen Prozessor. Der Befehl info zeigt den Rechner und die Modellgrößen.
+
+00:00:13.259 --> 00:00:19.506
+Der Befehl demo-corpus schreibt einen kleinen synthetischen Text auf Rumänisch, ein Megabyte groß.
+
+00:00:21.956 --> 00:00:29.755
+Wir trainieren das Modell nano dreihundert Schritte lang. Der Verlust beginnt bei etwa fünf Komma fünf und sinkt stetig.
+
+00:00:34.528 --> 00:00:42.494
+Der Befehl verify prüft den Kontrollpunkt: Jede Datei hat die richtige SHA-256-Summe.
+
+00:00:46.865 --> 00:00:56.510
+Der Befehl generate schreibt Text mit dem neuen Modell. Nach so kurzem Training bildet es schon rumänische Wörter und Sätze, mit einigen Fehlern.

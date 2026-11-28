@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.751
+A PolyTabletop társasjátékok gyűjteménye a terminálhoz. A list parancs minden játékot a szabályaival mutat, a langs pedig a felület nyelveit sorolja fel.
+
+00:00:15.566 --> 00:00:26.311
+A play parancs partit indít a számítógép ellen. A lépést úgy írod be, ahogy a szabályok mutatják, itt e2e4, és a gép válaszol.
+
+00:00:30.726 --> 00:00:37.380
+Ha a hint szót írod be, a gép lépést javasol. Itt az f2f4-et ajánlja.
+
+00:00:40.638 --> 00:00:49.645
+Az arena parancs a gépet önmaga ellen játszatja: négy sakkjátszma két beállítás között, mindkét oldal eredményével.

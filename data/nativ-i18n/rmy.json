@@ -36,6 +36,26 @@
    "O PORUMBEL lel e fotografie thaj khedel len ande sesie. E pašutne fotografie ekhetan jek direktorio e anglune fotografiako nav; pala jek pauza maj lungi katar štar sekundi, o demo seting, startil jek nevi sesia.",
    "O rezultato: duj sesiengere direktoria, sako e peskere fotografie ando rjata sar sas kerde.",
    "E komanda doctor kontrolinel sa e setingura. Adaj o LegatorOCR na si instalime, vašoleske putrel pes o direktorio e sesiaqo; ništo na phandel o programo, so si ando alpha than."
+  ],
+  "cuantor": [
+   "CUANTOR si jek simulatori e kvantumsko kompjuteroskoro. Adaj si jek circuito e duje qubitenqo ando OpenQASM: jek Hadamard gate, jek kontrolimo NOT gate, pala kova o merimo.",
+   "E komanda run kerel les jek mija drom. Avena numa 00 thaj 11, pašes o paš sakoi: e duj qubiti si phandle.",
+   "E komanda state sikavel e exactone amplitude andar e primerura: duj jekhe kotora, 00 thaj 11.",
+   "E simulime zgomotoça, e opcia depol2, aven e bilačhe rezultatura 01 thaj 10, nesave procenturi. O seed kerel o kerdipe te šaj te si ćirdo pale.",
+   "Kodoleske instrumenteske si buči vi e maj bare circuituri: jek GHZ stavo pe oxto qubiti. Thaj o circuito šaj te si paruvdo ande OpenQASM 3."
+  ],
+  "germen": [
+   "GERMEN siklol jek cino čhibakero model katar o zero, pe jek sasto procesori. E komanda info sikavel o kompjuteri thaj e baripa e modelosqe.",
+   "E komanda demo-corpus ramol jek cino sintetikano teksto pe romanes, jek megabajto.",
+   "Sikladam o nano model trin šela pasuri. O loss starinel pašes pandž thaj dešuduj thaj peľa sigo.",
+   "E komanda verify kontrolinel o checkpoint: sako file si le e čači SHA-256 suma.",
+   "E komanda generate ramol teksto katar o neve model. Pala ajso cino sikljovipe, kerel dži akana romane vorbi thaj fraze, nesave gresenca."
+  ],
+  "polytabletop": [
+   "PolyTabletop si jek kolekcia e tablengere khelipnenqi vaš o terminali. E komanda list sikavel sako khelipen e peskere regulenca, thaj langs sikavel e čhiba e interfejsosqe.",
+   "E komanda play startinel jek khelipen kontra o kompjuteri. Ramos o phirdipe sar sikavel e regula, adaj e2e4, thaj o kompjuteri del džiko.",
+   "Te ramos hint, o kompjuteri sugerinel jek phirdipe. Adaj propunel f2f4.",
+   "E komanda arena kerel o kompjuteri te khelel kontra peste: štar šaxoskere khelipena maškar duj setingura, e rezultatosa vaš sako rig."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Kontrolori e linkurenqo: phirel o sajto thaj ramol raporturi",
   "legatorocr": "Skenime pagine ande PDF so šaj te rodes: kuchavipe, OCR, eksporto",
   "osatura": "2D animacia motori e kokalenqo ande komanda-rinda",
-  "porumbel": "E fotografie katar o telefono avena korkoro ko kompjuteri, gata vaš o LegatorOCR"
+  "porumbel": "E fotografie katar o telefono avena korkoro ko kompjuteri, gata vaš o LegatorOCR",
+  "cuantor": "Simulatori e kvantumsko kompjuteroskoro ande komanda-rinda",
+  "germen": "Siklol jek cino čhibakero model katar o zero, pe CPU",
+  "polytabletop": "Tablengere khelipena ando terminali, kontra o kompjuteri"
  },
  "ui": {
   "title": "Nativone programi: terminalo demonstracie",

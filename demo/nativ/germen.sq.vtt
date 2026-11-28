@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.933
+GERMEN stërvit një model të vogël gjuhësor nga zero, në një procesor të zakonshëm. Komanda info tregon kompjuterin dhe madhësitë e modelit.
+
+00:00:13.259 --> 00:00:19.464
+Komanda demo-corpus shkruan një tekst të vogël sintetik në rumanisht, një megabajt.
+
+00:00:21.956 --> 00:00:29.191
+Stërvitim modelin nano për treqind hapa. Humbja nis afër pesë presje pesë dhe bie vazhdimisht.
+
+00:00:34.528 --> 00:00:42.622
+Komanda verify kontrollon pikën e ruajtjes: çdo skedar ka shumën e saktë SHA-256.
+
+00:00:46.865 --> 00:00:57.516
+Komanda generate shkruan tekst nga modeli i ri. Pas një stërvitjeje kaq të shkurtër ai formon tashmë fjalë dhe fjali rumune, me disa gabime.

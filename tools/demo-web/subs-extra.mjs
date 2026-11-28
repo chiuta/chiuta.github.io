@@ -28,6 +28,7 @@ function conv(l, vtt) {
 }
 let n = 0;
 for (const it of man.items) {
+  if (langs.every(l => it.vtt[l])) continue; // subtitrări deja complete (ex. demo-urile native, scrise direct în toate limbile)
   const d = path.join(root, 'demo', it.slug);
   const en = fs.readFileSync(path.join(d, 'en.vtt'), 'utf8');
   const tp = path.join(d, 'transcript.json'); const tj = JSON.parse(fs.readFileSync(tp, 'utf8'));

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.161
+GERMEN trenuje od zera mały model językowy, na zwykłym procesorze. Polecenie info pokazuje komputer i rozmiary modeli.
+
+00:00:13.259 --> 00:00:19.651
+Polecenie demo-corpus zapisuje mały syntetyczny tekst po rumuńsku, jeden megabajt.
+
+00:00:21.956 --> 00:00:29.534
+Trenujemy model nano przez trzysta kroków. Strata zaczyna się blisko pięciu i pół i stale spada.
+
+00:00:34.528 --> 00:00:42.711
+Polecenie verify sprawdza punkt kontrolny: każdy plik ma poprawną sumę SHA-256.
+
+00:00:46.865 --> 00:00:56.882
+Polecenie generate pisze tekst z nowego modelu. Po tak krótkim treningu tworzy już rumuńskie słowa i zdania, z kilkoma błędami.

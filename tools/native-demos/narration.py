@@ -256,6 +256,9 @@ UI = {
 }
 
 
+from narration_b import NARR_B, TITLES_B
+NARR.update(NARR_B); TITLES.update(TITLES_B)
+
 # ---- limbi suplimentare (19): data/nativ-i18n/<lg>.json = {narr: {program: [..]}, titles: {program: ..}, ui: {..}}.
 # Toate sunt traduceri AUTOMATE, fără revizie nativă (nu intră în registrul de revizuiri, care acoperă doar cele 8 limbi de bază).
 import json as _json, pathlib as _pl

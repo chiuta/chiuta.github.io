@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.761
+O GERMEN treina de raiz um pequeno modelo de linguagem num processador comum. O comando info mostra o computador e os tamanhos de modelo.
+
+00:00:13.259 --> 00:00:19.184
+O comando demo-corpus escreve um pequeno texto sintético em romeno, de um megabyte.
+
+00:00:21.956 --> 00:00:30.544
+Treinamos o modelo nano durante trezentos passos. A perda começa perto de cinco vírgula cinco e desce de forma constante.
+
+00:00:34.528 --> 00:00:42.987
+O comando verify verifica o ponto de controlo: cada ficheiro tem a soma SHA-256 correta.
+
+00:00:46.865 --> 00:00:56.418
+O comando generate escreve texto com o novo modelo. Depois de um treino tão curto já forma palavras e frases romenas, com alguns erros.

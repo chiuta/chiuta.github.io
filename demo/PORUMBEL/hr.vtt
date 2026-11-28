@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.044
+PORUMBEL prenosi fotografije iz aplikacije Open Camera na vašem telefonu u mapu na računalu i predaje ih programu LegatorOCR. Mali program naredbenog retka; evo njegove inačice i naredbi.
+
+00:00:18.862 --> 00:00:33.013
+Postavke su obična tekstualna datoteka s retcima ključ jednako vrijednost; ovdje, demo datoteka. Naredba print-config prikazuje stvarne postavke, a lozinka za pristup skraćena je na prva slova.
+
+00:00:39.510 --> 00:00:51.773
+Sinkronizirana mapa već sadrži jednu staru fotografiju. Pri prvom pokretanju PORUMBEL ostavlja fotografije koje su već tu i to kaže; preuzimaju se samo nove fotografije.
+
+00:00:57.345 --> 00:01:07.149
+Mala skripta zamjenjuje aplikaciju za sinkronizaciju na telefonu: kopira fotografije u nadziranu mapu jednu po jednu, s dužom stankom usred.
+
+00:01:12.185 --> 00:01:26.057
+PORUMBEL preuzima fotografije i grupira ih u sesije. Fotografije blizu jedna drugoj dijele mapu nazvanu po prvoj; nakon stanke dulje od četiri sekunde, što je demo postavka, počinje nova sesija.
+
+00:01:34.176 --> 00:01:40.086
+Rezultat: dvije mape sesija, svaka sa svojim fotografijama redoslijedom snimanja.
+
+00:01:43.552 --> 00:01:55.919
+Naredba doctor provjerava cijelu postavku. Ovdje LegatorOCR nije instaliran, pa bi se umjesto njega otvorila mapa sesije; ništa ne blokira program, koji je u alpha fazi.
