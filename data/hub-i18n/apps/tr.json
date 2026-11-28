@@ -1273,7 +1273,7 @@
     "uzantı"
    ],
    "line": "Yazımı, dil bilgisini, noktalamayı ve tipografiyi doğrudan bilgisayarınızda denetleyen tarayıcı düzeltmeni: hesap yok, sunucu yok, telemetri yok. En derin destek Romence için.",
-   "detail": "Chromium ve Firefox için (Safari sürümü denenmedi), LanguageTool'dan veya başka bir denetleyiciden hiçbir kod, kural ya da veri almadan sıfırdan yazılmış bir uzantı. textarea, input ve contenteditable alanlarında çalışır ve altı çizgileri sayfayı değiştirmeden çizer. Dili paragraf başına algılar, aksanlı harfleri (ro, fr, es, pt) yalnızca düzeltme belirsiz olmadığında geri yükler ve derin Romence kurallarına sahiptir (virgül altlı ș/ț, “să/sa”, “într-un”, “dar/însă” öncesindeki virgül). Kişisel sözlük, özel kurallar, site başına anahtar, Hunspell sözlüklerini içe aktarma. Yerel bir model aracılığıyla isteğe bağlı yeniden yazım (yalnızca localhost, varsayılan olarak kapalı). Arayüz 25 dilde. Sürüm 0.4; MIT lisansı."
+   "detail": "Chromium ve Firefox için (Safari sürümü denenmedi), LanguageTool'dan veya başka bir denetleyiciden hiçbir kod, kural ya da veri almadan sıfırdan yazılmış bir uzantı. textarea, input ve contenteditable alanlarında çalışır ve altı çizgileri sayfayı değiştirmeden çizer. Dili paragraf başına algılar, aksanlı harfleri (ro, fr, es, pt) yalnızca düzeltme belirsiz olmadığında geri yükler ve derin Romence kurallarına sahiptir (virgüllü ș/ț, “să/sa”, “într-un”, “dar/însă” öncesindeki virgül). Kişisel sözlük, özel kurallar, site başına anahtar, Hunspell sözlüklerini içe aktarma. Yerel bir model aracılığıyla isteğe bağlı yeniden yazım (yalnızca localhost, varsayılan olarak kapalı). Arayüz 25 dilde. Sürüm 0.4; MIT lisansı."
   }
  }
 }
