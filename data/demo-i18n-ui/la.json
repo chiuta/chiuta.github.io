@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "applicationes",
+  "reel": "Series sectionis",
+  "h1": "Videoclipsa demonstrativa",
+  "lead": "Brevia videoclipsa tacita interfaciei cuiusque applicationis, cum subtitulis in 27 linguis. Hic hospitantur, sine instrumento tertii, nihil usquam mittitur.",
+  "lang": "Lingua",
+  "search": "Applicationes quaere…",
+  "all": "Omnes categoriae",
+  "open": "Applicationem aperi",
+  "readme": "README",
+  "transcript": "Transcriptio",
+  "none": "Nulla applicatio congruit.",
+  "foot": "Incepta privata, non officia publica.",
+  "dur": "s",
+  "native": "Programmata nativa: demonstrationes terminales cum subtitulis et voce synthetica optionali →"
+ },
+ "intros": {
+  "recomandate": "Delectus ad incipiendum: verificatio fontium, translatio, discere et instrumenta laboris.",
+  "verificare": "Instrumenta ad inspiciendum unde informatio veniat, quid post publicationem mutatum sit, et num nexus adhuc vivat. Quodque in README suo declarat quas petitiones ad tertios faciat.",
+  "confidentialitate": "Metadata fasciculorum remove, localiter crypta et testimonia originis inspice. Ab ullo externo non recensita: ne eis ut unico praesidio datorum vere sensibilium confidas.",
+  "educatie": "Materia discendi et instrumenta laboris ad radiotelegraphiam amatoriam, accessibilitatem, eventa ordinanda et textus datorumque tractationem. Instrumenta non officialia: nullam auctoritatem substituunt.",
+  "literatura": "Dictionaria, alphabeta et codices, proverbia et fabulae originales: instrumenta verborum, scribendi et legendi. Auxilia didactica sunt, non normae.",
+  "stiinta": "Visualizationes et encyclopaediae in datis publicis fundatae. Ubi data approximata sunt, applicatio id dicit.",
+  "teren": "Vestigia GPS, ephemerides agri, itineraria montana et manualia superviventiae. Omnia localiter operantur; nihil tabulam geographicam, ducem vel auctoritates locales substituit, neque hic ullum instrumentum navigationis vel securitatis est.",
+  "sunet": "Mensuratio, generatio et analysis soni, itemque musica et ambientia in navigatro generata. Sonometrum et probationes auditus indicativa sunt, non instrumenta certificata vel medica.",
+  "gospodarie": "Calendarium, rationarium, arbor genealogica, notae et tempus: instrumenta rerum cotidianarum, cum datis in hoc navigatro servatis, sine ratione. Non consilium pecuniarium, iuridicum vel fiscale.",
+  "jocuri": "Quisque ludus motorem ab interfacie separatum habet, adversarium AI heuristicum sine aditu ad informationes occultas, et suas series probationum (exempli gratia, Belot: plus quam 450 000 inspectiones automaticae).",
+  "ai": "Interfaces quae usori permittunt decernere quid exeat et quo eat. Claves API in navigatro manent, tantum \"obscuratae\", non cryptatae: README lege antequam eis uteris.",
+  "utilitare": "Instrumenta parva, ad durandum facta: fasciculus unus, sine ratione.",
+  "cultura": "Hae applicationes praxes sine testimoniis scientificis efficaciae (astrologiam, tarot, numerologiam, reiki, radiaesthesiam, etc.) ut obiectum studii culturalis describunt, non ut commendationem. Consilium medicum, iuridicum vel pecuniarium non substituunt.",
+  "rust": "Incepta in Rust scripta, quae applicationes HTML fasciculi unici non sunt: OSATURA (motor animationis, alpha), VERIGA (inspector nexuum), TEZAUR (adiutor investigationis thesium, versio 0.x) et LegatorOCR (scansiones → PDF quaerendum, versio 0.x)."
+ }
+}

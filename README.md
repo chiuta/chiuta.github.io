@@ -9,6 +9,7 @@ Hubul adună **161 de aplicații single-file** (pagini HTML unice, în mare part
 | Cale | Ce este |
 |---|---|
 | `index.html` | catalogul (carduri, fișe, căutare universală, constelație, planificator „Spune-mi ce ai de făcut”) |
+| `demo/` | filmulețe demo fără sunet (înregistrări reale ale ecranului) cu **subtitrări și transcrieri în 27 de limbi** (traduse cu AI, fără revizie nativă; interfața din imagine rămâne în limbile aplicației); `tools/demo-web/subs-extra.mjs` și `demo-i18n.mjs` le regenerează din `data/demo-i18n/` |
 | `transparenta.html` | rezultatele auditurilor, **sănătatea portofoliului**, **auditul măsurat** (scor pe aplicație), sănătatea surselor externe; 8 limbi |
 | `fff-kit/` | kitul comun (CSP, dialogul „Transparență”, copie de siguranță, i18n, p2p, sync, bridge…) și `build.mjs` |
 | `tools/` | sincronizarea catalogului, motoarele comune `fff-*.js`, injectorul de plic, auditul (`audit-run.mjs`), bateria adversarială (`audit-adversarial.mjs`), tabloul de sănătate (`portfolio-health.mjs`), reîmprospătarea surselor (`refresh/`) |

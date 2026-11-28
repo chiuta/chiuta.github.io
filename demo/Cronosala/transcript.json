@@ -1,1 +1,218 @@
-{"en":["Gym timers: rest between sets, HIIT, Tabata, EMOM, AMRAP, circuits and a metronome, plus a training log with kg and reps.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Cronometre pentru sală: pauze între seturi, HIIT, Tabata, EMOM, AMRAP, circuit și metronom, plus jurnal de antrenament cu kg și repetări.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Minuteurs de salle de sport : repos entre les séries, HIIT, Tabata, EMOM, AMRAP, circuits et métronome, plus un carnet d’entraînement (kg et répétitions).","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Timer per la palestra: recupero tra le serie, HIIT, Tabata, EMOM, AMRAP, circuiti e metronomo, più un diario di allenamento con kg e ripetizioni.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Temporizadores para el gimnasio: descanso entre series, HIIT, Tabata, EMOM, AMRAP, circuitos y metrónomo, más un diario de entrenamiento con kg y repeticiones.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Temporizadores para o ginásio: descanso entre séries, HIIT, Tabata, EMOM, AMRAP, circuitos e metrónomo, mais um diário de treino com kg e repetições.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Timer fürs Fitnessstudio: Satzpausen, HIIT, Tabata, EMOM, AMRAP, Zirkel und Metronom, dazu ein Trainingstagebuch mit kg und Wiederholungen.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Időzítők az edzőterembe: szünet a sorozatok között, HIIT, Tabata, EMOM, AMRAP, körök és metronóm, valamint edzésnapló kg-mal és ismétlésekkel.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Gym timers: rest between sets, HIIT, Tabata, EMOM, AMRAP, circuits and a metronome, plus a training log with kg and reps.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Cronometre pentru sală: pauze între seturi, HIIT, Tabata, EMOM, AMRAP, circuit și metronom, plus jurnal de antrenament cu kg și repetări.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Minuteurs de salle de sport : repos entre les séries, HIIT, Tabata, EMOM, AMRAP, circuits et métronome, plus un carnet d’entraînement (kg et répétitions).",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Timer per la palestra: recupero tra le serie, HIIT, Tabata, EMOM, AMRAP, circuiti e metronomo, più un diario di allenamento con kg e ripetizioni.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Temporizadores para el gimnasio: descanso entre series, HIIT, Tabata, EMOM, AMRAP, circuitos y metrónomo, más un diario de entrenamiento con kg y repeticiones.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Temporizadores para o ginásio: descanso entre séries, HIIT, Tabata, EMOM, AMRAP, circuitos e metrónomo, mais um diário de treino com kg e repetições.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Timer fürs Fitnessstudio: Satzpausen, HIIT, Tabata, EMOM, AMRAP, Zirkel und Metronom, dazu ein Trainingstagebuch mit kg und Wiederholungen.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Időzítők az edzőterembe: szünet a sorozatok között, HIIT, Tabata, EMOM, AMRAP, körök és metronóm, valamint edzésnapló kg-mal és ismétlésekkel.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Таймери за фитнес: почивка между серии, HIIT, Tabata, EMOM, AMRAP, кръгови тренировки и метроном, плюс дневник с кг и повторения.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Spor zalı taymerleri: setler arası istirahat, HIIT, Tabata, EMOM, AMRAP, aylanmalar ve metronom, kg ve tekrarlı antrenman jurnalı.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Časovače do posilovny: odpočinek mezi sériemi, HIIT, Tabata, EMOM, AMRAP, okruhy a metronom, plus tréninkový deník s kg a opakováními.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Χρονόμετρα γυμναστηρίου: ανάπαυση, HIIT, Tabata, EMOM, AMRAP, κυκλικές και μετρονόμος, συν ημερολόγιο με kg και επαναλήψεις.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Sportejaj tempomezuriloj: ripozo, HIIT, Tabata, EMOM, AMRAP, cirkvitoj, metronomo kaj trejna taglibro.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Mjerači vremena za teretanu: odmor među serijama, HIIT, Tabata, EMOM, AMRAP, krugovi i metronom, plus dnevnik treninga s kg i ponavljanjima.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մարզասրահի ժամաչափեր՝ հանգիստ սեթերի միջև, HIIT, Tabata, EMOM, AMRAP, շրջանակներ և մետրոնոմ, գումարած մարզումների օրագիր կգ-ով և կրկնություններով։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Horologia gymnasii: requies, HIIT, Tabata, EMOM, AMRAP, circuitus, metronomus et ephemeris cum kg.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Тајмери за теретана: одмор, HIIT, Tabata, EMOM, AMRAP, кругови, метроном и дневник со kg и повторувања.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Timery na siłownię: przerwy między seriami, HIIT, Tabata, EMOM, AMRAP, obwody i metronom, plus dziennik treningowy z kg i powtórzeniami.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Gimnastikane timera: xaramipe, HIIT, Tabata, EMOM, AMRAP, cirkuita, metronomo thaj lilo e trenengo e kg thaj repetiqe.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Таймеры для зала: отдых, HIIT, Tabata, EMOM, AMRAP, круги, метроном и журнал с кг и повторениями.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Таймеры про фітнес: перерва меджі серіями, HIIT, Tabata, EMOM, AMRAP, обводы і метроном, плюс журнал тренінґів з кіло і повтореніями.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Časovače do posilňovne: oddych medzi sériami, HIIT, Tabata, EMOM, AMRAP, okruhy a metronóm, plus denník tréningov s kg a opakovaniami.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Kohëmatës palestre: pushim midis serive, HIIT, Tabata, EMOM, AMRAP, qarqe dhe metronom, plus ditar stërvitjeje me kg dhe përsëritje.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Тајмери за теретану: одмор између серија, HIIT, Tabata, EMOM, AMRAP, циркуси и метроном, уз дневник тренинга са kg и понављањима.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Spor salonu zamanlayıcıları: setler arası dinlenme, HIIT, Tabata, EMOM, AMRAP, devreler ve metronom, ayrıca kg ve tekrar içeren antrenman günlüğü.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Таймери для залу: відпочинок між підходами, HIIT, Tabata, EMOM, AMRAP, кола й метроном, плюс журнал тренувань з кг і повтореннями.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "טרענירונג־טײמערס: רו צװישן סעטן, HIIT, Tabata, EMOM, AMRAP, קרײַזן און מעטראָנאָם, פּלוס אַ טרענירונג־לאָגבוך מיט קג און װיעדערהאָלונגען.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

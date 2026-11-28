@@ -78,5 +78,195 @@
   "Ellenőrizve OpenJPEG-gel, popplerrel és qpdf-fel, és ellenséges bemenetekkel fuzzolva.",
   "Egyetlen parancs a terminálban, vagy a grafikus felület 8 nyelven.",
   "Ingyenes, helyi, fiók nélkül. MIT-licenc. Kód a GitHubon."
+ ],
+ "bg": [
+  "LegatorOCR превръща суровите сканирания на книги в PDF с търсене.",
+  "Разделяне, изправяне, изрязване, почистване, бинаризиране, после експорт със слой OCR текст.",
+  "Измерва наклона на текстовите редове и завърта страницата обратно.",
+  "Смесеният и хибридният режим запазват ясен текст и свиват цветните страници до около 60–100 KB.",
+  "Чете сам сканирани PDF: JPEG 2000, JBIG2, CCITT и криптирани файлове.",
+  "Проверен с OpenJPEG, poppler и qpdf и тестван с враждебни входни данни.",
+  "Една команда в терминала или графичен интерфейс на 8 езика.",
+  "Безплатно, локално, без акаунти. Лиценз MIT. Код в GitHub."
+ ],
+ "crh": [
+  "LegatorOCR ham kitap tarılmalarını aranabilir PDF'ke çevire.",
+  "Bölüñiz, tüzetiñiz, keskiñiz, temizleñiz, binarlañız, soñra OCR metin qatlamı ile ihraç etiñiz.",
+  "Metin satırlarınıñ eğriligini ölçe ve saifeni keri aylandıra.",
+  "Qarışıq ve ibrid rejimler keskin metinni saqlay ve renkli saifelerni ~60–100 KB'ğa kiçilte.",
+  "Tarılğan PDF'lerni özü oquy: JPEG 2000, JBIG2, CCITT ve şifrelengen fayllar.",
+  "OpenJPEG, poppler ve qpdf ile teşkerilgen, dişman girdiler ile fuzzing yapılğan.",
+  "Terminalde bir komanda yaki 8 tilde grafik interfeys.",
+  "Meccanen, yerli, hesapsız. MIT lisenziyası. Kod GitHub'ta."
+ ],
+ "cs": [
+  "LegatorOCR promění surové skeny knih v prohledávatelné PDF.",
+  "Rozdělit, narovnat, oříznout, vyčistit, binarizovat, pak exportovat s textovou vrstvou OCR.",
+  "Změří sklon textových řádků a stránku otočí zpět.",
+  "Smíšený a hybridní režim zachovají ostrý text a barevné stránky zmenší na asi 60–100 KB.",
+  "Skenovaná PDF čte sám: JPEG 2000, JBIG2, CCITT i šifrované soubory.",
+  "Ověřeno vůči OpenJPEG, poppler a qpdf a testováno fuzzingem s nepřátelskými vstupy.",
+  "Jeden příkaz v terminálu, nebo grafické rozhraní v 8 jazycích.",
+  "Zdarma, lokálně, bez účtů. Licence MIT. Kód na GitHubu."
+ ],
+ "el": [
+  "Το LegatorOCR κάνει σαρώσεις βιβλίων PDF με αναζήτηση.",
+  "Διαχωρισμός, ίσιωμα, περικοπή, καθαρισμός, δυαδοποίηση και εξαγωγή με στρώμα κειμένου OCR.",
+  "Μετρά την κλίση των γραμμών κειμένου και περιστρέφει τη σελίδα πίσω.",
+  "Οι υβριδικές λειτουργίες κρατούν καθαρό κείμενο και μικραίνουν τις έγχρωμες σελίδες στα 60–100 KB.",
+  "Διαβάζει μόνο του σαρωμένα PDF: JPEG 2000, JBIG2, CCITT και κρυπτογραφημένα αρχεία.",
+  "Ελέγχθηκε με OpenJPEG, poppler και qpdf, και με fuzzing εχθρικών εισόδων.",
+  "Μία εντολή στο τερματικό ή γραφική διεπαφή σε 8 γλώσσες.",
+  "Δωρεάν, τοπικό, χωρίς λογαριασμούς. Άδεια MIT. Κώδικας στο GitHub."
+ ],
+ "eo": [
+  "LegatorOCR igas krudajn librajn skanaĵojn serĉebla PDF.",
+  "Disigi, rektigi, tondi, purigi, binarigi, poste eksporti kun OCR-teksta tavolo.",
+  "Ĝi mezuras la klinon de tekstaj linioj kaj turnas la paĝon reen.",
+  "Miksitaj reĝimoj tenas akran tekston kaj ŝrumpas kolorajn paĝojn al 60–100 KB.",
+  "Ĝi mem legas skanitajn PDF: JPEG 2000, JBIG2, CCITT kaj ĉifritajn dosierojn.",
+  "Kontrolita kontraŭ OpenJPEG, poppler kaj qpdf, kaj fuzzed per malamikaj enigoj.",
+  "Unu komando en la terminalo, aŭ grafika interfaco en 8 lingvoj.",
+  "Senpaga, loka, sen kontoj. Permesilo MIT. Kodo en GitHub."
+ ],
+ "hr": [
+  "LegatorOCR pretvara skenove knjiga u PDF za pretraživanje.",
+  "Razdvojite, ispravite, obrežite, očistite, binarizirajte, pa izvezite sa slojem teksta OCR-a.",
+  "Mjeri nagib redaka teksta i vraća stranicu natrag.",
+  "Mješoviti i hibridni načini čuvaju oštar tekst i smanjuju stranice u boji na oko 60–100 KB.",
+  "Sam čita skenirane PDF-ove: JPEG 2000, JBIG2, CCITT i šifrirane datoteke.",
+  "Provjereno s OpenJPEG-om, popplerom i qpdf-om te fuzzano neprijateljskim ulazima.",
+  "Jedna naredba u terminalu ili grafičko sučelje na 8 jezika.",
+  "Besplatno, lokalno, bez računa. Licenca MIT. Kod na GitHubu."
+ ],
+ "hy": [
+  "LegatorOCR-ը հում գրքերի սկանները դարձնում է որոնելի PDF։",
+  "Բաժանում, ուղղում, կտրում, մաքրում, երկուականացում, ապա արտահանում OCR տեքստային շերտով։",
+  "Չափում է տեքստի տողերի թեքությունը և էջը պտտում հետ։",
+  "Խառը և հիբրիդ ռեժիմները պահում են պարզ տեքստը և գունավոր էջերը փոքրացնում մինչև մոտ 60–100 ԿԲ։",
+  "Ինքն է կարդում սկանավորված PDF-ները՝ JPEG 2000, JBIG2, CCITT և գաղտնագրված ֆայլեր։",
+  "Ստուգված է OpenJPEG-ի, poppler-ի և qpdf-ի դեմ և fuzz-ված թշնամական մուտքերով։",
+  "Մեկ հրաման տերմինալում կամ գրաֆիկական ինտերֆեյս 8 լեզվով։",
+  "Անվճար, տեղական, առանց հաշիվների։ MIT լիցենզիա։ Կոդը GitHub-ում։"
+ ],
+ "la": [
+  "LegatorOCR scansiones crudas librorum in PDF quaerendum vertit.",
+  "Divide, rectifica, reseca, purga, binariza, deinde exporta cum strato textus OCR.",
+  "Obliquitatem linearum textus mensurat et paginam retro rotat.",
+  "Modi mixti et hybridi textum nitidum servant et paginas coloratas ad 60–100 KB minuunt.",
+  "PDF scansa ipse legit: JPEG 2000, JBIG2, CCITT et fasciculos cryptatos.",
+  "Cum OpenJPEG, poppler et qpdf comparatum, et fuzzing cum inputibus hostilibus probatum.",
+  "Unum mandatum in terminali, vel interfacies graphica in 8 linguis.",
+  "Liberum, locale, sine rationibus. Licentia MIT. Codex in GitHub."
+ ],
+ "mk": [
+  "LegatorOCR: скенови во PDF што се пребарува.",
+  "Поделба, исправање, сечење, чистење, бинаризација, па извоз со OCR-слој.",
+  "Го мери навалувањето на редовите текст и ја врти страницата назад.",
+  "Мешаните режими чуваат остар текст и ги собираат шарените страници на околу 60–100 KB.",
+  "Сам чита скенирани PDF: JPEG 2000, JBIG2, CCITT и шифрирани датотеки.",
+  "Проверено со OpenJPEG, poppler и qpdf и тестирано со непријателски влезови.",
+  "Една команда во терминал или графички интерфејс на 8 јазици.",
+  "Бесплатно, локално, без сметки. Лиценца MIT. Код на GitHub."
+ ],
+ "pl": [
+  "LegatorOCR zamienia surowe skany książek w przeszukiwalny PDF.",
+  "Podziel, wyprostuj, przytnij, wyczyść, zbinaryzuj, potem eksportuj z warstwą tekstu OCR.",
+  "Mierzy pochylenie linii tekstu i obraca stronę z powrotem.",
+  "Tryby mieszany i hybrydowy zachowują ostry tekst i zmniejszają kolorowe strony do ok. 60–100 KB.",
+  "Sam czyta zeskanowane PDF: JPEG 2000, JBIG2, CCITT i pliki szyfrowane.",
+  "Sprawdzone z OpenJPEG, poppler i qpdf oraz fuzzowane wrogimi danymi.",
+  "Jedno polecenie w terminalu lub interfejs graficzny w 8 językach.",
+  "Darmowe, lokalne, bez kont. Licencja MIT. Kod na GitHub."
+ ],
+ "rmy": [
+  "LegatorOCR paruvel e skenuri ande PDF so šaj te rodes.",
+  "Čhin, thov čačo, kuchav, binarizin, pala kova eksportin e OCR text sloji.",
+  "Mel o kriveipe e lineenqo e tekstosqo thaj pherel pale e pagina.",
+  "E miksime modi ačhen e čačo teksto thaj cinikeren e bojatne pagine pašes 60–100 KB.",
+  "Korkoro genel e skenime PDF: JPEG 2000, JBIG2, CCITT thaj e šifrime file-uri.",
+  "Kontrolime e OpenJPEG, poppler thaj qpdf, thaj probime e bilačhe inputurenca.",
+  "Jek komanda ando terminali, vaj o grafikano interfejso ande 8 čhiba.",
+  "Bi love, lokalo, bi kontura. Licenca MIT. Kodo ko GitHub."
+ ],
+ "ru": [
+  "LegatorOCR превращает сырые сканы книг в PDF с поиском.",
+  "Разделите, выровняйте, обрежьте, очистите, бинаризуйте, затем экспортируйте с текстовым слоем OCR.",
+  "Измеряет наклон строк текста и поворачивает страницу обратно.",
+  "Смешанный и гибридный режимы сохраняют чёткий текст, цветные страницы — около 60–100 КБ.",
+  "Сам читает сканированные PDF: JPEG 2000, JBIG2, CCITT и зашифрованные файлы.",
+  "Сверено с OpenJPEG, poppler и qpdf, проверено фаззингом на враждебных данных.",
+  "Одна команда в терминале или графический интерфейс на 8 языках.",
+  "Бесплатно, локально, без аккаунтов. Лицензия MIT. Код на GitHub."
+ ],
+ "rue": [
+  "LegatorOCR перемінят сыры скены книжок на PDF з пошуком.",
+  "Роздїльте, выпрямте, обрізьте, очістьте, бінарізуйте, потім експортуйте з OCR текстовым слоём.",
+  "Мерит нахыл рядків тексту і верне сторінку назад.",
+  "Мішаны і гібрідны режімы зберігають острый текст і стискають фарбны сторінкы до коло 60–100 KB.",
+  "Сам читать скенованы PDF: JPEG 2000, JBIG2, CCITT і шыфрованы файлы.",
+  "Перевірьене проти OpenJPEG, poppler і qpdf, і тестоване ворожыма вступами.",
+  "Єдна команда в терміналї, або графічный інтерфейс в 8 языках.",
+  "Беспланно, локално, без акаунтів. Ліцензія MIT. Код на GitHub."
+ ],
+ "sk": [
+  "LegatorOCR mení surové skeny kníh na PDF s vyhľadávaním.",
+  "Rozdeľte, vyrovnajte, orežte, vyčistite, binarizujte, potom exportujte s textovou vrstvou OCR.",
+  "Zmeria sklon textových riadkov a stránku otočí späť.",
+  "Zmiešané a hybridné režimy zachovajú ostrý text a farebné strany zmenšia na približne 60–100 KB.",
+  "Skenované PDF číta sám: JPEG 2000, JBIG2, CCITT aj šifrované súbory.",
+  "Overené proti OpenJPEG, poppler a qpdf a fuzzované nepriateľskými vstupmi.",
+  "Jeden príkaz v termináli alebo grafické rozhranie v 8 jazykoch.",
+  "Zadarmo, lokálne, bez účtov. Licencia MIT. Kód na GitHub."
+ ],
+ "sq": [
+  "LegatorOCR i kthen skanimet në PDF të kërkueshëm.",
+  "Ndani, drejtoni, prisni, pastroni, binarizoni, pastaj eksportoni me shtresë teksti OCR.",
+  "Mat pjerrësinë e rreshtave të tekstit dhe e kthen faqen mbrapsht.",
+  "Mënyrat e përziera e hibride ruajnë tekstin e mprehtë dhe i ngushtojnë faqet me ngjyra në rreth 60–100 KB.",
+  "Lexon vetë PDF të skanuara: JPEG 2000, JBIG2, CCITT dhe skedarë të enkriptuar.",
+  "Kontrolluar me OpenJPEG, poppler dhe qpdf, dhe me fuzzing me hyrje armiqësore.",
+  "Një komandë në terminal, ose ndërfaqja grafike në 8 gjuhë.",
+  "Falas, lokal, pa llogari. Licencë MIT. Kodi në GitHub."
+ ],
+ "sr": [
+  "LegatorOCR претвара сирове скенове књига у PDF са могућношћу претраге.",
+  "Поделите, исправите, исеците, очистите, бинаризујте, па извезите са OCR текстуалним слојем.",
+  "Мери нагиб редова текста и враћа страницу у раван.",
+  "Мешовити и хибридни режим чувају оштар текст и смањују колор странице на око 60–100 KB.",
+  "Сам чита скениране PDF-ове: JPEG 2000, JBIG2, CCITT и шифроване датотеке.",
+  "Проверено са OpenJPEG, poppler и qpdf, и тестирано злонамерним улазима.",
+  "Једна команда у терминалу или графички интерфејс на 8 језика.",
+  "Бесплатно, локално, без налога. MIT лиценца. Код на GitHub-у."
+ ],
+ "tr": [
+  "LegatorOCR ham kitap taramalarını aranabilir bir PDF'e dönüştürür.",
+  "Böl, düzelt, kırp, temizle, ikili hale getir, sonra OCR metin katmanıyla dışa aktar.",
+  "Metin satırlarının eğikliğini ölçer ve sayfayı geri döndürür.",
+  "Karma ve hibrit modlar metni keskin tutar ve renkli sayfaları yaklaşık 60–100 KB'a küçültür.",
+  "Taranmış PDF'leri kendisi okur: JPEG 2000, JBIG2, CCITT ve şifreli dosyalar.",
+  "OpenJPEG, poppler ve qpdf ile karşılaştırıldı, düşmanca girdilerle fuzz edildi.",
+  "Terminalde tek komut veya 8 dilde grafik arayüz.",
+  "Ücretsiz, yerel, hesapsız. MIT lisansı. Kod GitHub'da."
+ ],
+ "uk": [
+  "LegatorOCR перетворює сирі скани книг на PDF із пошуком.",
+  "Розділіть, вирівняйте, обріжте, очистіть, бінаризуйте, потім експортуйте з шаром тексту OCR.",
+  "Вимірює нахил рядків тексту й повертає сторінку назад.",
+  "Змішаний і гібридний режими зберігають чіткий текст і стискають кольорові сторінки до 60–100 КБ.",
+  "Сам читає скановані PDF: JPEG 2000, JBIG2, CCITT і зашифровані файли.",
+  "Звірено з OpenJPEG, poppler і qpdf, перевірено фазингом на ворожих вхідних даних.",
+  "Одна команда в терміналі або графічний інтерфейс 8 мовами.",
+  "Безкоштовно, локально, без акаунтів. Ліцензія MIT. Код на GitHub."
+ ],
+ "yi": [
+  "LegatorOCR פֿאַרװאַנדלט רױע בוך־סקאַנעס אין אַ דורכזוכבאַרן PDF.",
+  "צעטײלן, גלײַכן, אָפּשנײַדן, רײניקן, בינאַריזירן, דערנאָך עקספּאָרטירן מיט OCR־טעקסט־שיכט.",
+  "עס מעסט די שיפֿקײט פֿון די טעקסט־שורות און דרײט דאָס בלאַט צוריק.",
+  "געמישטע און היבּרידע מאָדוסן היטן שאַרפֿן טעקסט און קלענערן קאָליר־בלעטער ביז ~60–100 KB.",
+  "עס לײענט סקאַנירטע PDFs אַלײן: JPEG 2000, JBIG2, CCITT און פֿאַרשלײַערטע טעקעס.",
+  "פֿאַרגליכן מיט OpenJPEG, poppler און qpdf, און געטעסט מיט שעדלעכע אײַנגאַבן.",
+  "איין באַפֿעל אין טערמינאַל, אָדער דער גראַפֿישער אינטערפֿייס אין 8 שפּראַכן.",
+  "פֿרײַ, לאָקאַל, קײן קאָנטאָס. MIT־ליצענץ. קאָד אױף GitHub."
  ]
 }

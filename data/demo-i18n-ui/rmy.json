@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "aplikacie",
+  "reel": "Rolna e kotorosqi",
+  "h1": "Demo videuri",
+  "lead": "Cine bi-zvukoske ekranoske snimipa e interfejsosqe sakole aplikaciaqe, e podnaslovenca ande 27 čhiba. Thode adaj, bi trito plejeri, ništo na bičhalel pes ni kaj.",
+  "lang": "Čhib",
+  "search": "Rod aplikacie…",
+  "all": "Sa e kategorie",
+  "open": "Putar e aplikacia",
+  "readme": "README",
+  "transcript": "Transkripto",
+  "none": "Ni jek aplikacia na ašunel.",
+  "foot": "Personale projekturi, na oficialone servisi.",
+  "dur": "dur",
+  "native": "Nativone programi: terminalo demonstracie e podnaslovenca thaj opcionalo sintetikano glaso →"
+ },
+ "intros": {
+  "recomandate": "Jek alosaripe vaš te starines: kontrolipe e sursenqo, paruvipe, siklovipe thaj instrumenturi vaš e buči.",
+  "verificare": "Instrumenturi te dikhes katar avel jek informacia, so paruvdilo katar o publikipe, thaj te si ankori džindo jek link. Sako phenel ando README save mangipena kerel e trite rigenqe.",
+  "confidentialitate": "Hrabin e file-enqe metadate, šifrin lokalo thaj kontrolin e proveniencako credentials. Na si nezavisimo auditime: na pačav len sar jekhto arakhipe vaš čače delikatne datura.",
+  "educatie": "Siklovnipnaske materialura thaj instrumenturi vaš o radioamatorismo, dostupnipe, organizipe e intamplenqo thaj buči e tekstosa thaj e daturenca. Na oficialone instrumenturi: na ačhen ni jek autoriteto.",
+  "literatura": "Lekšikona, alfabetura thaj kodura, vorbi e phurenqe thaj originalo fikcia: instrumenturi vaš e vorbi, o ramosaripe thaj o genipe. Si ažutipnaske sikavipe, na normativone referencie.",
+  "stiinta": "Vizualizacie thaj enciklopedie kerde pe publike datura. Kaj e datura si aproksimativne, e aplikacia phenel kodja.",
+  "teren": "GPS trasura, lila pe than, ghidura vaš o phirimo thaj o prežhivipe. Sa kerel buči lokalo; ništo na ačhel jek harta, jek ghid vaj e lokale autoritetura, thaj ništo adaj naj aparato vaš navigacia vaj siguranca.",
+  "sunet": "Merimo, kerdipe thaj analiza e zvukosqo, vi muzika thaj ambijento generime ando browseri. O merimo e zvukosqo thaj e ašunipnaske testura si indikativne, na si certifikuime vaj medicinake aparatura.",
+  "gospodarie": "Kalendari, buđeto, familiako rukh, notiquri thaj vrama: instrumenturi vaš e diveskere buči, e datenca ando adava browseri, bi konto. Na si finansiako, zakonoso vaj taksengero ažutipe.",
+  "jocuri": "Sako khelipen si le jek motori ulavdo katar o interfejso, jek heuristiko AI kontra-khelno bi atingipe e garude informaciaqe, thaj peskere testengere seturi (sar: Belot, maj but katar 450.000 automatikane kontrole).",
+  "ai": "Interfejsi so mekhen o manuš te lel sine so džal avri thaj kaj džal. E API čavurja ačhen ando browseri, numa “garude”, na šifrime: gen o README angle te lel len.",
+  "utilitare": "Cine instrumenturi, kerde te ačhen: jek file, bi konto.",
+  "cultura": "Kala aplikacie sikaven praktiki bi štiinčifikane dokazi vaš efikasitato (astrologia, tarot, numerologia, reiki, radiestezia thaj aver) sar objekto e kulturako studiaqo, na sar rekomandacia. Na ačhen e doktoreskero, zakonoso vaj finansiako ažutipe.",
+  "rust": "Projekturi ramome ando Rust so naj jek-file HTML aplikacie: OSATURA (animacia motori, alpha), VERIGA (kontrolori e linkurenqo), TEZAUR (rodipnaskero ažutitori vaš tezi, verzia 0.x) thaj LegatorOCR (skenuri → PDF so šaj te rodes ande leste, verzia 0.x)."
+ }
+}

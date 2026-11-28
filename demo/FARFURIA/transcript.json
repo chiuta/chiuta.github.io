@@ -1,1 +1,218 @@
-{"en":["A free digital dietitian: personalised calories and macros, a 7-day meal plan, a food diary and weight tracking.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Dietetician digital gratuit: calorii și macronutrienți personalizați, plan de masă pe 7 zile, jurnal alimentar și greutate.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Un diététicien numérique gratuit : calories et macros personnalisées, plan de repas sur 7 jours, journal alimentaire et suivi du poids.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Un dietista digitale gratuito: calorie e macro personalizzate, piano pasti per 7 giorni, diario alimentare e monitoraggio del peso.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Un dietista digital gratuito: calorías y macros personalizados, plan de comidas de 7 días, diario alimentario y seguimiento del peso.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Um dietista digital gratuito: calorias e macros personalizados, plano de refeições para 7 dias, diário alimentar e acompanhamento do peso.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Ein kostenloser digitaler Ernährungsberater: persönliche Kalorien und Makros, 7-Tage-Speiseplan, Ernährungstagebuch und Gewichtsverlauf.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Ingyenes digitális dietetikus: személyre szabott kalória és makrók, 7 napos étrend, ételnapló és testsúlykövetés.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "A free digital dietitian: personalised calories and macros, a 7-day meal plan, a food diary and weight tracking.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Dietetician digital gratuit: calorii și macronutrienți personalizați, plan de masă pe 7 zile, jurnal alimentar și greutate.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Un diététicien numérique gratuit : calories et macros personnalisées, plan de repas sur 7 jours, journal alimentaire et suivi du poids.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Un dietista digitale gratuito: calorie e macro personalizzate, piano pasti per 7 giorni, diario alimentare e monitoraggio del peso.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Un dietista digital gratuito: calorías y macros personalizados, plan de comidas de 7 días, diario alimentario y seguimiento del peso.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Um dietista digital gratuito: calorias e macros personalizados, plano de refeições para 7 dias, diário alimentar e acompanhamento do peso.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Ein kostenloser digitaler Ernährungsberater: persönliche Kalorien und Makros, 7-Tage-Speiseplan, Ernährungstagebuch und Gewichtsverlauf.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Ingyenes digitális dietetikus: személyre szabott kalória és makrók, 7 napos étrend, ételnapló és testsúlykövetés.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Безплатен цифров диетолог: персонални калории и макроси, 7-дневно меню, хранителен дневник и следене на теглото.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Meccanen raqamlı dietolog: şahsiy kaloriya ve makrolar, 7 künlük ozuq planı, ozuq gündeligi ve ağırlıq közetüvi.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Bezplatný digitální dietolog: kalorie a makra na míru, 7denní jídelníček, jídelní deník a sledování hmotnosti.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Δωρεάν ψηφιακός διατροφολόγος: εξατομικευμένες θερμίδες και μακροθρεπτικά, πρόγραμμα 7 ημερών, ημερολόγιο διατροφής και βάρους.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Senpaga cifereca dietisto: kalorioj kaj makroj, 7-taga manĝoplano, manĝa taglibro kaj sekvado de pezo.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Besplatan digitalni nutricionist: personalizirane kalorije i makronutrijenti, 7-dnevni plan obroka, dnevnik prehrane i praćenje težine.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Անվճար թվային դիետոլոգ՝ անհատական կալորիաներ և մակրոներ, 7-օրյա սննդացանկ, սննդի օրագիր և քաշի հետևում։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Dietetica digitalis gratuita: calories et macronutrientes, schema 7 dierum, ephemeris cibi et pondus.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Бесплатен дигитален диететичар: калории и макроа, 7-дневен план, дневник на храна и тежина.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Darmowy cyfrowy dietetyk: spersonalizowane kalorie i makro, 7-dniowy plan posiłków, dziennik żywieniowy i śledzenie wagi.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Bi-love digitalo dietetičaro: personalo kalorie thaj makro, 7-diveskero plano, xabeskero lilo thaj sikavipe e kilengo.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Бесплатный цифровой диетолог: калории и макро, план на 7 дней, дневник питания и вес.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Беспланный цифровый дієтолоґ: персоналізованы калорії і макро, 7-деннёвый план страв, дневник їды і слїдованя ваги.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Bezplatný digitálny dietológ: osobné kalórie a makrá, 7-dňový jedálniček, potravinový denník a sledovanie hmotnosti.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Dietolog dixhital falas: kalori e makro të personalizuara, plan vaktesh 7-ditor, ditar ushqimi dhe ndjekje peshe.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Бесплатан дигитални дијететичар: персонализоване калорије и макроси, 7-дневни план оброка, дневник исхране и праћење тежине.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Ücretsiz dijital diyetisyen: kişiselleştirilmiş kalori ve makrolar, 7 günlük yemek planı, yemek günlüğü ve kilo takibi.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Безкоштовний цифровий дієтолог: персональні калорії й макроси, меню на 7 днів, щоденник харчування й облік ваги.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אַ פֿרײַער דיגיטאַלער דיעטאָלאָג: פּערזענלעכע קאַלאָריעס און מאַקראָס, אַ 7־טאָגיק עסן־פּלאַן, עסן־טאָגבוך און װאָג־שפּור.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

@@ -1,1 +1,218 @@
-{"en":["Browse, import, check and create regional species packs for VietAR: names in several languages, toxic flags, look-alikes.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Răsfoiește, importă, verifică și creează pachete regionale de specii pentru VietAR: nume în mai multe limbi, indicator de toxicitate, sosii.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Parcourez, importez, vérifiez et créez des paquets régionaux d’espèces pour VietAR : noms en plusieurs langues, indicateur de toxicité, espèces semblables.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Sfoglia, importa, verifica e crea pacchetti regionali di specie per VietAR: nomi in più lingue, indicatore di tossicità, specie simili.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Explora, importa, comprueba y crea paquetes regionales de especies para VietAR: nombres en varios idiomas, indicador de toxicidad, especies parecidas.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Explore, importe, verifique e crie pacotes regionais de espécies para o VietAR: nomes em vários idiomas, indicador de toxicidade, espécies parecidas.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Durchsuche, importiere, prüfe und erstelle regionale Artenpakete für VietAR: Namen in mehreren Sprachen, Giftigkeitskennzeichen, Verwechslungsarten.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Böngéssz, importálj, ellenőrizz és hozz létre regionális fajcsomagokat a VietAR-hoz: nevek több nyelven, mérgezőségi jelző, hasonló fajok.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Browse, import, check and create regional species packs for VietAR: names in several languages, toxic flags, look-alikes.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Răsfoiește, importă, verifică și creează pachete regionale de specii pentru VietAR: nume în mai multe limbi, indicator de toxicitate, sosii.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Parcourez, importez, vérifiez et créez des paquets régionaux d’espèces pour VietAR : noms en plusieurs langues, indicateur de toxicité, espèces semblables.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Sfoglia, importa, verifica e crea pacchetti regionali di specie per VietAR: nomi in più lingue, indicatore di tossicità, specie simili.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Explora, importa, comprueba y crea paquetes regionales de especies para VietAR: nombres en varios idiomas, indicador de toxicidad, especies parecidas.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Explore, importe, verifique e crie pacotes regionais de espécies para o VietAR: nomes em vários idiomas, indicador de toxicidade, espécies parecidas.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Durchsuche, importiere, prüfe und erstelle regionale Artenpakete für VietAR: Namen in mehreren Sprachen, Giftigkeitskennzeichen, Verwechslungsarten.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Böngéssz, importálj, ellenőrizz és hozz létre regionális fajcsomagokat a VietAR-hoz: nevek több nyelven, mérgezőségi jelző, hasonló fajok.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Разглеждайте, импортирайте, проверявайте и създавайте регионални пакети от видове за VietAR: имена на няколко езика, флагове за токсичност, подобни видове.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "VietAR içün mıntıqaviy tür paketlerine bakıñız, ithal etiñiz, teşkeriñiz ve yaratıñız: bir qaç tilde adlar, zeherli bayraqlar, beñzer türler.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Procházejte, importujte, kontrolujte a vytvářejte regionální balíčky druhů pro VietAR: názvy ve více jazycích, příznaky jedovatosti, dvojníci.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Περιηγηθείτε, εισαγάγετε, ελέγξτε και δημιουργήστε περιφερειακά πακέτα ειδών για το VietAR: ονόματα σε πολλές γλώσσες, σήμανση τοξικότητας, παρόμοια είδη.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Foliumu, importu, kontrolu kaj kreu regionajn speciopakojn por VietAR: nomoj en pluraj lingvoj, toksecaj markoj, similaĵoj.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Pregledavajte, uvozite, provjeravajte i izrađujte regionalne pakete vrsta za VietAR: nazivi na više jezika, oznake toksičnosti, slične vrste.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Դիտեք, ներմուծեք, ստուգեք և ստեղծեք VietAR-ի տարածաշրջանային տեսակների փաթեթներ՝ անուններ մի քանի լեզվով, թունավորության նշաններ, նմանակներ։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Fasciculos specierum regionalium pro VietAR perlustra, importa, inspice et crea: nomina, signa toxicitatis, similia.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Прелистувајте, увезувајте, проверувајте и создавајте регионални пакети видови за VietAR: имиња, токсичност, слични видови.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Przeglądaj, importuj, sprawdzaj i twórz regionalne paczki gatunków dla VietAR: nazwy w kilku językach, flagi toksyczności, sobowtóry.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Dikh, importin, kontrolin thaj ker regionale pako e specienqo vaš o VietAR: navura ande but čhiba, marka vaš e otrava, si-avkavne.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Просматривайте, импортируйте, проверяйте и создавайте региональные пакеты видов для VietAR: названия на нескольких языках, пометки токсичности, двойники.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Проглядайте, імпортуйте, перевіряйте і створюйте реґіоналны пакеты видів про VietAR: назвы в розных языках, прапорцї токсічности, подобны видкы.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Prehliadajte, importujte, kontrolujte a vytvárajte regionálne balíky druhov pre VietAR: názvy vo viacerých jazykoch, príznaky toxicity, podobné druhy.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Shfletoni, importoni, kontrolloni e krijoni paketa rajonale llojesh për VietAR: emra në disa gjuhë, shenja toksike, ngjashmëri.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Прегледајте, увезите, проверите и направите регионалне пакете врста за VietAR: називе на више језика, ознаке отровности, сличне врсте.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "VietAR için bölgesel tür paketlerine göz atın, içe aktarın, denetleyin ve oluşturun: birçok dilde adlar, toksik işaretleri, benzer türler.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Перегляньте, імпортуйте, перевірте й створіть регіональні пакети видів для VietAR: назви кількома мовами, ознаки токсичності, схожі види.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "דורכקוקט, אימפּאָרטירט, קאָנטראָלירט און שאַפֿט רעגיאָנאַלע ספּעציע־פּעקלעך פֿאַר VietAR: נעמען אין עטלעכע שפּראַכן, סם־צײכנס, ענלעכע.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

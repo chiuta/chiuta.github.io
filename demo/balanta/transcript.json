@@ -1,1 +1,218 @@
-{"en":["Compare AI models blind: paste the answers of two to eight models to 92 Romanian, English and Hungarian prompts, vote A or B, and get a ranking with intervals.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Compară modele de IA pe orbește: lipești răspunsurile a două până la opt modele la 92 de cerințe în română, engleză și maghiară, votezi A sau B și primești un clasament cu intervale.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Comparez des modèles d’IA à l’aveugle : collez les réponses de deux à huit modèles à 92 consignes en roumain, anglais et hongrois, votez A ou B et obtenez un classement avec intervalles.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Confronta modelli di IA alla cieca: incolla le risposte da due a otto modelli a 92 prompt in rumeno, inglese e ungherese, vota A o B e ottieni una classifica con intervalli.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Compara modelos de IA a ciegas: pega las respuestas de dos a ocho modelos a 92 instrucciones en rumano, inglés y húngaro, vota A o B y obtén una clasificación con intervalos.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Compare modelos de IA às cegas: cole as respostas de dois a oito modelos a 92 pedidos em romeno, inglês e húngaro, vote A ou B e obtenha uma classificação com intervalos.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Vergleiche KI-Modelle blind: Füge die Antworten von zwei bis acht Modellen auf 92 Aufgaben auf Rumänisch, Englisch und Ungarisch ein, stimme für A oder B ab und erhalte ein Ranking mit Intervallen.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Hasonlíts össze MI-modelleket vakon: illeszd be két–nyolc modell válaszait a 92 román, angol és magyar feladatra, szavazz A-ra vagy B-re, és kapj rangsort konfidenciaintervallumokkal.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Compare AI models blind: paste the answers of two to eight models to 92 Romanian, English and Hungarian prompts, vote A or B, and get a ranking with intervals.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Compară modele de IA pe orbește: lipești răspunsurile a două până la opt modele la 92 de cerințe în română, engleză și maghiară, votezi A sau B și primești un clasament cu intervale.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Comparez des modèles d’IA à l’aveugle : collez les réponses de deux à huit modèles à 92 consignes en roumain, anglais et hongrois, votez A ou B et obtenez un classement avec intervalles.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Confronta modelli di IA alla cieca: incolla le risposte da due a otto modelli a 92 prompt in rumeno, inglese e ungherese, vota A o B e ottieni una classifica con intervalli.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Compara modelos de IA a ciegas: pega las respuestas de dos a ocho modelos a 92 instrucciones en rumano, inglés y húngaro, vota A o B y obtén una clasificación con intervalos.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Compare modelos de IA às cegas: cole as respostas de dois a oito modelos a 92 pedidos em romeno, inglês e húngaro, vote A ou B e obtenha uma classificação com intervalos.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Vergleiche KI-Modelle blind: Füge die Antworten von zwei bis acht Modellen auf 92 Aufgaben auf Rumänisch, Englisch und Ungarisch ein, stimme für A oder B ab und erhalte ein Ranking mit Intervallen.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Hasonlíts össze MI-modelleket vakon: illeszd be két–nyolc modell válaszait a 92 román, angol és magyar feladatra, szavazz A-ra vagy B-re, és kapj rangsort konfidenciaintervallumokkal.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Сравнявайте AI модели анонимно: поставете отговорите на два до осем модела на 92 румънски, английски и унгарски заявки, гласувайте A или B и получете класация с интервали.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "AI modellerni kör añlaştırıñız: eki-sekiz modelniñ 92 Romen, İngiliz ve Macar promptuna cevaplarını yapıştırıñız, A yaki B oy beriñiz ve aralıqlı sıralama alıñız.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Porovnejte modely AI naslepo: vložte odpovědi dvou až osmi modelů na 92 rumunských, anglických a maďarských promptů, hlasujte A nebo B a získejte žebříček s intervaly.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Συγκρίνετε μοντέλα AI τυφλά: επικολλήστε τις απαντήσεις δύο έως οκτώ μοντέλων σε 92 προτροπές ρουμανικά, αγγλικά και ουγγρικά, ψηφίστε A ή B και λάβετε κατάταξη με διαστήματα.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Komparu AI-modelojn blinde: algluu respondojn de du ĝis ok modeloj al 92 promptoj, voĉdonu A aŭ B, ricevu rangotabelon kun intervaloj.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Usporedite AI modele naslijepo: zalijepite odgovore dva do osam modela na 92 rumunjska, engleska i mađarska prompta, glasajte A ili B i dobijte ljestvicu s intervalima.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Համեմատեք AI մոդելները կույր․ տեղադրեք երկուսից ութ մոդելի պատասխանները ռումիներեն, անգլերեն և հունգարերեն 92 հուշման համար, ընտրեք A կամ B և ստացեք վարկանիշ միջակայքերով։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Exemplaria AI caeco compara: responsa 2–8 exemplarium ad 92 mandata insere, A vel B suffragium da, ordinem accipe.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Споредете ВИ-модели слепо: залепете одговори од два до осум модела на 92 промпти, гласајте A или B и добијте ранг со интервали.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Porównuj modele AI w ciemno: wklej odpowiedzi od dwóch do ośmiu modeli na 92 prompty rumuńskie, angielskie i węgierskie, głosuj A lub B i uzyskaj ranking z przedziałami.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Paruv AI modelura zakerdo: pasto e ginavipa katar 2 dži ko 8 modeluri pe 92 romane, anglikane thaj ungrike prompturi, glaso A vaj B, thaj lel rangos e intervalenca.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Слепое сравнение AI-моделей: вставьте ответы 2–8 моделей на 92 запроса, голосуйте A или B и получите рейтинг с интервалами.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Порівнюйте ШІ-моделі наслїпо: вставте одповіди двох до осмёх моделів на 92 промпты по румунськы, анґліцькы і мадярьскы, голосуйте A або B і достаньте рейтінґ з інтервалами.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Porovnajte modely AI naslepo: vložte odpovede dvoch až ôsmich modelov na 92 rumunských, anglických a maďarských promptov, hlasujte A alebo B a získajte poradie s intervalmi.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Krahasoni modele AI verbazi: ngjitni përgjigjet e dy deri tetë modeleve për 92 prompte në rumanisht, anglisht e hungarisht, votoni A ose B dhe merrni renditje me intervale.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Упоредите АИ моделе наслепо: налепите одговоре два до осам модела на 92 упита на румунском, енглеском и мађарском, гласајте A или B и добијте ранг-листу са интервалима.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Yapay zekâ modellerini kör karşılaştırın: iki ila sekiz modelin 92 Romence, İngilizce ve Macarca isteme yanıtlarını yapıştırın, A veya B'ye oy verin, aralıklı bir sıralama alın.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Порівнюйте AI-моделі наосліп: вставте відповіді від двох до восьми моделей на 92 румунські, англійські й угорські промпти, голосуйте A чи B і отримайте рейтинг з інтервалами.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "פֿאַרגלײַכט AI־מאָדעלן בלינד: קלעבט אַרײַן די ענטפֿערס פֿון צװײ ביז אַכט מאָדעלן צו 92 רומענישע, ענגלישע און אונגאַרישע פּראָמפּטן, שטימט A אָדער B, און באַקומט אַ ראַנגליסט מיט אינטערװאַלן.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

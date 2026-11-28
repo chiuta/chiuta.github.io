@@ -1,1 +1,218 @@
-{"en":["A guide and tools for communication and media: message, channels, press release, interview, clarity, plan and crisis.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Ghid și instrumente pentru comunicare și media: mesaj, canale, comunicat de presă, interviu, claritate, plan și criză.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Guide et outils de communication et de médias : message, canaux, communiqué de presse, interview, clarté, plan et crise.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Guida e strumenti per comunicazione e media: messaggio, canali, comunicato stampa, intervista, chiarezza, piano e crisi.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Guía y herramientas de comunicación y medios: mensaje, canales, nota de prensa, entrevista, claridad, plan y crisis.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Guia e ferramentas de comunicação e media: mensagem, canais, comunicado de imprensa, entrevista, clareza, plano e crise.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Leitfaden und Werkzeuge für Kommunikation und Medien: Botschaft, Kanäle, Pressemitteilung, Interview, Klarheit, Plan und Krise.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Útmutató és eszközök a kommunikációhoz és a médiához: üzenet, csatornák, sajtóközlemény, interjú, érthetőség, terv és válság.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "A guide and tools for communication and media: message, channels, press release, interview, clarity, plan and crisis.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Ghid și instrumente pentru comunicare și media: mesaj, canale, comunicat de presă, interviu, claritate, plan și criză.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Guide et outils de communication et de médias : message, canaux, communiqué de presse, interview, clarté, plan et crise.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Guida e strumenti per comunicazione e media: messaggio, canali, comunicato stampa, intervista, chiarezza, piano e crisi.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Guía y herramientas de comunicación y medios: mensaje, canales, nota de prensa, entrevista, claridad, plan y crisis.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Guia e ferramentas de comunicação e media: mensagem, canais, comunicado de imprensa, entrevista, clareza, plano e crise.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Leitfaden und Werkzeuge für Kommunikation und Medien: Botschaft, Kanäle, Pressemitteilung, Interview, Klarheit, Plan und Krise.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Útmutató és eszközök a kommunikációhoz és a médiához: üzenet, csatornák, sajtóközlemény, interjú, érthetőség, terv és válság.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Ръководство и инструменти за комуникация и медии: послание, канали, прессъобщение, интервю, яснота, план и криза.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Kommunikatsiya ve media içün qılavuz ve aletler: mesaj, kanallar, basın bülteni, söyleşüv, açıqlıq, plan ve krizis.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Průvodce a nástroje pro komunikaci a média: sdělení, kanály, tisková zpráva, rozhovor, srozumitelnost, plán a krize.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Οδηγός και εργαλεία επικοινωνίας και μέσων: μήνυμα, κανάλια, δελτίο τύπου, συνέντευξη, σαφήνεια, σχέδιο και κρίση.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Gvidilo kaj iloj por komunikado: mesaĝo, kanaloj, komuniko, intervjuo, klareco, plano kaj krizo.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Vodič i alati za komunikaciju i medije: poruka, kanali, priopćenje, intervju, jasnoća, plan i kriza.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Ուղեցույց և գործիքներ հաղորդակցության և մեդիայի համար՝ ուղերձ, ալիքներ, մամուլի հաղորդագրություն, հարցազրույց, պարզություն, պլան և ճգնաժամ։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Manuale et instrumenta ad communicationem: nuntius, canales, communicatum pressae, colloquium, claritas, consilium, discrimen.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Водич и алатки за комуникација и медиуми: порака, канали, соопштение, интервју, јасност, план и криза.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Przewodnik i narzędzia do komunikacji i mediów: przekaz, kanały, komunikat prasowy, wywiad, jasność, plan i kryzys.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Ghid thaj instrumenturi vaš e komunikacia thaj e media: mesažo, kanali, presa-komunikato, intervju, ačhipe, plano thaj krizo.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Руководство и инструменты для коммуникации и СМИ: сообщение, каналы, пресс-релиз, интервью, план и кризис.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Проводник і інштрументы про комунікацію і медіа: повіданя, каналы, пресова справа, інтервю, ясность, план і кріза.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Sprievodca a nástroje pre komunikáciu a médiá: posolstvo, kanály, tlačová správa, rozhovor, zrozumiteľnosť, plán a kríza.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Udhëzues e mjete për komunikim e media: mesazh, kanale, komunikatë, intervistë, qartësi, plan e krizë.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Водич и алати за комуникацију и медије: порука, канали, саопштење, интервју, јасноћа, план и криза.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "İletişim ve medya için rehber ve araçlar: mesaj, kanallar, basın bülteni, röportaj, netlik, plan ve kriz.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Посібник та інструменти для комунікації й медіа: повідомлення, канали, прес-реліз, інтерв'ю, ясність, план і криза.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אַ פֿירער און געצײגן פֿאַר קאָמוניקאַציע און מעדיע: אָנזאָג, קאַנאַלן, פּרעסע־מעלדונג, אינטערװיו, קלאָרקײט, פּלאַן און קריזיס.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:07.700
+LegatorOCR mení surové skeny kníh na PDF s vyhľadávaním.
+
+00:00:08.400 --> 00:00:16.700
+Rozdeľte, vyrovnajte, orežte, vyčistite, binarizujte, potom exportujte s textovou vrstvou OCR.
+
+00:00:17.400 --> 00:00:25.700
+Zmeria sklon textových riadkov a stránku otočí späť.
+
+00:00:26.400 --> 00:00:34.700
+Zmiešané a hybridné režimy zachovajú ostrý text a farebné strany zmenšia na približne 60–100 KB.
+
+00:00:35.400 --> 00:00:43.700
+Skenované PDF číta sám: JPEG 2000, JBIG2, CCITT aj šifrované súbory.
+
+00:00:44.400 --> 00:00:52.700
+Overené proti OpenJPEG, poppler a qpdf a fuzzované nepriateľskými vstupmi.
+
+00:00:53.400 --> 00:01:01.700
+Jeden príkaz v termináli alebo grafické rozhranie v 8 jazykoch.
+
+00:01:02.400 --> 00:01:09.700
+Zadarmo, lokálne, bez účtov. Licencia MIT. Kód na GitHub.

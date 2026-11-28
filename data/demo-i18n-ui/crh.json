@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "ilova",
+  "reel": "Bölüm aqımı",
+  "h1": "Demo videolar",
+  "lead": "Er ilova interfeysiniñ sessiz qısqa ekran yazuvları, 27 tilde subtitrler ile. Mında saqlana, üçünci taraf oyunçısı yoq, hiç bir yerge hiç bir şey yiberilmey.",
+  "lang": "Til",
+  "search": "İlovalarnı izle…",
+  "all": "Barlıq kategoriyalar",
+  "open": "İlovanı aç",
+  "readme": "README",
+  "transcript": "Transkriptsiya",
+  "none": "Hiç bir ilova uymay.",
+  "foot": "Şahsiy proyektler, resmiy hizmetler degil.",
+  "dur": "san.",
+  "native": "Yerli proğramlar: subtitrli ve istege köre suniy sesli terminal demoları →"
+ },
+ "intros": {
+  "recomandate": "Başlamaq içün saylama: menba teşkerüvi, tercime, öyrenüv ve iş aletleri.",
+  "verificare": "Malümatnıñ nereden kelgenini, neşirden soñ ne deñişkenini ve bağlantınıñ ele canlı olğanını teşkermek aletleri. Er biri üçünci taraflarğa qaysı soraular yapqanını README'sinde beyan ete.",
+  "confidentialitate": "Fayl metadatasını çıqarıñız, yerinde şifrleñiz ve menşe şahadetnamelerini teşkeriñiz. Musteqil auditten keçmegen: aqiqaten hassas veriler içün olarğa yeganı qorçalav olaraq ışanmañız.",
+  "educatie": "Radioamatorlıq, irişilebilirlik, tedbir tertipleme ve metin ile veri bilen çalışuv içün öyrenüv materialı ve iş aletleri. Resmiy olmağan aletler: hiç bir idarenıñ yerine geçmey.",
+  "literatura": "Lugatlar, alfabetler ve kodlar, atalar sözleri ve original edebiyat: söz, yazuv ve oquv aletleri. Olar talim yardımcıları, normativ menba degil.",
+  "stiinta": "Açıq veriler üzerine qurulğan körsetüvler ve ansiklopediyalar. Veriler yaqınlaştırılğan yerde ilova bunı aytır.",
+  "teren": "GPS izleri, saha jurnalları, yürüş ve yaşap qalıv qılavuzları. Er şey yerinde çalışa; hiç bir şey haritanıñ, qılavuznıñ yaki yerli idarelerniñ yerine geçmey ve bu yerdeki hiç bir şey seyir yaki emniyet cihazı degil.",
+  "sunet": "Sesni ölçüv, yaratuv ve tahlil etüv, ayrıca brauzerde yaratılğan musiqi ve ambiyans. Ses seviyesi ölçici ve işitüv sınavları işaret içün, tasdiqlanğan yaki tıbbiy cihazlar degil.",
+  "gospodarie": "Taqvim, budjet, şecere, notlar ve vaqıt: künlük işler içün aletler, veriler bu brauzerde qala, hesap yoq. Malî, hüquqiy yaki vergi tevsiyesi degil.",
+  "jocuri": "Er oyunnıñ interfeysten ayrı motorı, gizli malümatqa irişimi olmağan evristik AI qarşıdaşı ve öz sınav toplamları bar (meselâ, Belot: 450,000'den ziyade avtomatik teşkerüv).",
+  "ai": "Qullanıcığa nenıñ çıqqanını ve qayda barğanını qararlaştırmağa imkân bergen interfeysler. API açarları brauzerde qala, faqat “gizlengen”, şifrelenmegen: qullanmazdan evel README'ni oquñız.",
+  "utilitare": "Uzaq yaşamaq içün qurulğan kiçik aletler: bir fayl, hesap yoq.",
+  "cultura": "Bu ilovalar tesiri ilmiy tasdiqsız tecribelerni (astrologiya, tarot, numerologiya, reiki, radiestezie ve ilâh.) medeniy tedqiqat mevzusı olaraq tarif ete, tevsiye olaraq degil. Tıbbiy, hüquqiy yaki malî tevsiyeniñ yerine geçmeyler.",
+  "rust": "Bir faylda HTML ilova olmağan Rust'ta yazılğan proyektler: OSATURA (animatsiya motorı, alpha), VERIGA (bağlantı teşkerici), TEZAUR (tez tedqiqat yardımcısı, 0.x nusqası) ve LegatorOCR (tarılmalar → aranabilir PDF, 0.x nusqası)."
+ }
+}

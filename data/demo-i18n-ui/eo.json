@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "aplikaĵoj",
+  "reel": "Filmo de la sekcio",
+  "h1": "Demonstraj filmetoj",
+  "lead": "Mallongaj senson-ekranregistraĵoj de la interfaco de ĉiu aplikaĵo, kun subtekstoj en 27 lingvoj. Gastigitaj ĉi tie, sen tria ludilo, nenio sendita ien.",
+  "lang": "Lingvo",
+  "search": "Serĉi aplikaĵojn…",
+  "all": "Ĉiuj kategorioj",
+  "open": "Malfermi aplikaĵon",
+  "readme": "README",
+  "transcript": "Transskribo",
+  "none": "Neniu aplikaĵo kongruas.",
+  "foot": "Personaj projektoj, ne oficialaj servoj.",
+  "dur": "s",
+  "native": "Denaskaj programoj: terminalaj demonstroj kun subtekstoj kaj laŭvola sinteza voĉo →"
+ },
+ "intros": {
+  "recomandate": "Elekto por komenci: kontrolo de fontoj, traduko, lernado kaj laboriloj.",
+  "verificare": "Iloj por kontroli de kie venas informo, kio ŝanĝiĝis post la publikigo, kaj ĉu ligilo ankoraŭ vivas. Ĉiu deklaras en sia README, kiujn petojn ĝi sendas al triaj partioj.",
+  "confidentialitate": "Forigi metadatumojn de dosieroj, ĉifri loke kaj kontroli akreditaĵojn de deveno. Ne sendepende kontrolitaj: ne fidu ilin kiel solan protekton de vere sentemaj datumoj.",
+  "educatie": "Lernmaterialo kaj laboriloj por amatora radio, alirebleco, organizado de eventoj kaj laboro kun teksto kaj datumoj. Neoficialaj iloj: ili ne anstataŭas ian aŭtoritaton.",
+  "literatura": "Vortaroj, alfabetoj kaj kodoj, proverboj kaj originala prozo: iloj por vortoj, verkado kaj legado. Ili estas lernhelpiloj, ne normigaj referencoj.",
+  "stiinta": "Bildigoj kaj enciklopedioj surbazitaj de publikaj datumoj. Kie la datumoj estas proksimumaj, la aplikaĵo tion diras.",
+  "teren": "GPS-spuroj, kampaj taglibroj, migrado kaj postvivaj gvidiloj. Ĉio funkcias loke; nenio anstataŭas mapon, gvidanton aŭ lokajn aŭtoritatojn, kaj nenio ĉi tie estas navigada aŭ sekureca aparato.",
+  "sunet": "Mezurado, generado kaj analizo de sono, plus muziko kaj etoso generitaj en la retumilo. La sonnivelmezurilo kaj aŭdotestoj estas indikaj, ne atestitaj nek kuracaj aparatoj.",
+  "gospodarie": "Kalendaro, buĝeto, genealogia arbo, notoj kaj tempo: iloj por ĉiutagaj aferoj, kun datumoj konservitaj en ĉi tiu retumilo, sen konto. Ne financa, jura aŭ impostkonsilo.",
+  "jocuri": "Ĉiu ludo havas motoron aparte de la interfaco, heŭristikan komputilan kontraŭulon sen aliro al kaŝitaj informoj, kaj proprajn testarojn (ekzemple Belot: pli ol 450 000 aŭtomataj kontroloj).",
+  "ai": "Interfacoj, kiuj lasas la uzanton decidi, kio foriras kaj kien ĝi iras. API-ŝlosiloj restas en la retumilo, nur “kaŝitaj”, ne ĉifritaj: legu la README antaŭ uzo.",
+  "utilitare": "Malgrandaj iloj, faritaj por daŭri: unu dosiero, sen konto.",
+  "cultura": "Ĉi tiuj aplikaĵoj priskribas praktikojn sen scienca pruvo de efikeco (astrologio, taroto, numerologio, reiki, bastonsorĉado ktp.) kiel objekton de kultura studo, ne kiel rekomendon. Ili ne anstataŭas kuracistan, juran aŭ financan konsilon.",
+  "rust": "Projektoj skribitaj en Rust, kiuj ne estas unudosieraj HTML-aplikaĵoj: OSATURA (animada motoro, alfa), VERIGA (kontrolilo de ligiloj), TEZAUR (helpanto por tezaj esploroj, versio 0.x) kaj LegatorOCR (skanaĵoj → serĉebla PDF, versio 0.x)."
+ }
+}

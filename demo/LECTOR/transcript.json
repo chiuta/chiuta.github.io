@@ -1,1 +1,218 @@
-{"en":["Books read aloud right in the browser: EPUB, DOCX, PDF, TXT or pasted text, with no account and no server.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Cărți citite cu voce tare, direct în browser: EPUB, DOCX, PDF, TXT sau text lipit, fără cont și fără server.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Des livres lus à voix haute directement dans le navigateur : EPUB, DOCX, PDF, TXT ou texte collé, sans compte ni serveur.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Libri letti ad alta voce direttamente nel browser: EPUB, DOCX, PDF, TXT o testo incollato, senza account né server.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Libros leídos en voz alta directamente en el navegador: EPUB, DOCX, PDF, TXT o texto pegado, sin cuenta ni servidor.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Livros lidos em voz alta diretamente no navegador: EPUB, DOCX, PDF, TXT ou texto colado, sem conta nem servidor.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Bücher, direkt im Browser vorgelesen: EPUB, DOCX, PDF, TXT oder eingefügter Text, ohne Konto und ohne Server.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Könyvek felolvasva közvetlenül a böngészőben: EPUB, DOCX, PDF, TXT vagy bemásolt szöveg, fiók és szerver nélkül.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "Books read aloud right in the browser: EPUB, DOCX, PDF, TXT or pasted text, with no account and no server.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Cărți citite cu voce tare, direct în browser: EPUB, DOCX, PDF, TXT sau text lipit, fără cont și fără server.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Des livres lus à voix haute directement dans le navigateur : EPUB, DOCX, PDF, TXT ou texte collé, sans compte ni serveur.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Libri letti ad alta voce direttamente nel browser: EPUB, DOCX, PDF, TXT o testo incollato, senza account né server.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Libros leídos en voz alta directamente en el navegador: EPUB, DOCX, PDF, TXT o texto pegado, sin cuenta ni servidor.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Livros lidos em voz alta diretamente no navegador: EPUB, DOCX, PDF, TXT ou texto colado, sem conta nem servidor.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Bücher, direkt im Browser vorgelesen: EPUB, DOCX, PDF, TXT oder eingefügter Text, ohne Konto und ohne Server.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Könyvek felolvasva közvetlenül a böngészőben: EPUB, DOCX, PDF, TXT vagy bemásolt szöveg, fiók és szerver nélkül.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Книги, четени на глас в браузъра: EPUB, DOCX, PDF, TXT или поставен текст, без акаунт и сървър.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Kitaplar brauzerde yuqarı ses ile oqula: EPUB, DOCX, PDF, TXT yaki yapıştırılğan metin, hesapsız ve serversiz.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Knihy předčítané přímo v prohlížeči: EPUB, DOCX, PDF, TXT nebo vložený text, bez účtu a bez serveru.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Βιβλία που διαβάζονται φωναχτά στο πρόγραμμα περιήγησης: EPUB, DOCX, PDF, TXT ή επικολλημένο κείμενο, χωρίς λογαριασμό και διακομιστή.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Libroj voĉlegataj en la retumilo: EPUB, DOCX, PDF, TXT aŭ algluita teksto, sen konto kaj servilo.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Knjige čitane naglas izravno u pregledniku: EPUB, DOCX, PDF, TXT ili zalijepljen tekst, bez računa i bez poslužitelja.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Գրքեր բարձրաձայն ընթերցմամբ անմիջապես բրաուզերում՝ EPUB, DOCX, PDF, TXT կամ տեղադրված տեքստ, առանց հաշվի և սերվերի։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Libri in navigatro recitati: EPUB, DOCX, PDF, TXT vel textus insertus, sine ratione et servatro.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Книги читани наглас во прелистувачот: EPUB, DOCX, PDF, TXT или залепен текст, без сметка и сервер.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Książki czytane na głos w przeglądarce: EPUB, DOCX, PDF, TXT lub wklejony tekst, bez konta i serwera.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Lila genle ando glaso ando browseri: EPUB, DOCX, PDF, TXT vaj pastime teksto, bi konto thaj bi server.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Книги вслух прямо в браузере: EPUB, DOCX, PDF, TXT или вставленный текст, без аккаунта и сервера.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Книжкы начитаны просто в проглядачі: EPUB, DOCX, PDF, TXT або вставленый текст, без акаунту і без сервера.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Knihy čítané nahlas priamo v prehliadači: EPUB, DOCX, PDF, TXT alebo vložený text, bez účtu a bez servera.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Libra të lexuar me zë drejt në shfletues: EPUB, DOCX, PDF, TXT ose tekst i ngjitur, pa llogari e pa server.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Књиге читане наглас у прегледачу: EPUB, DOCX, PDF, TXT или налепљен текст, без налога и сервера.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Kitaplar doğrudan tarayıcıda sesli okunur: EPUB, DOCX, PDF, TXT veya yapıştırılmış metin, hesapsız ve sunucusuz.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Книги вголос просто в браузері: EPUB, DOCX, PDF, TXT чи вставлений текст, без акаунта й сервера.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "ביכער פֿאָרגעלײענט גלײַך אין בראַוזער: EPUB, DOCX, PDF, TXT אָדער אַרײַנגעקלעבטער טעקסט, אָן קאָנטאָ און סערװער.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

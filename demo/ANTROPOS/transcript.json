@@ -1,1 +1,218 @@
-{"en":["An orientative scientific profile, computed locally: PhenoAge biological age, voice, handwriting, clock drawing, TIPI personality and reaction time.","Explore the sections and options.","Type or search to try it.","Switch the interface language.","Works offline, no account needed.","Free and open source — chiuta.ro"],"ro":["Profil științific orientativ, calculat local: vârstă biologică PhenoAge, voce, scris, ceas, personalitate TIPI și reacție.","Explorează secțiunile și opțiunile.","Scrie sau caută ca să o încerci.","Schimbă limba interfeței.","Funcționează offline, fără cont.","Gratuit și open source — chiuta.ro"],"fr":["Profil scientifique indicatif, calculé en local : âge biologique PhenoAge, voix, écriture, test de l’horloge, personnalité TIPI et réaction.","Explorez les sections et les options.","Saisissez ou cherchez pour l'essayer.","Changez la langue de l'interface.","Fonctionne hors ligne, sans compte.","Gratuit et open source — chiuta.ro"],"it":["Profilo scientifico orientativo, calcolato in locale: età biologica PhenoAge, voce, scrittura, test dell’orologio, personalità TIPI e reazione.","Esplora le sezioni e le opzioni.","Scrivi o cerca per provarla.","Cambia la lingua dell'interfaccia.","Funziona offline, senza account.","Gratuito e open source — chiuta.ro"],"es":["Perfil científico orientativo, calculado en local: edad biológica PhenoAge, voz, escritura, test del reloj, personalidad TIPI y reacción.","Explora las secciones y las opciones.","Escribe o busca para probarla.","Cambia el idioma de la interfaz.","Funciona sin conexión y sin cuenta.","Gratis y de código abierto — chiuta.ro"],"pt":["Perfil científico orientativo, calculado localmente: idade biológica PhenoAge, voz, escrita, teste do relógio, personalidade TIPI e reação.","Explore as secções e as opções.","Escreva ou pesquise para a experimentar.","Mude o idioma da interface.","Funciona offline, sem conta.","Grátis e de código aberto — chiuta.ro"],"de":["Orientierendes wissenschaftliches Profil, lokal berechnet: biologisches Alter (PhenoAge), Stimme, Handschrift, Uhrentest, TIPI-Persönlichkeit und Reaktion.","Bereiche und Optionen erkunden.","Eingeben oder suchen, um es auszuprobieren.","Sprache der Oberfläche wechseln.","Funktioniert offline, ohne Konto.","Kostenlos und Open Source — chiuta.ro"],"hu":["Tájékoztató jellegű tudományos profil, helyben számolva: PhenoAge biológiai életkor, hang, kézírás, órarajz, TIPI személyiség és reakcióidő.","Fedezd fel a szakaszokat és a beállításokat.","Írj vagy keress, hogy kipróbáld.","Válts felületi nyelvet.","Offline működik, fiók nélkül.","Ingyenes és nyílt forráskódú — chiuta.ro"]}
+{
+ "en": [
+  "An orientative scientific profile, computed locally: PhenoAge biological age, voice, handwriting, clock drawing, TIPI personality and reaction time.",
+  "Explore the sections and options.",
+  "Type or search to try it.",
+  "Switch the interface language.",
+  "Works offline, no account needed.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Profil științific orientativ, calculat local: vârstă biologică PhenoAge, voce, scris, ceas, personalitate TIPI și reacție.",
+  "Explorează secțiunile și opțiunile.",
+  "Scrie sau caută ca să o încerci.",
+  "Schimbă limba interfeței.",
+  "Funcționează offline, fără cont.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Profil scientifique indicatif, calculé en local : âge biologique PhenoAge, voix, écriture, test de l’horloge, personnalité TIPI et réaction.",
+  "Explorez les sections et les options.",
+  "Saisissez ou cherchez pour l'essayer.",
+  "Changez la langue de l'interface.",
+  "Fonctionne hors ligne, sans compte.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Profilo scientifico orientativo, calcolato in locale: età biologica PhenoAge, voce, scrittura, test dell’orologio, personalità TIPI e reazione.",
+  "Esplora le sezioni e le opzioni.",
+  "Scrivi o cerca per provarla.",
+  "Cambia la lingua dell'interfaccia.",
+  "Funziona offline, senza account.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Perfil científico orientativo, calculado en local: edad biológica PhenoAge, voz, escritura, test del reloj, personalidad TIPI y reacción.",
+  "Explora las secciones y las opciones.",
+  "Escribe o busca para probarla.",
+  "Cambia el idioma de la interfaz.",
+  "Funciona sin conexión y sin cuenta.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Perfil científico orientativo, calculado localmente: idade biológica PhenoAge, voz, escrita, teste do relógio, personalidade TIPI e reação.",
+  "Explore as secções e as opções.",
+  "Escreva ou pesquise para a experimentar.",
+  "Mude o idioma da interface.",
+  "Funciona offline, sem conta.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Orientierendes wissenschaftliches Profil, lokal berechnet: biologisches Alter (PhenoAge), Stimme, Handschrift, Uhrentest, TIPI-Persönlichkeit und Reaktion.",
+  "Bereiche und Optionen erkunden.",
+  "Eingeben oder suchen, um es auszuprobieren.",
+  "Sprache der Oberfläche wechseln.",
+  "Funktioniert offline, ohne Konto.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Tájékoztató jellegű tudományos profil, helyben számolva: PhenoAge biológiai életkor, hang, kézírás, órarajz, TIPI személyiség és reakcióidő.",
+  "Fedezd fel a szakaszokat és a beállításokat.",
+  "Írj vagy keress, hogy kipróbáld.",
+  "Válts felületi nyelvet.",
+  "Offline működik, fiók nélkül.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Ориентировъчен научен профил, изчислен локално: биологична възраст PhenoAge, глас, почерк, рисунка на часовник, личност TIPI и реакционно време.",
+  "Разгледайте разделите и опциите.",
+  "Пишете или търсете.",
+  "Сменете езика на интерфейса.",
+  "Работи без интернет, без акаунт.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Yerinde esaplanğan yaqınlaştırılğan ilmiy profil: PhenoAge biologik yaş, ses, el yazısı, saat resimi, TIPI şahsiyet ve reaktsiya vaqtı.",
+  "Bölümlerni ve imkânlarnı keşfetiñiz.",
+  "Yazıñız, sınañız.",
+  "Interfeys tilini almaştırıñız.",
+  "Oflayn çalışa, hesap kerek degil.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Orientační vědecký profil počítaný lokálně: biologický věk PhenoAge, hlas, rukopis, kresba hodin, osobnost TIPI a reakční doba.",
+  "Prozkoumejte oddíly a možnosti.",
+  "Zadejte nebo hledejte.",
+  "Přepněte jazyk rozhraní.",
+  "Funguje offline, bez účtu.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Ενδεικτικό επιστημονικό προφίλ, υπολογισμένο τοπικά: βιολογική ηλικία PhenoAge, φωνή, γραφή, σχέδιο ρολογιού, προσωπικότητα TIPI και χρόνος αντίδρασης.",
+  "Εξερευνήστε τις ενότητες και τις επιλογές.",
+  "Γράψτε για δοκιμή.",
+  "Αλλάξτε τη γλώσσα της διεπαφής.",
+  "Εκτός σύνδεσης, χωρίς λογαριασμό.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Orienta scienca profilo, loke kalkulita: biologia aĝo PhenoAge, voĉo, mana skribo, horloĝa desegno, personeco TIPI kaj reaga tempo.",
+  "Esploru la sekciojn kaj elektojn.",
+  "Tajpu aŭ serĉu por provi.",
+  "Ŝanĝu la lingvon de la interfaco.",
+  "Funkcias senrete, sen konto.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Okvirni znanstveni profil, izračunat lokalno: biološka dob PhenoAge, glas, rukopis, crtanje sata, osobnost TIPI i vrijeme reakcije.",
+  "Istražite odjeljke i mogućnosti.",
+  "Upišite ili tražite.",
+  "Promijenite jezik sučelja.",
+  "Radi izvan mreže, bez računa.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մոտավոր գիտական պրոֆիլ, հաշվարկված տեղում՝ PhenoAge կենսաբանական տարիք, ձայն, ձեռագիր, ժամացույցի գծանկար, TIPI անհատականություն և արձագանքի ժամանակ։",
+  "Ուսումնասիրեք բաժիններն ու տարբերակները։",
+  "Գրեք կամ որոնեք՝ փորձելու համար։",
+  "Փոխեք ինտերֆեյսի լեզուն։",
+  "Աշխատում է անցանց, հաշիվ պետք չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "la": [
+  "Profilum scientificum orientativum, localiter computatum: aetas PhenoAge, vox, scriptio manu, horologium, TIPI et tempus reactionis.",
+  "Sectiones et optiones explora.",
+  "Scribe vel quaere ut tentes.",
+  "Linguam interfaciei muta.",
+  "Sine nexu operatur, sine ratione.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Ориентационен научен профил, пресметан локално: PhenoAge, глас, ракопис, часовник, TIPI и реакција.",
+  "Истражете ги деловите и опциите.",
+  "Впишете или барајте.",
+  "Сменете го јазикот на интерфејсот.",
+  "Работи офлајн, без сметка.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Orientacyjny profil naukowy, liczony lokalnie: wiek biologiczny PhenoAge, głos, pismo, rysunek zegara, osobowość TIPI i czas reakcji.",
+  "Poznaj działy i opcje.",
+  "Wpisz lub szukaj, by wypróbować.",
+  "Zmień język interfejsu.",
+  "Działa offline, bez konta.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Orientativo štiinčifikano profilo, kalkulime lokalo: PhenoAge biologikani vrasta, glaso, ramosaripe, ceasi, TIPI thaj reakcia.",
+  "Dikh e kotora thaj e opcie.",
+  "Ramo vaj rod te probines.",
+  "Paruv e čhib e interfejsosqi.",
+  "Kerel buči offline, bi konto.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Ориентировочный научный профиль локально: возраст PhenoAge, голос, почерк, часы, TIPI, реакция.",
+  "Изучите разделы и параметры.",
+  "Введите запрос или поищите.",
+  "Переключите язык интерфейса.",
+  "Работает офлайн, без аккаунта.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Орієнтачный научный профіль, обчіслёный локално: біолоґічный вік PhenoAge, голос, почерк, малёваня годинника, особность TIPI і час реакції.",
+  "Дослїджте оддїлы і можливости.",
+  "Пишьте або шукайте.",
+  "Переключте язык інтерфейсу.",
+  "Робить без інтернету, без акаунту.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Orientačný vedecký profil, vypočítaný lokálne: biologický vek PhenoAge, hlas, písmo, kreslenie hodín, osobnosť TIPI a reakčný čas.",
+  "Preskúmajte sekcie a možnosti.",
+  "Píšte alebo hľadajte.",
+  "Prepnite jazyk rozhrania.",
+  "Funguje offline, bez účtu.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Profil shkencor orientues, i llogaritur lokalisht: mosha biologjike PhenoAge, zëri, shkrimi, ora, personaliteti TIPI dhe koha e reagimit.",
+  "Eksploroni seksionet dhe opsionet.",
+  "Shkruani për ta provuar.",
+  "Ndryshoni gjuhën e ndërfaqes.",
+  "Punon offline, pa llogari.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Оријентациони научни профил, израчунат локално: PhenoAge биолошка старост, глас, рукопис, цртање сата, TIPI личност и време реакције.",
+  "Истражите одељке и опције.",
+  "Укуцајте или тражите.",
+  "Промените језик интерфејса.",
+  "Ради ван мреже, без налога.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Yerel olarak hesaplanan yönlendirici bilimsel profil: PhenoAge biyolojik yaşı, ses, el yazısı, saat çizimi, TIPI kişiliği ve reaksiyon süresi.",
+  "Bölümleri ve seçenekleri keşfedin.",
+  "Denemek için yazın veya arayın.",
+  "Arayüz dilini değiştirin.",
+  "Çevrimdışı çalışır, hesap gerekmez.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Орієнтовний науковий профіль, обчислений локально: біологічний вік PhenoAge, голос, почерк, малювання годинника, особистість TIPI і час реакції.",
+  "Дослідіть розділи та параметри.",
+  "Спробуйте, введіть запит.",
+  "Змініть мову інтерфейсу.",
+  "Працює офлайн, без облікового запису.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אַן אָריענטירנדיקער וויסנשאַפֿטלעכער פּראָפֿיל, לאָקאַל באַרעכנט: PhenoAge, שטימע, כּתבֿ, זײגער־ציכענונג, TIPI און ריאַקציע־צײַט.",
+  "ערפֿאָרשט די אָפּטיילן און אָפּציעס.",
+  "שרײַבט אָדער זוכט צו פּרוּוון.",
+  "טוישט די שפּראַך פֿון דעם אינטערפֿייס.",
+  "אַרבעט אָפֿליין, קיין קאָנטאָ נישט נײטיק.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ]
+}

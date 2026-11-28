@@ -1,0 +1,34 @@
+{
+ "ui": {
+  "apps": "aplikací",
+  "reel": "Sestřih oddílu",
+  "h1": "Ukázková videa",
+  "lead": "Krátké němé záznamy obrazovky s rozhraním každé aplikace, s titulky ve 27 jazycích. Hostováno zde, bez přehrávače třetí strany, nic se nikam neodesílá.",
+  "lang": "Jazyk",
+  "search": "Hledat aplikace…",
+  "all": "Všechny kategorie",
+  "open": "Otevřít aplikaci",
+  "readme": "README",
+  "transcript": "Přepis",
+  "none": "Žádná aplikace neodpovídá.",
+  "foot": "Osobní projekty, nikoli oficiální služby.",
+  "dur": "s",
+  "native": "Nativní programy: ukázky z terminálu s titulky a volitelným syntetickým hlasem →"
+ },
+ "intros": {
+  "recomandate": "Výběr pro začátek: ověřování zdrojů, překlad, učení a pracovní nástroje.",
+  "verificare": "Nástroje pro zjištění, odkud informace pochází, co se od zveřejnění změnilo a zda je odkaz stále živý. Každý v README uvádí, jaké požadavky posílá třetím stranám.",
+  "confidentialitate": "Odstraňte metadata souborů, šifrujte lokálně a kontrolujte doklady o původu. Nezávisle neauditováno: nespoléhejte na ně jako na jedinou ochranu skutečně citlivých dat.",
+  "educatie": "Studijní materiály a pracovní nástroje pro radioamatérství, přístupnost, organizaci akcí a práci s textem a daty. Neoficiální nástroje: nenahrazují žádný úřad.",
+  "literatura": "Slovníky, abecedy a kódy, přísloví a původní próza: nástroje pro slova, psaní a čtení. Jsou to učební pomůcky, nikoli normativní příručky.",
+  "stiinta": "Vizualizace a encyklopedie postavené na veřejných datech. Kde jsou data přibližná, aplikace to uvádí.",
+  "teren": "Stopy GPS, terénní deníky, turistické a přežívací příručky. Vše běží lokálně; nic nenahrazuje mapu, průvodce ani místní orgány a nic zde není navigačním ani bezpečnostním zařízením.",
+  "sunet": "Měření, generování a analýza zvuku, plus hudba a atmosféra generované v prohlížeči. Hlukoměr a testy sluchu jsou orientační, nejde o certifikované ani zdravotnické prostředky.",
+  "gospodarie": "Kalendář, rozpočet, rodokmen, poznámky a čas: nástroje pro každodenní záležitosti, s daty uloženými v tomto prohlížeči, bez účtu. Nejde o finanční, právní ani daňové poradenství.",
+  "jocuri": "Každá hra má engine oddělený od rozhraní, heuristického AI soupeře bez přístupu ke skrytým informacím a vlastní sady testů (například belot: přes 450 000 automatických kontrol).",
+  "ai": "Rozhraní, která nechávají uživatele rozhodnout, co odchází a kam. Klíče API zůstávají v prohlížeči, jen „zakryté“, nikoli šifrované: před použitím si přečtěte README.",
+  "utilitare": "Malé nástroje stavěné na dlouho: jeden soubor, bez účtu.",
+  "cultura": "Tyto aplikace popisují praktiky bez vědeckých důkazů účinnosti (astrologie, tarot, numerologie, reiki, proutkaření atd.) jako předmět kulturní studie, nikoli jako doporučení. Nenahrazují lékařskou, právní ani finanční radu.",
+  "rust": "Projekty napsané v Rustu, které nejsou aplikacemi v jediném souboru HTML: OSATURA (engine animace, alfa), VERIGA (kontrola odkazů), TEZAUR (výzkumný asistent pro závěrečné práce, verze 0.x) a LegatorOCR (skeny → prohledávatelné PDF, verze 0.x)."
+ }
+}

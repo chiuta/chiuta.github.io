@@ -1,0 +1,34 @@
+{
+"ui":{
+"apps":"uygulama",
+"reel":"Bölüm makarası",
+"h1":"Demo videoları",
+"lead":"Her uygulamanın arayüzünün 27 dilde altyazılı, kısa ve sessiz ekran kayıtları. Burada barındırılır, üçüncü taraf oynatıcı yok, hiçbir yere hiçbir şey gönderilmez.",
+"lang":"Dil",
+"search":"Uygulama ara…",
+"all":"Tüm kategoriler",
+"open":"Uygulamayı aç",
+"readme":"README",
+"transcript":"Döküm",
+"none":"Eşleşen uygulama yok.",
+"foot":"Kişisel projeler, resmî hizmetler değildir.",
+"dur":"sn",
+"native":"Yerel programlar: altyazılı ve isteğe bağlı sentetik sesli terminal demoları →"
+},
+"intros":{
+"recomandate":"Başlamak için bir seçki: kaynak denetimi, çeviri, öğrenme ve çalışma araçları.",
+"verificare":"Bir bilginin nereden geldiğini, yayımlandığından beri neyin değiştiğini ve bir bağlantının hâlâ canlı olup olmadığını denetleme araçları. Her biri, üçüncü taraflara hangi istekleri yaptığını README dosyasında bildirir.",
+"confidentialitate":"Dosya meta verilerini temizleyin, yerel olarak şifreleyin ve kaynak kimlik bilgilerini denetleyin. Bağımsız olarak denetlenmemiştir: gerçekten hassas veriler için tek güvence olarak onlara güvenmeyin.",
+"educatie":"Amatör telsiz, erişilebilirlik, etkinlik düzenleme ile metin ve veriyle çalışma için öğrenme materyali ve çalışma araçları. Resmî olmayan araçlardır: hiçbir kurumun yerini tutmazlar.",
+"literatura":"Sözlükler, alfabeler ve kodlar, atasözleri ve özgün kurgu: sözcükler, yazı ve okuma için araçlar. Öğretim yardımcılarıdır, normatif başvuru kaynakları değildir.",
+"stiinta":"Herkese açık veriler üzerine kurulu görselleştirmeler ve ansiklopediler. Veriler yaklaşık olduğunda uygulama bunu söyler.",
+"teren":"GPS izleri, saha günlükleri, yürüyüş ve hayatta kalma rehberleri. Her şey yerel çalışır; hiçbir şey bir haritanın, bir rehberin veya yerel makamların yerini tutmaz ve burada hiçbir şey bir seyrüsefer veya güvenlik cihazı değildir.",
+"sunet":"Sesi ölçme, üretme ve analiz etme, ayrıca tarayıcıda üretilen müzik ve ambiyans. Ses düzeyi ölçer ve işitme testleri yaklaşıktır, sertifikalı veya tıbbi cihaz değildir.",
+"gospodarie":"Takvim, bütçe, soy ağacı, notlar ve zaman: gündelik işler için araçlar, veriler bu tarayıcıda tutulur, hesap yok. Finansal, hukuki veya vergi tavsiyesi değildir.",
+"jocuri":"Her oyunun arayüzden ayrı bir motoru, gizli bilgiye erişimi olmayan sezgisel bir yapay zekâ rakibi ve kendi test paketleri vardır (örneğin Belot: 450.000'den fazla otomatik denetim).",
+"ai":"Kullanıcının neyin nereye gideceğine karar vermesini sağlayan arayüzler. API anahtarları tarayıcıda kalır, yalnızca \"gizlenmiş\" olarak, şifrelenmemiş: kullanmadan önce README dosyasını okuyun.",
+"utilitare":"Kalıcı olması için yapılmış küçük araçlar: tek dosya, hesap yok.",
+"cultura":"Bu uygulamalar, etkinliğine dair bilimsel kanıtı olmayan uygulamaları (astroloji, tarot, numeroloji, reiki, su falcılığı vb.) bir öneri olarak değil, kültürel inceleme nesnesi olarak anlatır. Tıbbi, hukuki veya finansal tavsiyenin yerini tutmazlar.",
+"rust":"Tek dosyalık HTML uygulaması olmayan, Rust ile yazılmış projeler: OSATURA (animasyon motoru, alpha), VERIGA (bağlantı denetleyicisi), TEZAUR (tez araştırma asistanı, sürüm 0.x) ve LegatorOCR (taramalar → aranabilir PDF, sürüm 0.x)."
+}
+}
