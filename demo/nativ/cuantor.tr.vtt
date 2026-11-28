@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.346
+CUANTOR bir kuantum bilgisayar simülatörüdür. İşte OpenQASM ile iki kübitlik bir devre: bir Hadamard kapısı, bir kontrollü NOT kapısı, ardından ölçüm.
+
+00:00:16.156 --> 00:00:26.467
+run komutu bunu bin kez çalıştırır. Yalnızca 00 ve 11 görünür, yaklaşık yarı yarıya: iki kübit dolanıktır.
+
+00:00:30.580 --> 00:00:38.366
+state komutu örnekler yerine tam genlikleri gösterir: iki eşit terim, 00 ve 11.
+
+00:00:41.668 --> 00:00:54.385
+Benzetilmiş gürültüyle, depol2 seçeneğiyle, yüzde birkaç oranında 01 ve 10 yanlış sonuçları belirir. Tohum çalıştırmayı tekrarlanabilir kılar.
+
+00:00:58.602 --> 00:01:08.600
+Aynı araç daha büyük devreleri de işler: sekiz kübitte bir GHZ durumu. Ve devre OpenQASM 3'e dönüştürülebilir.

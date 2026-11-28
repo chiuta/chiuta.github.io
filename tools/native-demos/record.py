@@ -9,7 +9,7 @@ import json, os, shutil, subprocess, sys, tempfile, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 PAR = HERE.parents[2]  # părintele hub-ului (clonele programelor)
-BINS = {'tezaur': ('TEZAUR', 'tezaur'), 'veriga': ('VERIGA', 'veriga'), 'legatorocr': ('LegatorOCR', 'legatorocr'), 'osatura': ('osatura', 'osatura'), 'porumbel': ('PORUMBEL', 'porumbel')}
+BINS = {'tezaur': ('TEZAUR', 'tezaur'), 'veriga': ('VERIGA', 'veriga'), 'legatorocr': ('LegatorOCR', 'legatorocr'), 'osatura': ('osatura', 'osatura'), 'cuantor': ('CUANTOR', 'cuantor'), 'germen': ('GERMEN', 'germen'), 'polytabletop': ('PolyTabletop', 'polytabletop'), 'porumbel': ('PORUMBEL', 'porumbel')}
 
 # Fiecare scenă = comenzile afișate (rulate real, într-un shell bash) — textul narat e în narration.json
 SCENES = {
@@ -40,6 +40,26 @@ SCENES = {
   ['osatura check demo.json'],
   ['osatura render demo.json 12 frame12.png --bones', 'osatura render demo.json 12 frame12.svg'],
   ['osatura export demo.json demo.gif', 'ls -l frame12.png frame12.svg demo.gif'],
+ ],
+ 'cuantor': [
+  ['cat bell.qasm'],
+  ['cuantor run bell.qasm --shots 1000 --seed 7'],
+  ['cuantor state bell.qasm'],
+  ['cuantor run bell.qasm --shots 1000 --seed 7 --depol2 0.05'],
+  ['cuantor ghz 8 --shots 100 --seed 3', 'cuantor convert bell.qasm --to qasm3 | head -n 8'],
+ ],
+ 'polytabletop': [
+  ['polytabletop list > jocuri.txt; head -n 6 jocuri.txt | cutc 100', 'polytabletop langs'],
+  ['printf "e2e4\\nq\\n" | polytabletop play chess --seed 1 --level easy > partida.txt; head -n 40 partida.txt | cutc 100'],
+  ['printf "hint\\nq\\n" | polytabletop play chess --seed 1 --level easy > sugestie.txt; grep -n "Sugestie" sugestie.txt'],
+  ['polytabletop arena chess --games 4 --ms 50:50 --level easy:normal --threads 2'],
+ ],
+ 'germen': [
+  ['germen info | head -n 9'],
+  ['germen demo-corpus --size-mb 1 --out demo.txt | head -n 4 | cutc 110'],
+  ['germen train --data demo.txt --preset nano --steps 300 --batch 8 --eval-every 150 --log-every 100 --save-every 0 --out model 2>&1 | cutc 110'],
+  ['germen verify model'],
+  ['germen generate --model model --seed 5 --max-new 160 --temperature 0.7'],
  ],
  'porumbel': [
   ['porumbel --version', 'porumbel --help | head -n 14'],
@@ -82,6 +102,8 @@ def prep_porumbel(work):
     (work / 'demo.conf').write_text(PORUMBEL_CONF, encoding='utf8')
     (work / 'phone.sh').write_text(PORUMBEL_PHONE, encoding='utf8'); (work / 'phone.sh').chmod(0o755)
 
+VERSIONS = {'cuantor': 'cuantor 0.2.1', 'polytabletop': 'polytabletop 0.9.2'}  # CUANTOR nu are --version; versiunea e din Cargo.toml
+
 def prep(slug, work):
     d = HERE / 'data'
     if slug == 'tezaur':
@@ -92,6 +114,8 @@ def prep(slug, work):
         subprocess.run([sys.executable, '-I', str(HERE / 'make_pages.py'), str(work)], check=True)
     elif slug == 'porumbel':
         prep_porumbel(work)
+    elif slug == 'cuantor':
+        (work / 'bell.qasm').write_text('OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[2];\ncreg c[2];\nh q[0];\ncx q[0],q[1];\nmeasure q -> c;\n', encoding='utf8')
 
 def main():
     a = sys.argv[1:]; binroot = None
@@ -106,6 +130,8 @@ def main():
         tmp = pathlib.Path(tempfile.mkdtemp(prefix='nd-'))
         work = tmp / 'demo'; work.mkdir(); (tmp / 'bin').mkdir()
         (tmp / 'bin' / exe).symlink_to(src)
+        cc = tmp / 'bin' / 'cutc'  # taie liniile la N caractere (nu octeți), ca să nu rupă diacriticele
+        cc.write_text("#!/usr/bin/env python3\nimport sys\nn = int(sys.argv[1])\nfor l in sys.stdin.buffer.read().decode('utf8', 'replace').splitlines(): print(l[:n])\n", encoding='utf8'); cc.chmod(0o755)
         prep(slug, work)
         env = dict(os.environ, PATH=str(tmp / 'bin') + ':' + os.environ['PATH'], LANG='C.UTF-8', NO_COLOR='1', TERM='dumb', COLUMNS='100', HOME=str(tmp))
         env.pop('TEZAUR_INDEX', None)
@@ -113,12 +139,12 @@ def main():
         for cmds in SCENES[slug]:
             sc = []
             for c in cmds:
-                p = subprocess.run(['bash', '-c', c], cwd=work, env=env, capture_output=True, text=True, timeout=300)
+                p = subprocess.run(['bash', '-c', c], cwd=work, env=env, capture_output=True, text=True, errors='replace', timeout=600)
                 out = (p.stdout + p.stderr).replace(str(work), '/home/demo').replace(str(tmp), '/home/demo')
                 sc.append({'cmd': c, 'out': out, 'code': p.returncode})
                 print(slug, '$', c[:70], '->', p.returncode, len(out), 'B')
             scenes.append(sc)
-        ver = subprocess.run([str(src), '--version'], capture_output=True, text=True).stdout.splitlines()[0:1]
+        ver = [VERSIONS[slug]] if slug in VERSIONS else subprocess.run([str(src), '--version'], capture_output=True, text=True).stdout.splitlines()[0:1]
         (HERE / 'captures' / (slug + '.json')).write_text(json.dumps({'slug': slug, 'version': ver[0] if ver else '', 'scenes': scenes}, ensure_ascii=False, indent=1), encoding='utf8')
         shutil.rmtree(tmp, ignore_errors=True)
 main()

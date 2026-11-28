@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.560
+PolyTabletop è una raccolta di giochi da tavolo per il terminale. Il comando list mostra ogni gioco con le sue regole, e langs elenca le lingue dell'interfaccia.
+
+00:00:15.566 --> 00:00:25.290
+Il comando play avvia una partita contro il computer. Scrivi la mossa come indicano le regole, qui e2e4, e il computer risponde.
+
+00:00:30.726 --> 00:00:37.133
+Se scrivi hint, il computer suggerisce una mossa. Qui propone f2f4.
+
+00:00:40.638 --> 00:00:50.030
+Il comando arena fa giocare il computer contro se stesso: quattro partite a scacchi tra due impostazioni, con il risultato di ciascun lato.

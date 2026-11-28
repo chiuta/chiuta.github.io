@@ -1,0 +1,46 @@
+{
+ "slug": "cuantor",
+ "version": "cuantor 0.2.1",
+ "scenes": [
+  [
+   {
+    "cmd": "cat bell.qasm",
+    "out": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[2];\ncreg c[2];\nh q[0];\ncx q[0],q[1];\nmeasure q -> c;\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cuantor run bell.qasm --shots 1000 --seed 7",
+    "out": "qubiți: 2 · motor: Vector de stare · măsurători: 1000 · 0.000s\n11      516   51.60%  █████████████████████\n00      484   48.40%  ███████████████████\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cuantor state bell.qasm",
+    "out": "motor: Vector de stare · qubiți: 2 · memorie ≈ 64 B\n|00>  +0.70711+0.00000i   50.000%\n|11>  +0.70711+0.00000i   50.000%\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cuantor run bell.qasm --shots 1000 --seed 7 --depol2 0.05",
+    "out": "qubiți: 2 · motor: Vector de stare · măsurători: 1000 · 0.020s\n11      479   47.90%  ███████████████████\n00      431   43.10%  █████████████████\n01       47    4.70%  ██\n10       43    4.30%  ██\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cuantor ghz 8 --shots 100 --seed 3",
+    "out": "qubiți: 8 · motor: Vector de stare · măsurători: 100 · 0.000s\n11111111       55   55.00%  ██████████████████████\n00000000       45   45.00%  ██████████████████\n",
+    "code": 0
+   },
+   {
+    "cmd": "cuantor convert bell.qasm --to qasm3 | head -n 8",
+    "out": "OPENQASM 3.0;\ninclude \"stdgates.inc\";\n\nqubit[2] q;\nbit[2] c;\n\nh q[0];\ncx q[0], q[1];\n",
+    "code": 0
+   }
+  ]
+ ]
+}

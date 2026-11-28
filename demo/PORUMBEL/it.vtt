@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.402
+PORUMBEL porta le foto di Open Camera dal telefono a una cartella del computer e le passa a LegatorOCR. Un piccolo programma da riga di comando: ecco la versione e i comandi.
+
+00:00:18.862 --> 00:00:32.142
+Le impostazioni sono un file di testo, righe chiave uguale valore; qui un file dimostrativo. Il comando print-config mostra le impostazioni effettive, con la password ridotta alle prime lettere.
+
+00:00:39.510 --> 00:00:50.488
+Una cartella sincronizzata contiene già una vecchia foto. Alla prima esecuzione PORUMBEL lascia stare le foto già presenti e lo dice; raccoglie solo quelle nuove.
+
+00:00:57.345 --> 00:01:07.977
+Un piccolo script fa le veci dell'app di sincronizzazione del telefono: copia le foto una alla volta nella cartella osservata, con una pausa più lunga a metà.
+
+00:01:12.185 --> 00:01:27.309
+PORUMBEL raccoglie le foto e le raggruppa in sessioni: le foto ravvicinate stanno nella stessa cartella, che prende il nome dalla prima; dopo una pausa di oltre quattro secondi (impostazione demo) inizia una nuova sessione.
+
+00:01:34.176 --> 00:01:40.180
+Il risultato: due cartelle di sessione, ciascuna con le sue foto nell'ordine di scatto.
+
+00:01:43.552 --> 00:01:56.794
+Il comando doctor controlla l'intera configurazione. Qui LegatorOCR non è installato, quindi verrebbe aperta la cartella della sessione; nulla blocca il programma, che è in fase alpha.

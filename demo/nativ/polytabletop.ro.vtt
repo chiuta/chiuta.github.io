@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.622
+PolyTabletop este o colecție de jocuri de masă pentru terminal. Comanda list arată fiecare joc cu regulile lui, iar langs listează limbile interfeței.
+
+00:00:15.566 --> 00:00:26.065
+Comanda play începe o partidă cu calculatorul. Scrii mutarea așa cum o arată regulile, aici e2e4, iar calculatorul răspunde.
+
+00:00:30.726 --> 00:00:37.371
+Dacă scrii hint, calculatorul îți sugerează o mutare. Aici propune f2f4.
+
+00:00:40.638 --> 00:00:49.845
+Comanda arena pune calculatorul să joace cu el însuși: patru partide de șah între două setări, cu rezultatul fiecărei părți.

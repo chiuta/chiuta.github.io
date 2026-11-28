@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.851
+GERMEN addestra da zero un piccolo modello di linguaggio su un normale processore. Il comando info mostra il computer e le dimensioni del modello.
+
+00:00:13.259 --> 00:00:18.772
+Il comando demo-corpus scrive un piccolo testo sintetico in rumeno, di un megabyte.
+
+00:00:21.956 --> 00:00:30.202
+Addestriamo il modello nano per trecento passi. La perdita parte da circa cinque virgola cinque e scende con regolarità.
+
+00:00:34.528 --> 00:00:42.460
+Il comando verify controlla il punto di salvataggio: ogni file ha la somma SHA-256 corretta.
+
+00:00:46.865 --> 00:00:56.090
+Il comando generate scrive testo dal nuovo modello. Dopo un addestramento così breve forma già parole e frasi rumene, con qualche errore.

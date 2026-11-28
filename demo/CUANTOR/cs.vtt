@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.320
+CUANTOR je simulátor kvantového počítače. Zde je obvod o dvou qubitech v OpenQASM: Hadamardovo hradlo, řízené hradlo NOT a poté měření.
+
+00:00:16.156 --> 00:00:26.325
+Příkaz run ho provede tisíckrát. Objeví se jen 00 a 11, každé zhruba v polovině případů: oba qubity jsou provázané.
+
+00:00:30.580 --> 00:00:37.275
+Příkaz state ukáže přesné amplitudy místo vzorků: dva stejné členy, 00 a 11.
+
+00:00:41.668 --> 00:00:51.853
+Se simulovaným šumem, volbou depol2, se objeví chybné výsledky 01 a 10, několik procent. Seed zajistí opakovatelnost běhu.
+
+00:00:58.602 --> 00:01:06.643
+Stejný nástroj zvládá větší obvody: stav GHZ na osmi qubitech. A obvod lze převést do OpenQASM 3.

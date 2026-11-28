@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.398
+CUANTOR është një simulator kompjuteri kuantik. Ja një qark me dy kubite në OpenQASM: një portë Hadamard, një portë NOT e kontrolluar, pastaj matje.
+
+00:00:16.156 --> 00:00:27.003
+Komanda run e ekzekuton një mijë herë. Shfaqen vetëm 00 dhe 11, afërsisht gjysma secila: të dy kubitet janë të ngatërruar.
+
+00:00:30.580 --> 00:00:38.787
+Komanda state tregon amplitudat e sakta në vend të mostrave: dy terma të barabartë, 00 dhe 11.
+
+00:00:41.668 --> 00:00:52.957
+Me zhurmë të simuluar, opsioni depol2, shfaqen rezultate të gabuara 01 dhe 10, disa përqind. Fara e bën ekzekutimin të përsëritshëm.
+
+00:00:58.602 --> 00:01:08.229
+I njëjti mjet trajton qarqe më të mëdha: një gjendje GHZ me tetë kubite. Dhe qarku mund të konvertohet në OpenQASM 3.

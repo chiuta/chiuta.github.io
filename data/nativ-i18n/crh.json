@@ -36,6 +36,26 @@
    "PORUMBEL fotolarnı ala ve seanslarğa toparlay. Yaqın fotolar ilkine köre adlanğan bir papkanı paylaşa; dört saniyeden uzun pauzadan soñ, demo ayarı, yañı seans başlana.",
    "Netice: eki seans papkası, er biri fotolarını çekiliş sırası ile tuta.",
    "doctor komandası bütün qurulışnı teşkere. Mında LegatorOCR quruluğan degil, onıñ içün seans papkası açılır; hiç bir şey proğramnı bloklamay, alpha basamağında."
+  ],
+  "cuantor": [
+   "CUANTOR kvant kompüteri simulyatorı. Mında OpenQASM'de eki kubitli sxema: Hadamard kapısı, idare etilgen NOT kapısı, soñra ölçüv.",
+   "run komandası onı bin kere icra ete. Faqat 00 ve 11 çıqa, takriben yarısı er biri: eki kubit dolaşıq.",
+   "state komandası nümuneler yerine aniq amplitudalarnı köstere: eki teñ üyeler, 00 ve 11.",
+   "Simulyatsiya etilgen gürültü ile, depol2 parametri, yañlış 01 ve 10 neticeleri bir qaç yüzde çıqa. Tohum çalıştıruvnı tekrarlana bilgen yapa.",
+   "Aynı alet daa büyük sxemalarnı da işley: sekiz kubitte GHZ vaziyeti. Ve sxema OpenQASM 3'ke çevirile bile."
+  ],
+  "germen": [
+   "GERMEN kiçik til modelini evelden, adiy işlemcide eğite. info komandası kompüterni ve model ölçülerini köstere.",
+   "demo-corpus komandası Romen tilinde bir megabaytlıq kiçik sintetik metin yaza.",
+   "Nano modelni üç yüz adım eğitemiz. Ziyan beş buçuq yaqınında başlana ve muntazam tüşe.",
+   "verify komandası kontrol noqtasını teşkere: er faylnıñ SHA-256 yıqımı toğru.",
+   "generate komandası yañı modelden metin yaza. Bu qadar qısqa eğitüvden soñ da Romen sözlerini ve cümlelerini quray, bir qaç yañlış ile."
+  ],
+  "polytabletop": [
+   "PolyTabletop terminal içün masa oyunları kolleksiyası. list komandası er oyunnı qaideleri ile köstere, langs ise interfeys tillerini tizile.",
+   "play komandası kompüterge qarşı oyun başlata. Areketni qaideler köstergeni kibi yazasıñız, mında e2e4, ve kompüter cevap bere.",
+   "hint yazsañız, kompüter areket teklif ete. Mında f2f4 teklif ete.",
+   "arena komandası kompüterni öz-özüne qarşı oynata: eki ayar arasında dört şahmat oyunı, er taraf içün netice ile."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Bağlantı teşkerici: saytnı tara ve raportlar yaza",
   "legatorocr": "Tarılğan saifeler aranabilir PDF'ke: temizlev, OCR, ihraç",
   "osatura": "Komanda satırında 2D süyek animatsiya motorı",
-  "porumbel": "Telefon fotoları kompüterge özü kele, LegatorOCR içün azır"
+  "porumbel": "Telefon fotoları kompüterge özü kele, LegatorOCR içün azır",
+  "cuantor": "Komanda satırında kvant kompüteri simulyatorı",
+  "germen": "Kiçik til modelini evelden, işlemcide eğite",
+  "polytabletop": "Terminalde kompüterge qarşı masa oyunları"
  },
  "ui": {
   "title": "Yerli proğramlar: terminal demoları",

@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.272
+A CUANTOR kvantumszámítógép-szimulátor. Itt egy két qubites áramkör OpenQASM nyelven: egy Hadamard-kapu, egy vezérelt NOT-kapu, majd a mérés.
+
+00:00:16.156 --> 00:00:26.507
+A run parancs ezerszer lefuttatja. Csak a 00 és a 11 jelenik meg, nagyjából fele-fele arányban: a két qubit összefonódott.
+
+00:00:30.580 --> 00:00:38.920
+A state parancs mintavétel helyett a pontos amplitúdókat mutatja: két egyenlő tag, a 00 és a 11.
+
+00:00:41.668 --> 00:00:55.241
+Szimulált zajjal, a depol2 kapcsolóval, hibás eredmények is megjelennek, a 01 és a 10, néhány százalékban. A kezdőérték megismételhetővé teszi a futtatást.
+
+00:00:58.602 --> 00:01:10.475
+Ugyanez az eszköz nagyobb áramköröket is kezel: egy GHZ-állapotot nyolc qubiten. Az áramkör pedig OpenQASM 3 formátumba is átalakítható.

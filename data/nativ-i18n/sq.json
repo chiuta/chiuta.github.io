@@ -36,6 +36,26 @@
    "PORUMBEL i merr fotot dhe i grupon në seanca. Fotot afër njëra-tjetrës ndajnë një dosje me emrin e të parës; pas një pauze mbi katër sekonda, cilësimi demonstrues, nis një seancë e re.",
    "Rezultati: dy dosje seancash, secila me fotot e veta sipas radhës së xhirimit.",
    "Komanda doctor kontrollon gjithë konfigurimin. Këtu LegatorOCR nuk është i instaluar, ndaj dosja e seancës do të hapej në vend të tij; asgjë nuk e bllokon programin, që është në fazën alfa."
+  ],
+  "cuantor": [
+   "CUANTOR është një simulator kompjuteri kuantik. Ja një qark me dy kubite në OpenQASM: një portë Hadamard, një portë NOT e kontrolluar, pastaj matje.",
+   "Komanda run e ekzekuton një mijë herë. Shfaqen vetëm 00 dhe 11, afërsisht gjysma secila: të dy kubitet janë të ngatërruar.",
+   "Komanda state tregon amplitudat e sakta në vend të mostrave: dy terma të barabartë, 00 dhe 11.",
+   "Me zhurmë të simuluar, opsioni depol2, shfaqen rezultate të gabuara 01 dhe 10, disa përqind. Fara e bën ekzekutimin të përsëritshëm.",
+   "I njëjti mjet trajton qarqe më të mëdha: një gjendje GHZ me tetë kubite. Dhe qarku mund të konvertohet në OpenQASM 3."
+  ],
+  "germen": [
+   "GERMEN stërvit një model të vogël gjuhësor nga zero, në një procesor të zakonshëm. Komanda info tregon kompjuterin dhe madhësitë e modelit.",
+   "Komanda demo-corpus shkruan një tekst të vogël sintetik në rumanisht, një megabajt.",
+   "Stërvitim modelin nano për treqind hapa. Humbja nis afër pesë presje pesë dhe bie vazhdimisht.",
+   "Komanda verify kontrollon pikën e ruajtjes: çdo skedar ka shumën e saktë SHA-256.",
+   "Komanda generate shkruan tekst nga modeli i ri. Pas një stërvitjeje kaq të shkurtër ai formon tashmë fjalë dhe fjali rumune, me disa gabime."
+  ],
+  "polytabletop": [
+   "PolyTabletop është një koleksion lojërash tavoline për terminalin. Komanda list tregon çdo lojë me rregullat e saj, dhe langs liston gjuhët e ndërfaqes.",
+   "Komanda play nis një lojë kundër kompjuterit. Shkruani lëvizjen siç e tregojnë rregullat, këtu e2e4, dhe kompjuteri përgjigjet.",
+   "Nëse shkruani hint, kompjuteri sugjeron një lëvizje. Këtu propozon f2f4.",
+   "Komanda arena e bën kompjuterin të luajë kundër vetes: katër lojëra shahu midis dy cilësimeve, me rezultatin për çdo palë."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Kontrollues lidhjesh: kalon një faqe dhe shkruan raporte",
   "legatorocr": "Faqe të skanuara në PDF të kërkueshëm: pastrim, OCR, eksport",
   "osatura": "Motor animacioni skeletor 2D në linjën e komandës",
-  "porumbel": "Fotot e telefonit arrijnë vetë në kompjuter, gati për LegatorOCR"
+  "porumbel": "Fotot e telefonit arrijnë vetë në kompjuter, gati për LegatorOCR",
+  "cuantor": "Simulator kompjuteri kuantik në linjën e komandës",
+  "germen": "Stërvit një model të vogël gjuhësor nga zero, në një CPU",
+  "polytabletop": "Lojëra tavoline në terminal, kundër kompjuterit"
  },
  "ui": {
   "title": "Programe vendase: demonstrime në terminal",

@@ -36,6 +36,26 @@
    "PORUMBEL odbiera zdjęcia i grupuje je w sesje. Zdjęcia zrobione blisko siebie trafiają do folderu nazwanego od pierwszego; po przerwie dłuższej niż cztery sekundy, czyli ustawieniu demonstracyjnym, zaczyna się nowa sesja.",
    "Wynik: dwa foldery sesji, każdy ze zdjęciami w kolejności robienia.",
    "Polecenie doctor sprawdza całą konfigurację. Tutaj LegatorOCR nie jest zainstalowany, więc zamiast tego zostałby otwarty folder sesji; nic nie blokuje programu, który jest na etapie alfa."
+  ],
+  "cuantor": [
+   "CUANTOR to symulator komputera kwantowego. Oto obwód dwukubitowy w OpenQASM: bramka Hadamarda, bramka kontrolowanego NOT, potem pomiar.",
+   "Polecenie run wykonuje go tysiąc razy. Pojawiają się tylko 00 i 11, mniej więcej po połowie: oba kubity są splątane.",
+   "Polecenie state pokazuje dokładne amplitudy zamiast próbek: dwa równe składniki, 00 i 11.",
+   "Przy symulowanym szumie, opcji depol2, pojawiają się błędne wyniki 01 i 10, kilka procent. Ziarno sprawia, że przebieg jest powtarzalny.",
+   "To samo narzędzie obsługuje większe obwody: stan GHZ na ośmiu kubitach. A obwód można przekonwertować do OpenQASM 3."
+  ],
+  "germen": [
+   "GERMEN trenuje od zera mały model językowy, na zwykłym procesorze. Polecenie info pokazuje komputer i rozmiary modeli.",
+   "Polecenie demo-corpus zapisuje mały syntetyczny tekst po rumuńsku, jeden megabajt.",
+   "Trenujemy model nano przez trzysta kroków. Strata zaczyna się blisko pięciu i pół i stale spada.",
+   "Polecenie verify sprawdza punkt kontrolny: każdy plik ma poprawną sumę SHA-256.",
+   "Polecenie generate pisze tekst z nowego modelu. Po tak krótkim treningu tworzy już rumuńskie słowa i zdania, z kilkoma błędami."
+  ],
+  "polytabletop": [
+   "PolyTabletop to kolekcja gier stołowych w terminalu. Polecenie list pokazuje każdą grę z jej zasadami, a langs wylicza języki interfejsu.",
+   "Polecenie play zaczyna grę z komputerem. Ruch wpisujesz tak, jak podają zasady, tutaj e2e4, a komputer odpowiada.",
+   "Jeśli wpiszesz hint, komputer podpowiada ruch. Tutaj proponuje f2f4.",
+   "Polecenie arena każe komputerowi grać z samym sobą: cztery partie szachów między dwoma ustawieniami, z wynikiem dla każdej strony."
   ]
  },
  "titles": {
@@ -43,7 +63,10 @@
   "veriga": "Sprawdzacz linków: przeszukuje witrynę i pisze raporty",
   "legatorocr": "Zeskanowane strony w przeszukiwalny PDF: czyszczenie, OCR, eksport",
   "osatura": "Silnik animacji szkieletowej 2D w wierszu poleceń",
-  "porumbel": "Zdjęcia z telefonu same trafiają na komputer, gotowe dla LegatorOCR"
+  "porumbel": "Zdjęcia z telefonu same trafiają na komputer, gotowe dla LegatorOCR",
+  "cuantor": "Symulator komputera kwantowego w wierszu poleceń",
+  "germen": "Trenuje od zera mały model językowy, na procesorze",
+  "polytabletop": "Gry stołowe w terminalu, przeciwko komputerowi"
  },
  "ui": {
   "title": "Programy natywne: demonstracje w terminalu",

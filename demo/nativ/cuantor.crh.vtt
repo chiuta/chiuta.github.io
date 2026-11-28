@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.864
+CUANTOR kvant kompüteri simulyatorı. Mında OpenQASM'de eki kubitli sxema: Hadamard kapısı, idare etilgen NOT kapısı, soñra ölçüv.
+
+00:00:16.156 --> 00:00:23.620
+run komandası onı bin kere icra ete. Faqat 00 ve 11 çıqa, takriben yarısı er biri: eki kubit dolaşıq.
+
+00:00:30.580 --> 00:00:37.044
+state komandası nümuneler yerine aniq amplitudalarnı köstere: eki teñ üyeler, 00 ve 11.
+
+00:00:41.668 --> 00:00:51.989
+Simulyatsiya etilgen gürültü ile, depol2 parametri, yañlış 01 ve 10 neticeleri bir qaç yüzde çıqa. Tohum çalıştıruvnı tekrarlana bilgen yapa.
+
+00:00:58.602 --> 00:01:06.423
+Aynı alet daa büyük sxemalarnı da işley: sekiz kubitte GHZ vaziyeti. Ve sxema OpenQASM 3'ke çevirile bile.

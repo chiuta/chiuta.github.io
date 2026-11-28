@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.274
+CUANTOR to symulator komputera kwantowego. Oto obwód dwukubitowy w OpenQASM: bramka Hadamarda, bramka kontrolowanego NOT, potem pomiar.
+
+00:00:16.156 --> 00:00:27.211
+Polecenie run wykonuje go tysiąc razy. Pojawiają się tylko 00 i 11, mniej więcej po połowie: oba kubity są splątane.
+
+00:00:30.580 --> 00:00:39.133
+Polecenie state pokazuje dokładne amplitudy zamiast próbek: dwa równe składniki, 00 i 11.
+
+00:00:41.668 --> 00:00:54.345
+Przy symulowanym szumie, opcji depol2, pojawiają się błędne wyniki 01 i 10, kilka procent. Ziarno sprawia, że przebieg jest powtarzalny.
+
+00:00:58.602 --> 00:01:08.914
+To samo narzędzie obsługuje większe obwody: stan GHZ na ośmiu kubitach. A obwód można przekonwertować do OpenQASM 3.
