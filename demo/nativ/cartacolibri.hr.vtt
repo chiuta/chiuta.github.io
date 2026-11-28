@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.858
+CartaColibri je lokalna AI knjižnica na vašem računalu. Evo mape s tri dokumenta i datotekom bibliografije. Dodajemo je i ona se indeksira.
+
+00:00:17.527 --> 00:00:26.396
+Svaki dokument se čita i dijeli na odlomke. Sažetak pokazuje koliko je dodano, koliko preskočeno i da nijedan nije propao.
+
+00:00:33.342 --> 00:00:43.811
+Pretraživanje pronalazi odgovarajući odlomak. Riječi koje ste tražili pojavljuju se u uglatim zagradama, a ocjena pokazuje koliko je podudaranje dobro.
+
+00:00:47.457 --> 00:01:00.592
+Možemo grupirati mape i zatražiti sažetak s citatima dokumenata. Opcija mock je izvanmrežna zamjena bez AI modela: samo izvlači rečenice. S povezanim modelom sažetak piše on.

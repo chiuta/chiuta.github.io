@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.297
+CartaColibri është një bibliotekë AI lokale në kompjuterin tuaj. Ja një dosje me tre dokumente dhe një skedar bibliografie. E shtojmë dhe ajo indeksohet.
+
+00:00:17.527 --> 00:00:26.614
+Çdo dokument lexohet dhe ndahet në pasazhe. Përmbledhja tregon sa u shtuan, sa u anashkaluan dhe që asnjë nuk dështoi.
+
+00:00:33.342 --> 00:00:42.955
+Kërkimi gjen pasazhin që përputhet. Fjalët që kërkuat shfaqen në kllapa katrore, dhe rezultati tregon sa i mirë është përputhja.
+
+00:00:47.457 --> 00:01:02.931
+Mund të grupojmë dosje dhe të kërkojmë një përmbledhje me citime te dokumentet. Opsioni mock është një zgjidhje offline pa model AI: nxjerr vetëm fjali. Me një model të lidhur, përmbledhjen e shkruan ai.

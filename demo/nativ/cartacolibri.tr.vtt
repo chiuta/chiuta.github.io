@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.240
+CartaColibri, kendi bilgisayarınızdaki yerel bir AI kitaplığıdır. İşte üç belge ve bir kaynakça dosyası içeren bir klasör. Onu ekleriz ve dizinlenir.
+
+00:00:17.527 --> 00:00:29.285
+Her belge okunur ve pasajlara bölünür. Özet kaç tanesinin eklendiğini, kaç tanesinin atlandığını ve hiçbirinin başarısız olmadığını gösterir.
+
+00:00:33.342 --> 00:00:43.932
+Arama eşleşen pasajı bulur. Aradığınız sözcükler köşeli parantez içinde görünür ve puan eşleşmenin ne kadar iyi olduğunu gösterir.
+
+00:00:47.457 --> 00:01:03.041
+Klasörleri gruplayabilir ve belgelere alıntılı bir özet isteyebiliriz. mock seçeneği, AI modeli olmayan çevrimdışı bir yedektir: yalnızca cümleleri çıkarır. Bir model bağlıyken özeti o yazar.

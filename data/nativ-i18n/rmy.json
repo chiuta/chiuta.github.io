@@ -56,6 +56,12 @@
    "E komanda play startinel jek khelipen kontra o kompjuteri. Ramos o phirdipe sar sikavel e regula, adaj e2e4, thaj o kompjuteri del džiko.",
    "Te ramos hint, o kompjuteri sugerinel jek phirdipe. Adaj propunel f2f4.",
    "E komanda arena kerel o kompjuteri te khelel kontra peste: štar šaxoskere khelipena maškar duj setingura, e rezultatosa vaš sako rig."
+  ],
+  "cartacolibri": [
+   "CartaColibri si jek lokalo AI biblioteka pe tiro korkoro kompjuteri. Adaj si jek direktorio e trin dokumenturenca thaj jek bibliografiako file. Thas les, thaj indeksilo.",
+   "Sako dokumento si genlo thaj čhindo ande pasaži. O rezumato sikavel sode si thode, sode si phande avri, thaj kaj ni jek na peľa.",
+   "E rodipen arakhel e pasaži so ašunel. E vorbi so rodes si ande paše-pandle, thaj o skoro sikavel sar šukar si o ašunipe.",
+   "Šaj te khedas direktoria thaj te mangas jek rezumato e citaturenca ko dokumenturi. E opcia mock si jek offline zamjena bi AI model: ankalel numa fraze. Kana si phanglo jek model, o rezumato si ramo katar leste."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "E fotografie katar o telefono avena korkoro ko kompjuteri, gata vaš o LegatorOCR",
   "cuantor": "Simulatori e kvantumsko kompjuteroskoro ande komanda-rinda",
   "germen": "Siklol jek cino čhibakero model katar o zero, pe CPU",
-  "polytabletop": "Tablengere khelipena ando terminali, kontra o kompjuteri"
+  "polytabletop": "Tablengere khelipena ando terminali, kontra o kompjuteri",
+  "cartacolibri": "Lokalo AI biblioteka ande komanda-rinda"
  },
  "ui": {
   "title": "Nativone programi: terminalo demonstracie",

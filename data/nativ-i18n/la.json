@@ -56,6 +56,12 @@
    "Mandatum play ludum contra computatrum incipit. Motum scribis ut regulae ostendunt, hic e2e4, et computatrum respondet.",
    "Si hint scribis, computatrum motum suggerit. Hic f2f4 proponit.",
    "Mandatum arena computatrum contra se ipsum ludere facit: quattuor ludi scacchorum inter duas optiones, cum eventu pro utraque parte."
+  ],
+  "cartacolibri": [
+   "CartaColibri est bibliotheca AI localis in computatro tuo proprio. Hic est plica cum tribus documentis et fasciculo bibliographiae. Eam addimus, et indicatur.",
+   "Quodque documentum legitur et in locos dividitur. Summarium ostendit quot addita, quot praetermissa sint, et nullum defecisse.",
+   "Quaestio locum congruentem invenit. Verba quaesita in uncis quadratis apparent, et punctum ostendit quam bona sit congruentia.",
+   "Plicas coniungere et summarium cum citationibus ad documenta petere possumus. Optio mock est subsidium sine nexu sine exemplari AI: sententias tantum extrahit. Cum exemplari coniuncto, summarium ab eo scribitur."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "Photographiae telephoni sponte ad computatrum perveniunt, paratae pro LegatorOCR",
   "cuantor": "Simulator computatri quantici in linea mandatorum",
   "germen": "Exemplar linguae parvum a fundamentis in CPU trahit",
-  "polytabletop": "Ludi tabulares in terminali, contra computatrum"
+  "polytabletop": "Ludi tabulares in terminali, contra computatrum",
+  "cartacolibri": "Bibliotheca AI localis in linea mandatorum"
  },
  "ui": {
   "title": "Programmata nativa: demonstrationes terminales",

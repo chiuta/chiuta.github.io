@@ -56,6 +56,12 @@
    "Príkaz play spustí hru proti počítaču. Ťah napíšete tak, ako ho ukazujú pravidlá, tu e2e4, a počítač odpovie.",
    "Ak napíšete hint, počítač navrhne ťah. Tu navrhuje f2f4.",
    "Príkaz arena necháva počítač hrať sám proti sebe: štyri šachové partie medzi dvoma nastaveniami, s výsledkom pre každú stranu."
+  ],
+  "cartacolibri": [
+   "CartaColibri je lokálna knižnica AI na vašom vlastnom počítači. Tu je priečinok s tromi dokumentmi a súborom bibliografie. Pridáme ho a zaindexuje sa.",
+   "Každý dokument sa prečíta a rozdelí na pasáže. Súhrn ukazuje, koľko sa ich pridalo, koľko sa preskočilo a že žiadna zlyhala.",
+   "Vyhľadávanie nájde zodpovedajúcu pasáž. Hľadané slová sa objavia v hranatých zátvorkách a skóre ukazuje, aká dobrá je zhoda.",
+   "Môžeme zoskupiť priečinky a požiadať o súhrn s citáciami dokumentov. Voľba mock je offline záloha bez modelu AI: len vyberá vety. S pripojeným modelom súhrn píše on."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "Fotografie z telefónu sa dostanú do počítača samy, pripravené pre LegatorOCR",
   "cuantor": "Simulátor kvantového počítača v príkazovom riadku",
   "germen": "Trénuje malý jazykový model od nuly, na procesore",
-  "polytabletop": "Stolové hry v termináli, proti počítaču"
+  "polytabletop": "Stolové hry v termináli, proti počítaču",
+  "cartacolibri": "Lokálna knižnica AI v príkazovom riadku"
  },
  "ui": {
   "title": "Natívne programy: ukážky v termináli",

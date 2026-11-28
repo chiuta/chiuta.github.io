@@ -56,6 +56,12 @@
    "La komando play startas ludon kontraŭ la komputilo. Vi tajpas la movon kiel la reguloj montras, ĉi tie e2e4, kaj la komputilo respondas.",
    "Se vi tajpas hint, la komputilo sugestas movon. Ĉi tie ĝi proponas f2f4.",
    "La komando arena igas la komputilon ludi kontraŭ si mem: kvar ŝakludoj inter du agordoj, kun la rezulto por ĉiu flanko."
+  ],
+  "cartacolibri": [
+   "CartaColibri estas loka AI-biblioteko en via propra komputilo. Jen dosierujo kun tri dokumentoj kaj bibliografia dosiero. Ni aldonas ĝin, kaj ĝi estas indeksata.",
+   "Ĉiu dokumento estas legata kaj dividata en pasaĝojn. La resumo montras kiom estis aldonitaj, kiom preterlasitaj, kaj ke neniu malsukcesis.",
+   "La serĉo trovas la kongruan pasaĝon. La serĉitaj vortoj aperas inter kvadrataj krampoj, kaj la poentaro montras kiom bona estas la kongruo.",
+   "Ni povas grupigi dosierujojn kaj peti resumon kun citaĵoj el la dokumentoj. La opcio mock estas senreta rezerva solvo sen AI-modelo: ĝi nur ĉerpas frazojn. Kun konektita modelo, la resumon skribas ĝi."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "Telefonaj fotoj alvenas en vian komputilon mem, pretaj por LegatorOCR",
   "cuantor": "Simulilo de kvantuma komputilo en la komandlinio",
   "germen": "Trejnas malgrandan lingvan modelon de nulo, per CPU",
-  "polytabletop": "Tabulaj ludoj en la terminalo, kontraŭ la komputilo"
+  "polytabletop": "Tabulaj ludoj en la terminalo, kontraŭ la komputilo",
+  "cartacolibri": "Loka AI-biblioteko en la komandlinio"
  },
  "ui": {
   "title": "Denaskaj programoj: terminalaj demonstroj",

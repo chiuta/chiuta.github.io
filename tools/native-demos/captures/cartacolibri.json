@@ -1,0 +1,39 @@
+{
+ "slug": "cartacolibri",
+ "version": "cartacolibri 0.2.0-alpha.10",
+ "scenes": [
+  [
+   {
+    "cmd": "ls lib",
+    "out": "lindgren2019.md\nmoreau2018.md\nokafor2021.md\nrefs.bib\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cartacolibri add lib",
+    "out": "registered /home/demo/lib\nStats { added: 3, updated: 0, removed: 0, unchanged: 0, skipped: 1, failed: 0, seen: 4 }\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cartacolibri search \"exam anxiety\" | cutc 130",
+    "out": "    100  /home/demo/lib/okafor2021.md \n         # Retrieval practice and [exam] [anxiety] Retrieval practice means testing yourself instead of rereading. In a controlled\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "cartacolibri group set Demo lib",
+    "out": "Group { description: \"\", members: [\"/home/demo/lib\"] }\n",
+    "code": 0
+   },
+   {
+    "cmd": "cartacolibri summarize \"main points\" --group Demo --mock 2>&1 | grep -v \"model call\" | head -n 14 | cutc 120",
+    "out": "## Overview\n\n### [S1] lindgren2019.md\n- # Spaced repetition in university teaching\n- Spaced repetition schedules each review shortly before the learner is expected to forget the item.\n- The effect was strongest for factual material such as definitions and dates.\n- Students reported that the daily review sessions, about ten minutes long, were easier to keep up than long weekly sess\n### [S2] moreau2018.md\n- Handwritten notes tend to be shorter and more selective than typed notes.\n- A later replication found a much smaller difference, which suggests that the original effect depends on how the lectur\n### [S3] okafor2021.md\n- Retrieval practice means testing yourself instead of rereading.\n- The authors caution that the trial ran in a single department and that students were not randomly assigned to sections\n- Quizzes that gave immediate feedback worked better than quizzes marked a week later.\n",
+    "code": 0
+   }
+  ]
+ ]
+}

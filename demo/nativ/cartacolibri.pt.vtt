@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.261
+CartaColibri é uma biblioteca local com IA, no teu próprio computador. Aqui está uma pasta com três documentos e um ficheiro de bibliografia. Adicionamo-la e ela é indexada.
+
+00:00:17.527 --> 00:00:27.208
+Cada documento é lido e dividido em passagens. O resumo mostra quantos foram adicionados, quantos ignorados e que nenhum falhou.
+
+00:00:33.342 --> 00:00:44.315
+A pesquisa encontra a passagem correspondente. As palavras pesquisadas aparecem entre parênteses retos e a pontuação mostra a qualidade da correspondência.
+
+00:00:47.457 --> 00:01:01.426
+Podemos agrupar pastas e pedir um resumo com citações dos documentos. A opção mock é uma variante offline sem modelo de IA: só extrai frases. Com um modelo ligado, o resumo é escrito por ele.

@@ -9,7 +9,7 @@ import json, os, shutil, subprocess, sys, tempfile, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 PAR = HERE.parents[2]  # părintele hub-ului (clonele programelor)
-BINS = {'tezaur': ('TEZAUR', 'tezaur'), 'veriga': ('VERIGA', 'veriga'), 'legatorocr': ('LegatorOCR', 'legatorocr'), 'osatura': ('osatura', 'osatura'), 'cuantor': ('CUANTOR', 'cuantor'), 'germen': ('GERMEN', 'germen'), 'polytabletop': ('PolyTabletop', 'polytabletop'), 'porumbel': ('PORUMBEL', 'porumbel')}
+BINS = {'tezaur': ('TEZAUR', 'tezaur'), 'veriga': ('VERIGA', 'veriga'), 'legatorocr': ('LegatorOCR', 'legatorocr'), 'osatura': ('osatura', 'osatura'), 'cuantor': ('CUANTOR', 'cuantor'), 'cartacolibri': ('CartaColibri', 'cartacolibri'), 'germen': ('GERMEN', 'germen'), 'polytabletop': ('PolyTabletop', 'polytabletop'), 'porumbel': ('PORUMBEL', 'porumbel')}
 
 # Fiecare scenă = comenzile afișate (rulate real, într-un shell bash) — textul narat e în narration.json
 SCENES = {
@@ -53,6 +53,12 @@ SCENES = {
   ['printf "e2e4\\nq\\n" | polytabletop play chess --seed 1 --level easy > partida.txt; head -n 40 partida.txt | cutc 100'],
   ['printf "hint\\nq\\n" | polytabletop play chess --seed 1 --level easy > sugestie.txt; grep -n "Sugestie" sugestie.txt'],
   ['polytabletop arena chess --games 4 --ms 50:50 --level easy:normal --threads 2'],
+ ],
+ 'cartacolibri': [
+  ['ls lib'],
+  ['cartacolibri add lib'],
+  ['cartacolibri search "exam anxiety" | cutc 130'],
+  ['cartacolibri group set Demo lib', 'cartacolibri summarize "main points" --group Demo --mock 2>&1 | grep -v "model call" | head -n 14 | cutc 120'],
  ],
  'germen': [
   ['germen info | head -n 9'],
@@ -114,6 +120,8 @@ def prep(slug, work):
         subprocess.run([sys.executable, '-I', str(HERE / 'make_pages.py'), str(work)], check=True)
     elif slug == 'porumbel':
         prep_porumbel(work)
+    elif slug == 'cartacolibri':
+        shutil.copytree(d / 'lib', work / 'lib')
     elif slug == 'cuantor':
         (work / 'bell.qasm').write_text('OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[2];\ncreg c[2];\nh q[0];\ncx q[0],q[1];\nmeasure q -> c;\n', encoding='utf8')
 
