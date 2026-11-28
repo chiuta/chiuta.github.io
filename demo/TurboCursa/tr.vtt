@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+TURBOCURSA, Rust ile sıfırdan yazılmış sözde 3D bir arcade yarış oyunudur.
+
+2
+00:00:07.300 --> 00:00:13.800
+Bu görüntü, bir botun sürdüğü gerçek oyun motorudur: her kare oyun koduyla çizilir.
+
+3
+00:00:14.300 --> 00:00:21.800
+Yollar, ağaçlar, gökyüzü ve kontrol noktası pankartları etap tohumundan üretilir, böylece her etap yenidir.
+
+4
+00:00:22.300 --> 00:00:28.800
+Yol ilerledikçe manzara değişir: oyunda on dokuz üretilmiş manzara var.
+
+5
+00:00:29.300 --> 00:00:35.800
+Gördüğünüz ve duyduğunuz her şey üretilir: görsel veya ses dosyası yoktur.

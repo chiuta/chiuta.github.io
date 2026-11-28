@@ -233,5 +233,10 @@
  "Type or paste text: mistakes are underlined without changing the page.": "Γράψτε ή επικολλήστε κείμενο: τα λάθη υπογραμμίζονται χωρίς να αλλάζει η σελίδα.",
  "Click the badge to see every issue with its explanation.": "Πατήστε το σήμα για να δείτε κάθε πρόβλημα με την εξήγησή του.",
  "“Fix all” applies the suggestions in one click.": "Το «Διόρθωση όλων» εφαρμόζει τις προτάσεις με ένα κλικ.",
- "It also works in Romanian, the language with the deepest rules.": "Λειτουργεί και στα ρουμανικά, τη γλώσσα με τους βαθύτερους κανόνες."
+ "It also works in Romanian, the language with the deepest rules.": "Λειτουργεί και στα ρουμανικά, τη γλώσσα με τους βαθύτερους κανόνες.",
+ "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.": "Το TURBOCURSA είναι ένα ψευδο-3D arcade παιχνίδι αγώνων γραμμένο από το μηδέν σε Rust.",
+ "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Αυτό το υλικό είναι η πραγματική μηχανή του παιχνιδιού, οδηγούμενη από bot: κάθε καρέ σχεδιάζεται από τον κώδικα του παιχνιδιού.",
+ "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Δρόμοι, δέντρα, ουρανοί και πανό ελέγχου παράγονται από τον σπόρο της πίστας, οπότε κάθε πίστα είναι νέα.",
+ "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Το τοπίο αλλάζει καθώς προχωρά ο δρόμος: το παιχνίδι έχει δεκαεννέα παραγόμενα τοπία.",
+ "Everything you see and hear is generated: there are no image or sound files.": "Ό,τι βλέπετε και ακούτε παράγεται: δεν υπάρχουν αρχεία εικόνας ή ήχου."
 }

@@ -18752,6 +18752,94 @@
    "videos": {}
   },
   {
+   "slug": "TurboCursa",
+   "title": "TurboCursa",
+   "section": "rust",
+   "tags": {
+    "en": [
+     "racing",
+     "Rust"
+    ],
+    "ro": [
+     "curse",
+     "Rust"
+    ],
+    "fr": [
+     "course",
+     "Rust"
+    ],
+    "it": [
+     "corse",
+     "Rust"
+    ],
+    "es": [
+     "carreras",
+     "Rust"
+    ],
+    "pt": [
+     "corridas",
+     "Rust"
+    ],
+    "de": [
+     "Rennen",
+     "Rust"
+    ],
+    "hu": [
+     "verseny",
+     "Rust"
+    ]
+   },
+   "line": {
+    "en": "A pseudo-3D arcade racer written in Rust: seed-generated landscapes, 11 modes, a divisions career and 2 players. Original, with no code or assets from another game.",
+    "ro": "Joc arcade de curse pseudo-3D scris în Rust: peisaje generate dintr-un sâmbure, 11 moduri, carieră cu divizii și 2 jucători. Original, fără cod sau resurse din alt joc.",
+    "fr": "Un jeu de course arcade pseudo-3D écrit en Rust : paysages générés depuis une graine, 11 modes, carrière par divisions et 2 joueurs. Original, sans code ni ressources d’un autre jeu.",
+    "it": "Un gioco di corse arcade pseudo-3D scritto in Rust: paesaggi generati da un seme, 11 modalità, carriera a divisioni e 2 giocatori. Originale, senza codice né risorse di altri giochi.",
+    "es": "Un juego de carreras arcade pseudo-3D escrito en Rust: paisajes generados desde una semilla, 11 modos, carrera por divisiones y 2 jugadores. Original, sin código ni recursos de otro juego.",
+    "pt": "Um jogo de corridas arcade pseudo-3D escrito em Rust: paisagens geradas a partir de uma semente, 11 modos, carreira por divisões e 2 jogadores. Original, sem código nem recursos de outro jogo.",
+    "de": "Ein Pseudo-3D-Arcade-Rennspiel in Rust: aus einem Seed erzeugte Landschaften, 11 Modi, Karriere mit Divisionen und 2 Spieler. Original, ohne Code oder Ressourcen eines anderen Spiels.",
+    "hu": "Rustban írt pszeudo-3D arcade autóverseny: magból generált tájak, 11 mód, divíziós karrier és 2 játékos. Eredeti, más játék kódja vagy anyagai nélkül."
+   },
+   "url": "https://turbocursa.chiuta.ro/",
+   "readme": "https://github.com/chiuta/TurboCursa#readme",
+   "off": "full",
+   "status": "stable",
+   "video": "TurboCursa/video.mp4",
+   "poster": "TurboCursa/poster.jpg",
+   "duration": 36,
+   "size": 3117055,
+   "vtt": {
+    "en": "TurboCursa/en.vtt",
+    "ro": "TurboCursa/ro.vtt",
+    "fr": "TurboCursa/fr.vtt",
+    "it": "TurboCursa/it.vtt",
+    "es": "TurboCursa/es.vtt",
+    "pt": "TurboCursa/pt.vtt",
+    "de": "TurboCursa/de.vtt",
+    "hu": "TurboCursa/hu.vtt",
+    "bg": "TurboCursa/bg.vtt",
+    "crh": "TurboCursa/crh.vtt",
+    "cs": "TurboCursa/cs.vtt",
+    "el": "TurboCursa/el.vtt",
+    "eo": "TurboCursa/eo.vtt",
+    "hr": "TurboCursa/hr.vtt",
+    "hy": "TurboCursa/hy.vtt",
+    "la": "TurboCursa/la.vtt",
+    "mk": "TurboCursa/mk.vtt",
+    "pl": "TurboCursa/pl.vtt",
+    "rmy": "TurboCursa/rmy.vtt",
+    "ru": "TurboCursa/ru.vtt",
+    "rue": "TurboCursa/rue.vtt",
+    "sk": "TurboCursa/sk.vtt",
+    "sq": "TurboCursa/sq.vtt",
+    "sr": "TurboCursa/sr.vtt",
+    "tr": "TurboCursa/tr.vtt",
+    "uk": "TurboCursa/uk.vtt",
+    "yi": "TurboCursa/yi.vtt"
+   },
+   "transcript": "TurboCursa/transcript.json",
+   "videos": {}
+  },
+  {
    "slug": "CartaColibri",
    "title": "CartaColibri",
    "section": "rust",

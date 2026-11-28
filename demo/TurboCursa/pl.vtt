@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+TURBOCURSA to pseudo-3D’owa gra wyścigowa arcade napisana od zera w Rust.
+
+2
+00:00:07.300 --> 00:00:13.800
+Ten film to prawdziwy silnik gry sterowany przez bota: każdą klatkę rysuje kod gry.
+
+3
+00:00:14.300 --> 00:00:21.800
+Drogi, drzewa, niebo i banery punktów kontrolnych są generowane z ziarna etapu, więc każdy etap jest nowy.
+
+4
+00:00:22.300 --> 00:00:28.800
+Krajobraz zmienia się wraz z drogą: gra ma dziewiętnaście generowanych krajobrazów.
+
+5
+00:00:29.300 --> 00:00:35.800
+Wszystko, co widzisz i słyszysz, jest generowane: nie ma plików obrazu ani dźwięku.
