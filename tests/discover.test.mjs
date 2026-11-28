@@ -159,9 +159,11 @@ for (const [vn, vp] of [['desktop', DESK], ['mobil', MOB]]) {
     // clic pe stea
     await page.click('#cs-open'); await page.waitForSelector('#cs-dlg[open]');
     await page.evaluate(() => document.querySelector('.cs-node[data-k="TEZAUR"]').scrollIntoView({block: 'center', inline: 'center'}));
+    // clasa fx-ping stă pe card doar 1,6 s: o observăm din momentul clicului, ca testul să nu depindă de viteza mașinii
+    await page.evaluate(() => { window.__pinged = document.getElementById('app-TEZAUR').classList.contains('fx-ping'); new MutationObserver(() => { if (document.getElementById('app-TEZAUR').classList.contains('fx-ping')) window.__pinged = true; }).observe(document.getElementById('app-TEZAUR'), {attributes: true, attributeFilter: ['class']}); });
     await page.locator('.cs-node[data-k="TEZAUR"] .cs-dot').click();
     await page.waitForFunction(() => !document.getElementById('cs-dlg').open);
-    await page.waitForFunction(() => document.getElementById('app-TEZAUR').classList.contains('fx-ping'));
+    await page.waitForFunction(() => window.__pinged === true);
     // selector (alternativă la mouse/tastatură) + Esc
     await page.click('#cs-open'); await page.selectOption('#cs-pick', 'VERIGA');
     ok((await page.$eval('#cs-info h3', (h) => h.textContent)).length > 0, 'selector fără panou');
