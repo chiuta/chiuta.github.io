@@ -1,0 +1,191 @@
+{
+ "en": [
+  "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.",
+  "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.",
+  "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.",
+  "The landscape changes as the road goes on: the game has nineteen generated landscapes.",
+  "Everything you see and hear is generated: there are no image or sound files."
+ ],
+ "ro": [
+  "TURBOCURSA este un joc arcade de curse pseudo-3D scris de la zero în Rust.",
+  "Imaginile sunt din motorul real al jocului, condus de un robot: fiecare cadru e desenat de codul jocului.",
+  "Drumurile, copacii, cerul și bannerele punctelor de control se generează din sămânța etapei, așa că fiecare etapă e nouă.",
+  "Peisajul se schimbă pe măsură ce înaintezi: jocul are nouăsprezece peisaje generate.",
+  "Tot ce vezi și auzi este generat: nu există fișiere de imagine sau de sunet."
+ ],
+ "fr": [
+  "TURBOCURSA est un jeu de course d'arcade en pseudo-3D écrit de zéro en Rust.",
+  "Ces images viennent du vrai moteur du jeu, piloté par un robot : chaque image est dessinée par le code du jeu.",
+  "Routes, arbres, ciels et bannières de point de contrôle sont générés à partir de la graine de l'étape, donc chaque étape est nouvelle.",
+  "Le paysage change au fil de la route : le jeu compte dix-neuf paysages générés.",
+  "Tout ce que vous voyez et entendez est généré : il n'y a aucun fichier d'image ni de son."
+ ],
+ "it": [
+  "TURBOCURSA è un gioco di corse arcade in pseudo-3D scritto da zero in Rust.",
+  "Queste immagini vengono dal vero motore del gioco, guidato da un bot: ogni fotogramma è disegnato dal codice del gioco.",
+  "Strade, alberi, cieli e striscioni dei checkpoint sono generati dal seme della tappa, quindi ogni tappa è nuova.",
+  "Il paesaggio cambia lungo la strada: il gioco ha diciannove paesaggi generati.",
+  "Tutto ciò che vedi e senti è generato: non ci sono file di immagini o di suoni."
+ ],
+ "es": [
+  "TURBOCURSA es un juego de carreras arcade en pseudo-3D escrito desde cero en Rust.",
+  "Estas imágenes son del motor real del juego, conducido por un bot: cada fotograma lo dibuja el código del juego.",
+  "Las carreteras, los árboles, los cielos y los carteles de los puntos de control se generan a partir de la semilla de la etapa, así que cada etapa es nueva.",
+  "El paisaje cambia a medida que avanza la carretera: el juego tiene diecinueve paisajes generados.",
+  "Todo lo que ves y oyes está generado: no hay archivos de imagen ni de sonido."
+ ],
+ "pt": [
+  "TURBOCURSA é um jogo de corridas arcade em pseudo-3D escrito de raiz em Rust.",
+  "Estas imagens são do motor real do jogo, conduzido por um robô: cada fotograma é desenhado pelo código do jogo.",
+  "As estradas, as árvores, os céus e os cartazes dos pontos de controlo são gerados a partir da semente da etapa, por isso cada etapa é nova.",
+  "A paisagem muda ao longo da estrada: o jogo tem dezanove paisagens geradas.",
+  "Tudo o que vê e ouve é gerado: não há ficheiros de imagem nem de som."
+ ],
+ "de": [
+  "TURBOCURSA ist ein Pseudo-3D-Arcade-Rennspiel, von Grund auf in Rust geschrieben.",
+  "Diese Aufnahmen stammen aus der echten Spiel-Engine, gesteuert von einem Bot: Jedes Bild zeichnet der Spielcode.",
+  "Straßen, Bäume, Himmel und Checkpoint-Banner werden aus dem Startwert der Etappe erzeugt, deshalb ist jede Etappe neu.",
+  "Die Landschaft wechselt, während die Straße weitergeht: Das Spiel hat neunzehn erzeugte Landschaften.",
+  "Alles, was man sieht und hört, ist erzeugt: Es gibt keine Bild- oder Tondateien."
+ ],
+ "hu": [
+  "A TURBOCURSA egy pszeudo-3D árkád autóverseny, nulláról megírva Rustban.",
+  "Ez a felvétel a játék valódi motorja, egy bot vezeti: minden képkockát a játék kódja rajzol.",
+  "Az utakat, fákat, egeket és az ellenőrzőpont-táblákat a pálya kezdőértékéből generálja a játék, így minden pálya új.",
+  "A táj változik, ahogy halad az út: a játékban tizenkilenc generált táj van.",
+  "Minden, amit látsz és hallasz, generált: nincsenek kép- vagy hangfájlok."
+ ],
+ "bg": [
+  "TURBOCURSA е псевдо-3D аркадно състезание, написано от нулата на Rust.",
+  "Този запис е истинският двигател на играта, управляван от бот: всеки кадър е нарисуван от кода на играта.",
+  "Пътища, дървета, небе и банери на контролните пунктове се генерират от семето на етапа, така че всеки етап е нов.",
+  "Пейзажът се променя с напредването по пътя: играта има деветнадесет генерирани пейзажа.",
+  "Всичко, което виждате и чувате, е генерирано: няма файлове с изображения или звуци."
+ ],
+ "crh": [
+  "TURBOCURSA Rust'ta evelden yazılğan psevdo-3D arcade yarış.",
+  "Bu körüntü real oyun motorı, bot tarafından idare etilgen: er kadrnı oyun kodu çize.",
+  "Yollar, ağaçlar, köklar ve kontrol noqtası bayraqları etap tohumından yaratıla, onıñ içün er etap yañı.",
+  "Yol devam etkende manzara deñişe: oyunda on doquz yaratılğan manzara bar.",
+  "Körgen ve eşitkeniñizniñ barısı yaratıla: resim yaki ses fayllar yoq."
+ ],
+ "cs": [
+  "TURBOCURSA je pseudo-3D arkádové závody napsané od nuly v Rustu.",
+  "Tento záznam je skutečný engine hry řízený robotem: každý snímek vykresluje kód hry.",
+  "Silnice, stromy, obloha a transparenty kontrolních bodů se generují ze seedu etapy, takže každá etapa je nová.",
+  "Krajina se mění, jak cesta pokračuje: hra má devatenáct generovaných krajin.",
+  "Vše, co vidíte a slyšíte, je generované: nejsou tu žádné soubory obrázků ani zvuků."
+ ],
+ "el": [
+  "Το TURBOCURSA είναι ένα ψευδο-3D arcade παιχνίδι αγώνων γραμμένο από το μηδέν σε Rust.",
+  "Αυτό το υλικό είναι η πραγματική μηχανή του παιχνιδιού, οδηγούμενη από bot: κάθε καρέ σχεδιάζεται από τον κώδικα του παιχνιδιού.",
+  "Δρόμοι, δέντρα, ουρανοί και πανό ελέγχου παράγονται από τον σπόρο της πίστας, οπότε κάθε πίστα είναι νέα.",
+  "Το τοπίο αλλάζει καθώς προχωρά ο δρόμος: το παιχνίδι έχει δεκαεννέα παραγόμενα τοπία.",
+  "Ό,τι βλέπετε και ακούτε παράγεται: δεν υπάρχουν αρχεία εικόνας ή ήχου."
+ ],
+ "eo": [
+  "TURBOCURSA estas pseŭdo-3D arkada aŭtovetkuro skribita de nulo en Rust.",
+  "Ĉi tiu filmaĵo montras la veran ludmotoron, movatan de roboto: ĉiu kadro estas desegnita de la luda kodo.",
+  "Vojoj, arboj, ĉieloj kaj kontrolpunktaj standardoj estas generitaj el la semo de la etapo, do ĉiu etapo estas nova.",
+  "La pejzaĝo ŝanĝiĝas dum la vojo daŭras: la ludo havas dek naŭ generitajn pejzaĝojn.",
+  "Ĉio, kion vi vidas kaj aŭdas, estas generita: ne ekzistas bildaj aŭ sonaj dosieroj."
+ ],
+ "hr": [
+  "TURBOCURSA je pseudo-3D arkadna utrka napisana od nule u Rustu.",
+  "Ova snimka je pravi pogon igre, koji vodi bot: svaki kadar crta kod igre.",
+  "Ceste, drveće, nebo i zastave kontrolnih točaka generiraju se iz sjemena etape, pa je svaka etapa nova.",
+  "Krajolik se mijenja kako cesta odmiče: igra ima devetnaest generiranih krajolika.",
+  "Sve što vidite i čujete je generirano: nema datoteka slika ni zvuka."
+ ],
+ "hy": [
+  "TURBOCURSA-ն կեղծ-3D արկադային մրցարշավ է՝ գրված զրոյից Rust-ով։",
+  "Այս կադրերը իրական խաղային շարժիչն են՝ վարվող բոտով․ յուրաքանչյուր կադր գծվում է խաղի կոդով։",
+  "Ճանապարհները, ծառերը, երկինքները և ստուգակետերի պաստառները գեներացվում են փուլի սերմից, ուստի յուրաքանչյուր փուլ նոր է։",
+  "Լանդշաֆտը փոխվում է ճանապարհի ընթացքում․ խաղն ունի տասնինը գեներացված լանդշաֆտ։",
+  "Այն ամենը, ինչ տեսնում և լսում եք, գեներացվում է․ պատկերի կամ ձայնի ֆայլեր չկան։"
+ ],
+ "la": [
+  "TURBOCURSA est cursus arcade pseudo-3D a fundamentis in Rust scriptus.",
+  "Haec pellicula est motor ludi verus, a bot ductus: omne fotogramma codice ludi delineatur.",
+  "Viae, arbores, caeli et vexilla ex semine gradus generantur, ergo omnis gradus novus est.",
+  "Paesagium mutatur dum via procedit: ludus undeviginti paesagia generata habet.",
+  "Omnia quae vides et audis generantur: nulli fasciculi imaginum vel sonorum sunt."
+ ],
+ "mk": [
+  "TURBOCURSA е псевдо-3D аркадна трка напишана од нула во Rust.",
+  "Овој снимок е вистинскиот мотор на играта, воден од бот: секој кадар го црта кодот на играта.",
+  "Патиштата, дрвјата, небото и транспарентите на контролните точки се генерираат од seed-от на етапата, па секоја етапа е нова.",
+  "Пејзажот се менува како што патот продолжува: играта има деветнаесет генерирани пејзажи.",
+  "Сè што гледате и слушате е генерирано: нема датотеки со слики или звуци."
+ ],
+ "pl": [
+  "TURBOCURSA to pseudo-3D’owa gra wyścigowa arcade napisana od zera w Rust.",
+  "Ten film to prawdziwy silnik gry sterowany przez bota: każdą klatkę rysuje kod gry.",
+  "Drogi, drzewa, niebo i banery punktów kontrolnych są generowane z ziarna etapu, więc każdy etap jest nowy.",
+  "Krajobraz zmienia się wraz z drogą: gra ma dziewiętnaście generowanych krajobrazów.",
+  "Wszystko, co widzisz i słyszysz, jest generowane: nie ma plików obrazu ani dźwięku."
+ ],
+ "rmy": [
+  "TURBOCURSA si jek pseudo-3D arcade khelipen e kursenqo ramo katar o zero ando Rust.",
+  "Kava snimipe si o čačo motori e khelipnasqo, tradino katar jek bot: sako kadro si ćirdo e khelipnaskere kodosa.",
+  "E drumura, e rukha, e ašmeni thaj e markura e kontrolakere thanengo si generime katar o seed e etapaqo, vašoleske sako etapa si nevi.",
+  "O pejzažo paruvel pes sar džal o drom: o khelipen si le deš thaj enja generime pejzažura.",
+  "Sa so dikhes thaj ašunes si generime: naj ni jek file e fotografiaqo vaj e zvukosqo."
+ ],
+ "ru": [
+  "TURBOCURSA — псевдо-3D аркадные гонки, написанные с нуля на Rust.",
+  "Это запись настоящего игрового движка под управлением бота: каждый кадр рисует код игры.",
+  "Дороги, деревья, небо и баннеры контрольных точек создаются из зерна этапа, поэтому каждый этап новый.",
+  "Пейзаж меняется по ходу дороги: в игре девятнадцать генерируемых ландшафтов.",
+  "Всё, что вы видите и слышите, сгенерировано: файлов изображений и звука нет."
+ ],
+ "rue": [
+  "TURBOCURSA є псевдо-3D аркадны перегоны, написаны од нуля в Rust.",
+  "Тот запис є справжній двигун гры, веденый ботом: кажде кадр малює код гры.",
+  "Дорогы, дерева, небо і прапоры контролных точок ґенеруют ся зо seed етапы, тому кажде етап є новый.",
+  "Краєвид ся міняє з дорогов: гра мать девятнадцять ґенерованых краєвідів.",
+  "Вшытко, што видите і чуєте, є ґенероване: ниє ту жадных файлів з образами або звуком."
+ ],
+ "sk": [
+  "TURBOCURSA sú pseudo-3D arkádové preteky napísané od nuly v jazyku Rust.",
+  "Tento záznam je skutočný herný engine riadený botom: každý snímok kreslí kód hry.",
+  "Cesty, stromy, oblohy a bannery kontrolných bodov sa generujú zo seedu etapy, takže každá etapa je nová.",
+  "Krajina sa mení, ako cesta pokračuje: hra má devätnásť generovaných krajín.",
+  "Všetko, čo vidíte a počujete, je generované: nie sú tu žiadne súbory s obrázkami ani zvukmi."
+ ],
+ "sq": [
+  "TURBOCURSA është një lojë garash arcade pseudo-3D e shkruar nga zero në Rust.",
+  "Ky pasazh video është motori real i lojës, drejtuar nga një bot: çdo kuadër vizatohet nga kodi i lojës.",
+  "Rrugët, pemët, qiejt dhe banderolat e pikave kontrolli gjenerohen nga fara e etapës, ndaj çdo etapë është e re.",
+  "Peizazhi ndryshon ndërsa rruga vazhdon: loja ka nëntëmbëdhjetë peizazhe të gjeneruara.",
+  "Gjithçka që shihni e dëgjoni është e gjeneruar: nuk ka skedarë imazhesh apo tingujsh."
+ ],
+ "sr": [
+  "TURBOCURSA је псеудо-3D аркадна тркачка игра написана од нуле у Rust-у.",
+  "Овај снимак је прави мотор игре, који вози бот: сваки кадар исцртава код игре.",
+  "Путеви, дрвеће, небо и транспаренти контролних тачака генеришу се из семена етапе, па је свака етапа нова.",
+  "Пејзаж се мења како пут одмиче: игра има деветнаест генерисаних пејзажа.",
+  "Све што видите и чујете је генерисано: нема датотека слика ни звука."
+ ],
+ "tr": [
+  "TURBOCURSA, Rust ile sıfırdan yazılmış sözde 3D bir arcade yarış oyunudur.",
+  "Bu görüntü, bir botun sürdüğü gerçek oyun motorudur: her kare oyun koduyla çizilir.",
+  "Yollar, ağaçlar, gökyüzü ve kontrol noktası pankartları etap tohumundan üretilir, böylece her etap yenidir.",
+  "Yol ilerledikçe manzara değişir: oyunda on dokuz üretilmiş manzara var.",
+  "Gördüğünüz ve duyduğunuz her şey üretilir: görsel veya ses dosyası yoktur."
+ ],
+ "uk": [
+  "TURBOCURSA — псевдо-3D аркадні перегони, написані з нуля на Rust.",
+  "Це запис справжнього ігрового рушія під керуванням бота: кожен кадр малює код гри.",
+  "Дороги, дерева, небо й банери контрольних пунктів створюються із зерна траси, тож кожна траса нова.",
+  "Краєвид змінюється в міру дороги: у грі дев'ятнадцять згенерованих краєвидів.",
+  "Усе, що ви бачите й чуєте, згенероване: жодних файлів зображень чи звуків."
+ ],
+ "yi": [
+  "TURBOCURSA איז אַ פּסעװדאָ־3D אַרקייד־רײַס־שפּיל, פֿון גאָרנישט געשריבן אין Rust.",
+  "די אױפֿנאַמע איז דער אמתער שפּיל־מאָטאָר, געפֿירט פֿון אַ באָט: יעדער פֿריים װערט געצײכנט פֿון דעם שפּיל־קאָד.",
+  "װעגן, ביימער, הימלען און טשעקפּױנט־באַנערן װערן געשאַפֿן פֿון דעם עטאַפּ־זאַמען, אַזױ אַז יעדער עטאַפּ איז נײַ.",
+  "דער לאַנדשאַפֿט ענדערט זיך װי דער װעג גײט װײַטער: דאָס שפּיל האָט נײַנצן געשאַפֿענע לאַנדשאַפֿטן.",
+  "אַלץ װאָס איר זעט און הערט איז געשאַפֿן: עס זענען דאָ קײן בילד־ אָדער קלאַנג־טעקעס נישט."
+ ]
+}

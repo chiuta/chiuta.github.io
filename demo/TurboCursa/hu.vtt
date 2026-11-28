@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+A TURBOCURSA egy pszeudo-3D árkád autóverseny, nulláról megírva Rustban.
+
+2
+00:00:07.300 --> 00:00:13.800
+Ez a felvétel a játék valódi motorja, egy bot vezeti: minden képkockát a játék kódja rajzol.
+
+3
+00:00:14.300 --> 00:00:21.800
+Az utakat, fákat, egeket és az ellenőrzőpont-táblákat a pálya kezdőértékéből generálja a játék, így minden pálya új.
+
+4
+00:00:22.300 --> 00:00:28.800
+A táj változik, ahogy halad az út: a játékban tizenkilenc generált táj van.
+
+5
+00:00:29.300 --> 00:00:35.800
+Minden, amit látsz és hallasz, generált: nincsenek kép- vagy hangfájlok.
+

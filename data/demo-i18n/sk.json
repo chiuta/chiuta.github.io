@@ -233,5 +233,10 @@
  "Type or paste text: mistakes are underlined without changing the page.": "Píšte alebo vložte text: chyby sa podčiarknu bez zmeny stránky.",
  "Click the badge to see every issue with its explanation.": "Kliknutím na odznak uvidíte každý problém s vysvetlením.",
  "“Fix all” applies the suggestions in one click.": "„Opraviť všetko“ uplatní návrhy jedným kliknutím.",
- "It also works in Romanian, the language with the deepest rules.": "Funguje aj v rumunčine, jazyku s najhlbšími pravidlami."
+ "It also works in Romanian, the language with the deepest rules.": "Funguje aj v rumunčine, jazyku s najhlbšími pravidlami.",
+ "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.": "TURBOCURSA sú pseudo-3D arkádové preteky napísané od nuly v jazyku Rust.",
+ "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Tento záznam je skutočný herný engine riadený botom: každý snímok kreslí kód hry.",
+ "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Cesty, stromy, oblohy a bannery kontrolných bodov sa generujú zo seedu etapy, takže každá etapa je nová.",
+ "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Krajina sa mení, ako cesta pokračuje: hra má devätnásť generovaných krajín.",
+ "Everything you see and hear is generated: there are no image or sound files.": "Všetko, čo vidíte a počujete, je generované: nie sú tu žiadne súbory s obrázkami ani zvukmi."
 }

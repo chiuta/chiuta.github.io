@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+TURBOCURSA je pseudo-3D arkadna utrka napisana od nule u Rustu.
+
+2
+00:00:07.300 --> 00:00:13.800
+Ova snimka je pravi pogon igre, koji vodi bot: svaki kadar crta kod igre.
+
+3
+00:00:14.300 --> 00:00:21.800
+Ceste, drveće, nebo i zastave kontrolnih točaka generiraju se iz sjemena etape, pa je svaka etapa nova.
+
+4
+00:00:22.300 --> 00:00:28.800
+Krajolik se mijenja kako cesta odmiče: igra ima devetnaest generiranih krajolika.
+
+5
+00:00:29.300 --> 00:00:35.800
+Sve što vidite i čujete je generirano: nema datoteka slika ni zvuka.

@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+TURBOCURSA est un jeu de course d'arcade en pseudo-3D écrit de zéro en Rust.
+
+2
+00:00:07.300 --> 00:00:13.800
+Ces images viennent du vrai moteur du jeu, piloté par un robot : chaque image est dessinée par le code du jeu.
+
+3
+00:00:14.300 --> 00:00:21.800
+Routes, arbres, ciels et bannières de point de contrôle sont générés à partir de la graine de l'étape, donc chaque étape est nouvelle.
+
+4
+00:00:22.300 --> 00:00:28.800
+Le paysage change au fil de la route : le jeu compte dix-neuf paysages générés.
+
+5
+00:00:29.300 --> 00:00:35.800
+Tout ce que vous voyez et entendez est généré : il n'y a aucun fichier d'image ni de son.
+
