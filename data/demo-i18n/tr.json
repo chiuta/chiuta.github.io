@@ -233,5 +233,10 @@
  "Type or paste text: mistakes are underlined without changing the page.": "Metin yazın veya yapıştırın: hataların altı, sayfa değişmeden çizilir.",
  "Click the badge to see every issue with its explanation.": "Her sorunu açıklamasıyla görmek için rozete tıklayın.",
  "“Fix all” applies the suggestions in one click.": "“Tümünü düzelt” önerileri tek tıkla uygular.",
- "It also works in Romanian, the language with the deepest rules.": "En derin kurallara sahip dil olan Romencede de çalışır."
+ "It also works in Romanian, the language with the deepest rules.": "En derin kurallara sahip dil olan Romencede de çalışır.",
+ "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.": "TURBOCURSA, Rust ile sıfırdan yazılmış sözde 3D bir arcade yarış oyunudur.",
+ "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Bu görüntü, bir botun sürdüğü gerçek oyun motorudur: her kare oyun koduyla çizilir.",
+ "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Yollar, ağaçlar, gökyüzü ve kontrol noktası pankartları etap tohumundan üretilir, böylece her etap yenidir.",
+ "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Yol ilerledikçe manzara değişir: oyunda on dokuz üretilmiş manzara var.",
+ "Everything you see and hear is generated: there are no image or sound files.": "Gördüğünüz ve duyduğunuz her şey üretilir: görsel veya ses dosyası yoktur."
 }

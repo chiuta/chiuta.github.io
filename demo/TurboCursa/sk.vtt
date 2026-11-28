@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+TURBOCURSA sú pseudo-3D arkádové preteky napísané od nuly v jazyku Rust.
+
+2
+00:00:07.300 --> 00:00:13.800
+Tento záznam je skutočný herný engine riadený botom: každý snímok kreslí kód hry.
+
+3
+00:00:14.300 --> 00:00:21.800
+Cesty, stromy, oblohy a bannery kontrolných bodov sa generujú zo seedu etapy, takže každá etapa je nová.
+
+4
+00:00:22.300 --> 00:00:28.800
+Krajina sa mení, ako cesta pokračuje: hra má devätnásť generovaných krajín.
+
+5
+00:00:29.300 --> 00:00:35.800
+Všetko, čo vidíte a počujete, je generované: nie sú tu žiadne súbory s obrázkami ani zvukmi.

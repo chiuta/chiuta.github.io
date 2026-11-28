@@ -233,5 +233,10 @@
  "Type or paste text: mistakes are underlined without changing the page.": "Ramo vaj pasto teksto: e greše si ćirdine tele bi te paruvel e pagina.",
  "Click the badge to see every issue with its explanation.": "Žmin pe o badge te dikhes sako problemo e sikavipnaça.",
  "“Fix all” applies the suggestions in one click.": "“Fix all” kerel sa e sugestie e jekhe klikosa.",
- "It also works in Romanian, the language with the deepest rules.": "Kerel buči vi pe romanes, e čhib e maj dungo regulenca."
+ "It also works in Romanian, the language with the deepest rules.": "Kerel buči vi pe romanes, e čhib e maj dungo regulenca.",
+ "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.": "TURBOCURSA si jek pseudo-3D arcade khelipen e kursenqo ramo katar o zero ando Rust.",
+ "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Kava snimipe si o čačo motori e khelipnasqo, tradino katar jek bot: sako kadro si ćirdo e khelipnaskere kodosa.",
+ "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "E drumura, e rukha, e ašmeni thaj e markura e kontrolakere thanengo si generime katar o seed e etapaqo, vašoleske sako etapa si nevi.",
+ "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "O pejzažo paruvel pes sar džal o drom: o khelipen si le deš thaj enja generime pejzažura.",
+ "Everything you see and hear is generated: there are no image or sound files.": "Sa so dikhes thaj ašunes si generime: naj ni jek file e fotografiaqo vaj e zvukosqo."
 }

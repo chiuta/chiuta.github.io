@@ -233,5 +233,10 @@
  "Type or paste text: mistakes are underlined without changing the page.": "Scribe vel insere textum: errores sublinantur, pagina non mutata.",
  "Click the badge to see every issue with its explanation.": "Insigne preme ut omnes difficultates cum explicatione videas.",
  "“Fix all” applies the suggestions in one click.": "“Corrige omnia” suggestiones uno click applicat.",
- "It also works in Romanian, the language with the deepest rules.": "Etiam Romanice operatur, lingua cum regulis profundissimis."
+ "It also works in Romanian, the language with the deepest rules.": "Etiam Romanice operatur, lingua cum regulis profundissimis.",
+ "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.": "TURBOCURSA est cursus arcade pseudo-3D a fundamentis in Rust scriptus.",
+ "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Haec pellicula est motor ludi verus, a bot ductus: omne fotogramma codice ludi delineatur.",
+ "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Viae, arbores, caeli et vexilla ex semine gradus generantur, ergo omnis gradus novus est.",
+ "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Paesagium mutatur dum via procedit: ludus undeviginti paesagia generata habet.",
+ "Everything you see and hear is generated: there are no image or sound files.": "Omnia quae vides et audis generantur: nulli fasciculi imaginum vel sonorum sunt."
 }

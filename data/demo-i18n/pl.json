@@ -233,5 +233,10 @@
  "Type or paste text: mistakes are underlined without changing the page.": "Wpisz lub wklej tekst: błędy są podkreślane bez zmieniania strony.",
  "Click the badge to see every issue with its explanation.": "Kliknij odznakę, by zobaczyć każdy problem z objaśnieniem.",
  "“Fix all” applies the suggestions in one click.": "„Napraw wszystko” stosuje sugestie jednym kliknięciem.",
- "It also works in Romanian, the language with the deepest rules.": "Działa też po rumuńsku, w języku z najgłębszymi regułami."
+ "It also works in Romanian, the language with the deepest rules.": "Działa też po rumuńsku, w języku z najgłębszymi regułami.",
+ "TURBOCURSA is a pseudo-3D arcade racer written from scratch in Rust.": "TURBOCURSA to pseudo-3D’owa gra wyścigowa arcade napisana od zera w Rust.",
+ "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Ten film to prawdziwy silnik gry sterowany przez bota: każdą klatkę rysuje kod gry.",
+ "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Drogi, drzewa, niebo i banery punktów kontrolnych są generowane z ziarna etapu, więc każdy etap jest nowy.",
+ "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Krajobraz zmienia się wraz z drogą: gra ma dziewiętnaście generowanych krajobrazów.",
+ "Everything you see and hear is generated: there are no image or sound files.": "Wszystko, co widzisz i słyszysz, jest generowane: nie ma plików obrazu ani dźwięku."
 }
