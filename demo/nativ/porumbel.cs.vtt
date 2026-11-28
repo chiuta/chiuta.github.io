@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:15.432
+PORUMBEL přenáší fotografie z aplikace Open Camera ve vašem telefonu do složky v počítači a předává je programu LegatorOCR. Jeden malý program pro příkazový řádek; zde jsou jeho verze a příkazy.
+
+00:00:18.862 --> 00:00:33.012
+Nastavení je prostý textový soubor s řádky klíč rovná se hodnota; zde ukázkový soubor. Příkaz print-config ukáže platné nastavení, s přístupovým heslem zkráceným na první písmena.
+
+00:00:39.510 --> 00:00:52.352
+Synchronizovaná složka již obsahuje jednu starou fotografii. Při prvním spuštění PORUMBEL fotografie, které tam už jsou, nechá být a řekne to; zachytí se jen nové fotografie.
+
+00:00:57.345 --> 00:01:07.244
+Malý skript zastupuje synchronizační aplikaci v telefonu: kopíruje fotografie do sledované složky jednu po druhé, s delší pauzou uprostřed.
+
+00:01:12.185 --> 00:01:27.096
+PORUMBEL fotografie zachytí a seskupí do relací. Fotografie blízko sebe sdílejí složku pojmenovanou podle první; po pauze delší než čtyři vteřiny, což je ukázkové nastavení, začíná nová relace.
+
+00:01:34.176 --> 00:01:39.840
+Výsledek: dvě složky relací, každá s fotografiemi v pořadí focení.
+
+00:01:43.552 --> 00:01:56.527
+Příkaz doctor zkontroluje celé nastavení. Zde LegatorOCR není nainstalován, takže by se místo něj otevřela složka relace; nic program neblokuje, který je ve stadiu alfa.

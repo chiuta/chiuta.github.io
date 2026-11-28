@@ -1,16 +1,16 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:07.499
+00:00:00.400 --> 00:00:07.489
 VERIGA comprueba los enlaces de un sitio web. Aquí, un sitio pequeño de cinco archivos en el disco.
 
-00:00:08.963 --> 00:00:18.452
+00:00:10.053 --> 00:00:19.533
 Un solo comando recorre el sitio y busca también los archivos huérfanos. El código de salida 2 indica a los scripts que hay enlaces rotos.
 
-00:00:21.651 --> 00:00:27.935
+00:00:23.869 --> 00:00:30.153
 El informe de texto enumera primero los enlaces rotos. Aquí faltan una página y una imagen.
 
-00:00:30.696 --> 00:00:39.045
+00:00:33.719 --> 00:00:42.069
 El mismo resultado sale también como tabla CSV, listo para una hoja de cálculo. El archivo huérfano también aparece.
 
-00:00:41.609 --> 00:00:48.402
+00:00:46.144 --> 00:00:52.938
 El idioma de los informes se elige con la opción lang. Aquí, la misma comprobación, en inglés.

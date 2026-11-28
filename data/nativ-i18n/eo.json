@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR estas helpanto por tezoj, kiu laboras nur el via propra biblioteko. Jen tri studoj, kiel simplaj tekstaj dosieroj.",
+   "La komando ingest indeksas ilin loke, kune kun la bibliografio BibTeX. Nenio forlasas la komputilon.",
+   "La komando sources listigas la indeksitajn dokumentojn, ĉiu ligita al sia bibliografia enskribo.",
+   "La komando search redonas la kongruajn pasaĝojn kaj montras kiom da demandovortoj ĉiu kovras. Ĝi ne bezonas lingvan modelon.",
+   "Jen malneta eltiraĵo kun citaĵoj. Kelkaj asertoj fidele sekvas la fontojn, aliaj ne.",
+   "La komando audit kontrolas ĉiun citaĵon kontraŭ ĝia fonto. Troa aserto estas markita kiel nesubtenata, kaj mankanta ŝlosilo estas signalata. Ĝi estas mekanika kontrolo, ne pruvo.",
+   "La komando refs trovas citatajn ŝlosilojn, kiuj aperas nenie. Por generitaj respondoj TEZAUR bezonas lokan modelon, kiu ne estas montrata ĉi tie."
+  ],
+  "veriga": [
+   "VERIGA kontrolas la ligilojn de retejo. Jen malgranda retejo de kvin dosieroj sur disko.",
+   "Unu komando trairas la retejon kaj ankaŭ serĉas orfajn dosierojn. Elira kodo du diras al skriptoj, ke rompitaj ligiloj troviĝis.",
+   "La teksta raporto listigas unue la rompitajn ligilojn. Ĉi tie mankas paĝo kaj bildo.",
+   "La sama rezulto eliras ankaŭ kiel CSV-tabelo, preta por kalkultabelo. La orfa dosiero ankaŭ estas listigita.",
+   "La lingvo de la raportoj estas elektata per la opcio lang. Jen la sama kontrolo, en la angla."
+  ],
+  "legatorocr": [
+   "LegatorOCR igas skanitajn paĝojn serĉebla PDF. Jen tri bildoj kun iomete klinita teksto.",
+   "Unu komando korektas la klinon, legas la tekston per OCR, kaj skribas la PDF kaj tekstan dosieron. La tabelo de tempoj montras kien iras la tempo.",
+   "La rekonita teksto, paĝo post paĝo. La demonstraj bildoj estas generitaj, do la rezulto estas pura; realaj skanaĵoj estas pli malfacilaj.",
+   "La PDF havas tekstan tavolon, do oni povas serĉi kaj kopii. La programo funkcias loke, sen konto."
+  ],
+  "osatura": [
+   "OSATURA estas motoro de dudimensia skeleta animacio. La komando demo skribas kompletan ekzemplan projekton.",
+   "La komando check kompilas la projekton ĝuste kiel la bildigilo farus, kaj raportas ostojn, inversan kinematikon, tavolojn kaj kanalojn.",
+   "Ni bildigas unu kadron, unufoje kiel PNG-bildon kun desegnitaj ostoj, kaj unufoje kiel SVG-vektoron.",
+   "Eksporto skribas animitan GIF. Ĉio funkcias en la komandlinio, sen grafika interfaco. La projekto estas en alfa-stadio."
+  ],
+  "porumbel": [
+   "PORUMBEL portas fotojn de Open Camera en via telefono en dosierujon de via komputilo kaj transdonas ilin al LegatorOCR. Unu malgranda komandlinia programo; jen ĝia versio kaj komandoj.",
+   "Agordoj estas simpla teksta dosiero kun linioj de ŝlosilo egalas valoro; ĉi tie, demonstra dosiero. La komando print-config montras la efikajn agordojn, kun la alira pasvorto tranĉita al siaj unuaj literoj.",
+   "Sinkronigita dosierujo jam enhavas unu malnovan foton. Ĉe la unua rulo PORUMBEL lasas la jam ĉeestantajn fotojn kaj diras tion; nur novaj fotoj estas prenataj.",
+   "Malgranda skripto anstataŭas la sinkronigan aplikaĵon en la telefono: ĝi kopias fotojn en la gardatan dosierujon unu post unu, kun pli longa paŭzo meze.",
+   "PORUMBEL prenas la fotojn kaj grupigas ilin en seancojn. Proksimaj fotoj dividas dosierujon nomitan laŭ la unua; post paŭzo de pli ol kvar sekundoj, la demonstra agordo, komenciĝas nova seanco.",
+   "La rezulto: du seancaj dosierujoj, ĉiu kun siaj fotoj laŭ ordo de fotado.",
+   "La komando doctor kontrolas la tutan aranĝon. Ĉi tie LegatorOCR ne estas instalita, do la seanca dosierujo estus malfermita anstataŭe; nenio blokas la programon, kiu estas en alfa-stadio."
+  ]
+ },
+ "titles": {
+  "tezaur": "Loka esplora helpanto: indeksado, serĉo, kontrolo de citaĵoj",
+  "veriga": "Kontrolilo de ligiloj: trairas retejon kaj skribas raportojn",
+  "legatorocr": "Skanitaj paĝoj en serĉeblan PDF: purigo, OCR, eksporto",
+  "osatura": "Dudimensia skeleta animada motoro en la komandlinio",
+  "porumbel": "Telefonaj fotoj alvenas en vian komputilon mem, pretaj por LegatorOCR"
+ },
+ "ui": {
+  "title": "Denaskaj programoj: terminalaj demonstroj",
+  "lead": "Realaj terminalaj seancoj rulitaj sur malgrandaj demonstraj datumoj, kun subtekstoj en 27 lingvoj kaj laŭvola sinteza voĉo. Implicite senvoĉe, sen spurado, gastigite ĉi tie.",
+  "play": "Ludi",
+  "pause": "Paŭzo",
+  "restart": "Rekomenci",
+  "speed": "Rapido",
+  "voice": "Sinteza voĉo",
+  "subs": "Subtekstoj",
+  "lang": "Lingvo",
+  "cast": "Elŝuti .cast",
+  "vtt": "Subtekstoj .vtt",
+  "offline": "Senreta paĝo",
+  "video": "Video MP4",
+  "transcript": "Transskribo",
+  "tts": "La voĉo estas sintezita loke per espeak-ng (GPL-3.0); ĝi sonas mekanike kaj disponeblas en 23 el la 27 lingvoj (la aliaj havas nur subtekstojn).",
+  "note": "La ritmo estas redaktita por esti sekvebla; la teksto sur la ekrano estas la reala eligo de la programoj, kaj absolutaj vojoj estas mallongigitaj al /home/demo.",
+  "back": "Reen al demonstroj",
+  "term": "Terminalo (registraĵo)",
+  "ver": "versio",
+  "seek": "Pozicio",
+  "scene": "Sceno",
+  "of": "el",
+  "gh": "Fontkodo",
+  "all": "Ĉiuj denaskaj demonstroj",
+  "no_js": "Ĉi tiu paĝo bezonas JavaScript por ludi; la transskribo sube funkcias sen ĝi.",
+  "cmdhdr": "Rulitaj komandoj",
+  "auto": "Ĉiuj tradukoj en ĉi tiu paĝo estas aŭtomataj kaj ne estis reviziitaj de denaskaj parolantoj."
+ }
+}

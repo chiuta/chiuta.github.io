@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.762
+PORUMBEL telefonunuzdaki Open Camera fotoğraflarını bilgisayarınızdaki bir klasöre taşır ve LegatorOCR'ye verir. Küçük bir komut satırı programı; işte sürümü ve komutları.
+
+00:00:18.862 --> 00:00:34.412
+Ayarlar, anahtar eşittir değer satırlarından oluşan düz bir metin dosyasıdır; burada bir demo dosyası. print-config komutu geçerli ayarları gösterir, erişim parolası ilk harflerine kısaltılarak.
+
+00:00:39.510 --> 00:00:52.864
+Eşitlenen bir klasörde zaten bir eski fotoğraf var. İlk çalıştırmada PORUMBEL orada olan fotoğraflara dokunmaz ve bunu söyler; yalnızca yeni fotoğraflar alınır.
+
+00:00:57.345 --> 00:01:09.513
+Küçük bir betik, telefondaki eşitleme uygulamasının yerini tutar: fotoğrafları izlenen klasöre tek tek kopyalar, ortada daha uzun bir duraklamayla.
+
+00:01:12.185 --> 00:01:29.231
+PORUMBEL fotoğrafları alır ve oturumlar halinde gruplar. Birbirine yakın fotoğraflar ilkinin adını taşıyan bir klasörü paylaşır; dört saniyeyi aşan bir duraklamadan sonra, demo ayarı, yeni bir oturum başlar.
+
+00:01:34.176 --> 00:01:40.419
+Sonuç: her biri fotoğraflarını çekim sırasıyla tutan iki oturum klasörü.
+
+00:01:43.552 --> 00:01:58.536
+doctor komutu tüm kurulumu denetler. Burada LegatorOCR kurulu değil, bu yüzden bunun yerine oturum klasörü açılır; hiçbir şey programı engellemez, program alpha aşamasındadır.

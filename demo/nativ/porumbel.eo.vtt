@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.071
+PORUMBEL portas fotojn de Open Camera en via telefono en dosierujon de via komputilo kaj transdonas ilin al LegatorOCR. Unu malgranda komandlinia programo; jen ĝia versio kaj komandoj.
+
+00:00:18.862 --> 00:00:33.774
+Agordoj estas simpla teksta dosiero kun linioj de ŝlosilo egalas valoro; ĉi tie, demonstra dosiero. La komando print-config montras la efikajn agordojn, kun la alira pasvorto tranĉita al siaj unuaj literoj.
+
+00:00:39.510 --> 00:00:50.979
+Sinkronigita dosierujo jam enhavas unu malnovan foton. Ĉe la unua rulo PORUMBEL lasas la jam ĉeestantajn fotojn kaj diras tion; nur novaj fotoj estas prenataj.
+
+00:00:57.345 --> 00:01:07.940
+Malgranda skripto anstataŭas la sinkronigan aplikaĵon en la telefono: ĝi kopias fotojn en la gardatan dosierujon unu post unu, kun pli longa paŭzo meze.
+
+00:01:12.185 --> 00:01:26.299
+PORUMBEL prenas la fotojn kaj grupigas ilin en seancojn. Proksimaj fotoj dividas dosierujon nomitan laŭ la unua; post paŭzo de pli ol kvar sekundoj, la demonstra agordo, komenciĝas nova seanco.
+
+00:01:34.176 --> 00:01:39.842
+La rezulto: du seancaj dosierujoj, ĉiu kun siaj fotoj laŭ ordo de fotado.
+
+00:01:43.552 --> 00:01:57.472
+La komando doctor kontrolas la tutan aranĝon. Ĉi tie LegatorOCR ne estas instalita, do la seanca dosierujo estus malfermita anstataŭe; nenio blokas la programon, kiu estas en alfa-stadio.

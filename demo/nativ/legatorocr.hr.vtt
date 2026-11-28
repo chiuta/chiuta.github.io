@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.277
+LegatorOCR pretvara skenirane stranice u PDF za pretraživanje. Evo tri slike s blago nagnutim tekstom.
+
+00:00:12.757 --> 00:00:23.337
+Jedna naredba ispravlja nagib, čita tekst pomoću OCR-a i zapisuje PDF i tekstualnu datoteku. Tablica vremena pokazuje kamo odlazi vrijeme.
+
+00:00:28.432 --> 00:00:36.769
+Prepoznati tekst, stranicu po stranicu. Demo slike su generirane, pa je rezultat čist; pravi skenovi su teži.
+
+00:00:43.584 --> 00:00:50.767
+PDF ima sloj teksta, pa se može pretraživati i kopirati. Program radi lokalno, bez računa.

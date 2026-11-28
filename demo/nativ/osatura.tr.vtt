@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:07.282
+OSATURA 2D iskelet animasyon motorudur. demo komutu eksiksiz bir örnek proje yazar.
+
+00:00:11.093 --> 00:00:21.887
+check komutu projeyi tam olarak oluşturucunun yapacağı gibi derler ve kemikleri, ters kinematiği, katmanları ve kanalları bildirir.
+
+00:00:25.615 --> 00:00:34.565
+Bir kare oluşturuyoruz, bir kez kemikleri çizilmiş PNG görseli olarak, bir kez de SVG vektörü olarak.
+
+00:00:37.345 --> 00:00:47.491
+Export hareketli bir GIF yazar. Hepsi komut satırında çalışır, grafik arayüz yoktur. Proje alpha aşamasındadır.

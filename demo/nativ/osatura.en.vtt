@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:07.221
+00:00:00.400 --> 00:00:07.220
 OSATURA is a 2D skeletal animation engine. The demo command writes a complete example project.
 
-00:00:09.780 --> 00:00:18.614
+00:00:11.093 --> 00:00:19.928
 The check command compiles the project exactly as the renderer would, and reports bones, inverse kinematics, layers and channels.
 
-00:00:22.519 --> 00:00:29.162
+00:00:25.615 --> 00:00:32.258
 We render one frame, once as a PNG image with the bones drawn, and once as an SVG vector.
 
-00:00:32.350 --> 00:00:41.306
+00:00:37.345 --> 00:00:46.292
 Export writes an animated GIF. All of it runs on the command line, with no graphical interface. The project is at alpha stage.

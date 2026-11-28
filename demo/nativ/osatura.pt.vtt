@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:08.052
+00:00:00.400 --> 00:00:08.051
 O OSATURA é um motor de animação 2D com esqueleto. O comando demo escreve um projeto de exemplo completo.
 
-00:00:09.780 --> 00:00:18.817
+00:00:11.093 --> 00:00:20.131
 O comando check compila o projeto exatamente como o render e informa os ossos, a cinemática inversa, as camadas e os canais.
 
-00:00:22.519 --> 00:00:29.562
+00:00:25.615 --> 00:00:32.649
 Renderizamos um fotograma, uma vez em PNG com os ossos desenhados e outra como vetor SVG.
 
-00:00:32.350 --> 00:00:41.939
+00:00:37.345 --> 00:00:46.934
 A exportação escreve um GIF animado. Tudo corre na linha de comandos, sem interface gráfica. O projeto está em fase alfa.

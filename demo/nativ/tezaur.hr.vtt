@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.411
+TEZAUR je asistent za pisanje rada koji radi samo iz vaše vlastite knjižnice. Evo tri studije, kao obične tekstualne datoteke.
+
+00:00:15.779 --> 00:00:22.963
+Naredba ingest indeksira ih lokalno, zajedno s bibliografijom BibTeX. Ništa ne napušta računalo.
+
+00:00:27.167 --> 00:00:33.719
+Naredba sources navodi indeksirane dokumente, svaki povezan sa svojim unosom u bibliografiji.
+
+00:00:39.013 --> 00:00:46.849
+Search vraća odgovarajuće odlomke i pokazuje koliko pojmova upita svaki pokriva. Ne treba jezični model.
+
+00:00:52.462 --> 00:00:58.391
+Evo ulomka nacrta s citatima. Neke tvrdnje vjerno prate izvore, a druge ne.
+
+00:01:02.298 --> 00:01:15.966
+Naredba audit provjerava svaki citat prema njegovu izvoru. Pretjerana tvrdnja označava se kao nepotkrijepljena, a nedostajući ključ se prijavljuje. To je mehanička provjera, a ne dokaz.
+
+00:01:21.533 --> 00:01:30.947
+Naredba refs pronalazi citirane ključeve kojih nigdje nema. Za generirane odgovore TEZAUR treba lokalni model, koji ovdje nije prikazan.

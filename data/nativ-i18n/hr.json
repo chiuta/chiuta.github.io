@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR je asistent za pisanje rada koji radi samo iz vaše vlastite knjižnice. Evo tri studije, kao obične tekstualne datoteke.",
+   "Naredba ingest indeksira ih lokalno, zajedno s bibliografijom BibTeX. Ništa ne napušta računalo.",
+   "Naredba sources navodi indeksirane dokumente, svaki povezan sa svojim unosom u bibliografiji.",
+   "Search vraća odgovarajuće odlomke i pokazuje koliko pojmova upita svaki pokriva. Ne treba jezični model.",
+   "Evo ulomka nacrta s citatima. Neke tvrdnje vjerno prate izvore, a druge ne.",
+   "Naredba audit provjerava svaki citat prema njegovu izvoru. Pretjerana tvrdnja označava se kao nepotkrijepljena, a nedostajući ključ se prijavljuje. To je mehanička provjera, a ne dokaz.",
+   "Naredba refs pronalazi citirane ključeve kojih nigdje nema. Za generirane odgovore TEZAUR treba lokalni model, koji ovdje nije prikazan."
+  ],
+  "veriga": [
+   "VERIGA provjerava poveznice web-mjesta. Ovdje, malo web-mjesto od pet datoteka na disku.",
+   "Jedna naredba obilazi web-mjesto i traži i osiroćene datoteke. Izlazni kod 2 skriptama govori da su pronađene pokvarene poveznice.",
+   "Tekstualno izvješće najprije navodi pokvarene poveznice. Ovdje nedostaju jedna stranica i jedna slika.",
+   "Isti rezultat izlazi i kao CSV tablica, spremna za proračunsku tablicu. Navedena je i osiroćena datoteka.",
+   "Jezik izvješća bira se opcijom lang. Ovdje, ista provjera, na engleskom."
+  ],
+  "legatorocr": [
+   "LegatorOCR pretvara skenirane stranice u PDF za pretraživanje. Evo tri slike s blago nagnutim tekstom.",
+   "Jedna naredba ispravlja nagib, čita tekst pomoću OCR-a i zapisuje PDF i tekstualnu datoteku. Tablica vremena pokazuje kamo odlazi vrijeme.",
+   "Prepoznati tekst, stranicu po stranicu. Demo slike su generirane, pa je rezultat čist; pravi skenovi su teži.",
+   "PDF ima sloj teksta, pa se može pretraživati i kopirati. Program radi lokalno, bez računa."
+  ],
+  "osatura": [
+   "OSATURA je pogon za 2D skeletnu animaciju. Naredba demo zapisuje potpun primjer projekta.",
+   "Naredba check prevodi projekt točno kao što bi ga renderer, i izvještava o kostima, inverznoj kinematici, slojevima i kanalima.",
+   "Renderiramo jedan kadar, jednom kao PNG sliku s ucrtanim kostima, a jednom kao SVG vektor.",
+   "Export zapisuje animirani GIF. Sve radi u naredbenom retku, bez grafičkog sučelja. Projekt je u alpha fazi."
+  ],
+  "porumbel": [
+   "PORUMBEL prenosi fotografije iz aplikacije Open Camera na vašem telefonu u mapu na računalu i predaje ih programu LegatorOCR. Mali program naredbenog retka; evo njegove inačice i naredbi.",
+   "Postavke su obična tekstualna datoteka s retcima ključ jednako vrijednost; ovdje, demo datoteka. Naredba print-config prikazuje stvarne postavke, a lozinka za pristup skraćena je na prva slova.",
+   "Sinkronizirana mapa već sadrži jednu staru fotografiju. Pri prvom pokretanju PORUMBEL ostavlja fotografije koje su već tu i to kaže; preuzimaju se samo nove fotografije.",
+   "Mala skripta zamjenjuje aplikaciju za sinkronizaciju na telefonu: kopira fotografije u nadziranu mapu jednu po jednu, s dužom stankom usred.",
+   "PORUMBEL preuzima fotografije i grupira ih u sesije. Fotografije blizu jedna drugoj dijele mapu nazvanu po prvoj; nakon stanke dulje od četiri sekunde, što je demo postavka, počinje nova sesija.",
+   "Rezultat: dvije mape sesija, svaka sa svojim fotografijama redoslijedom snimanja.",
+   "Naredba doctor provjerava cijelu postavku. Ovdje LegatorOCR nije instaliran, pa bi se umjesto njega otvorila mapa sesije; ništa ne blokira program, koji je u alpha fazi."
+  ]
+ },
+ "titles": {
+  "tezaur": "Lokalni istraživački asistent: indeksiranje, pretraživanje, revizija citata",
+  "veriga": "Provjera poveznica: obilazi web-mjesto i piše izvješća",
+  "legatorocr": "Skenirane stranice u PDF za pretraživanje: čišćenje, OCR, izvoz",
+  "osatura": "Skeletni 2D pogon za animaciju u naredbenom retku",
+  "porumbel": "Fotografije s telefona same stižu na računalo, spremne za LegatorOCR"
+ },
+ "ui": {
+  "title": "Nativni programi: demo videi iz terminala",
+  "lead": "Prave terminalske sesije na malim demo podacima, s titlovima na 27 jezika i neobaveznim sintetičkim glasom. Zadano bez zvuka, bez praćenja, smješteno ovdje.",
+  "play": "Reproduciraj",
+  "pause": "Pauza",
+  "restart": "Ponovno",
+  "speed": "Brzina",
+  "voice": "Sintetički glas",
+  "subs": "Titlovi",
+  "lang": "Jezik",
+  "cast": "Preuzmi .cast",
+  "vtt": "Titlovi .vtt",
+  "offline": "Izvanmrežna stranica",
+  "video": "Video MP4",
+  "transcript": "Transkript",
+  "tts": "Glas se lokalno sintetizira pomoću espeak-ng (GPL-3.0); zvuči mehanički i dostupan je na 23 od 27 jezika (ostali imaju samo titlove).",
+  "note": "Tempo je montiran da se može pratiti; tekst na zaslonu je stvarni ispis programa, a apsolutne putanje skraćene su na /home/demo.",
+  "back": "Natrag na demo videe",
+  "term": "Terminal (snimka)",
+  "ver": "inačica",
+  "seek": "Položaj",
+  "scene": "Scena",
+  "of": "od",
+  "gh": "Izvorni kod",
+  "all": "Svi nativni demo videi",
+  "no_js": "Ova stranica treba JavaScript za reprodukciju; transkript ispod radi i bez njega.",
+  "cmdhdr": "Pokrenute naredbe",
+  "auto": "Svi prijevodi na ovoj stranici su automatski i nisu ih pregledali izvorni govornici."
+ }
+}

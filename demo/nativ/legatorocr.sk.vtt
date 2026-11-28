@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.855
+LegatorOCR mení skenované strany na PDF s vyhľadávaním. Tu sú tri obrázky s mierne naklonenou stranou textu.
+
+00:00:12.757 --> 00:00:23.019
+Jeden príkaz opraví sklon, prečíta text pomocou OCR a zapíše PDF a textový súbor. Tabuľka časov ukazuje, kam ide čas.
+
+00:00:28.432 --> 00:00:37.842
+Rozpoznaný text, strana po strane. Ukážkové obrázky sú generované, takže výsledok je čistý; skutočné skeny sú ťažšie.
+
+00:00:43.584 --> 00:00:51.733
+PDF má textovú vrstvu, takže sa dá prehľadávať a kopírovať. Program beží lokálne, bez účtu.

@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.015
+TEZAUR to asystent pracy dyplomowej, który działa wyłącznie na Twojej własnej bibliotece. Oto trzy opracowania, jako zwykłe pliki tekstowe.
+
+00:00:15.779 --> 00:00:23.935
+Polecenie ingest indeksuje je lokalnie, razem z bibliografią BibTeX. Nic nie opuszcza komputera.
+
+00:00:27.167 --> 00:00:35.198
+Polecenie sources wylicza zaindeksowane dokumenty, każdy powiązany ze swoim wpisem bibliograficznym.
+
+00:00:39.013 --> 00:00:49.796
+Polecenie search zwraca pasujące fragmenty i pokazuje, ile terminów zapytania pokrywa każdy z nich. Nie potrzebuje modelu językowego.
+
+00:00:52.462 --> 00:00:59.325
+Oto fragment szkicu z cytowaniami. Niektóre twierdzenia są wierne źródłom, inne nie.
+
+00:01:02.298 --> 00:01:17.980
+Polecenie audit sprawdza każde cytowanie ze źródłem. Twierdzenie wykraczające poza źródło jest oznaczone jako niepoparte, a brakujący klucz zostaje zgłoszony. To kontrola mechaniczna, nie dowód.
+
+00:01:21.533 --> 00:01:33.779
+Polecenie refs znajduje cytowane klucze, które nigdzie nie występują. Do generowania odpowiedzi TEZAUR potrzebuje lokalnego modelu, którego tu nie pokazano.

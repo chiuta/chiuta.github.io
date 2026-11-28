@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.726
+TEZAUR yalnızca kendi kitaplığınızdan çalışan bir tez asistanıdır. İşte düz metin dosyaları olarak üç çalışma.
+
+00:00:15.779 --> 00:00:25.059
+ingest komutu bunları BibTeX kaynakçasıyla birlikte yerel olarak dizinler. Hiçbir şey bilgisayardan çıkmaz.
+
+00:00:27.167 --> 00:00:33.917
+sources komutu dizinlenen belgeleri listeler, her biri kaynakça girdisine bağlıdır.
+
+00:00:39.013 --> 00:00:48.423
+search eşleşen pasajları getirir ve her birinin kaç sorgu terimini kapsadığını gösterir. Dil modeli gerektirmez.
+
+00:00:52.462 --> 00:00:59.988
+İşte alıntılı bir taslak parçası. Bazı iddialar kaynaklara sadıktır, bazıları değildir.
+
+00:01:02.298 --> 00:01:16.525
+audit komutu her alıntıyı kaynağıyla karşılaştırır. Aşırı bir iddia desteklenmiyor diye işaretlenir ve eksik bir anahtar bildirilir. Bu mekanik bir denetimdir, kanıt değildir.
+
+00:01:21.533 --> 00:01:32.923
+refs komutu hiçbir yerde bulunmayan atıf anahtarlarını bulur. Üretilen yanıtlar için TEZAUR yerel bir model gerektirir, burada gösterilmiyor.

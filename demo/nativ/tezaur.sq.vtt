@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.173
+TEZAUR është një asistent tezash që punon vetëm nga biblioteka juaj. Ja tri studime, si skedarë teksti të thjeshtë.
+
+00:00:15.779 --> 00:00:23.875
+Komanda ingest i indekson lokalisht, së bashku me bibliografinë BibTeX. Asgjë nuk del nga kompjuteri.
+
+00:00:27.167 --> 00:00:34.576
+Komanda sources liston dokumentet e indeksuara, secilin të lidhur me hyrjen e vet në bibliografi.
+
+00:00:39.013 --> 00:00:48.692
+Komanda search kthen pasazhet që përputhen dhe tregon sa terma të kërkimit mbulon secili. Nuk ka nevojë për model gjuhësor.
+
+00:00:52.462 --> 00:00:59.278
+Ja një copë drafti me citime. Disa pretendime janë besnike ndaj burimeve, të tjerat jo.
+
+00:01:02.298 --> 00:01:16.418
+Komanda audit kontrollon çdo citim kundrejt burimit të tij. Një pretendim i tepruar shënohet si i pambështetur, dhe një çelës që mungon sinjalizohet. Është kontroll mekanik, jo provë.
+
+00:01:21.533 --> 00:01:32.355
+Komanda refs gjen çelësat e cituar që nuk shfaqen askund. Për përgjigje të gjeneruara TEZAUR kërkon një model lokal, që nuk shfaqet këtu.

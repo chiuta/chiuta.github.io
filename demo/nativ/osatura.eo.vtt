@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.207
+OSATURA estas motoro de dudimensia skeleta animacio. La komando demo skribas kompletan ekzemplan projekton.
+
+00:00:11.093 --> 00:00:20.971
+La komando check kompilas la projekton ĝuste kiel la bildigilo farus, kaj raportas ostojn, inversan kinematikon, tavolojn kaj kanalojn.
+
+00:00:25.615 --> 00:00:33.628
+Ni bildigas unu kadron, unufoje kiel PNG-bildon kun desegnitaj ostoj, kaj unufoje kiel SVG-vektoron.
+
+00:00:37.345 --> 00:00:46.993
+Eksporto skribas animitan GIF. Ĉio funkcias en la komandlinio, sen grafika interfaco. La projekto estas en alfa-stadio.

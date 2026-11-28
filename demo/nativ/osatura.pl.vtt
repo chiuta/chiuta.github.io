@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.558
+OSATURA to silnik animacji szkieletowej 2D. Polecenie demo zapisuje kompletny przykładowy projekt.
+
+00:00:11.093 --> 00:00:22.107
+Polecenie check kompiluje projekt dokładnie tak, jak zrobiłby to renderer, i raportuje kości, kinematykę odwrotną, warstwy i kanały.
+
+00:00:25.615 --> 00:00:33.409
+Renderujemy jedną klatkę, raz jako obraz PNG z narysowanymi kośćmi, raz jako wektor SVG.
+
+00:00:37.345 --> 00:00:47.635
+Eksport zapisuje animowany GIF. Wszystko działa w wierszu poleceń, bez interfejsu graficznego. Projekt jest na etapie alfa.

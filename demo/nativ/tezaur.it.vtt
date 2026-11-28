@@ -3,20 +3,20 @@ WEBVTT
 00:00:00.400 --> 00:00:08.275
 TEZAUR è un assistente per la tesi che lavora solo con la tua biblioteca. Ecco tre studi, come semplici file di testo.
 
-00:00:12.394 --> 00:00:20.368
+00:00:15.779 --> 00:00:23.752
 Il comando ingest li indicizza in locale, insieme alla bibliografia in formato BibTeX. Nulla lascia il computer.
 
-00:00:23.605 --> 00:00:30.781
+00:00:27.167 --> 00:00:34.343
 Il comando sources elenca i documenti indicizzati, ciascuno collegato alla propria voce bibliografica.
 
-00:00:33.398 --> 00:00:42.657
+00:00:39.013 --> 00:00:48.272
 La ricerca restituisce i passaggi corrispondenti e mostra quanti termini della domanda ciascuno copre. Non serve alcun modello linguistico.
 
-00:00:44.466 --> 00:00:51.518
+00:00:52.462 --> 00:00:59.527
 Ecco un estratto di bozza con citazioni. Alcune affermazioni sono fedeli alle fonti, altre no.
 
-00:00:53.610 --> 00:01:07.787
+00:01:02.298 --> 00:01:16.475
 Il comando audit verifica ogni citazione rispetto alla sua fonte. Un'affermazione troppo ampia è segnata come non supportata, e una chiave inesistente è segnalata. È un controllo meccanico, non una prova.
 
-00:01:09.870 --> 00:01:20.651
+00:01:21.533 --> 00:01:32.314
 Il comando refs trova le chiavi citate che non compaiono da nessuna parte. Per le risposte generate, TEZAUR richiede un modello locale, che qui non viene mostrato.

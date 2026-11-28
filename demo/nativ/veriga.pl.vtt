@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:06.599
+VERIGA sprawdza linki witryny. Tutaj mała witryna z pięciu plików na dysku.
+
+00:00:10.053 --> 00:00:20.792
+Jedno polecenie przeszukuje witrynę i szuka też plików osieroconych. Kod wyjścia 2 informuje skrypty, że znaleziono uszkodzone linki.
+
+00:00:23.869 --> 00:00:30.362
+Raport tekstowy wylicza najpierw uszkodzone linki. Tutaj brakuje strony i obrazu.
+
+00:00:33.719 --> 00:00:43.949
+Ten sam wynik wychodzi także jako tabela CSV, gotowa do arkusza kalkulacyjnego. Plik osierocony jest również wymieniony.
+
+00:00:46.144 --> 00:00:52.981
+Język raportów wybiera się opcją lang. Tutaj ta sama kontrola, po angielsku.

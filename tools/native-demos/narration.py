@@ -254,3 +254,19 @@ UI = {
  'de': dict(title='Native Programme: Terminal-Vorführungen', lead='Echte Terminal-Sitzungen mit kleinen Demodaten, mit Untertiteln in 8 Sprachen und optionaler synthetischer Stimme. Standardmäßig stumm, ohne Tracking, hier gehostet.', play='Abspielen', pause='Pause', restart='Von vorn', speed='Tempo', voice='Synthetische Stimme', subs='Untertitel', lang='Sprache', cast='.cast herunterladen', vtt='Untertitel .vtt', offline='Offline-Seite', video='MP4-Video', transcript='Transkript', auto='Die Übersetzungen {langs} sind automatisch und warten auf Prüfung durch Muttersprachler.', rev='Von Muttersprachlern geprüft: {list}.', tts='Die Stimme wird lokal mit espeak-ng (GPL-3.0) erzeugt; sie klingt mechanisch, funktioniert aber in allen 8 Sprachen.', note='Das Tempo ist zum Mitlesen geschnitten; der Text auf dem Bildschirm ist die echte Ausgabe der Programme, absolute Pfade sind zu /home/demo gekürzt.', back='Zurück zu den Demos', term='Terminal (Aufzeichnung)', ver='Version', seek='Position', scene='Szene', of='von', gh='Quellcode', all='Alle nativen Demos', no_js='Diese Seite braucht JavaScript zum Abspielen; das Transkript unten funktioniert ohne.', cmdhdr='Ausgeführte Befehle'),
  'hu': dict(title='Natív programok: terminálbemutatók', lead='Valódi terminál-munkamenetek kis demóadatokon, 8 nyelvű felirattal és opcionális szintetikus hanggal. Alapértelmezés szerint hang nélkül, követés nélkül, itt tárolva.', play='Lejátszás', pause='Szünet', restart='Elölről', speed='Sebesség', voice='Szintetikus hang', subs='Feliratok', lang='Nyelv', cast='.cast letöltése', vtt='Felirat .vtt', offline='Offline oldal', video='MP4 videó', transcript='Átirat', auto='A(z) {langs} fordítások automatikusak, anyanyelvi ellenőrzésre várnak.', rev='Anyanyelvi beszélők ellenőrizték: {list}.', tts='A hangot helyben, az espeak-ng (GPL-3.0) állítja elő; gépiesen szól, de mind a 8 nyelven működik.', note='A tempó a követhetőség kedvéért szerkesztett; a képernyőn a programok valódi kimenete látszik, az abszolút útvonalak /home/demo-ra rövidítettek.', back='Vissza a demókhoz', term='Terminál (felvétel)', ver='verzió', seek='Pozíció', scene='Jelenet', of='/', gh='Forráskód', all='Az összes natív demó', no_js='Az oldal lejátszáshoz JavaScriptet igényel; az alábbi átirat nélküle is működik.', cmdhdr='Futtatott parancsok'),
 }
+
+
+# ---- limbi suplimentare (19): data/nativ-i18n/<lg>.json = {narr: {program: [..]}, titles: {program: ..}, ui: {..}}.
+# Toate sunt traduceri AUTOMATE, fără revizie nativă (nu intră în registrul de revizuiri, care acoperă doar cele 8 limbi de bază).
+import json as _json, pathlib as _pl
+CORE = list(LANGS)
+_X = _pl.Path(__file__).resolve().parents[2] / 'data' / 'nativ-i18n'
+EXTRA = sorted(p.stem for p in _X.glob('*.json')) if _X.exists() else []
+for _l in EXTRA:
+    _d = _json.loads((_X / (_l + '.json')).read_text(encoding='utf8'))
+    for _slug, _lst in _d['narr'].items():
+        assert len(_lst) == len(NARR[_slug]), (_l, _slug)
+        for _i, _t in enumerate(_lst): NARR[_slug][_i][_l] = _t
+    for _slug, _t in _d['titles'].items(): TITLES[_slug][1][_l] = _t
+    UI[_l] = dict(_d['ui']); UI[_l].setdefault('rev', '')
+LANGS = CORE + EXTRA

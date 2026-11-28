@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR yalnızca kendi kitaplığınızdan çalışan bir tez asistanıdır. İşte düz metin dosyaları olarak üç çalışma.",
+   "ingest komutu bunları BibTeX kaynakçasıyla birlikte yerel olarak dizinler. Hiçbir şey bilgisayardan çıkmaz.",
+   "sources komutu dizinlenen belgeleri listeler, her biri kaynakça girdisine bağlıdır.",
+   "search eşleşen pasajları getirir ve her birinin kaç sorgu terimini kapsadığını gösterir. Dil modeli gerektirmez.",
+   "İşte alıntılı bir taslak parçası. Bazı iddialar kaynaklara sadıktır, bazıları değildir.",
+   "audit komutu her alıntıyı kaynağıyla karşılaştırır. Aşırı bir iddia desteklenmiyor diye işaretlenir ve eksik bir anahtar bildirilir. Bu mekanik bir denetimdir, kanıt değildir.",
+   "refs komutu hiçbir yerde bulunmayan atıf anahtarlarını bulur. Üretilen yanıtlar için TEZAUR yerel bir model gerektirir, burada gösterilmiyor."
+  ],
+  "veriga": [
+   "VERIGA bir web sitesinin bağlantılarını denetler. Burada diskte beş dosyalık küçük bir site.",
+   "Tek komut siteyi tarar ve yetim dosyaları da arar. Çıkış kodu 2, betiklere bozuk bağlantı bulunduğunu bildirir.",
+   "Metin raporu önce bozuk bağlantıları listeler. Burada bir sayfa ve bir görsel eksik.",
+   "Aynı sonuç, elektronik tabloya hazır bir CSV tablosu olarak da çıkar. Yetim dosya da listelenir.",
+   "Raporların dili lang seçeneğiyle seçilir. Burada aynı denetim, İngilizce."
+  ],
+  "legatorocr": [
+   "LegatorOCR taranmış sayfaları aranabilir bir PDF'e dönüştürür. İşte metni hafifçe eğik üç görsel.",
+   "Tek komut eğikliği düzeltir, metni OCR ile okur ve PDF ile bir metin dosyası yazar. Süre tablosu zamanın nereye gittiğini gösterir.",
+   "Tanınan metin, sayfa sayfa. Demo görselleri üretilmiştir, bu yüzden sonuç temizdir; gerçek taramalar daha zordur.",
+   "PDF'in bir metin katmanı vardır, bu yüzden aranabilir ve kopyalanabilir. Program yerel çalışır, hesap gerektirmez."
+  ],
+  "osatura": [
+   "OSATURA 2D iskelet animasyon motorudur. demo komutu eksiksiz bir örnek proje yazar.",
+   "check komutu projeyi tam olarak oluşturucunun yapacağı gibi derler ve kemikleri, ters kinematiği, katmanları ve kanalları bildirir.",
+   "Bir kare oluşturuyoruz, bir kez kemikleri çizilmiş PNG görseli olarak, bir kez de SVG vektörü olarak.",
+   "Export hareketli bir GIF yazar. Hepsi komut satırında çalışır, grafik arayüz yoktur. Proje alpha aşamasındadır."
+  ],
+  "porumbel": [
+   "PORUMBEL telefonunuzdaki Open Camera fotoğraflarını bilgisayarınızdaki bir klasöre taşır ve LegatorOCR'ye verir. Küçük bir komut satırı programı; işte sürümü ve komutları.",
+   "Ayarlar, anahtar eşittir değer satırlarından oluşan düz bir metin dosyasıdır; burada bir demo dosyası. print-config komutu geçerli ayarları gösterir, erişim parolası ilk harflerine kısaltılarak.",
+   "Eşitlenen bir klasörde zaten bir eski fotoğraf var. İlk çalıştırmada PORUMBEL orada olan fotoğraflara dokunmaz ve bunu söyler; yalnızca yeni fotoğraflar alınır.",
+   "Küçük bir betik, telefondaki eşitleme uygulamasının yerini tutar: fotoğrafları izlenen klasöre tek tek kopyalar, ortada daha uzun bir duraklamayla.",
+   "PORUMBEL fotoğrafları alır ve oturumlar halinde gruplar. Birbirine yakın fotoğraflar ilkinin adını taşıyan bir klasörü paylaşır; dört saniyeyi aşan bir duraklamadan sonra, demo ayarı, yeni bir oturum başlar.",
+   "Sonuç: her biri fotoğraflarını çekim sırasıyla tutan iki oturum klasörü.",
+   "doctor komutu tüm kurulumu denetler. Burada LegatorOCR kurulu değil, bu yüzden bunun yerine oturum klasörü açılır; hiçbir şey programı engellemez, program alpha aşamasındadır."
+  ]
+ },
+ "titles": {
+  "tezaur": "Yerel araştırma asistanı: dizinleme, arama, alıntı denetimi",
+  "veriga": "Bağlantı denetleyicisi: bir siteyi tarar ve rapor yazar",
+  "legatorocr": "Taranmış sayfalardan aranabilir PDF'e: temizleme, OCR, dışa aktarma",
+  "osatura": "Komut satırında iskelet tabanlı 2D animasyon motoru",
+  "porumbel": "Telefon fotoğrafları kendiliğinden bilgisayarınıza ulaşır, LegatorOCR'ye hazır"
+ },
+ "ui": {
+  "title": "Yerel programlar: terminal demoları",
+  "lead": "Küçük demo verileriyle çalıştırılan gerçek terminal oturumları, 27 dilde altyazılı ve isteğe bağlı sentetik sesli. Varsayılan olarak sessiz, izleme yok, burada barındırılır.",
+  "play": "Oynat",
+  "pause": "Duraklat",
+  "restart": "Yeniden başlat",
+  "speed": "Hız",
+  "voice": "Sentetik ses",
+  "subs": "Altyazılar",
+  "lang": "Dil",
+  "cast": ".cast indir",
+  "vtt": "Altyazılar .vtt",
+  "offline": "Çevrimdışı sayfa",
+  "video": "Video MP4",
+  "transcript": "Döküm",
+  "tts": "Ses yerel olarak espeak-ng (GPL-3.0) ile sentezlenir; mekanik duyulur ve 27 dilin 23'ünde bulunur (diğerlerinde yalnızca altyazı vardır).",
+  "note": "Hız, takip edilebilir olması için düzenlenmiştir; ekrandaki metin programların gerçek çıktısıdır ve mutlak yollar /home/demo olarak kısaltılmıştır.",
+  "back": "Demolara dön",
+  "term": "Terminal (kayıt)",
+  "ver": "sürüm",
+  "seek": "Konum",
+  "scene": "Sahne",
+  "of": "/",
+  "gh": "Kaynak kod",
+  "all": "Tüm yerel demolar",
+  "no_js": "Bu sayfanın oynatılması için JavaScript gerekir; aşağıdaki döküm onsuz da çalışır.",
+  "cmdhdr": "Çalıştırılan komutlar",
+  "auto": "Bu sayfadaki tüm çeviriler otomatiktir ve anadili konuşurlarca gözden geçirilmemiştir."
+ }
+}
