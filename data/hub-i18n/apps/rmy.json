@@ -1272,7 +1272,7 @@
     "koretori",
     "ekstensia"
    ],
-   "line": "Koretori ando browseri so dikhel e ramosaripe, gramatika, punktuacia thaj tipografia pe tiro korkoro kompjuteri: bi konto, bi server, bi telemetria. Maj dungo vaš o romano.",
+   "line": "Koretori ando browseri so dikhel e ramosaripe, gramatika, punktuacia thaj tipografia pe tiro korkoro kompjuteri: bi konto, bi server, bi telemetria. Sa maj dungo vaš o romano.",
    "detail": "Jek ekstensia vaš Chromium thaj Firefox (o Safari build na si probime), ramo katar o zero bi kodo, regule vaj datura katar LanguageTool vaj aver koretori. Kerel buči ande textarea, input thaj contenteditable thana thaj kheldel e ćirdimata bi te paruvel e pagina. Arakhel e čhib pe sako paragrafo, thovel pale e diakritike (ro, fr, es, pt) numa kana o pačipe si jekhutno, thaj si le dungo romane regule (zarnako-tele ș/ț, “să/sa”, “într-un”, o zarno angle “dar/însă”). Personalo lekšikono, korkore regule, kontrolo vaš sako sajto, importo e Hunspell lekšikonenqo. Opcionalo paruvipe e tekstosqo e jek lokalo modelosa (numa localhost, na si startime pe default). Interfejso ande 25 čhiba. Verzia 0.4; licenca MIT."
   }
  }

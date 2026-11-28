@@ -1273,7 +1273,7 @@
     "kengeytme"
    ],
    "line": "Imlâ, grammatika, noqtalama ve tipografiyanı toğrudan kompüteriñizde teşkergen brauzer tüzeticisi: hesap yoq, server yoq, telemetriya yoq. Romen tili içün eñ teren.",
-   "detail": "Chromium ve Firefox içün kengeytme (Safari nusqası sınalmağan), LanguageTool'dan yaki diger teşkericiden kod, qaide yaki veri almadan, evelden yazılğan. textarea, input ve contenteditable sahalarında çalışa ve saifeni deñiştirmeden astını çize. Tilni abzac boyunca tanıy, diakritikanı (ro, fr, es, pt) faqat tüzetüv añlaşıqlı olğanda qaytara ve teren Romen qaideleri bar (comma-below ș/ț, “să/sa”, “într-un”, “dar/însă” aldındaki vergül). Şahsiy lugat, öz qaideler, saytqa köre almaştırğıç, Hunspell lugatlarını ithal etüv. İstege köre yerli model vastasınen yañıdan yazuv (faqat localhost, ögünden qapalı). Interfeys 25 tilde. 0.4 nusqası; MIT lisenziyası."
+   "detail": "Chromium ve Firefox içün kengeytme (Safari nusqası sınalmağan), LanguageTool'dan yaki diger teşkericiden kod, qaide yaki veri almadan, sıfırdan yazılğan. textarea, input ve contenteditable sahalarında çalışa ve saifeni deñiştirmeden astını çize. Tilni abzac boyunca tanıy, diakritikanı (ro, fr, es, pt) faqat tüzetüv añlaşıqlı olğanda qaytara ve teren Romen qaideleri bar (comma-below ș/ț, “să/sa”, “într-un”, “dar/însă” aldındaki vergül). Şahsiy lugat, öz qaideler, saytqa köre almaştırğıç, Hunspell lugatlarını ithal etüv. İstege köre yerli model vastasınen yañıdan yazuv (faqat localhost, ögünden qapalı). Interfeys 25 tilde. 0.4 nusqası; MIT lisenziyası."
   }
  }
 }
