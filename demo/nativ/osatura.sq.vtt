@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.250
+OSATURA është një motor animacioni skeletor 2D. Komanda demo shkruan një projekt shembull të plotë.
+
+00:00:11.093 --> 00:00:20.794
+Komanda check e përpilon projektin saktësisht si renderuesi dhe raporton kockat, kinematikën e kundërt, shtresat dhe kanalet.
+
+00:00:25.615 --> 00:00:33.485
+Rendërojmë një kuadër, një herë si imazh PNG me kockat e vizatuara dhe një herë si vektor SVG.
+
+00:00:37.345 --> 00:00:47.274
+Export shkruan një GIF të animuar. Gjithçka punon në linjën e komandës, pa ndërfaqe grafike. Projekti është në fazën alfa.

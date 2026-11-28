@@ -3,14 +3,14 @@ WEBVTT
 00:00:00.400 --> 00:00:07.530
 A VERIGA egy webhely hivatkozásait ellenőrzi. Itt egy kis, ötfájlos webhely van a lemezen.
 
-00:00:08.963 --> 00:00:20.401
+00:00:10.053 --> 00:00:21.491
 Egyetlen parancs bejárja a webhelyet, és az árva fájlokat is keresi. A 2-es kilépési kód jelzi a szkripteknek, hogy törött hivatkozások vannak.
 
-00:00:21.651 --> 00:00:29.445
+00:00:23.869 --> 00:00:31.664
 A szöveges jelentés először a törött hivatkozásokat sorolja fel. Itt egy oldal és egy kép hiányzik.
 
-00:00:30.696 --> 00:00:40.359
+00:00:33.719 --> 00:00:43.382
 Ugyanez az eredmény CSV táblázatként is elkészül, táblázatkezelőben megnyitható. Az árva fájl is szerepel benne.
 
-00:00:41.609 --> 00:00:48.462
+00:00:46.144 --> 00:00:52.997
 A jelentések nyelvét a lang kapcsolóval lehet megadni. Itt ugyanez az ellenőrzés angolul.

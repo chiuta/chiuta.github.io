@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:06.918
+VERIGA kontrolas la ligilojn de retejo. Jen malgranda retejo de kvin dosieroj sur disko.
+
+00:00:10.053 --> 00:00:19.516
+Unu komando trairas la retejon kaj ankaŭ serĉas orfajn dosierojn. Elira kodo du diras al skriptoj, ke rompitaj ligiloj troviĝis.
+
+00:00:23.869 --> 00:00:30.063
+La teksta raporto listigas unue la rompitajn ligilojn. Ĉi tie mankas paĝo kaj bildo.
+
+00:00:33.719 --> 00:00:42.449
+La sama rezulto eliras ankaŭ kiel CSV-tabelo, preta por kalkultabelo. La orfa dosiero ankaŭ estas listigita.
+
+00:00:46.144 --> 00:00:53.162
+La lingvo de la raportoj estas elektata per la opcio lang. Jen la sama kontrolo, en la angla.

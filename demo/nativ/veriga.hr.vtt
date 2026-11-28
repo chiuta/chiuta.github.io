@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:06.996
+VERIGA provjerava poveznice web-mjesta. Ovdje, malo web-mjesto od pet datoteka na disku.
+
+00:00:10.053 --> 00:00:19.377
+Jedna naredba obilazi web-mjesto i traži i osiroćene datoteke. Izlazni kod 2 skriptama govori da su pronađene pokvarene poveznice.
+
+00:00:23.869 --> 00:00:31.353
+Tekstualno izvješće najprije navodi pokvarene poveznice. Ovdje nedostaju jedna stranica i jedna slika.
+
+00:00:33.719 --> 00:00:42.232
+Isti rezultat izlazi i kao CSV tablica, spremna za proračunsku tablicu. Navedena je i osiroćena datoteka.
+
+00:00:46.144 --> 00:00:52.028
+Jezik izvješća bira se opcijom lang. Ovdje, ista provjera, na engleskom.

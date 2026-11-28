@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.198
+LegatorOCR zamienia zeskanowane strony w przeszukiwalny PDF. Oto trzy obrazy z lekko przechylonym tekstem.
+
+00:00:12.757 --> 00:00:24.348
+Jedno polecenie prostuje pochylenie, odczytuje tekst przez OCR i zapisuje PDF oraz plik tekstowy. Tabela czasów pokazuje, gdzie ucieka czas.
+
+00:00:28.432 --> 00:00:39.168
+Rozpoznany tekst, strona po stronie. Obrazy demonstracyjne są wygenerowane, więc wynik jest czysty; prawdziwe skany są trudniejsze.
+
+00:00:43.584 --> 00:00:52.039
+PDF ma warstwę tekstową, więc można w nim szukać i kopiować. Program działa lokalnie, bez konta.

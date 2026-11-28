@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.768
+TEZAUR estas helpanto por tezoj, kiu laboras nur el via propra biblioteko. Jen tri studoj, kiel simplaj tekstaj dosieroj.
+
+00:00:15.779 --> 00:00:23.407
+La komando ingest indeksas ilin loke, kune kun la bibliografio BibTeX. Nenio forlasas la komputilon.
+
+00:00:27.167 --> 00:00:34.157
+La komando sources listigas la indeksitajn dokumentojn, ĉiu ligita al sia bibliografia enskribo.
+
+00:00:39.013 --> 00:00:47.549
+La komando search redonas la kongruajn pasaĝojn kaj montras kiom da demandovortoj ĉiu kovras. Ĝi ne bezonas lingvan modelon.
+
+00:00:52.462 --> 00:00:59.137
+Jen malneta eltiraĵo kun citaĵoj. Kelkaj asertoj fidele sekvas la fontojn, aliaj ne.
+
+00:01:02.298 --> 00:01:16.049
+La komando audit kontrolas ĉiun citaĵon kontraŭ ĝia fonto. Troa aserto estas markita kiel nesubtenata, kaj mankanta ŝlosilo estas signalata. Ĝi estas mekanika kontrolo, ne pruvo.
+
+00:01:21.533 --> 00:01:32.084
+La komando refs trovas citatajn ŝlosilojn, kiuj aperas nenie. Por generitaj respondoj TEZAUR bezonas lokan modelon, kiu ne estas montrata ĉi tie.

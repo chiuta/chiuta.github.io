@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR je asistent pro závěrečné práce, který pracuje jen s vaší vlastní knihovnou. Zde jsou tři studie jako prosté textové soubory.",
+   "Příkaz ingest je lokálně zaindexuje, spolu s bibliografií BibTeX. Nic neopustí počítač.",
+   "Příkaz sources vypíše zaindexované dokumenty, každý spojený se svým záznamem v bibliografii.",
+   "Příkaz search vrátí odpovídající pasáže a ukáže, kolik výrazů dotazu každá pokrývá. Nepotřebuje žádný jazykový model.",
+   "Zde je ukázka konceptu s citacemi. Některá tvrzení věrně odpovídají zdrojům, jiná ne.",
+   "Příkaz audit zkontroluje každou citaci proti jejímu zdroji. Přehnané tvrzení se označí jako nepodložené a chybějící klíč se ohlásí. Jde o mechanickou kontrolu, nikoli o důkaz.",
+   "Příkaz refs najde citované klíče, které se nikde nevyskytují. Pro generované odpovědi TEZAUR potřebuje lokální model, který zde není ukázán."
+  ],
+  "veriga": [
+   "VERIGA kontroluje odkazy webu. Zde malý web o pěti souborech na disku.",
+   "Jeden příkaz projde web a hledá také osiřelé soubory. Návratový kód 2 sdělí skriptům, že byly nalezeny nefunkční odkazy.",
+   "Textová zpráva uvádí nejdříve nefunkční odkazy. Zde chybí jedna stránka a jeden obrázek.",
+   "Stejný výsledek vyjde i jako tabulka CSV, připravená pro tabulkový procesor. Osiřelý soubor je uveden také.",
+   "Jazyk zpráv se volí volbou lang. Zde stejná kontrola v angličtině."
+  ],
+  "legatorocr": [
+   "LegatorOCR promění skenované stránky v prohledávatelné PDF. Zde jsou tři obrázky s mírně nakloněným textem.",
+   "Jeden příkaz opraví sklon, přečte text pomocí OCR a zapíše PDF a textový soubor. Tabulka časů ukazuje, kam jde čas.",
+   "Rozpoznaný text, stránku po stránce. Ukázkové obrázky jsou generované, výsledek je tedy čistý; skutečné skeny jsou těžší.",
+   "PDF má textovou vrstvu, takže v něm lze hledat a kopírovat. Program běží lokálně, bez účtu."
+  ],
+  "osatura": [
+   "OSATURA je engine 2D kosterní animace. Příkaz demo zapíše kompletní ukázkový projekt.",
+   "Příkaz check projekt zkompiluje přesně tak, jak by ho zpracoval vykreslovač, a ohlásí kosti, inverzní kinematiku, vrstvy a kanály.",
+   "Vykreslíme jeden snímek, jednou jako obrázek PNG s nakreslenými kostmi a jednou jako vektor SVG.",
+   "Export zapíše animovaný GIF. Vše běží na příkazovém řádku, bez grafického rozhraní. Projekt je ve stadiu alfa."
+  ],
+  "porumbel": [
+   "PORUMBEL přenáší fotografie z aplikace Open Camera ve vašem telefonu do složky v počítači a předává je programu LegatorOCR. Jeden malý program pro příkazový řádek; zde jsou jeho verze a příkazy.",
+   "Nastavení je prostý textový soubor s řádky klíč rovná se hodnota; zde ukázkový soubor. Příkaz print-config ukáže platné nastavení, s přístupovým heslem zkráceným na první písmena.",
+   "Synchronizovaná složka již obsahuje jednu starou fotografii. Při prvním spuštění PORUMBEL fotografie, které tam už jsou, nechá být a řekne to; zachytí se jen nové fotografie.",
+   "Malý skript zastupuje synchronizační aplikaci v telefonu: kopíruje fotografie do sledované složky jednu po druhé, s delší pauzou uprostřed.",
+   "PORUMBEL fotografie zachytí a seskupí do relací. Fotografie blízko sebe sdílejí složku pojmenovanou podle první; po pauze delší než čtyři vteřiny, což je ukázkové nastavení, začíná nová relace.",
+   "Výsledek: dvě složky relací, každá s fotografiemi v pořadí focení.",
+   "Příkaz doctor zkontroluje celé nastavení. Zde LegatorOCR není nainstalován, takže by se místo něj otevřela složka relace; nic program neblokuje, který je ve stadiu alfa."
+  ]
+ },
+ "titles": {
+  "tezaur": "Lokální výzkumný asistent: indexování, hledání, audit citací",
+  "veriga": "Kontrola odkazů: projde web a zapíše zprávy",
+  "legatorocr": "Skenované stránky na prohledávatelné PDF: čištění, OCR, export",
+  "osatura": "Engine 2D kosterní animace na příkazovém řádku",
+  "porumbel": "Fotografie z telefonu se do počítače dostanou samy, připravené pro LegatorOCR"
+ },
+ "ui": {
+  "title": "Nativní programy: ukázky z terminálu",
+  "lead": "Skutečné relace terminálu na malých ukázkových datech, s titulky ve 27 jazycích a volitelným syntetickým hlasem. Ve výchozím stavu němé, bez sledování, hostováno zde.",
+  "play": "Přehrát",
+  "pause": "Pozastavit",
+  "restart": "Znovu",
+  "speed": "Rychlost",
+  "voice": "Syntetický hlas",
+  "subs": "Titulky",
+  "lang": "Jazyk",
+  "cast": "Stáhnout .cast",
+  "vtt": "Titulky .vtt",
+  "offline": "Offline stránka",
+  "video": "Video MP4",
+  "transcript": "Přepis",
+  "tts": "Hlas se syntetizuje lokálně pomocí espeak-ng (GPL-3.0); zní mechanicky a je dostupný ve 23 z 27 jazyků (ostatní mají jen titulky).",
+  "note": "Tempo je upraveno, aby šlo sledovat; text na obrazovce je skutečný výstup programů a absolutní cesty jsou zkráceny na /home/demo.",
+  "back": "Zpět na ukázky",
+  "term": "Terminál (záznam)",
+  "ver": "verze",
+  "seek": "Pozice",
+  "scene": "Scéna",
+  "of": "z",
+  "gh": "Zdrojový kód",
+  "all": "Všechny nativní ukázky",
+  "no_js": "Tato stránka vyžaduje JavaScript k přehrávání; přepis níže funguje i bez něj.",
+  "cmdhdr": "Spuštěné příkazy",
+  "auto": "Všechny překlady na této stránce jsou automatické a nebyly zkontrolovány rodilými mluvčími."
+ }
+}

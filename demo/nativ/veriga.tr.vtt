@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.141
+VERIGA bir web sitesinin bağlantılarını denetler. Burada diskte beş dosyalık küçük bir site.
+
+00:00:10.053 --> 00:00:19.555
+Tek komut siteyi tarar ve yetim dosyaları da arar. Çıkış kodu 2, betiklere bozuk bağlantı bulunduğunu bildirir.
+
+00:00:23.869 --> 00:00:30.896
+Metin raporu önce bozuk bağlantıları listeler. Burada bir sayfa ve bir görsel eksik.
+
+00:00:33.719 --> 00:00:42.129
+Aynı sonuç, elektronik tabloya hazır bir CSV tablosu olarak da çıkar. Yetim dosya da listelenir.
+
+00:00:46.144 --> 00:00:52.581
+Raporların dili lang seçeneğiyle seçilir. Burada aynı denetim, İngilizce.

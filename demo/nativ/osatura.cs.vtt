@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:07.125
+OSATURA je engine 2D kosterní animace. Příkaz demo zapíše kompletní ukázkový projekt.
+
+00:00:11.093 --> 00:00:20.702
+Příkaz check projekt zkompiluje přesně tak, jak by ho zpracoval vykreslovač, a ohlásí kosti, inverzní kinematiku, vrstvy a kanály.
+
+00:00:25.615 --> 00:00:33.472
+Vykreslíme jeden snímek, jednou jako obrázek PNG s nakreslenými kostmi a jednou jako vektor SVG.
+
+00:00:37.345 --> 00:00:46.804
+Export zapíše animovaný GIF. Vše běží na příkazovém řádku, bez grafického rozhraní. Projekt je ve stadiu alfa.

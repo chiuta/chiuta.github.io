@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR to asystent pracy dyplomowej, który działa wyłącznie na Twojej własnej bibliotece. Oto trzy opracowania, jako zwykłe pliki tekstowe.",
+   "Polecenie ingest indeksuje je lokalnie, razem z bibliografią BibTeX. Nic nie opuszcza komputera.",
+   "Polecenie sources wylicza zaindeksowane dokumenty, każdy powiązany ze swoim wpisem bibliograficznym.",
+   "Polecenie search zwraca pasujące fragmenty i pokazuje, ile terminów zapytania pokrywa każdy z nich. Nie potrzebuje modelu językowego.",
+   "Oto fragment szkicu z cytowaniami. Niektóre twierdzenia są wierne źródłom, inne nie.",
+   "Polecenie audit sprawdza każde cytowanie ze źródłem. Twierdzenie wykraczające poza źródło jest oznaczone jako niepoparte, a brakujący klucz zostaje zgłoszony. To kontrola mechaniczna, nie dowód.",
+   "Polecenie refs znajduje cytowane klucze, które nigdzie nie występują. Do generowania odpowiedzi TEZAUR potrzebuje lokalnego modelu, którego tu nie pokazano."
+  ],
+  "veriga": [
+   "VERIGA sprawdza linki witryny. Tutaj mała witryna z pięciu plików na dysku.",
+   "Jedno polecenie przeszukuje witrynę i szuka też plików osieroconych. Kod wyjścia 2 informuje skrypty, że znaleziono uszkodzone linki.",
+   "Raport tekstowy wylicza najpierw uszkodzone linki. Tutaj brakuje strony i obrazu.",
+   "Ten sam wynik wychodzi także jako tabela CSV, gotowa do arkusza kalkulacyjnego. Plik osierocony jest również wymieniony.",
+   "Język raportów wybiera się opcją lang. Tutaj ta sama kontrola, po angielsku."
+  ],
+  "legatorocr": [
+   "LegatorOCR zamienia zeskanowane strony w przeszukiwalny PDF. Oto trzy obrazy z lekko przechylonym tekstem.",
+   "Jedno polecenie prostuje pochylenie, odczytuje tekst przez OCR i zapisuje PDF oraz plik tekstowy. Tabela czasów pokazuje, gdzie ucieka czas.",
+   "Rozpoznany tekst, strona po stronie. Obrazy demonstracyjne są wygenerowane, więc wynik jest czysty; prawdziwe skany są trudniejsze.",
+   "PDF ma warstwę tekstową, więc można w nim szukać i kopiować. Program działa lokalnie, bez konta."
+  ],
+  "osatura": [
+   "OSATURA to silnik animacji szkieletowej 2D. Polecenie demo zapisuje kompletny przykładowy projekt.",
+   "Polecenie check kompiluje projekt dokładnie tak, jak zrobiłby to renderer, i raportuje kości, kinematykę odwrotną, warstwy i kanały.",
+   "Renderujemy jedną klatkę, raz jako obraz PNG z narysowanymi kośćmi, raz jako wektor SVG.",
+   "Eksport zapisuje animowany GIF. Wszystko działa w wierszu poleceń, bez interfejsu graficznego. Projekt jest na etapie alfa."
+  ],
+  "porumbel": [
+   "PORUMBEL przenosi zdjęcia z Open Camera na telefonie do folderu na komputerze i przekazuje je do LegatorOCR. Jeden mały program wiersza poleceń; oto jego wersja i polecenia.",
+   "Ustawienia to zwykły plik tekstowy z wierszami klucz równa się wartość; tutaj plik demonstracyjny. Polecenie print-config pokazuje obowiązujące ustawienia, z hasłem dostępu skróconym do pierwszych liter.",
+   "Zsynchronizowany folder zawiera już jedno stare zdjęcie. Przy pierwszym uruchomieniu PORUMBEL zostawia zdjęcia, które już tam są, i mówi o tym; odbierane są tylko nowe zdjęcia.",
+   "Mały skrypt zastępuje aplikację synchronizującą na telefonie: kopiuje zdjęcia do obserwowanego folderu jedno po drugim, z dłuższą przerwą pośrodku.",
+   "PORUMBEL odbiera zdjęcia i grupuje je w sesje. Zdjęcia zrobione blisko siebie trafiają do folderu nazwanego od pierwszego; po przerwie dłuższej niż cztery sekundy, czyli ustawieniu demonstracyjnym, zaczyna się nowa sesja.",
+   "Wynik: dwa foldery sesji, każdy ze zdjęciami w kolejności robienia.",
+   "Polecenie doctor sprawdza całą konfigurację. Tutaj LegatorOCR nie jest zainstalowany, więc zamiast tego zostałby otwarty folder sesji; nic nie blokuje programu, który jest na etapie alfa."
+  ]
+ },
+ "titles": {
+  "tezaur": "Lokalny asystent badawczy: indeksowanie, wyszukiwanie, audyt cytowań",
+  "veriga": "Sprawdzacz linków: przeszukuje witrynę i pisze raporty",
+  "legatorocr": "Zeskanowane strony w przeszukiwalny PDF: czyszczenie, OCR, eksport",
+  "osatura": "Silnik animacji szkieletowej 2D w wierszu poleceń",
+  "porumbel": "Zdjęcia z telefonu same trafiają na komputer, gotowe dla LegatorOCR"
+ },
+ "ui": {
+  "title": "Programy natywne: demonstracje w terminalu",
+  "lead": "Prawdziwe sesje terminala na małych danych demonstracyjnych, z napisami w 27 językach i opcjonalnym głosem syntetycznym. Domyślnie ciche, bez śledzenia, hostowane tutaj.",
+  "play": "Odtwórz",
+  "pause": "Pauza",
+  "restart": "Od początku",
+  "speed": "Prędkość",
+  "voice": "Głos syntetyczny",
+  "subs": "Napisy",
+  "lang": "Język",
+  "cast": "Pobierz .cast",
+  "vtt": "Napisy .vtt",
+  "offline": "Strona offline",
+  "video": "Wideo MP4",
+  "transcript": "Transkrypcja",
+  "tts": "Głos jest syntezowany lokalnie przez espeak-ng (GPL-3.0); brzmi mechanicznie i jest dostępny w 23 z 27 języków (pozostałe mają tylko napisy).",
+  "note": "Tempo jest zmontowane tak, by dało się śledzić; tekst na ekranie to prawdziwe wyjście programów, a ścieżki bezwzględne skrócono do /home/demo.",
+  "back": "Wróć do demonstracji",
+  "term": "Terminal (nagranie)",
+  "ver": "wersja",
+  "seek": "Pozycja",
+  "scene": "Scena",
+  "of": "z",
+  "gh": "Kod źródłowy",
+  "all": "Wszystkie demonstracje natywne",
+  "no_js": "Ta strona wymaga JavaScript do odtwarzania; transkrypcja poniżej działa bez niego.",
+  "cmdhdr": "Uruchomione polecenia",
+  "auto": "Wszystkie tłumaczenia na tej stronie są automatyczne i nie zostały sprawdzone przez native speakerów."
+ }
+}

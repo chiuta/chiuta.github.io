@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.919
+TEZAUR je asistent pro závěrečné práce, který pracuje jen s vaší vlastní knihovnou. Zde jsou tři studie jako prosté textové soubory.
+
+00:00:15.779 --> 00:00:22.685
+Příkaz ingest je lokálně zaindexuje, spolu s bibliografií BibTeX. Nic neopustí počítač.
+
+00:00:27.167 --> 00:00:34.208
+Příkaz sources vypíše zaindexované dokumenty, každý spojený se svým záznamem v bibliografii.
+
+00:00:39.013 --> 00:00:48.790
+Příkaz search vrátí odpovídající pasáže a ukáže, kolik výrazů dotazu každá pokrývá. Nepotřebuje žádný jazykový model.
+
+00:00:52.462 --> 00:00:59.630
+Zde je ukázka konceptu s citacemi. Některá tvrzení věrně odpovídají zdrojům, jiná ne.
+
+00:01:02.298 --> 00:01:15.615
+Příkaz audit zkontroluje každou citaci proti jejímu zdroji. Přehnané tvrzení se označí jako nepodložené a chybějící klíč se ohlásí. Jde o mechanickou kontrolu, nikoli o důkaz.
+
+00:01:21.533 --> 00:01:32.385
+Příkaz refs najde citované klíče, které se nikde nevyskytují. Pro generované odpovědi TEZAUR potřebuje lokální model, který zde není ukázán.

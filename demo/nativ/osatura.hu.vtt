@@ -3,11 +3,11 @@ WEBVTT
 00:00:00.400 --> 00:00:08.530
 Az OSATURA egy 2D-s, csontvázas animációs motor. A demo parancs egy teljes példaprojektet ír.
 
-00:00:09.780 --> 00:00:21.269
+00:00:11.093 --> 00:00:22.582
 A check parancs pontosan úgy fordítja le a projektet, mint a renderelő, és jelenti a csontokat, az inverz kinematikát, a rétegeket és a csatornákat.
 
-00:00:22.519 --> 00:00:31.100
+00:00:25.615 --> 00:00:34.196
 Egy képkockát renderelünk, egyszer PNG-képként a berajzolt csontokkal, egyszer pedig SVG vektorként.
 
-00:00:32.350 --> 00:00:41.753
+00:00:37.345 --> 00:00:46.748
 Az export animált GIF-et ír. Minden a parancssorban fut, grafikus felület nélkül. A projekt alfa állapotban van.

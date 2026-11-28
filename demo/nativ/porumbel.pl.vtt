@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.638
+PORUMBEL przenosi zdjęcia z Open Camera na telefonie do folderu na komputerze i przekazuje je do LegatorOCR. Jeden mały program wiersza poleceń; oto jego wersja i polecenia.
+
+00:00:18.862 --> 00:00:34.723
+Ustawienia to zwykły plik tekstowy z wierszami klucz równa się wartość; tutaj plik demonstracyjny. Polecenie print-config pokazuje obowiązujące ustawienia, z hasłem dostępu skróconym do pierwszych liter.
+
+00:00:39.510 --> 00:00:53.871
+Zsynchronizowany folder zawiera już jedno stare zdjęcie. Przy pierwszym uruchomieniu PORUMBEL zostawia zdjęcia, które już tam są, i mówi o tym; odbierane są tylko nowe zdjęcia.
+
+00:00:57.345 --> 00:01:09.574
+Mały skrypt zastępuje aplikację synchronizującą na telefonie: kopiuje zdjęcia do obserwowanego folderu jedno po drugim, z dłuższą przerwą pośrodku.
+
+00:01:12.185 --> 00:01:29.506
+PORUMBEL odbiera zdjęcia i grupuje je w sesje. Zdjęcia zrobione blisko siebie trafiają do folderu nazwanego od pierwszego; po przerwie dłuższej niż cztery sekundy, czyli ustawieniu demonstracyjnym, zaczyna się nowa sesja.
+
+00:01:34.176 --> 00:01:39.844
+Wynik: dwa foldery sesji, każdy ze zdjęciami w kolejności robienia.
+
+00:01:43.552 --> 00:01:59.215
+Polecenie doctor sprawdza całą konfigurację. Tutaj LegatorOCR nie jest zainstalowany, więc zamiast tego zostałby otwarty folder sesji; nic nie blokuje programu, który jest na etapie alfa.

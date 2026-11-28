@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:05.318
+VERIGA kontroluje odkazy webu. Zde malý web o pěti souborech na disku.
+
+00:00:10.053 --> 00:00:19.377
+Jeden příkaz projde web a hledá také osiřelé soubory. Návratový kód 2 sdělí skriptům, že byly nalezeny nefunkční odkazy.
+
+00:00:23.869 --> 00:00:31.027
+Textová zpráva uvádí nejdříve nefunkční odkazy. Zde chybí jedna stránka a jeden obrázek.
+
+00:00:33.719 --> 00:00:42.242
+Stejný výsledek vyjde i jako tabulka CSV, připravená pro tabulkový procesor. Osiřelý soubor je uveden také.
+
+00:00:46.144 --> 00:00:51.213
+Jazyk zpráv se volí volbou lang. Zde stejná kontrola v angličtině.

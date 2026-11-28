@@ -1,16 +1,16 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:07.092
+00:00:00.400 --> 00:00:07.089
 VERIGA prüft die Links einer Website. Hier eine kleine Website aus fünf Dateien auf der Festplatte.
 
-00:00:08.963 --> 00:00:18.875
+00:00:10.053 --> 00:00:19.966
 Ein einziger Befehl durchläuft die Website und sucht auch verwaiste Dateien. Der Exit-Code 2 meldet Skripten, dass defekte Links gefunden wurden.
 
-00:00:21.651 --> 00:00:27.643
+00:00:23.869 --> 00:00:29.861
 Der Textbericht nennt zuerst die defekten Links. Hier fehlen eine Seite und ein Bild.
 
-00:00:30.696 --> 00:00:39.499
+00:00:33.719 --> 00:00:42.511
 Dasselbe Ergebnis gibt es auch als CSV-Tabelle, bereit für eine Tabellenkalkulation. Auch die verwaiste Datei ist aufgeführt.
 
-00:00:41.609 --> 00:00:47.689
+00:00:46.144 --> 00:00:52.224
 Die Sprache der Berichte wählt man mit der Option lang. Hier dieselbe Prüfung auf Englisch.

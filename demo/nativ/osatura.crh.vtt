@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:06.079
+OSATURA 2D süyek animatsiyası motorı. demo komandası tam örnek proyekt yaza.
+
+00:00:11.093 --> 00:00:19.843
+check komandası proyektni render kibi aynen derley ve süyeklerni, ters kinematikanı, qatlamlarnı ve kanallarnı bildire.
+
+00:00:25.615 --> 00:00:32.936
+Bir kadrnı render etemiz: bir kere süyekleri çizilgen PNG resim olaraq, bir kere SVG vektor olaraq.
+
+00:00:37.345 --> 00:00:45.881
+Export animatsiyalı GIF yaza. Bunıñ barısı komanda satırında, grafik interfeyssiz çalışa. Proyekt alpha basamağında.

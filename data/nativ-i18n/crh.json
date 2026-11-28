@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR faqat öz kitaphañızdan çalışqan tez yardımcısı. Mında üç tedqiqat, sade metin fayllar olaraq.",
+   "ingest komandası olarnı BibTeX bibliografiyası ile beraber yerinde indeksley. Kompüterden hiç bir şey çıqmay.",
+   "sources komandası indekslengen hüjetlerni, er biri bibliografiya yazısına bağlı olaraq, tizile.",
+   "Search uyğun parçalarnı qaytara ve er biri soraunıñ qaç sözünü qaplağanını köstere. Til modeli kerek degil.",
+   "Mında alıntılı taslaq parça. Bazı iddialar menbalarğa sadıq, bazıları degil.",
+   "audit komandası er alıntını menbası ile teşkere. Aşırı iddia destekmegen dep işaretlene, yoq açar bayraqlana. Bu mexanik teşkerüv, ispat degil.",
+   "refs komandası hiç yerde olmağan alıntı açarlarını tapa. Yaratılğan cevaplar içün TEZAUR yerli model kerek ete, mında köstermeymiz."
+  ],
+  "veriga": [
+   "VERIGA web saytnıñ bağlantılarını teşkere. Mında diskte beş faylnıñ kiçik saytı.",
+   "Bir komanda saytnı tara ve yetim fayllarnı da izley. 2 çıqış kodı skriptlerge bozuq bağlantılar tapılğanını ayta.",
+   "Metin raporı bozuq bağlantılarnı ilk tizile. Mında bir saife ve bir resim yoq.",
+   "Aynı netice elektron cedvel içün azır CSV cedveli olaraq da çıqa. Yetim fayl da tizilgen.",
+   "Raportlarnıñ tili lang parametri ile saylana. Mında aynı teşkerüv, İngilizce."
+  ],
+  "legatorocr": [
+   "LegatorOCR tarılğan saifelerni aranabilir PDF'ke çevire. Mında metni ez-az eğri üç resim.",
+   "Bir komanda eğriligi tüzete, metinni OCR ile oquy ve PDF ile metin faylını yaza. Vaqıt cedveli vaqıtnıñ qayda keçkenini köstere.",
+   "Tanılğan metin, saife-saife. Demo resimleri yaratılğan, onıñ içün netice temiz; real tarılmalar daa zor.",
+   "PDF'niñ metin qatlamı bar, onıñ içün izlemek ve kopiyalamaq mümkün. Proğram yerinde, hesapsız çalışa."
+  ],
+  "osatura": [
+   "OSATURA 2D süyek animatsiyası motorı. demo komandası tam örnek proyekt yaza.",
+   "check komandası proyektni render kibi aynen derley ve süyeklerni, ters kinematikanı, qatlamlarnı ve kanallarnı bildire.",
+   "Bir kadrnı render etemiz: bir kere süyekleri çizilgen PNG resim olaraq, bir kere SVG vektor olaraq.",
+   "Export animatsiyalı GIF yaza. Bunıñ barısı komanda satırında, grafik interfeyssiz çalışa. Proyekt alpha basamağında."
+  ],
+  "porumbel": [
+   "PORUMBEL telefondaki Open Camera fotolarını kompüteriñizdeki papkağa ketire ve LegatorOCR'ğa bere. Bir kiçik komanda satırı proğramı; mında onıñ nusqası ve komandaları.",
+   "Ayarlar açar=deger satırlı sade metin fayl; mında demo fayl. print-config komandası cari ayarlarnı köstere, irişim parolı ilk arifleri ile kesilgen.",
+   "Sinxronlaşqan papkada eveldenöq bir eski foto bar. İlk çalıştıruvda PORUMBEL ekende bar fotolarğa tiymey ve bunı ayta; faqat yañı fotolar alına.",
+   "Kiçik skript telefondaki sinxronizatsiya ilovasınıñ yerini tuta: fotolarnı közetilgen papkağa birer-birer kopiyalay, ortasında daa uzun pauza ile.",
+   "PORUMBEL fotolarnı ala ve seanslarğa toparlay. Yaqın fotolar ilkine köre adlanğan bir papkanı paylaşa; dört saniyeden uzun pauzadan soñ, demo ayarı, yañı seans başlana.",
+   "Netice: eki seans papkası, er biri fotolarını çekiliş sırası ile tuta.",
+   "doctor komandası bütün qurulışnı teşkere. Mında LegatorOCR quruluğan degil, onıñ içün seans papkası açılır; hiç bir şey proğramnı bloklamay, alpha basamağında."
+  ]
+ },
+ "titles": {
+  "tezaur": "Yerli tedqiqat yardımcısı: indeksleme, izlev, alıntı auditi",
+  "veriga": "Bağlantı teşkerici: saytnı tara ve raportlar yaza",
+  "legatorocr": "Tarılğan saifeler aranabilir PDF'ke: temizlev, OCR, ihraç",
+  "osatura": "Komanda satırında 2D süyek animatsiya motorı",
+  "porumbel": "Telefon fotoları kompüterge özü kele, LegatorOCR içün azır"
+ },
+ "ui": {
+  "title": "Yerli proğramlar: terminal demoları",
+  "lead": "Kiçik demo verilerinde real terminal seansları, 27 tilde subtitrler ve istege köre suniy ses ile. Ögünden sessiz, izleme yoq, mında saqlana.",
+  "play": "Oynat",
+  "pause": "Toqtat",
+  "restart": "Qaytadan",
+  "speed": "Tezlik",
+  "voice": "Suniy ses",
+  "subs": "Subtitrler",
+  "lang": "Til",
+  "cast": ".cast yükle",
+  "vtt": "Subtitrler .vtt",
+  "offline": "Oflayn saife",
+  "video": "Video MP4",
+  "transcript": "Transkriptsiya",
+  "tts": "Ses yerinde espeak-ng (GPL-3.0) ile sintezlene; mexanik añğıraşa ve 27 tilniñ 23'ünde bar (qalğanlarında faqat subtitrler).",
+  "note": "Tempo oqulması kolay olsun dep tüzetilgen; ekrandaki metin proğramlarnıñ real çıqışı, mutlaq yollar /home/demo'ğa qısqartılğan.",
+  "back": "Demolarğa qaytmaq",
+  "term": "Terminal (yazuv)",
+  "ver": "nusqa",
+  "seek": "Yer",
+  "scene": "Sahne",
+  "of": "/",
+  "gh": "Menba kodı",
+  "all": "Barlıq yerli demolar",
+  "no_js": "Bu saife oynatmaq içün JavaScript kerek ete; aşağıdaki transkriptsiya onsız da çalışa.",
+  "cmdhdr": "Çalıştırılğan komandalar",
+  "auto": "Bu saifedeki bütün tercimeler avtomatik olıp, ana tilinde oquğanlar tarafından teşkerilmegen."
+ }
+}

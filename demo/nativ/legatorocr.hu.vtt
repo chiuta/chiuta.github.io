@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:09.434
+00:00:00.400 --> 00:00:09.446
 A LegatorOCR beszkennelt oldalakból kereshető PDF-et készít. Itt három kép van, enyhén ferde szöveggel.
 
-00:00:11.295 --> 00:00:23.762
+00:00:12.757 --> 00:00:25.204
 Egyetlen parancs kijavítja a dőlést, OCR-rel felismeri a szöveget, és megírja a PDF-et meg egy szövegfájlt. Az időtáblázat megmutatja, hova megy az idő.
 
-00:00:25.012 --> 00:00:34.711
+00:00:28.432 --> 00:00:38.131
 A felismert szöveg, oldalanként. A bemutató képei generáltak, ezért az eredmény tiszta; a valódi szkennelések nehezebbek.
 
-00:00:37.784 --> 00:00:45.604
+00:00:43.584 --> 00:00:51.404
 A PDF-nek van szövegrétege: kereshető és másolható. A program helyben fut, fiók nélkül.

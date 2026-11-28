@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:07.070
+OSATURA je pogon za 2D skeletnu animaciju. Naredba demo zapisuje potpun primjer projekta.
+
+00:00:11.093 --> 00:00:20.287
+Naredba check prevodi projekt točno kao što bi ga renderer, i izvještava o kostima, inverznoj kinematici, slojevima i kanalima.
+
+00:00:25.615 --> 00:00:32.686
+Renderiramo jedan kadar, jednom kao PNG sliku s ucrtanim kostima, a jednom kao SVG vektor.
+
+00:00:37.345 --> 00:00:45.856
+Export zapisuje animirani GIF. Sve radi u naredbenom retku, bez grafičkog sučelja. Projekt je u alpha fazi.

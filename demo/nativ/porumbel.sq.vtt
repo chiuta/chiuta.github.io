@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.154
+PORUMBEL i çon fotot nga Open Camera në telefonin tuaj te një dosje në kompjuter dhe ia kalon LegatorOCR. Një program i vogël me linjë komande; ja versioni dhe komandat e tij.
+
+00:00:18.862 --> 00:00:34.843
+Cilësimet janë një skedar teksti i thjeshtë me rreshta çelës baraz vlerë; këtu, një skedar demonstrues. Komanda print-config tregon cilësimet efektive, me fjalëkalimin e aksesit të shkurtuar në shkronjat e para.
+
+00:00:39.510 --> 00:00:51.595
+Një dosje e sinkronizuar mban tashmë një foto të vjetër. Në nisjen e parë PORUMBEL i lë të pa prekura fotot që janë aty dhe e thotë; merren vetëm fotot e reja.
+
+00:00:57.345 --> 00:01:08.334
+Një skript i vogël zëvendëson aplikacionin e sinkronizimit në telefon: kopjon fotot në dosjen e vëzhguar një nga një, me një pauzë më të gjatë në mes.
+
+00:01:12.185 --> 00:01:26.725
+PORUMBEL i merr fotot dhe i grupon në seanca. Fotot afër njëra-tjetrës ndajnë një dosje me emrin e të parës; pas një pauze mbi katër sekonda, cilësimi demonstrues, nis një seancë e re.
+
+00:01:34.176 --> 00:01:40.434
+Rezultati: dy dosje seancash, secila me fotot e veta sipas radhës së xhirimit.
+
+00:01:43.552 --> 00:01:58.079
+Komanda doctor kontrollon gjithë konfigurimin. Këtu LegatorOCR nuk është i instaluar, ndaj dosja e seancës do të hapej në vend të tij; asgjë nuk e bllokon programin, që është në fazën alfa.

@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR është një asistent tezash që punon vetëm nga biblioteka juaj. Ja tri studime, si skedarë teksti të thjeshtë.",
+   "Komanda ingest i indekson lokalisht, së bashku me bibliografinë BibTeX. Asgjë nuk del nga kompjuteri.",
+   "Komanda sources liston dokumentet e indeksuara, secilin të lidhur me hyrjen e vet në bibliografi.",
+   "Komanda search kthen pasazhet që përputhen dhe tregon sa terma të kërkimit mbulon secili. Nuk ka nevojë për model gjuhësor.",
+   "Ja një copë drafti me citime. Disa pretendime janë besnike ndaj burimeve, të tjerat jo.",
+   "Komanda audit kontrollon çdo citim kundrejt burimit të tij. Një pretendim i tepruar shënohet si i pambështetur, dhe një çelës që mungon sinjalizohet. Është kontroll mekanik, jo provë.",
+   "Komanda refs gjen çelësat e cituar që nuk shfaqen askund. Për përgjigje të gjeneruara TEZAUR kërkon një model lokal, që nuk shfaqet këtu."
+  ],
+  "veriga": [
+   "VERIGA kontrollon lidhjet e një faqeje. Këtu, një faqe e vogël me pesë skedarë në disk.",
+   "Një komandë e kalon faqen dhe kërkon edhe skedarë jetimë. Kodi i daljes 2 u tregon skripteve se u gjetën lidhje të prishura.",
+   "Raporti tekstual liston së pari lidhjet e prishura. Këtu mungojnë një faqe dhe një imazh.",
+   "I njëjti rezultat del edhe si tabelë CSV, gati për fletë llogaritjeje. Skedari jetim listohet gjithashtu.",
+   "Gjuha e raporteve zgjidhet me opsionin lang. Këtu, i njëjti kontroll, në anglisht."
+  ],
+  "legatorocr": [
+   "LegatorOCR i kthen faqet e skanuara në PDF të kërkueshëm. Ja tri imazhe me tekst paksa të pjerrët.",
+   "Një komandë e korrigjon pjerrësinë, e lexon tekstin me OCR dhe shkruan PDF-në dhe një skedar teksti. Tabela e kohës tregon ku shkon koha.",
+   "Teksti i njohur, faqe pas faqeje. Imazhet demonstruese janë të gjeneruara, ndaj rezultati është i pastër; skanimet reale janë më të vështira.",
+   "PDF-ja ka shtresë teksti, ndaj mund të kërkohet dhe kopjohet. Programi punon lokalisht, pa llogari."
+  ],
+  "osatura": [
+   "OSATURA është një motor animacioni skeletor 2D. Komanda demo shkruan një projekt shembull të plotë.",
+   "Komanda check e përpilon projektin saktësisht si renderuesi dhe raporton kockat, kinematikën e kundërt, shtresat dhe kanalet.",
+   "Rendërojmë një kuadër, një herë si imazh PNG me kockat e vizatuara dhe një herë si vektor SVG.",
+   "Export shkruan një GIF të animuar. Gjithçka punon në linjën e komandës, pa ndërfaqe grafike. Projekti është në fazën alfa."
+  ],
+  "porumbel": [
+   "PORUMBEL i çon fotot nga Open Camera në telefonin tuaj te një dosje në kompjuter dhe ia kalon LegatorOCR. Një program i vogël me linjë komande; ja versioni dhe komandat e tij.",
+   "Cilësimet janë një skedar teksti i thjeshtë me rreshta çelës baraz vlerë; këtu, një skedar demonstrues. Komanda print-config tregon cilësimet efektive, me fjalëkalimin e aksesit të shkurtuar në shkronjat e para.",
+   "Një dosje e sinkronizuar mban tashmë një foto të vjetër. Në nisjen e parë PORUMBEL i lë të pa prekura fotot që janë aty dhe e thotë; merren vetëm fotot e reja.",
+   "Një skript i vogël zëvendëson aplikacionin e sinkronizimit në telefon: kopjon fotot në dosjen e vëzhguar një nga një, me një pauzë më të gjatë në mes.",
+   "PORUMBEL i merr fotot dhe i grupon në seanca. Fotot afër njëra-tjetrës ndajnë një dosje me emrin e të parës; pas një pauze mbi katër sekonda, cilësimi demonstrues, nis një seancë e re.",
+   "Rezultati: dy dosje seancash, secila me fotot e veta sipas radhës së xhirimit.",
+   "Komanda doctor kontrollon gjithë konfigurimin. Këtu LegatorOCR nuk është i instaluar, ndaj dosja e seancës do të hapej në vend të tij; asgjë nuk e bllokon programin, që është në fazën alfa."
+  ]
+ },
+ "titles": {
+  "tezaur": "Asistent kërkimi lokal: indeksim, kërkim, audit citimesh",
+  "veriga": "Kontrollues lidhjesh: kalon një faqe dhe shkruan raporte",
+  "legatorocr": "Faqe të skanuara në PDF të kërkueshëm: pastrim, OCR, eksport",
+  "osatura": "Motor animacioni skeletor 2D në linjën e komandës",
+  "porumbel": "Fotot e telefonit arrijnë vetë në kompjuter, gati për LegatorOCR"
+ },
+ "ui": {
+  "title": "Programe vendase: demonstrime në terminal",
+  "lead": "Seanca reale terminali mbi të dhëna të vogla demonstruese, me nëntitra në 27 gjuhë dhe zë sintetik opsional. Pa zë si parazgjedhje, pa gjurmim, të pritura këtu.",
+  "play": "Luaj",
+  "pause": "Pauzë",
+  "restart": "Rifillo",
+  "speed": "Shpejtësia",
+  "voice": "Zë sintetik",
+  "subs": "Nëntitra",
+  "lang": "Gjuha",
+  "cast": "Shkarko .cast",
+  "vtt": "Nëntitra .vtt",
+  "offline": "Faqe offline",
+  "video": "Video MP4",
+  "transcript": "Transkript",
+  "tts": "Zëri sintetizohet lokalisht me espeak-ng (GPL-3.0); tingëllon mekanik dhe disponohet në 23 nga 27 gjuhët (të tjerat kanë vetëm nëntitra).",
+  "note": "Ritmi është montuar që të ndiqet; teksti në ekran është dalja reale e programeve, dhe shtigjet absolute shkurtohen në /home/demo.",
+  "back": "Kthehu te demonstrimet",
+  "term": "Terminali (regjistrim)",
+  "ver": "versioni",
+  "seek": "Pozicioni",
+  "scene": "Skena",
+  "of": "nga",
+  "gh": "Kodi burimor",
+  "all": "Të gjitha demonstrimet vendase",
+  "no_js": "Kjo faqe kërkon JavaScript për të luajtur; transkripti më poshtë punon pa të.",
+  "cmdhdr": "Komandat e ekzekutuara",
+  "auto": "Të gjitha përkthimet në këtë faqe janë automatike dhe nuk janë rishikuar nga folës vendas."
+ }
+}

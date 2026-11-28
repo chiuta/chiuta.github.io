@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:08.048
+00:00:00.400 --> 00:00:08.036
 OSATURA este un motor de animație 2D cu schelet. Comanda demo scrie un proiect complet de exemplu.
 
-00:00:09.780 --> 00:00:18.745
+00:00:11.093 --> 00:00:20.057
 Comanda check compilează proiectul exact ca randarea și raportează oasele, cinematica inversă, straturile și canalele.
 
-00:00:22.519 --> 00:00:29.062
+00:00:25.615 --> 00:00:32.158
 Randăm un cadru, o dată ca imagine PNG cu oasele desenate și o dată ca vector SVG.
 
-00:00:32.350 --> 00:00:42.499
+00:00:37.345 --> 00:00:47.485
 Exportul scrie o animație GIF. Totul rulează în linia de comandă, fără interfață grafică. Proiectul este în stadiul alpha.

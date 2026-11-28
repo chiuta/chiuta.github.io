@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR est adiutor thesium qui ex sola bibliotheca tua operatur. Hic sunt tria studia, ut fasciculi textus simplicis.",
+   "Mandatum ingest ea localiter indicat, una cum bibliographia BibTeX. Nihil computatrum relinquit.",
+   "Mandatum sources documenta indicata enumerat, quodque cum ingressu bibliographiae suo coniunctum.",
+   "Mandatum search locos congruentes reddit et ostendit quot verba quaestionis quisque tegat. Exemplar linguae non requirit.",
+   "Hic est excerptum schedae cum citationibus. Quaedam adfirmationes fontibus fideles sunt, aliae non.",
+   "Mandatum audit omnem citationem cum suo fonte comparat. Adfirmatio nimia ut non sustentata notatur, et clavis absens signatur. Inspectio mechanica est, non probatio.",
+   "Mandatum refs claves citatas invenit quae nusquam apparent. Pro responsis generatis TEZAUR exemplar locale requirit, quod hic non ostenditur."
+  ],
+  "veriga": [
+   "VERIGA nexus situs interretialis inspicit. Hic, situs parvus quinque fasciculorum in disco.",
+   "Unum mandatum situm perlustrat et fasciculos orphanos etiam quaerit. Codex exitus 2 scriptis indicat nexus fractos inventos esse.",
+   "Relatio textus nexus fractos primum enumerat. Hic pagina et imago desunt.",
+   "Idem eventus etiam ut tabula CSV exit, parata ad tabulam calculatoriam. Fasciculus orphanus quoque enumeratur.",
+   "Lingua relationum per optionem lang eligitur. Hic, eadem inspectio, Anglice."
+  ],
+  "legatorocr": [
+   "LegatorOCR paginas scansas in PDF quaerendum vertit. Hic sunt tres imagines cum textu leviter inclinato.",
+   "Unum mandatum inclinationem corrigit, textum per OCR legit, et PDF et fasciculum textus scribit. Tabula temporum ostendit ubi tempus abeat.",
+   "Textus recognitus, pagina per paginam. Imagines demonstrativae generatae sunt, ergo eventus purus est; scansiones verae difficiliores sunt.",
+   "PDF stratum textus habet, ergo quaeri et exscribi potest. Programma localiter operatur, sine ratione."
+  ],
+  "osatura": [
+   "OSATURA est motor animationis sceletalis 2D. Mandatum demo exemplum inceptum completum scribit.",
+   "Mandatum check inceptum exacte sicut renderator compilat, et ossa, cinematicam inversam, strata et canales refert.",
+   "Unum fotogramma reddimus, semel ut imaginem PNG cum ossibus delineatis, et semel ut vectorem SVG.",
+   "Export GIF animatum scribit. Totum in linea mandatorum currit, sine interfacie graphica. Inceptum in gradu alpha est."
+  ],
+  "porumbel": [
+   "PORUMBEL photographias ex Open Camera in telephono tuo in plicam in computatro tuo portat et eas LegatorOCR tradit. Programma parvum lineae mandatorum; hic sunt versio et mandata eius.",
+   "Optiones sunt fasciculus textus simplicis cum lineis clavis aequalis valor; hic, fasciculus demonstrativus. Mandatum print-config optiones efficaces ostendit, cum tessera aditus ad primas litteras praecisa.",
+   "Plica synchronizata iam unam photographiam veterem tenet. In primo cursu PORUMBEL photographias iam praesentes relinquit et id dicit; tantum novae sumuntur.",
+   "Scriptum parvum vicem applicationis synchronizationis in telephono agit: photographias unam post alteram in plicam observatam exscribit, cum pausa longiore in medio.",
+   "PORUMBEL photographias sumit et in sessiones ordinat. Photographiae propinquae plicam communicant a prima nominatam; post pausam quattuor secundorum excedentem, optionem demonstrativam, nova sessio incipit.",
+   "Eventus: duae plicae sessionum, quaeque photographias suas ordine captionis tenens.",
+   "Mandatum doctor totam dispositionem inspicit. Hic LegatorOCR installatum non est, ergo plica sessionis loco eius aperietur; nihil programma impedit, quod in gradu alpha est."
+  ]
+ },
+ "titles": {
+  "tezaur": "Adiutor investigationis localis: indicatio, quaestio, recensio citationum",
+  "veriga": "Inspector nexuum: situm perlustrat et relationes scribit",
+  "legatorocr": "Paginae scansae in PDF quaerendum: purgatio, OCR, exportatio",
+  "osatura": "Motor animationis sceletalis 2D in linea mandatorum",
+  "porumbel": "Photographiae telephoni sponte ad computatrum perveniunt, paratae pro LegatorOCR"
+ },
+ "ui": {
+  "title": "Programmata nativa: demonstrationes terminales",
+  "lead": "Sessiones terminales verae in datis demonstrativis parvis currunt, cum subtitulis in 27 linguis et voce synthetica optionali. Ex defectu tacitae, sine vestigiis, hic hospitatae.",
+  "play": "Lude",
+  "pause": "Pausa",
+  "restart": "Iterum",
+  "speed": "Celeritas",
+  "voice": "Vox synthetica",
+  "subs": "Subtituli",
+  "lang": "Lingua",
+  "cast": "Defer .cast",
+  "vtt": "Subtituli .vtt",
+  "offline": "Pagina sine nexu",
+  "video": "Video MP4",
+  "transcript": "Transcriptio",
+  "tts": "Vox localiter per espeak-ng (GPL-3.0) synthetice generatur; mechanice sonat et in 23 ex 27 linguis praesto est (aliae subtitulos tantum habent).",
+  "note": "Ritmus ad sequendum editus est; textus in ecrano est exitus verus programmatum, et viae absolutae ad /home/demo abbreviatae sunt.",
+  "back": "Ad demonstrationes redi",
+  "term": "Terminale (registratio)",
+  "ver": "versio",
+  "seek": "Positio",
+  "scene": "Scaena",
+  "of": "ex",
+  "gh": "Codex fontis",
+  "all": "Omnes demonstrationes nativae",
+  "no_js": "Haec pagina JavaScript requirit ad ludendum; transcriptio infra sine eo operatur.",
+  "cmdhdr": "Mandata exsecuta",
+  "auto": "Omnes translationes in hac pagina automaticae sunt et a locutoribus nativis non recensitae."
+ }
+}

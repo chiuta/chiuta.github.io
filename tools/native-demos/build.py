@@ -13,7 +13,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 HUB = HERE.parents[1]
 OUT = HUB / 'demo' / 'nativ'
 sys.path.insert(0, str(HERE))
-from narration import NARR, TITLES, UI, LANGS
+from narration import NARR, TITLES, UI, LANGS, CORE, EXTRA
 
 # ---------------------------------------------------------------- starea revizuirii traducerilor (data/traduceri-revizuite.json)
 MT = ['fr', 'it', 'es', 'pt', 'de', 'hu']
@@ -21,7 +21,7 @@ CONJ = {'ro': 'și', 'en': 'and', 'fr': 'et', 'it': 'e', 'es': 'y', 'pt': 'e', '
 def _join(lst, conj): return '' if not lst else lst[0] if len(lst) == 1 else ', '.join(lst[:-1]) + ' ' + conj + ' ' + lst[-1]
 REVIEWS = {r['lang']: r for r in json.loads((HUB / 'data' / 'traduceri-revizuite.json').read_text(encoding='utf8'))['reviews'] if r['unit'] == 'nativ'}
 UNREVIEWED = [l for l in MT if l not in REVIEWS]
-for _l in LANGS:
+for _l in CORE:
     UI[_l]['auto'] = UI[_l]['auto'].replace('{langs}', _join(UNREVIEWED, CONJ[_l])) if UNREVIEWED else ''
     UI[_l]['rev'] = UI[_l]['rev'].replace('{list}', _join([f"{x} ({REVIEWS[x]['by']}, {REVIEWS[x]['date']})" for x in MT if x in REVIEWS], CONJ[_l])) if REVIEWS else ''
 # marcaj citibil de mașină (verificat de tests/traduceri.test.mjs): fr=automat sau hu=revizuit:Nume_Prenume:AAAA-LL-ZZ
@@ -30,7 +30,9 @@ TR_MARK = 'traducere: ' + ' '.join(f"{l}=" + (f"revizuit:{REVIEWS[l]['by'].repla
 COLS, ROWS = 100, 26
 SLUGS = ['tezaur', 'veriga', 'legatorocr', 'osatura', 'porumbel']
 REPO = {'tezaur': 'TEZAUR', 'veriga': 'VERIGA', 'legatorocr': 'LegatorOCR', 'osatura': 'osatura', 'porumbel': 'PORUMBEL'}
-ESPEAK = {'ro': 'ro', 'en': 'en-us', 'fr': 'fr', 'it': 'it', 'es': 'es', 'pt': 'pt', 'de': 'de', 'hu': 'hu'}
+ESPEAK = {'ro': 'ro', 'en': 'en-us', 'fr': 'fr', 'it': 'it', 'es': 'es', 'pt': 'pt', 'de': 'de', 'hu': 'hu', 'ru': 'ru', 'uk': 'uk', 'pl': 'pl', 'cs': 'cs', 'sk': 'sk', 'hr': 'hr', 'tr': 'tr', 'bg': 'bg', 'mk': 'mk', 'sq': 'sq', 'sr': 'sr', 'el': 'el', 'hy': 'hy', 'eo': 'eo', 'la': 'la'}
+# fără voce în espeak-ng (yi, rue, rmy, crh): doar subtitrări; durata de citire se estimează din lungimea textului
+SILENT = [l for l in LANGS if l not in ESPEAK]
 TTS_RATE = 150
 NO_VIDEO = '--no-video' in sys.argv
 ONLY = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
@@ -78,6 +80,7 @@ class Screen:
 PROMPT = '\x1b[32m$\x1b[0m '
 
 def tts(text, lang, path):
+    if lang in SILENT: return max(2.0, len(text) / 14.0)
     import ctypes, espeakng_loader as L
     global _lib, _buf
     if '_lib' not in globals():
@@ -156,7 +159,7 @@ def write_vtt(p):
 
 def write_audio(p, tmp):
     (OUT / 'audio').mkdir(exist_ok=True)
-    for l in LANGS:
+    for l in [x for x in LANGS if x not in SILENT]:
         # o singură pistă pe limbă: pauză până la începutul fiecărei scene, apoi vocea
         parts = []; pos = 0.0
         sr = None

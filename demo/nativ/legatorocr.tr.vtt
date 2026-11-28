@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.214
+LegatorOCR taranmış sayfaları aranabilir bir PDF'e dönüştürür. İşte metni hafifçe eğik üç görsel.
+
+00:00:12.757 --> 00:00:23.811
+Tek komut eğikliği düzeltir, metni OCR ile okur ve PDF ile bir metin dosyası yazar. Süre tablosu zamanın nereye gittiğini gösterir.
+
+00:00:28.432 --> 00:00:38.407
+Tanınan metin, sayfa sayfa. Demo görselleri üretilmiştir, bu yüzden sonuç temizdir; gerçek taramalar daha zordur.
+
+00:00:43.584 --> 00:00:53.824
+PDF'in bir metin katmanı vardır, bu yüzden aranabilir ve kopyalanabilir. Program yerel çalışır, hesap gerektirmez.

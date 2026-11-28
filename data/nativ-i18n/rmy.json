@@ -1,0 +1,77 @@
+{
+ "narr": {
+  "tezaur": [
+   "TEZAUR si jek ažutitori vaš tezi so kerel buči numa katar tiri korkori biblioteka. Adaj si trin studie, sar sasto teksto file-uri.",
+   "E komanda ingest indeksinel len lokalo, ekhetane e BibTeX bibliografiaça. Ništo na džal avri katar o kompjuteri.",
+   "E komanda sources sikavel e indeksime dokumenturi, sako phanglo e peskere bibliografiako intrimosa.",
+   "Search anel e pasaži so ašunen thaj sikavel sode rodipnaskere vorbi len sakoi. Na trebul jazikoski model.",
+   "Adaj si jek kotor katar jek skica e citaturenca. Nesave tvrdipa si čače pala e sursi, aver na.",
+   "E komanda audit kontrolinel sako citatura pala peski sursa. Jek tvrdipe so džal maj dur si markime sar na-sprijinime, thaj jek lipsimasko čavo si markime. Si mehanikano kontrolo, na dokazo.",
+   "E komanda refs arakhel e citime čavurja so naj ni kaj. Vaš e kerde ginavipa o TEZAUR mangel jek lokalo model, so na si sikado adaj."
+  ],
+  "veriga": [
+   "VERIGA kontrolinel e linkuri e jek sajtosqe. Adaj, jek cino sajto e pandž file-enca ko disko.",
+   "Jek komanda phirel o sajto thaj rodel vi e bi-phandle file-uri. O kodo e agoresko 2 phenel e skriptenge kaj si arakhle phagle linkuri.",
+   "O teksto-raporto sikavel angluno e phagle linkuri. Adaj lipsil jek pagina thaj jek fotografia.",
+   "O jekh rezultato avel vi sar jek CSV tabela, gata vaš tabela-programo. O bi-phandlo file si ande lista vi.",
+   "E čhib e raporturenqi si alosardi e opcia lang. Adaj, o jekh kontrolo, pe anglikano."
+  ],
+  "legatorocr": [
+   "LegatorOCR paruvel e skenime pagine ande jek PDF so šaj te rodes ande leste. Adaj si trin fotografie e cine kriveipaske tekstosa.",
+   "Jek komanda thovel čačo o kriveipe, genel o teksto e OCR, thaj ramol o PDF thaj jek teksto file. E tabela e vramaqi sikavel kaj džal o vrama.",
+   "O pendžardo teksto, pagina pala pagina. E demo fotografie si generime, vašoleske o rezultato si kuchavo; e čače skenuri si maj phare.",
+   "O PDF si le jek teksto sloji, vašoleske šaj te rodes ande leste thaj te kopiines. O programo kerel buči lokalo, bi konto."
+  ],
+  "osatura": [
+   "OSATURA si jek 2D animacia motori e kokalenqi. E komanda demo ramol jek sasto primeraško projekto.",
+   "E komanda check kompilinel o projekto avri sar o renderi, thaj sikavel kokala, inverzno kinematika, sloji thaj kanali.",
+   "Renderinas jek kadro, jekvar sar PNG fotografia e kheldine kokalenca, thaj jekvar sar SVG vektori.",
+   "Export ramol jek animimo GIF. Sa kava kerel buči ande komanda-rinda, bi grafikano interfejso. O projekto si ando alpha than."
+  ],
+  "porumbel": [
+   "PORUMBEL anel e fotografie katar o Open Camera pe tiro telefono ande jek direktorio pe tiro kompjuteri thaj del len ko LegatorOCR. Jek cino komanda-rindako programo; adaj si lesqi verzia thaj e komande.",
+   "E setingura si jek sasto teksto file e rjatenca čavo equals vrednost; adaj, jek demo file. E komanda print-config sikavel e čače setingura, e atingipnaskiri parola čhindi dži ko angluna lila.",
+   "Jek sinkronizime direktorio si ande late jek phuri fotografia. Ko jekhto startipe o PORUMBEL mekhel e fotografie so si gata adaj thaj phenel kodja; lel numa e neve fotografie.",
+   "Jek cino skripto kerel o than e sinkronizacia aplikacia pe telefono: kopiinel e fotografie ande dikhli direktorio jek-jek, e maj lungi pauza ando maškar.",
+   "O PORUMBEL lel e fotografie thaj khedel len ande sesie. E pašutne fotografie ekhetan jek direktorio e anglune fotografiako nav; pala jek pauza maj lungi katar štar sekundi, o demo seting, startil jek nevi sesia.",
+   "O rezultato: duj sesiengere direktoria, sako e peskere fotografie ando rjata sar sas kerde.",
+   "E komanda doctor kontrolinel sa e setingura. Adaj o LegatorOCR na si instalime, vašoleske putrel pes o direktorio e sesiaqo; ništo na phandel o programo, so si ando alpha than."
+  ]
+ },
+ "titles": {
+  "tezaur": "Lokalo rodipnaskero ažutitori: indeksipe, rodipen, audito e citaturenqo",
+  "veriga": "Kontrolori e linkurenqo: phirel o sajto thaj ramol raporturi",
+  "legatorocr": "Skenime pagine ande PDF so šaj te rodes: kuchavipe, OCR, eksporto",
+  "osatura": "2D animacia motori e kokalenqo ande komanda-rinda",
+  "porumbel": "E fotografie katar o telefono avena korkoro ko kompjuteri, gata vaš o LegatorOCR"
+ },
+ "ui": {
+  "title": "Nativone programi: terminalo demonstracie",
+  "lead": "Čače terminalone sesie pe cine demo datura, e podnaslovenca ande 27 čhiba thaj opcionalo sintetikano glaso. Bi zvuko pe default, bi lingipe, thode adaj.",
+  "play": "Khel",
+  "pause": "Pauza",
+  "restart": "Pale",
+  "speed": "Sigipe",
+  "voice": "Sintetikano glaso",
+  "subs": "Podnaslovi",
+  "lang": "Čhib",
+  "cast": "Ladin .cast",
+  "vtt": "Podnaslovi .vtt",
+  "offline": "Offline pagina",
+  "video": "Video MP4",
+  "transcript": "Transkripto",
+  "tts": "O glaso si kerdo lokalo e espeak-ng (GPL-3.0); bolel mehanikano thaj si ande 23 katar e 27 čhiba (e aver si le numa podnaslovi).",
+  "note": "O ritmo si paruvdo te šaj te ažutines les; o teksto pe ekrano si o čačo rezultato e programenqo, thaj e kompletne droma si cinikerde ande /home/demo.",
+  "back": "Pale ko demo",
+  "term": "Terminali (snimipe)",
+  "ver": "verzia",
+  "seek": "Than",
+  "scene": "Scena",
+  "of": "katar",
+  "gh": "Kodo",
+  "all": "Sa e nativone demo",
+  "no_js": "Kaja pagina mangel JavaScript te khelel; o transkripto tele kerel buči bi leste.",
+  "cmdhdr": "Komande kerde",
+  "auto": "Sa e paruvipa pe kaja pagina si automatike thaj na si dikhle katar čače vorbitorura."
+ }
+}

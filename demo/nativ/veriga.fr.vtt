@@ -3,14 +3,14 @@ WEBVTT
 00:00:00.400 --> 00:00:06.062
 VERIGA vérifie les liens d'un site web. Ici, un petit site de cinq fichiers sur le disque.
 
-00:00:08.963 --> 00:00:16.511
+00:00:10.053 --> 00:00:17.590
 Une seule commande parcourt le site et cherche aussi les fichiers orphelins. Le code de sortie 2 indique aux scripts que des liens sont cassés.
 
-00:00:21.651 --> 00:00:26.436
+00:00:23.869 --> 00:00:28.654
 Le rapport texte liste d'abord les liens cassés. Ici, une page et une image manquent.
 
-00:00:30.696 --> 00:00:37.016
+00:00:33.719 --> 00:00:40.060
 Le même résultat sort aussi en tableau CSV, prêt pour un tableur. Le fichier orphelin y figure aussi.
 
-00:00:41.609 --> 00:00:47.629
+00:00:46.144 --> 00:00:52.164
 La langue des rapports se choisit avec l'option lang. Ici, la même vérification, en anglais.
