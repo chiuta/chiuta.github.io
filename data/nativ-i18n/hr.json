@@ -56,6 +56,12 @@
    "Naredba play pokreće igru protiv računala. Potez upisujete kako ga pokazuju pravila, ovdje e2e4, a računalo odgovara.",
    "Ako upišete hint, računalo predlaže potez. Ovdje predlaže f2f4.",
    "Naredba arena tjera računalo da igra protiv samog sebe: četiri šahovske partije između dvije postavke, s rezultatom za svaku stranu."
+  ],
+  "cartacolibri": [
+   "CartaColibri je lokalna AI knjižnica na vašem računalu. Evo mape s tri dokumenta i datotekom bibliografije. Dodajemo je i ona se indeksira.",
+   "Svaki dokument se čita i dijeli na odlomke. Sažetak pokazuje koliko je dodano, koliko preskočeno i da nijedan nije propao.",
+   "Pretraživanje pronalazi odgovarajući odlomak. Riječi koje ste tražili pojavljuju se u uglatim zagradama, a ocjena pokazuje koliko je podudaranje dobro.",
+   "Možemo grupirati mape i zatražiti sažetak s citatima dokumenata. Opcija mock je izvanmrežna zamjena bez AI modela: samo izvlači rečenice. S povezanim modelom sažetak piše on."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "Fotografije s telefona same stižu na računalo, spremne za LegatorOCR",
   "cuantor": "Simulator kvantnog računala u naredbenom retku",
   "germen": "Trenira mali jezični model od nule, na procesoru",
-  "polytabletop": "Stolne igre u terminalu, protiv računala"
+  "polytabletop": "Stolne igre u terminalu, protiv računala",
+  "cartacolibri": "Lokalna AI knjižnica u naredbenom retku"
  },
  "ui": {
   "title": "Nativni programi: demo videi iz terminala",

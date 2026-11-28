@@ -462,6 +462,42 @@ Jucător 2 (calculator) joacă: c7c5
 Locul 1 (A, 50 ms): 1 victorii | remize: 3 | Locul 2 (B): 0 victorii
 Lungime medie: 244.2 mutări | timp mediu/mutare: 45.2 ms | cea mai lentă mutare: 58 ms | total 29.4 s
 </pre></li></ul></li></ol></details>
+</section><section class="prog" id="cartacolibri" aria-labelledby="h-cartacolibri">
+<h2 id="h-cartacolibri">CartaColibri <small>cartacolibri 0.2.0-alpha.10</small></h2>
+<p class="pdesc" data-t="cartacolibri" lang="ro">Bibliotecă locală cu AI, în linia de comandă</p>
+<div class="player" data-slug="cartacolibri">
+<pre class="term" role="img" aria-label="Terminal (înregistrare): CartaColibri"></pre>
+<div class="subline empty" aria-hidden="true"></div>
+<div class="ctl"></div>
+<div class="scenes" role="group" aria-label="Scena"></div>
+<p class="nojs" data-ui="no_js">Pagina are nevoie de JavaScript pentru redare; transcrierea de mai jos funcționează fără.</p>
+</div>
+<p class="links"><a href="cartacolibri.cast" download data-ui="cast">Descarcă .cast</a> · <a data-vtt="cartacolibri" href="cartacolibri.ro.vtt" download data-ui="vtt">Subtitrări .vtt</a> · <a href="cartacolibri.mp4" download data-ui="video">Video MP4</a> · <a href="cartacolibri-offline.html" data-ui="offline">Pagină offline</a> · <a href="https://github.com/chiuta/CartaColibri" rel="noopener noreferrer" data-ui="gh">Cod sursă</a></p>
+<details class="vid"><summary data-ui="video">Video MP4</summary><video data-slug="cartacolibri" controls preload="none" playsinline poster="cartacolibri.jpg" src="cartacolibri.mp4"><track kind="subtitles" src="cartacolibri.ro.vtt" srclang="ro" label="RO"><track kind="subtitles" src="cartacolibri.en.vtt" srclang="en" label="EN"><track kind="subtitles" src="cartacolibri.fr.vtt" srclang="fr" label="FR"><track kind="subtitles" src="cartacolibri.it.vtt" srclang="it" label="IT"><track kind="subtitles" src="cartacolibri.es.vtt" srclang="es" label="ES"><track kind="subtitles" src="cartacolibri.pt.vtt" srclang="pt" label="PT"><track kind="subtitles" src="cartacolibri.de.vtt" srclang="de" label="DE"><track kind="subtitles" src="cartacolibri.hu.vtt" srclang="hu" label="HU"><track kind="subtitles" src="cartacolibri.bg.vtt" srclang="bg" label="BG"><track kind="subtitles" src="cartacolibri.crh.vtt" srclang="crh" label="CRH"><track kind="subtitles" src="cartacolibri.cs.vtt" srclang="cs" label="CS"><track kind="subtitles" src="cartacolibri.el.vtt" srclang="el" label="EL"><track kind="subtitles" src="cartacolibri.eo.vtt" srclang="eo" label="EO"><track kind="subtitles" src="cartacolibri.hr.vtt" srclang="hr" label="HR"><track kind="subtitles" src="cartacolibri.hy.vtt" srclang="hy" label="HY"><track kind="subtitles" src="cartacolibri.la.vtt" srclang="la" label="LA"><track kind="subtitles" src="cartacolibri.mk.vtt" srclang="mk" label="MK"><track kind="subtitles" src="cartacolibri.pl.vtt" srclang="pl" label="PL"><track kind="subtitles" src="cartacolibri.rmy.vtt" srclang="rmy" label="RMY"><track kind="subtitles" src="cartacolibri.ru.vtt" srclang="ru" label="RU"><track kind="subtitles" src="cartacolibri.rue.vtt" srclang="rue" label="RUE"><track kind="subtitles" src="cartacolibri.sk.vtt" srclang="sk" label="SK"><track kind="subtitles" src="cartacolibri.sq.vtt" srclang="sq" label="SQ"><track kind="subtitles" src="cartacolibri.sr.vtt" srclang="sr" label="SR"><track kind="subtitles" src="cartacolibri.tr.vtt" srclang="tr" label="TR"><track kind="subtitles" src="cartacolibri.uk.vtt" srclang="uk" label="UK"><track kind="subtitles" src="cartacolibri.yi.vtt" srclang="yi" label="YI"></video></details>
+<details class="transcript"><summary data-ui="transcript">Transcriere</summary><ol><li><p class="narr" lang="ro" data-n="cartacolibri:0">CartaColibri este o bibliotecă locală cu AI, pe calculatorul tău. Aici, un dosar cu trei documente: două note și un fișier de bibliografie. Îl adăugăm și se indexează.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ ls lib</code><pre class="out" tabindex="0">lindgren2019.md
+moreau2018.md
+okafor2021.md
+refs.bib
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cartacolibri:1">Fiecare document este citit și împărțit în pasaje. Rezumatul arată câte au fost adăugate, câte omise și că nu a eșuat niciunul.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cartacolibri add lib</code><pre class="out" tabindex="0">registered /home/demo/lib
+Stats { added: 3, updated: 0, removed: 0, unchanged: 0, skipped: 1, failed: 0, seen: 4 }
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cartacolibri:2">Căutarea găsește pasajul potrivit. Cuvintele căutate apar între paranteze drepte, iar scorul arată cât de bun este potrivirea.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cartacolibri search &quot;exam anxiety&quot; | cutc 130</code><pre class="out" tabindex="0">    100  /home/demo/lib/okafor2021.md 
+         # Retrieval practice and [exam] [anxiety] Retrieval practice means testing yourself instead of rereading. In a controlled
+</pre></li></ul></li><li><p class="narr" lang="ro" data-n="cartacolibri:3">Putem grupa folderele și cere un rezumat cu citări din documente. Opțiunea mock este o variantă locală, fără model AI: ea doar extrage propoziții. Cu un model conectat, rezumatul este scris de acesta.</p><ul class="cmds" aria-label="Comenzi rulate"><li><code class="cmd">$ cartacolibri group set Demo lib</code><pre class="out" tabindex="0">Group { description: &quot;&quot;, members: [&quot;/home/demo/lib&quot;] }
+</pre></li><li><code class="cmd">$ cartacolibri summarize &quot;main points&quot; --group Demo --mock 2&gt;&amp;1 | grep -v &quot;model call&quot; | head -n 14 | cutc 120</code><pre class="out" tabindex="0">## Overview
+
+### [S1] lindgren2019.md
+- # Spaced repetition in university teaching
+- Spaced repetition schedules each review shortly before the learner is expected to forget the item.
+- The effect was strongest for factual material such as definitions and dates.
+- Students reported that the daily review sessions, about ten minutes long, were easier to keep up than long weekly sess
+### [S2] moreau2018.md
+- Handwritten notes tend to be shorter and more selective than typed notes.
+- A later replication found a much smaller difference, which suggests that the original effect depends on how the lectur
+### [S3] okafor2021.md
+- Retrieval practice means testing yourself instead of rereading.
+- The authors caution that the trial ran in a single department and that students were not randomly assigned to sections
+- Quizzes that gave immediate feedback worked better than quizzes marked a week later.
+</pre></li></ul></li></ol></details>
 </section>
  <p class="note" data-ui="tts">Vocea este sintetizată local cu espeak-ng (GPL-3.0); sună mecanic, dar funcționează în toate cele 8 limbi.</p>
  <p class="note" data-ui="note">Ritmul este montat pentru a putea fi urmărit; textul de pe ecran este ieșirea reală a programelor, iar căile absolute sunt scurtate la /home/demo.</p>

@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.820
+CartaColibri je lokálna knižnica AI na vašom vlastnom počítači. Tu je priečinok s tromi dokumentmi a súborom bibliografie. Pridáme ho a zaindexuje sa.
+
+00:00:17.527 --> 00:00:26.944
+Každý dokument sa prečíta a rozdelí na pasáže. Súhrn ukazuje, koľko sa ich pridalo, koľko sa preskočilo a že žiadna zlyhala.
+
+00:00:33.342 --> 00:00:43.149
+Vyhľadávanie nájde zodpovedajúcu pasáž. Hľadané slová sa objavia v hranatých zátvorkách a skóre ukazuje, aká dobrá je zhoda.
+
+00:00:47.457 --> 00:01:00.231
+Môžeme zoskupiť priečinky a požiadať o súhrn s citáciami dokumentov. Voľba mock je offline záloha bez modelu AI: len vyberá vety. S pripojeným modelom súhrn píše on.

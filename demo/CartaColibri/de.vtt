@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.774
+CartaColibri ist eine lokale KI-Bibliothek auf Ihrem eigenen Computer. Hier ein Ordner mit drei Dokumenten und einer Literaturdatei. Wir fügen ihn hinzu, und er wird indexiert.
+
+00:00:17.527 --> 00:00:28.282
+Jedes Dokument wird gelesen und in Abschnitte geteilt. Die Zusammenfassung zeigt, wie viele hinzugefügt, wie viele übersprungen wurden und dass keines fehlschlug.
+
+00:00:33.342 --> 00:00:41.756
+Die Suche findet den passenden Abschnitt. Die gesuchten Wörter stehen in eckigen Klammern, und der Wert zeigt, wie gut der Treffer ist.
+
+00:00:47.457 --> 00:01:02.891
+Wir können Ordner gruppieren und eine Zusammenfassung mit Belegen aus den Dokumenten anfordern. Die Option mock ist eine Offline-Variante ohne KI-Modell: Sie extrahiert nur Sätze. Mit angeschlossenem Modell schreibt dieses die Zusammenfassung.

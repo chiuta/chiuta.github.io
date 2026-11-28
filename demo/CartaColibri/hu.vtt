@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.016
+A CartaColibri egy helyi MI-könyvtár a saját számítógépeden. Itt egy mappa három dokumentummal és egy irodalomjegyzék-fájllal. Hozzáadjuk, és indexelődik.
+
+00:00:17.527 --> 00:00:28.352
+Minden dokumentumot beolvas és részletekre bont. Az összegzés mutatja, hányat adott hozzá, hányat hagyott ki, és hogy egy sem hibázott.
+
+00:00:33.342 --> 00:00:44.159
+A keresés megtalálja a megfelelő részletet. A keresett szavak szögletes zárójelben jelennek meg, a pontszám pedig a találat jóságát mutatja.
+
+00:00:47.457 --> 00:01:04.409
+Mappákat csoportosíthatunk, és kérhetünk összefoglalót a dokumentumokra hivatkozva. A mock kapcsoló egy offline, MI-modell nélküli változat: csak mondatokat emel ki. Csatlakoztatott modellel az összefoglalót az írja.

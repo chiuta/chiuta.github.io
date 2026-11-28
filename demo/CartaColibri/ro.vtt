@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.847
+CartaColibri este o bibliotecă locală cu AI, pe calculatorul tău. Aici, un dosar cu trei documente: două note și un fișier de bibliografie. Îl adăugăm și se indexează.
+
+00:00:17.527 --> 00:00:27.319
+Fiecare document este citit și împărțit în pasaje. Rezumatul arată câte au fost adăugate, câte omise și că nu a eșuat niciunul.
+
+00:00:33.342 --> 00:00:43.101
+Căutarea găsește pasajul potrivit. Cuvintele căutate apar între paranteze drepte, iar scorul arată cât de bun este potrivirea.
+
+00:00:47.457 --> 00:01:03.095
+Putem grupa folderele și cere un rezumat cu citări din documente. Opțiunea mock este o variantă locală, fără model AI: ea doar extrage propoziții. Cu un model conectat, rezumatul este scris de acesta.

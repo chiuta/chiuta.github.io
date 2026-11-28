@@ -56,6 +56,12 @@
    "play komutu bilgisayara karşı bir oyun başlatır. Hamleyi kuralların gösterdiği biçimde yazarsınız, burada e2e4, ve bilgisayar yanıt verir.",
    "hint yazarsanız bilgisayar bir hamle önerir. Burada f2f4 önerir.",
    "arena komutu bilgisayarı kendisine karşı oynatır: iki ayar arasında dört satranç oyunu, her taraf için sonuçla."
+  ],
+  "cartacolibri": [
+   "CartaColibri, kendi bilgisayarınızdaki yerel bir AI kitaplığıdır. İşte üç belge ve bir kaynakça dosyası içeren bir klasör. Onu ekleriz ve dizinlenir.",
+   "Her belge okunur ve pasajlara bölünür. Özet kaç tanesinin eklendiğini, kaç tanesinin atlandığını ve hiçbirinin başarısız olmadığını gösterir.",
+   "Arama eşleşen pasajı bulur. Aradığınız sözcükler köşeli parantez içinde görünür ve puan eşleşmenin ne kadar iyi olduğunu gösterir.",
+   "Klasörleri gruplayabilir ve belgelere alıntılı bir özet isteyebiliriz. mock seçeneği, AI modeli olmayan çevrimdışı bir yedektir: yalnızca cümleleri çıkarır. Bir model bağlıyken özeti o yazar."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "Telefon fotoğrafları kendiliğinden bilgisayarınıza ulaşır, LegatorOCR'ye hazır",
   "cuantor": "Komut satırında kuantum bilgisayar simülatörü",
   "germen": "Küçük bir dil modelini sıfırdan, bir CPU'da eğitir",
-  "polytabletop": "Terminalde masa oyunları, bilgisayara karşı"
+  "polytabletop": "Terminalde masa oyunları, bilgisayara karşı",
+  "cartacolibri": "Komut satırında yerel AI kitaplığı"
  },
  "ui": {
   "title": "Yerel programlar: terminal demoları",

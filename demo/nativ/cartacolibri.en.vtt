@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.215
+CartaColibri is a local AI library on your own computer. Here is a folder with three documents and a bibliography file. We add it, and it gets indexed.
+
+00:00:17.527 --> 00:00:26.203
+Each document is read and split into passages. The summary shows how many were added, how many skipped, and that none failed.
+
+00:00:33.342 --> 00:00:41.652
+Search finds the matching passage. The words you searched for appear in square brackets, and the score shows how good the match is.
+
+00:00:47.457 --> 00:01:01.941
+We can group folders and ask for a summary with citations to the documents. The mock option is an offline fallback with no AI model: it only extracts sentences. With a model connected, the summary is written by it.

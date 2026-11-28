@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.702
+CartaColibri to lokalna biblioteka AI na Twoim własnym komputerze. Oto folder z trzema dokumentami i plikiem bibliografii. Dodajemy go, a on zostaje zaindeksowany.
+
+00:00:17.527 --> 00:00:28.214
+Każdy dokument jest czytany i dzielony na fragmenty. Podsumowanie pokazuje, ile dodano, ile pominięto i że żaden nie zakończył się błędem.
+
+00:00:33.342 --> 00:00:44.673
+Wyszukiwanie znajduje pasujący fragment. Szukane słowa pojawiają się w nawiasach kwadratowych, a wynik pokazuje, jak dobre jest dopasowanie.
+
+00:00:47.457 --> 00:01:02.913
+Możemy grupować foldery i prosić o podsumowanie z cytowaniami dokumentów. Opcja mock to zapasowy tryb offline bez modelu AI: tylko wyciąga zdania. Po podłączeniu modelu podsumowanie pisze on.

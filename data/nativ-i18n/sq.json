@@ -56,6 +56,12 @@
    "Komanda play nis një lojë kundër kompjuterit. Shkruani lëvizjen siç e tregojnë rregullat, këtu e2e4, dhe kompjuteri përgjigjet.",
    "Nëse shkruani hint, kompjuteri sugjeron një lëvizje. Këtu propozon f2f4.",
    "Komanda arena e bën kompjuterin të luajë kundër vetes: katër lojëra shahu midis dy cilësimeve, me rezultatin për çdo palë."
+  ],
+  "cartacolibri": [
+   "CartaColibri është një bibliotekë AI lokale në kompjuterin tuaj. Ja një dosje me tre dokumente dhe një skedar bibliografie. E shtojmë dhe ajo indeksohet.",
+   "Çdo dokument lexohet dhe ndahet në pasazhe. Përmbledhja tregon sa u shtuan, sa u anashkaluan dhe që asnjë nuk dështoi.",
+   "Kërkimi gjen pasazhin që përputhet. Fjalët që kërkuat shfaqen në kllapa katrore, dhe rezultati tregon sa i mirë është përputhja.",
+   "Mund të grupojmë dosje dhe të kërkojmë një përmbledhje me citime te dokumentet. Opsioni mock është një zgjidhje offline pa model AI: nxjerr vetëm fjali. Me një model të lidhur, përmbledhjen e shkruan ai."
   ]
  },
  "titles": {
@@ -66,7 +72,8 @@
   "porumbel": "Fotot e telefonit arrijnë vetë në kompjuter, gati për LegatorOCR",
   "cuantor": "Simulator kompjuteri kuantik në linjën e komandës",
   "germen": "Stërvit një model të vogël gjuhësor nga zero, në një CPU",
-  "polytabletop": "Lojëra tavoline në terminal, kundër kompjuterit"
+  "polytabletop": "Lojëra tavoline në terminal, kundër kompjuterit",
+  "cartacolibri": "Bibliotekë AI lokale në linjën e komandës"
  },
  "ui": {
   "title": "Programe vendase: demonstrime në terminal",
