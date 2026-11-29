@@ -252,7 +252,7 @@ def page_html(progs, offline_slug=None, css='', js='', data_js='', hashes=None, 
     csp = ("default-src 'none'; img-src 'self' data:; media-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
            if not offline_slug else
            "default-src 'none'; img-src data:; media-src data:; style-src " + ' '.join(f"'sha256-{h}'" for h in hashes['style']) + "; script-src " + ' '.join(f"'sha256-{h}'" for h in hashes['script']) + "; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
-    head_assets = (f'<style>{css}</style>' if offline_slug else '<link rel="stylesheet" href="../demo.css"><link rel="stylesheet" href="nativ.css">')
+    head_assets = (f'<style>{css}</style>' if offline_slug else '<link rel="stylesheet" href="../demo.css"><link rel="stylesheet" href="nativ.css"><script src="../../tools/fff-frameguard.js"></script>')
     tail = (f'<script>{data_js}</script><script>{js}</script>' if offline_slug else '<script src="nativ-data.js"></script><script src="nativ.js"></script>')
     back = '' if offline_slug else f'<a class="brand" href="../">chiuta.ro</a>'
     nav = (f'{back}' if back else '<span class="brand">chiuta.ro</span>')
