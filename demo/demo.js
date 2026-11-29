@@ -43,7 +43,7 @@
  function render(){
   var u=UI[lang];document.documentElement.lang=lang;document.documentElement.dir=RTL[lang]?'rtl':'ltr';
   $('h1').textContent=u.h1;$('lead').textContent=u.lead;$('nativLink').textContent=u.native;$('lblLang').textContent=u.lang;
-  $('q').placeholder=u.search;$('foot').textContent=u.foot;document.title=u.h1+' — A.I. Chiuță';
+  $('q').placeholder=u.search;$('q').setAttribute('aria-label',u.search);$('foot').textContent=u.foot;document.title=u.h1+' — A.I. Chiuță';
   var cat=$('cat'),cur=cat.value;cat.innerHTML='';var o=document.createElement('option');o.value='';o.textContent=u.all;cat.appendChild(o);
   var present={};data.items.forEach(function(i){present[i.section]=1});
   Object.keys(data.sections||{}).forEach(function(k){if(!present[k])return;var op=document.createElement('option');op.value=k;op.textContent=(data.sections[k]&&data.sections[k][lang])||k;cat.appendChild(op)});cat.value=cur;

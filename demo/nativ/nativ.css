@@ -10,15 +10,15 @@
 .subline{min-height:3.2em;margin:8px 0 0;padding:8px 12px;border-radius:8px;background:#000;color:#fff;font-size:1.02rem;text-align:center;display:flex;align-items:center;justify-content:center}
 .subline.empty{visibility:hidden}
 .ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:10px 0 6px}
-.ctl .seek{flex:1 1 220px;min-width:140px;padding:0;accent-color:var(--acc)}
+.ctl .seek{flex:1 1 220px;min-width:140px;min-height:24px;padding:0;accent-color:var(--acc)}
 .ctl .time{font-variant-numeric:tabular-nums;color:var(--mut);min-width:5.5em}
 .ctl label{display:inline-flex;gap:6px;align-items:center;color:var(--mut);font-size:.92rem}
-.ctl input[type=checkbox]{width:18px;height:18px;padding:0;accent-color:var(--acc)}
+.ctl input[type=checkbox]{width:24px;height:24px;padding:0;accent-color:var(--acc)}
 .ctl select{padding:3px 6px}
 .scenes{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
 .chip{min-width:2.4rem;padding:4px 8px}.chip.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 22%,var(--panel))}
 .links{margin:8px 4px;font-size:.95rem}.links a{white-space:nowrap}
-.vid,.transcript{margin:8px 4px}.vid summary,.transcript summary{cursor:pointer;color:var(--acc)}
+.vid,.transcript{margin:8px 4px}.vid summary,.transcript summary{cursor:pointer;color:var(--acc);display:inline-flex;align-items:center;min-height:24px}
 .vid video{margin-top:8px;max-width:100%}
 .transcript ol{padding-left:1.4em}.transcript li{margin:0 0 14px}
 .transcript .narr{margin:0 0 6px}.transcript ul.cmds{list-style:none;margin:0;padding:0}

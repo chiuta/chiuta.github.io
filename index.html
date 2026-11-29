@@ -729,7 +729,7 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-CKteZQUJYlm83heQ5PjkYd1vRH4JCtxK6ES+Hu0Vc7w=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-XxCGaQshLZAeJHLS7MkDbGqGhSVgiBLqpOcZTBH/UvM=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
@@ -1511,6 +1511,15 @@ html body .apps-count{color:color-mix(in srgb,var(--muted) 40%,var(--text))}
 
 @media print{.ux-jump,.ux-tools,.ux-top,.ux-mine,.ux-fav{display:none!important}}
 @media (forced-colors:active){.ux-chip[aria-current="true"],.ux-btn[aria-pressed="true"],.ux-seg button[aria-pressed="true"]{outline:2px solid Highlight}}
+
+/* A11Y-FLOOR (audit 2026-11-29): ținte tactile ≥ 24×24 px (WCAG 2.5.8) și text ≥ 12 px, pe orice tip de cursor */
+html body .rel-chip,html body details.fisa>summary,html body .card-media .card-play{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
+html body .card-media .card-play{display:flex}
+html body .panel-btn{min-height:24px;min-width:24px}
+html body nav a,html body footer a:not(.orcid-link){display:inline-flex;align-items:center;min-height:24px}
+html body .orcid-link{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
+html body .rel-chip,html body .bd,html body .card-link,html body .rel-lbl,html body details.fisa>summary,html body .card-lang,html body .card-ver,html body .card-media .card-play,html body .sec-intro,html body .ev-lbl,html body .ev-txt,html body .sec-demo,html body .card-data,html body .ev-mode,html body .stat-label,html body .badge,html body .apps-title,html body .page-note,html body .disc-small,html body .skip-link,html body .demo-lead,html body .ux-seg-l,html body .ux-ic,html body .ux-tx,html body .orcid-icon,html body .orcid-link{font-size:max(.75rem,12px)!important}
+html body .nav-links a,html body .nav-links .panel-btn span,html body .nav-logo,html body .stat-value .u,html body .ask-ex>span,html body .ux-btn,html body .ux-btn span,html body .ux-seg button,html body details.legend>summary,html body details.legend p,html body .footer-left span,html body .footer-links a,html body .fx-new,html body .fx-tag{font-size:max(.75rem,12px)!important}
 </style>
 <!--UX:CSS:END-->
 </head>
@@ -1526,20 +1535,20 @@ html body .apps-count{color:color-mix(in srgb,var(--muted) 40%,var(--text))}
       <a href="https://chiuta.github.io/OmniHost/" target="_blank" rel="noopener noreferrer">OmniHost</a>
       <a href="https://github.com/chiuta" target="_blank" rel="noopener noreferrer">GitHub</a>
       <!-- ANIM BTN -->
-      <button class="panel-btn" id="anim-toggle" aria-label="Animations" title="Animații">
+      <button type="button" class="panel-btn" id="anim-toggle" aria-label="Animations" title="Animații">
         <svg id="anim-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M11.596 8.697l-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"/></svg>
       </button>
       <!-- DAY/NIGHT BTN -->
-      <button class="panel-btn daynight-btn" id="daynight-btn" title="Zi / Noapte">
+      <button type="button" class="panel-btn daynight-btn" id="daynight-btn" title="Zi / Noapte">
         <svg id="daynight-icon" viewBox="0 0 16 16" fill="currentColor" width="12" height="12"></svg>
       </button>
       <!-- LANG BTN -->
-      <button class="panel-btn" id="lang-toggle" aria-label="EN — Language" aria-expanded="false" aria-controls="lang-panel" aria-haspopup="true">
+      <button type="button" class="panel-btn" id="lang-toggle" aria-label="EN — Language" aria-expanded="false" aria-controls="lang-panel" aria-haspopup="true">
         <svg viewBox="0 0 16 16" fill="currentColor"><path d="M0 5a5 5 0 0 0 4.027 4.905 6.5 6.5 0 0 1 .544-2.073C3.375 7.573 2.245 6.676 2.245 5a2.751 2.751 0 0 1 5.502 0v.5a.5.5 0 0 0 1 0V5a3.75 3.75 0 0 0-7.5 0zm6.977 3.745A5.002 5.002 0 0 0 10 10a5 5 0 0 0 5-5 .5.5 0 0 0-1 0 4 4 0 0 1-4.95 3.888 6.46 6.46 0 0 1-2.073-.143zM5 0a5 5 0 1 0 0 10A5 5 0 0 0 5 0z"/><path d="M5 6.5a.5.5 0 0 1 .5.5v.5H6a.5.5 0 0 1 0 1h-.5V9a.5.5 0 0 1-1 0v-.5H4a.5.5 0 0 1 0-1h.5V7a.5.5 0 0 1 .5-.5zm5 0c.315 0 .61.147.801.4l1.5 2a.5.5 0 1 1-.802.6L11.298 9H9.702l-.201.5a.5.5 0 1 1-.802-.6l1.5-2A1 1 0 0 1 10 6.5zm0 1.467L9.598 9h.804L10 7.967z"/></svg>
         <span id="lang-label">EN</span>
       </button>
       <!-- THEME BTN -->
-      <button class="panel-btn" id="theme-toggle" aria-label="Theme" aria-expanded="false" aria-controls="theme-panel" aria-haspopup="true">
+      <button type="button" class="panel-btn" id="theme-toggle" aria-label="Theme" aria-expanded="false" aria-controls="theme-panel" aria-haspopup="true">
         <svg viewBox="0 0 16 16" fill="currentColor"><path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.474l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115zm1.856 1.9a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5"/></svg>
         <span data-i18n="themeLbl">Theme</span>
       </button>
@@ -1981,7 +1990,7 @@ function applyLang(lang){ var $c1;
 // Build lang grid
 const lgEl = document.getElementById('lang-grid');
 LANG_META.forEach(l => {
-  const b = document.createElement('button');
+  const b = document.createElement('button'); b.type = 'button';
   b.className = 'lang-opt' + (l.id === curLang ? ' active' : '');
   b.dataset.lang = l.id;
   b.innerHTML = `<span class="lang-flag">${l.flag}</span>${l.name}`;
