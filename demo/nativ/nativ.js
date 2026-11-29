@@ -57,7 +57,7 @@
         if (key !== cur) { flush(); cur = key; }
         buf += t;
       }
-      flush(); out.push(line);
+      flush(); out.push(line.replace(/[\u2588\u2589\u258a\u258b\u258c\u258d\u258e\u258f\u2591\u2592\u2593]+/g, '<span aria-hidden="true">$&</span>'));
     }
     return out.join('\n');
   };
