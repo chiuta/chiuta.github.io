@@ -149,3 +149,8 @@ html body .tswatch-dot{position:absolute;bottom:4px;right:5px;width:8px;height:8
 @media (max-width:700px),(prefers-reduced-motion:reduce){
 html body .app-card,html body .app-card[data-ad]{animation:none!important}
 }
+
+/* A11Y-REFLOW (audit 2026-11-29, WCAG 1.4.10/1.4.12): fără scroll orizontal la 320 px (de, hu), titluri de card complete, etichete fără tăiere la text-spacing */
+html body .app-card,html body .card-body,html body .card-top,html body .sec-head,html body .sec-title,html body .sec-intro{min-width:0;overflow-wrap:anywhere}
+html body .card-name{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+html body .sec-head span,html body .sec-title span{white-space:normal;height:auto;overflow:visible}

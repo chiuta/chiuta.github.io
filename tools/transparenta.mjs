@@ -14,6 +14,7 @@
  * Pagina nu face nicio cerere în rețea (connect-src 'none'); limba e ținută în localStorage('lang'), ca în hub.
  */
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
@@ -402,6 +403,7 @@ function build(data) {
 <link rel="canonical" href="https://chiuta.ro/transparenta.html">
 <link rel="icon" href="icon-192.png">
 <!-- GENERAT de tools/transparenta.mjs din data/transparenta.json — nu edita de mână. -->
+<script src="tools/fff-frameguard.js"></script>
 <style>${CSS}</style>
 </head>
 <body>
@@ -422,6 +424,8 @@ ${inlineBlock('transparenta')}
 `;
   html = ensureCompat(html, {force: true}).html;   // pagina generată poartă singură stratul fff-compat (ResizeObserver, requestIdleCallback …): `build` și `--check` dau același rezultat
   html = recomputeCspHashes(html).html;
+  const sm = /<style>([\s\S]*?)<\/style>/.exec(html);   // CSP: hash pentru <style> în loc de 'unsafe-inline'
+  if (sm) html = html.replace("style-src 'unsafe-inline'", "style-src 'sha256-" + createHash('sha256').update(sm[1]).digest('base64') + "'");
   return html;
 }
 
