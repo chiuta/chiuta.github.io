@@ -729,7 +729,7 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-XVZxRm57YRiEM9v8rTPON4pS0mv2FX0EcIbntXP5wiU=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-/5Vy/pORopjSZM5GK22+GLmBLt+9cJbujixyPlkCDhw=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-gm5E7xHavUpvNs/TJWOVR6WWv+n52jjoooGeVM/nTv0=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-qFU4nPCaV5Ab2HTJtjv7R3VT5ju3taxP7NHhJKhL4O0=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-/5Vy/pORopjSZM5GK22+GLmBLt+9cJbujixyPlkCDhw=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-gm5E7xHavUpvNs/TJWOVR6WWv+n52jjoooGeVM/nTv0=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
@@ -2408,6 +2408,8 @@ function drawAllIconsBatch(){
   iconIO.disconnect();
   list.forEach(c=>iconIO.observe(c));
 }
+/* La tipărire se afișează toate cardurile: desenează toate iconițele, nu doar pe cele de lângă ecran. */
+addEventListener('beforeprint',()=>drawIconList([...document.querySelectorAll('.card-icon canvas[data-name]')]));
 
 function drawIcon(canvas,name,size){
   const ctx=canvas.getContext('2d');
