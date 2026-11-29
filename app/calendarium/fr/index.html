@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-qUgDbTVLsTcmR/aoA/YRFkJ77ZvyrzBmNvJlRM4y8iU='; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>calendarium | chiuta.ro</title>
+<meta name="description" content="Saisissez une date dans l’un des onze calendriers (grégorien, julien, hébraïque, hégirien, persan, chinois, maya, martien…) et voyez-la dans tous les autres, avec une vue par mois. Alpha ; fonctionne hors ligne.">
+<meta name="author" content="Alexandru-Ionuț Chiuță">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://chiuta.ro/app/calendarium/fr/">
+<link rel="alternate" hreflang="en" href="https://chiuta.ro/app/calendarium/">
+<link rel="alternate" hreflang="ro" href="https://chiuta.ro/app/calendarium/ro/">
+<link rel="alternate" hreflang="fr" href="https://chiuta.ro/app/calendarium/fr/">
+<link rel="alternate" hreflang="it" href="https://chiuta.ro/app/calendarium/it/">
+<link rel="alternate" hreflang="es" href="https://chiuta.ro/app/calendarium/es/">
+<link rel="alternate" hreflang="pt" href="https://chiuta.ro/app/calendarium/pt/">
+<link rel="alternate" hreflang="de" href="https://chiuta.ro/app/calendarium/de/">
+<link rel="alternate" hreflang="hu" href="https://chiuta.ro/app/calendarium/hu/">
+<link rel="alternate" hreflang="x-default" href="https://chiuta.ro/app/calendarium/">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiuta.ro/app/calendarium/fr/">
+<meta property="og:title" content="calendarium">
+<meta property="og:description" content="Saisissez une date dans l’un des onze calendriers (grégorien, julien, hébraïque, hégirien, persan, chinois, maya, martien…) et voyez-la dans tous les autres, avec une vue par mois. Alpha ; fonctionne hors ligne.">
+<meta property="og:image" content="https://chiuta.ro/og-image.png">
+<meta property="og:image:alt" content="calendarium: chiuta.ro">
+<meta property="og:site_name" content="A.I. Chiuță">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="hu_HU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="calendarium">
+<meta name="twitter:description" content="Saisissez une date dans l’un des onze calendriers (grégorien, julien, hébraïque, hégirien, persan, chinois, maya, martien…) et voyez-la dans tous les autres, avec une vue par mois. Alpha ; fonctionne hors ligne.">
+<meta name="twitter:image" content="https://chiuta.ro/og-image.png">
+<meta name="twitter:image:alt" content="calendarium: chiuta.ro">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"calendarium","description":"Saisissez une date dans l’un des onze calendriers (grégorien, julien, hébraïque, hégirien, persan, chinois, maya, martien…) et voyez-la dans tous les autres, avec une vue par mois. Alpha ; fonctionne hors ligne.","url":"https://chiuta.ro/app/calendarium/fr/","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":["ro","en","fr","it","es","pt","de","hu"],"dateModified":"2026-11-22","author":{"@type":"Person","name":"Alexandru-Ionuț Chiuță","url":"https://chiuta.ro/"},"softwareVersion":"0.2.1","license":"https://opensource.org/license/mit","installUrl":"https://chiuta.github.io/calendarium/","sameAs":["https://github.com/chiuta/calendarium#readme"]}</script>
+<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a24;--mut:#4a4a5a;--ln:#c9c9d6;--card:#f5f5fa;--ac:#0b4fb3;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0e1a;--fg:#ececf4;--mut:#b4b4c6;--ln:#3a3956;--card:#181730;--ac:#9cc2ff;--on:#0f0e1a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:46rem;margin:0 auto;padding:1rem 1.25rem 3rem}
+header.top{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center;padding:.5rem 0 1rem;border-bottom:1px solid var(--ln)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem .75rem}
+h1{font-size:2rem;line-height:1.2;margin:1.5rem 0 .25rem;overflow-wrap:anywhere}h2{font-size:1.15rem;margin:2rem 0 .5rem}
+.lead{font-size:1.1rem;margin:.5rem 0 1rem}.sec{color:var(--mut);margin:0}
+.bd{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0;padding:0}
+.bd li{border:1px solid var(--ln);border-radius:999px;padding:.1rem .7rem;background:var(--card);font-size:.9rem}
+.act{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.btn{display:inline-block;padding:.6rem 1.1rem;border-radius:.5rem;border:2px solid var(--ac);text-decoration:none;font-weight:600}
+.btn.pri{background:var(--ac);color:var(--on)}
+.note{border-left:4px solid var(--ac);background:var(--card);padding:.5rem .9rem;margin:1rem 0}
+dl{margin:0}dt{font-weight:700;margin-top:1rem}dd{margin:.15rem 0 0}
+.rel{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.rel a{display:inline-block;padding:.25rem .7rem;border:1px solid var(--ln);border-radius:.5rem}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--ln);color:var(--mut);font-size:.9rem}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a href="/">Catalogue chiuta.ro</a>
+<nav aria-label="Langue"><ul><li><a href="/app/calendarium/" lang="en" hreflang="en">English</a></li><li><a href="/app/calendarium/ro/" lang="ro" hreflang="ro">Română</a></li><li><span aria-current="page" lang="fr">Français</span></li><li><a href="/app/calendarium/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/app/calendarium/es/" lang="es" hreflang="es">Español</a></li><li><a href="/app/calendarium/pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="/app/calendarium/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/app/calendarium/hu/" lang="hu" hreflang="hu">Magyar</a></li></ul></nav>
+</header>
+<main>
+<h1>calendarium</h1>
+<p class="sec">Section: Science, nature et terrain</p>
+<p class="lead">Saisissez une date dans l’un des onze calendriers (grégorien, julien, hébraïque, hégirien, persan, chinois, maya, martien…) et voyez-la dans tous les autres, avec une vue par mois. Alpha ; fonctionne hors ligne.</p>
+<ul class="bd"><li>État: alpha</li><li>entièrement hors ligne</li><li>fonctionne dans le navigateur (un seul fichier HTML)</li></ul>
+
+<div class="act"><a class="btn pri" href="https://chiuta.github.io/calendarium/" rel="noopener noreferrer" aria-label="Ouvrir — calendarium">Ouvrir</a><a class="btn" href="https://github.com/chiuta/calendarium#readme" rel="noopener noreferrer" aria-label="README — calendarium">README</a></div>
+<h2>Fiche</h2>
+<dl><dt>En détail</dt><dd>Convertit les dates entre onze calendriers (grégorien, julien, julien révisé, hébraïque, hégirien, persan, copte, éthiopien, chinois, maya et date solaire martienne), affiche le jour julien, le jour de la semaine et la semaine ISO, et propose une vue par mois avec un second calendrier sous chaque jour. Inclut des notes roumaines (ancien et nouveau style, le passage de 1919, Pâques) et un atlas des calendriers, un plugin par calendrier. Les valeurs sont calculées, avec des limites déclarées (le calendrier hégirien est le calendrier tabulaire ; les plages sont protégées). Alpha, en 8 langues, fonctionne hors ligne ; sans pistage.</dd><dt>Limites</dt><dd>Le calendrier hégirien est le TABULAIRE (arithmétique) ; le calendrier observé ou Umm al-Qura peut différer de 1 à 2 jours. Avant l’an 1 de l’hégire, aucun résultat. Le calendrier persan est calculé astronomiquement (équinoxe de Meeus, midi à Téhéran) pour les années grégoriennes 1001–2999 ; hors de cet intervalle il ne donne aucun résultat. Le calendrier chinois utilise l’heure de Pékin (heure moyenne locale avant 1929) et est vérifié sur 26 dates du Nouvel An (1984–2034) et 21 mois intercalaires (1984–2039) ; avant 1645 c’est une extension proleptique, non l’histoire officielle ; hors des années grégoriennes −1999 à 3000, aucun résultat. Le calendrier maya utilise la corrélation GMT (584283) ; d’autres corrélations existent dans la littérature. Le calendrier hébraïque est l’arithmétique (dès l’année 1).</dd><dt>Audit mesuré</dt><dd>9,5 / 10 · 2026-11-17</dd><dt>Version</dt><dd>v0.2.1</dd><dt>Dernière modification de fond</dt><dd>non renseignée</dd><dt>Couverture</dt><dd>ro, en, fr, it, es, pt, de, hu</dd></dl>
+<h2>Voir aussi</h2><ul class="rel"><li><a href="/app/astrolabiu/fr/">ASTROLABIU</a></li><li><a href="/app/clepsidra/fr/">Clepsydre</a></li><li><a href="/app/clopotel/fr/">Clochette</a></li><li><a href="/app/cronosala/fr/">Cronosala</a></li><li><a href="/app/orar/fr/">Orar</a></li><li><a href="/app/orarium/fr/">ORARIUM</a></li></ul>
+</main>
+<footer>
+<p><a href="/">Toutes les applications</a> · Licence MIT · Traduction assistée par IA, non révisée par un locuteur natif.</p>
+</footer>
+</div>
+</body>
+</html>

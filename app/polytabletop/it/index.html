@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-qUgDbTVLsTcmR/aoA/YRFkJ77ZvyrzBmNvJlRM4y8iU='; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>PolyTabletop | chiuta.ro</title>
+<meta name="description" content="240 giochi da tavolo da giocare contro il computer, nel terminale o in una finestra grafica, più il gioco in due sulla stessa tastiera o in rete. Scritto in Rust; il motore e i giochi non hanno dipendenze esterne.">
+<meta name="author" content="Alexandru-Ionuț Chiuță">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://chiuta.ro/app/polytabletop/it/">
+<link rel="alternate" hreflang="en" href="https://chiuta.ro/app/polytabletop/">
+<link rel="alternate" hreflang="ro" href="https://chiuta.ro/app/polytabletop/ro/">
+<link rel="alternate" hreflang="fr" href="https://chiuta.ro/app/polytabletop/fr/">
+<link rel="alternate" hreflang="it" href="https://chiuta.ro/app/polytabletop/it/">
+<link rel="alternate" hreflang="es" href="https://chiuta.ro/app/polytabletop/es/">
+<link rel="alternate" hreflang="pt" href="https://chiuta.ro/app/polytabletop/pt/">
+<link rel="alternate" hreflang="de" href="https://chiuta.ro/app/polytabletop/de/">
+<link rel="alternate" hreflang="hu" href="https://chiuta.ro/app/polytabletop/hu/">
+<link rel="alternate" hreflang="x-default" href="https://chiuta.ro/app/polytabletop/">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiuta.ro/app/polytabletop/it/">
+<meta property="og:title" content="PolyTabletop">
+<meta property="og:description" content="240 giochi da tavolo da giocare contro il computer, nel terminale o in una finestra grafica, più il gioco in due sulla stessa tastiera o in rete. Scritto in Rust; il motore e i giochi non hanno dipendenze esterne.">
+<meta property="og:image" content="https://chiuta.ro/og-image.png">
+<meta property="og:image:alt" content="PolyTabletop: chiuta.ro">
+<meta property="og:site_name" content="A.I. Chiuță">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="hu_HU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PolyTabletop">
+<meta name="twitter:description" content="240 giochi da tavolo da giocare contro il computer, nel terminale o in una finestra grafica, più il gioco in due sulla stessa tastiera o in rete. Scritto in Rust; il motore e i giochi non hanno dipendenze esterne.">
+<meta name="twitter:image" content="https://chiuta.ro/og-image.png">
+<meta name="twitter:image:alt" content="PolyTabletop: chiuta.ro">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PolyTabletop","description":"240 giochi da tavolo da giocare contro il computer, nel terminale o in una finestra grafica, più il gioco in due sulla stessa tastiera o in rete. Scritto in Rust; il motore e i giochi non hanno dipendenze esterne.","url":"https://chiuta.ro/app/polytabletop/it/","applicationCategory":"GameApplication","operatingSystem":"See README","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":["ro","en","fr","it","es","pt","de","hu"],"dateModified":"2026-11-26","author":{"@type":"Person","name":"Alexandru-Ionuț Chiuță","url":"https://chiuta.ro/"},"softwareVersion":"0.9.2","installUrl":"https://polytabletop.chiuta.ro/","sameAs":["https://github.com/chiuta/PolyTabletop#readme"]}</script>
+<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a24;--mut:#4a4a5a;--ln:#c9c9d6;--card:#f5f5fa;--ac:#0b4fb3;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0e1a;--fg:#ececf4;--mut:#b4b4c6;--ln:#3a3956;--card:#181730;--ac:#9cc2ff;--on:#0f0e1a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:46rem;margin:0 auto;padding:1rem 1.25rem 3rem}
+header.top{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center;padding:.5rem 0 1rem;border-bottom:1px solid var(--ln)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem .75rem}
+h1{font-size:2rem;line-height:1.2;margin:1.5rem 0 .25rem;overflow-wrap:anywhere}h2{font-size:1.15rem;margin:2rem 0 .5rem}
+.lead{font-size:1.1rem;margin:.5rem 0 1rem}.sec{color:var(--mut);margin:0}
+.bd{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0;padding:0}
+.bd li{border:1px solid var(--ln);border-radius:999px;padding:.1rem .7rem;background:var(--card);font-size:.9rem}
+.act{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.btn{display:inline-block;padding:.6rem 1.1rem;border-radius:.5rem;border:2px solid var(--ac);text-decoration:none;font-weight:600}
+.btn.pri{background:var(--ac);color:var(--on)}
+.note{border-left:4px solid var(--ac);background:var(--card);padding:.5rem .9rem;margin:1rem 0}
+dl{margin:0}dt{font-weight:700;margin-top:1rem}dd{margin:.15rem 0 0}
+.rel{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.rel a{display:inline-block;padding:.25rem .7rem;border:1px solid var(--ln);border-radius:.5rem}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--ln);color:var(--mut);font-size:.9rem}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a href="/">Catalogo chiuta.ro</a>
+<nav aria-label="Lingua"><ul><li><a href="/app/polytabletop/" lang="en" hreflang="en">English</a></li><li><a href="/app/polytabletop/ro/" lang="ro" hreflang="ro">Română</a></li><li><a href="/app/polytabletop/fr/" lang="fr" hreflang="fr">Français</a></li><li><span aria-current="page" lang="it">Italiano</span></li><li><a href="/app/polytabletop/es/" lang="es" hreflang="es">Español</a></li><li><a href="/app/polytabletop/pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="/app/polytabletop/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/app/polytabletop/hu/" lang="hu" hreflang="hu">Magyar</a></li></ul></nav>
+</header>
+<main>
+<h1>PolyTabletop</h1>
+<p class="sec">Sezione: Rust: giochi</p>
+<p class="lead">240 giochi da tavolo da giocare contro il computer, nel terminale o in una finestra grafica, più il gioco in due sulla stessa tastiera o in rete. Scritto in Rust; il motore e i giochi non hanno dipendenze esterne.</p>
+<ul class="bd"><li>Stato: alpha</li><li>niente offline</li><li>programma nativo installabile, non una pagina web</li></ul>
+
+<div class="act"><a class="btn pri" href="https://polytabletop.chiuta.ro/" rel="noopener noreferrer" aria-label="Apri — PolyTabletop">Apri</a><a class="btn" href="https://github.com/chiuta/PolyTabletop#readme" rel="noopener noreferrer" aria-label="README — PolyTabletop">README</a><a class="btn" href="/demo/nativ/#polytabletop" aria-label="Demo nel terminale — PolyTabletop">Demo nel terminale</a></div>
+<h2>Scheda</h2>
+<dl><dt>In dettaglio</dt><dd>Raccolta di giochi da tavolo scritta da zero (clean-room) in Rust: 240 giochi giocabili contro il computer, nel terminale o in una finestra grafica, più il gioco in due sulla stessa tastiera o in rete. Classici astratti, giochi di carte e di dadi, varianti originali di meccaniche moderne con nomi propri, giochi cooperativi con un partner IA, giochi a ruoli nascosti, giochi di società e di parole; il catalogo ha 1200 voci, con un kit per i giochi di ruolo (dadi, schede, generatore di dungeon, simulatore di battaglie). Avversario IA (alfa-beta, MCTS), arena IA contro IA, trascrizioni e riproduzioni. Interfaccia in 8 lingue; versione 0.9; licenza MIT o Apache-2.0.</dd><dt>Limiti</dt><dd>Versione 0.9: l’interfaccia grafica è stata provata solo senza schermo, non visivamente su uno schermo reale. La forza dell’IA è stata misurata contro mosse casuali e tra budget di tempo, non contro persone. Le regole dei giochi scritti a memoria sono state confrontate con fonti pubbliche, non con ogni regolamento ufficiale, e giocatori esterni non li hanno provati. Il gioco in rete è provato solo in locale (loopback). Il testo dentro i giochi (carte, banche di contenuti, indicazioni) è ancora in rumeno; le traduzioni non sono state riviste da madrelingua.</dd><dt>Versione</dt><dd>v0.9.2</dd><dt>Ultima modifica sostanziale</dt><dd>non registrata</dd><dt>Copertura</dt><dd>ro, en, fr, it, es, pt, de, hu</dd></dl>
+<h2>Correlate</h2><ul class="rel"><li><a href="/app/arbitru/it/">ARBITRU</a></li><li><a href="/app/regula/it/">regula</a></li><li><a href="/app/zaruri-fara-frontiere/it/">Dadi</a></li><li><a href="/app/belot-fara-frontiere/it/">Belot</a></li><li><a href="/app/carti-de-joc-fara-frontiere/it/">Carte da gioco</a></li><li><a href="/app/dame-fara-frontiere/it/">Dama</a></li><li><a href="/app/domino-fara-frontiere/it/">Domino</a></li><li><a href="/app/go-fara-frontiere/it/">Go</a></li><li><a href="/app/mahjong-fara-frontiere/it/">Mahjong</a></li><li><a href="/app/remi-fara-frontiere/it/">Ramino</a></li><li><a href="/app/sah-fara-frontiere/it/">Scacchi</a></li><li><a href="/app/scopone-fara-frontiere/it/">Scopone</a></li><li><a href="/app/solitaire-fara-frontiere/it/">Solitaire</a></li><li><a href="/app/table-fara-frontiere/it/">Tavola reale</a></li></ul>
+</main>
+<footer>
+<p><a href="/">Tutte le app</a> · Licenza MIT · Traduzione assistita da IA, non rivista da un madrelingua.</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://chiuta.ro/feed.en.xml</id>
+  <title>chiuta.ro: what is new</title>
+  <subtitle>Recent substantive changes and updates to the free, offline-first apps in the chiuta.ro catalog.</subtitle>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://chiuta.ro/feed.en.xml"/>
+  <link rel="alternate" type="text/html" href="https://chiuta.ro/"/>
+  <author><name>Alexandru-Ionuț Chiuță</name><uri>https://chiuta.ro/</uri></author>
+  <rights>MIT</rights>
+  <entry>
+    <id>https://chiuta.ro/app/erata/#2026-11-28-v0.4.1</id>
+    <title>ERATA v0.4.1</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/erata/"/>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A browser proofreader that checks spelling, grammar, punctuation and typography right on your computer: no account, no server, no telemetry. Deepest for Romanian.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/cartacolibri/#2026-11-27-v0.2.0-alpha.9</id>
+    <title>CartaColibri v0.2.0-alpha.9</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/cartacolibri/"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>A local AI library on the Colibrì engine: it indexes the folders you choose, searches them in a flash and asks a local model to summarize, extract data or synthesize, always citing the source file. Nothing leaves your computer.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/cuplaj/#2026-11-26-v1.10.0</id>
+    <title>CUPLAJ v1.10.0</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/cuplaj/"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Party-line telephony for immersive theatre: a fleet of ordinary Android phones becomes a private telephone exchange over the venue’s Wi-Fi, with no cloud, no accounts, no ads. Its signature feature is the “cuplaj”: the shared party line of fixed telephones from the 1980s to about 2006.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/lustrum/#2026-11-26-v0.8.0</id>
+    <title>LUSTRUM v0.8.0</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/lustrum/"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Reclaim your phone: it finds junk, duplicates, look-alike photos and app leftovers, and clears them only with your approval. It has no INTERNET permission, so it physically cannot send anything anywhere.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/polytabletop/#2026-11-26-v0.9.2</id>
+    <title>PolyTabletop v0.9.2</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/polytabletop/"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>240 table-top games you can play against the computer, in the terminal or in a graphical window, plus two-player play at one keyboard or over the network. Written in Rust; the engine and the games have no external dependencies.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/straja/#2026-11-26-v1.0.1</id>
+    <title>STRAJA v1.0.1</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/straja/"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>A shield against AI agents that read your phone: it shows which apps can read your notifications, screen, photos and SMS, warns you when a new one gets access and walks you to the settings screen where you revoke it. No account, no INTERNET permission.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/stenograma/#2026-11-25-v1.0.0</id>
+    <title>STENOGRAMA v1.0.0</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/stenograma/"/>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Long audio transcription right in the browser, with local Whisper: a single HTML file, no account, no server, no watermark. Your audio file never leaves the device; only the Whisper model is downloaded, once.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/claritas/#2026-11-19-v1.10.3</id>
+    <title>Claritas v1.10.3</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/claritas/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>An all-in-one accessibility browser extension: contrast fix, reader mode, read aloud and a WCAG audit. No telemetry, no network, no account.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/colibri-companion/#2026-11-19-v0.1.0-alpha.7</id>
+    <title>colibri-companion v0.1.0-alpha.7</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/colibri-companion/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>A friendly desktop app for colibri, the local inference engine: pick a model that fits your computer, download it in one click and chat with it. No account, no cloud service.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/cuantor/#2026-11-19-v0.2.1</id>
+    <title>CUANTOR v0.2.1</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/cuantor/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>A quantum-computer simulator for your desktop, from 5 to 1000 qubits, with an IBM Quantum Composer-style interface. Exact maths, but not real quantum hardware.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/germen/#2026-11-19-v0.6.0</id>
+    <title>GERMEN v0.6.0</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/germen/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Train a small language model from scratch, in pure Rust, on an ordinary CPU: no Python, no CUDA, no account, no network access, no telemetry. One binary, one text file, one command.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/legatorocr/#2026-11-19-v0.2.0-pre.72</id>
+    <title>LegatorOCR v0.2.0-pre.72</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/legatorocr/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Scan a book and get a clean PDF with straightened pages and text you can search. Runs on Windows, macOS and Linux; your scans stay with you.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/tezaur/#2026-11-19-v0.6.0</id>
+    <title>TEZAUR v0.6.0</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/tezaur/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>An assistant for your thesis that writes only from your own books and articles, with verifiable citations. Runs on your computer; your documents never leave it. Work in progress.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/veriga/#2026-11-19-v1.5.1</id>
+    <title>VERIGA v1.5.1</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/veriga/"/>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <summary>Finds broken links on a website or in a folder, plus files left without purpose. Runs on Windows, macOS and Linux; requires some computer familiarity.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/osatura/#2026-11-10-v0.1.0-alpha.5</id>
+    <title>OSATURA v0.1.0-alpha.5</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/osatura/"/>
+    <updated>2026-11-10T00:00:00Z</updated>
+    <summary>Bring 2D drawings to life: mount them on a &quot;skeleton&quot;, set them in motion and export the animation in several formats. Alpha version, little tried so far.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/vntv/#2026-10-23-v3.1.3</id>
+    <title>VNTV v3.1.3</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/vntv/"/>
+    <updated>2026-10-23T00:00:00Z</updated>
+    <summary>Let VideoNeat trailers play like a TV channel that never stops. Needs internet; in P2P mode, your address is visible to other viewers.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/pendulul/#2026-10-22-v2.2.3</id>
+    <title>Pendulul v2.2.3</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/pendulul/"/>
+    <updated>2026-10-22T00:00:00Z</updated>
+    <summary>A planet oscillates between three stars and a black hole: a sci-fi novel in nine volumes, written by Alexio together with Claude. With a 3D simulation, a saveable reader for offline reading, EPUB and PDF.</summary>
+  </entry>
+  <entry>
+    <id>https://chiuta.ro/app/bolta/#2026-10-19-v2.5.3</id>
+    <title>Bolta v2.5.3</title>
+    <link rel="alternate" type="text/html" href="https://chiuta.ro/app/bolta/"/>
+    <updated>2026-10-19T00:00:00Z</updated>
+    <summary>What did the sky above you look like, in any place and on any day between 1900 and 2100? See the Sun, Moon, planets and stars, plus the 2027 eclipse. Values are calculated, not official. Offline.</summary>
+  </entry>
+</feed>

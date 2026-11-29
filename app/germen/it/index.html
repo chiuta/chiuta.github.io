@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-qUgDbTVLsTcmR/aoA/YRFkJ77ZvyrzBmNvJlRM4y8iU='; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>GERMEN | chiuta.ro</title>
+<meta name="description" content="Addestra da zero un piccolo modello linguistico, in puro Rust, su una normale CPU: niente Python, niente CUDA, niente account, niente accesso alla rete, niente telemetria. Un binario, un file di testo, un comando.">
+<meta name="author" content="Alexandru-Ionuț Chiuță">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://chiuta.ro/app/germen/it/">
+<link rel="alternate" hreflang="en" href="https://chiuta.ro/app/germen/">
+<link rel="alternate" hreflang="ro" href="https://chiuta.ro/app/germen/ro/">
+<link rel="alternate" hreflang="fr" href="https://chiuta.ro/app/germen/fr/">
+<link rel="alternate" hreflang="it" href="https://chiuta.ro/app/germen/it/">
+<link rel="alternate" hreflang="es" href="https://chiuta.ro/app/germen/es/">
+<link rel="alternate" hreflang="pt" href="https://chiuta.ro/app/germen/pt/">
+<link rel="alternate" hreflang="de" href="https://chiuta.ro/app/germen/de/">
+<link rel="alternate" hreflang="hu" href="https://chiuta.ro/app/germen/hu/">
+<link rel="alternate" hreflang="x-default" href="https://chiuta.ro/app/germen/">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiuta.ro/app/germen/it/">
+<meta property="og:title" content="GERMEN">
+<meta property="og:description" content="Addestra da zero un piccolo modello linguistico, in puro Rust, su una normale CPU: niente Python, niente CUDA, niente account, niente accesso alla rete, niente telemetria. Un binario, un file di testo, un comando.">
+<meta property="og:image" content="https://chiuta.ro/og-image.png">
+<meta property="og:image:alt" content="GERMEN: chiuta.ro">
+<meta property="og:site_name" content="A.I. Chiuță">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ro_RO">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="hu_HU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GERMEN">
+<meta name="twitter:description" content="Addestra da zero un piccolo modello linguistico, in puro Rust, su una normale CPU: niente Python, niente CUDA, niente account, niente accesso alla rete, niente telemetria. Un binario, un file di testo, un comando.">
+<meta name="twitter:image" content="https://chiuta.ro/og-image.png">
+<meta name="twitter:image:alt" content="GERMEN: chiuta.ro">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GERMEN","description":"Addestra da zero un piccolo modello linguistico, in puro Rust, su una normale CPU: niente Python, niente CUDA, niente account, niente accesso alla rete, niente telemetria. Un binario, un file di testo, un comando.","url":"https://chiuta.ro/app/germen/it/","applicationCategory":"UtilitiesApplication","operatingSystem":"See README","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":["ro","en","fr","it","es","pt","de","hu"],"dateModified":"2026-11-19","author":{"@type":"Person","name":"Alexandru-Ionuț Chiuță","url":"https://chiuta.ro/"},"softwareVersion":"0.6.0","installUrl":"https://germen.chiuta.ro/","sameAs":["https://github.com/chiuta/GERMEN#readme"]}</script>
+<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a24;--mut:#4a4a5a;--ln:#c9c9d6;--card:#f5f5fa;--ac:#0b4fb3;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0e1a;--fg:#ececf4;--mut:#b4b4c6;--ln:#3a3956;--card:#181730;--ac:#9cc2ff;--on:#0f0e1a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:46rem;margin:0 auto;padding:1rem 1.25rem 3rem}
+header.top{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center;padding:.5rem 0 1rem;border-bottom:1px solid var(--ln)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem .75rem}
+h1{font-size:2rem;line-height:1.2;margin:1.5rem 0 .25rem;overflow-wrap:anywhere}h2{font-size:1.15rem;margin:2rem 0 .5rem}
+.lead{font-size:1.1rem;margin:.5rem 0 1rem}.sec{color:var(--mut);margin:0}
+.bd{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0;padding:0}
+.bd li{border:1px solid var(--ln);border-radius:999px;padding:.1rem .7rem;background:var(--card);font-size:.9rem}
+.act{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0}
+.btn{display:inline-block;padding:.6rem 1.1rem;border-radius:.5rem;border:2px solid var(--ac);text-decoration:none;font-weight:600}
+.btn.pri{background:var(--ac);color:var(--on)}
+.note{border-left:4px solid var(--ac);background:var(--card);padding:.5rem .9rem;margin:1rem 0}
+dl{margin:0}dt{font-weight:700;margin-top:1rem}dd{margin:.15rem 0 0}
+.rel{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.rel a{display:inline-block;padding:.25rem .7rem;border:1px solid var(--ln);border-radius:.5rem}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--ln);color:var(--mut);font-size:.9rem}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a href="/">Catalogo chiuta.ro</a>
+<nav aria-label="Lingua"><ul><li><a href="/app/germen/" lang="en" hreflang="en">English</a></li><li><a href="/app/germen/ro/" lang="ro" hreflang="ro">Română</a></li><li><a href="/app/germen/fr/" lang="fr" hreflang="fr">Français</a></li><li><span aria-current="page" lang="it">Italiano</span></li><li><a href="/app/germen/es/" lang="es" hreflang="es">Español</a></li><li><a href="/app/germen/pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="/app/germen/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/app/germen/hu/" lang="hu" hreflang="hu">Magyar</a></li></ul></nav>
+</header>
+<main>
+<h1>GERMEN</h1>
+<p class="sec">Sezione: Rust: IA locale</p>
+<p class="lead">Addestra da zero un piccolo modello linguistico, in puro Rust, su una normale CPU: niente Python, niente CUDA, niente account, niente accesso alla rete, niente telemetria. Un binario, un file di testo, un comando.</p>
+<ul class="bd"><li>Stato: alpha</li><li>niente offline</li><li>programma nativo installabile, non una pagina web</li></ul>
+
+<div class="act"><a class="btn pri" href="https://germen.chiuta.ro/" rel="noopener noreferrer" aria-label="Apri — GERMEN">Apri</a><a class="btn" href="https://github.com/chiuta/GERMEN#readme" rel="noopener noreferrer" aria-label="README — GERMEN">README</a><a class="btn" href="/demo/nativ/#germen" aria-label="Demo nel terminale — GERMEN">Demo nel terminale</a></div>
+<h2>Scheda</h2>
+<dl><dt>In dettaglio</dt><dd>Programma Rust (su Burn, con il suo backend CPU in puro Rust) che addestra una rete di tipo GPT su byte o su un vocabolario BPE appreso dal tuo testo, poi genera testo dal modello addestrato. GERMEN Studio: una finestra locale (127.0.0.1) con la curva della perdita, la velocità e campioni di testo, in 8 lingue. Comandi per misurare la velocità del tuo computer e per controllare e riparare i file del modello. È un laboratorio per imparare e sperimentare, non una fabbrica di chatbot: un modello da 1 a 25 milioni di parametri impara la forma di un testo, non conoscenze sul mondo. Senza GPU, senza precisione mista. Versione 0.6; licenza MIT.</dd><dt>Limiti</dt><dd>Versione 0.6: è un laboratorio, non una fabbrica di chatbot; il corpus dimostrativo è sintetico e minuscolo, l’intero corpus viene letto in memoria e non ci sono né GPU né precisione mista. La velocità non è stata misurata su Windows, macOS o macchine con molti core. GERMEN Studio è stato usato in un browser reale solo su Linux e in Chromium; nessuno lo ha ancora usato con uno screen reader. I checksum proteggono dagli incidenti, non da chi può modificare anche i metadati.</dd><dt>Versione</dt><dd>v0.6.0</dd><dt>Ultima modifica sostanziale</dt><dd>non registrata</dd><dt>Copertura</dt><dd>ro, en, fr, it, es, pt, de, hu</dd></dl>
+<h2>Correlate</h2><ul class="rel"><li><a href="/app/colibri-companion/it/">Colibri Companion</a></li><li><a href="/app/cuantor/it/">CUANTOR</a></li><li><a href="/app/localmind/it/">LocalMind</a></li></ul>
+</main>
+<footer>
+<p><a href="/">Tutte le app</a> · Licenza MIT · Traduzione assistita da IA, non rivista da un madrelingua.</p>
+</footer>
+</div>
+</body>
+</html>
