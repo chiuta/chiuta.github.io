@@ -22,6 +22,7 @@ Hubul adună **161 de aplicații single-file** (pagini HTML unice, în mare part
 
 - [Ghidul autorilor](docs/GHID-AUTORI.md): cum conectezi o aplicație (plic, dovezi, acoperire, relații, surse, motoare comune, teste obligatorii, scorul).
 - [Plicul FFF](docs/FFF-ENVELOPE.md) · [Descoperire](docs/DESCOPERIRE.md) · [Fluxuri](docs/FLUXURI.md) · [Suita cer–timp](docs/SUITA-CER-TIMP.md) · [Domenii](docs/DOMENII.md) · [Decizii ale autorului](docs/DECIZII-AUTOR.md) · [Compatibilitate cu browsere vechi](docs/COMPATIBILITATE.md)
+- [Pagini statice pentru aplicații, sitemap și fluxuri Atom](docs/PAGINI-APLICATII.md): `tools/build-app-pages.mjs` generează `app/<slug>/` în 8 limbi (hreflang, JSON-LD, CSP strict), `sitemap.xml` și `feed.*.xml`.
 - [Retrospectiva etapelor 0–8](docs/RETROSPECTIVA.md): ce s-a folosit, ce nu, ce se propune a fi scos (judecat pe date măsurate).
 - [Revizuirea traducerilor automate](docs/TRADUCERI-REVIZIE.md): ce verifică controlul mecanic (`tools/traduceri-control.mjs`), ce s-a corectat, ce fișiere așteaptă vorbitori nativi · [cum corectezi și marchezi „revizuit de <nume>”](docs/TRADUCERI-CONTRIBUTIE.md).
 - [Auditul adversarial din noiembrie 2026](docs/AUDIT-ADVERSARIAL-2026-11.md): ce s-a verificat (150 de aplicații × 8 limbi, stocare ostilă, ecrane mici, CSP, motor vechi simulat), ce s-a găsit pe clase, cazurile instructive, limitele și cum se repetă (`tools/audit-adversarial.mjs`).
@@ -32,6 +33,10 @@ Hubul adună **161 de aplicații single-file** (pagini HTML unice, în mare part
 # catalog: sincronizare și verificare (rădăcina cu depozitele aplicațiilor)
 node tools/sync-catalog.mjs --root <apps> && node tools/sync-catalog.mjs --root <apps> --check
 node fff-kit/build.mjs fixcsp index.html
+
+# pagini statice pe aplicație (app/<slug>/<limbă>/), sitemap.xml și fluxurile Atom — vezi docs/PAGINI-APLICATII.md
+node tools/build-app-pages.mjs && node tools/build-app-pages.mjs --check
+node tests/app-pages.test.mjs                                   # --no-browser pentru verificările fără Chrome
 
 # audit măsurat și sănătatea portofoliului
 node tools/audit-run.mjs --root <apps> --out /tmp/audit7        # build, axe, teste, fapte statice

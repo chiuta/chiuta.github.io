@@ -45,6 +45,8 @@ jobs:
           node tests/anthropic-audit.test.mjs
           node tools/anthropic-audit.mjs
           node tools/build-discover.mjs --check
+          node tools/build-app-pages.mjs --check
+          node tests/app-pages.test.mjs --no-browser
           node tools/cname-inventory.mjs --check --root tests/fixtures/apps
           node fff-kit/build.mjs fixcsp index.html | tee /tmp/fixcsp.txt
           grep -q "neschimbat" /tmp/fixcsp.txt
@@ -60,6 +62,8 @@ jobs:
           echo "CHROMIUM_PATH=$(node -e "console.log(require('playwright').chromium.executablePath())")" >> "$GITHUB_ENV"
       - name: Testele hub-ului
         run: node tests/hub.test.mjs
+      - name: Pagini de prezentare ale aplicațiilor (hreflang, JSON-LD, sitemap, Atom, axe în ambele teme)
+        run: node tests/app-pages.test.mjs
       - name: Teste Descoperire (relații, asistent, constelație, auditor, axe)
         run: node tests/discover.test.mjs
       - name: Teste înregistrări native (demo/nativ - cast, subtitrări 8 limbi, voce, pagini offline, CSP, axe)

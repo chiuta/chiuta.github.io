@@ -140,6 +140,7 @@ node tools/sync-catalog.mjs --root <apps> && node tools/sync-catalog.mjs --root 
 node fff-kit/build.mjs fixcsp index.html
 node tools/transparenta.mjs health && node tools/transparenta.mjs build && node tools/transparenta.mjs --check
 node tools/make-fixtures.mjs --root <apps>        # NU fără --root (acum refuză să scrie): altfel fixturile CI rămân în urmă și hub-test cade
+node tools/build-app-pages.mjs && node tools/build-app-pages.mjs --check   # pagini statice app/, sitemap.xml, feed*.xml (docs/PAGINI-APLICATII.md); regenerează după orice schimbare de card
 node tools/make-fixtures.mjs --check              # fără clone: fixturile se potrivesc cu cardurile? (în CI; mesaj clar „regenerează”)
 node tests/relations.test.mjs && node tests/retro.test.mjs
 node tools/anthropic-audit.mjs --root <apps>      # nicio versiune/model Anthropic scrise de mână, niciun model retras
