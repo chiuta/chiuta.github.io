@@ -729,7 +729,7 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-JoO61JnVGih5B32CHCh6gzMJWfRsjxtqs0EGDLjHT90=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-/5Vy/pORopjSZM5GK22+GLmBLt+9cJbujixyPlkCDhw=' 'sha256-Lu794NlUWYRGLvM9ZtI0iWRIEHbWj9h2cluHFo/0GSQ=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-UZTg3k2A1Zd9YeUBWXMS60Xs24+qomR6nf8uZ0KmWOA=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-/5Vy/pORopjSZM5GK22+GLmBLt+9cJbujixyPlkCDhw=' 'sha256-Lu794NlUWYRGLvM9ZtI0iWRIEHbWj9h2cluHFo/0GSQ=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
@@ -2064,7 +2064,7 @@ function applyTheme(palette,mode){
     tc.setAttribute('content', pc?pc.bg:(mode==='dark'?'#07060f':'#f0eef8')); }
   buildSwatches();
   if(typeof syncDayNight==='function') syncDayNight();
-  setTimeout(()=>document.querySelectorAll('.card-icon canvas[data-name]').forEach(c=>drawIcon(c,c.dataset.name)),40);
+  setTimeout(drawAllIconsBatch,40);
 }
 function setMode(m){applyTheme(curPalette,m)}
 function setPalette(p){applyTheme(p,curMode)}
@@ -2389,9 +2389,16 @@ setInterval(function(){
 /* ── ICON ───────────────────────────────────────── */
 function hash(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=(h*0x01000193)>>>0}return h}
 
-function drawIcon(canvas,name){
+/* Citește toate dimensiunile înainte de a desena: alternanța scriere (canvas.width) / citire (offsetWidth) forța un layout complet pe fiecare dintre cele 165 de carduri. */
+function drawAllIconsBatch(){
+  const list=[...document.querySelectorAll('.card-icon canvas[data-name]')];
+  const sizes=list.map(c=>[c.offsetWidth,c.offsetHeight]);
+  list.forEach((c,i)=>drawIcon(c,c.dataset.name,sizes[i]));
+}
+
+function drawIcon(canvas,name,size){
   const ctx=canvas.getContext('2d');
-  const W=canvas.offsetWidth||68, H=canvas.offsetHeight||84;
+  const W=(size?size[0]:canvas.offsetWidth)||68, H=(size?size[1]:canvas.offsetHeight)||84;
   const dpr=Math.min(window.devicePixelRatio||1,2);
   canvas.width=Math.round(W*dpr); canvas.height=Math.round(H*dpr);
   ctx.setTransform(dpr,0,0,dpr,0,0);
@@ -2510,7 +2517,7 @@ function createCard(repo,i){
   return a;
 }
 
-function drawAllIcons(){document.querySelectorAll('.card-icon canvas[data-name]').forEach(c=>drawIcon(c,c.dataset.name));}
+function drawAllIcons(){drawAllIconsBatch();}
 function renderCards(){requestAnimationFrame(drawAllIcons);}
 /* ── CATALOG: căutare + filtre (text în toate cele 8 limbi, categorie, limba aplicației, funcționare offline) ──
    Totul se face local, din datele deja încărcate în pagină (CONTENT + atributele data-cat/data-langs/data-off puse de
@@ -2790,9 +2797,7 @@ document.addEventListener('visibilitychange', ()=>{
 let _roTimer=null;
 new ResizeObserver(()=>{
   if(_roTimer) cancelAnimationFrame(_roTimer);
-  _roTimer = requestAnimationFrame(()=>{
-    document.querySelectorAll('.card-icon canvas[data-name]').forEach(c=>drawIcon(c,c.dataset.name));
-  });
+  _roTimer = requestAnimationFrame(drawAllIconsBatch);
 }).observe(document.getElementById('apps-grid'));
 init();
 /* ═══ Helix 3D: 110 foi = 110 aplicații. Atingi o foaie → sari la aplicație; treci peste o aplicație → se aprinde foaia ei. ═══ */
