@@ -115,3 +115,12 @@ html body .apps-count{color:color-mix(in srgb,var(--muted) 40%,var(--text))}
 
 @media print{.ux-jump,.ux-tools,.ux-top,.ux-mine,.ux-fav{display:none!important}}
 @media (forced-colors:active){.ux-chip[aria-current="true"],.ux-btn[aria-pressed="true"],.ux-seg button[aria-pressed="true"]{outline:2px solid Highlight}}
+
+/* A11Y-FLOOR (audit 2026-11-29): ținte tactile ≥ 24×24 px (WCAG 2.5.8) și text ≥ 12 px, pe orice tip de cursor */
+html body .rel-chip,html body details.fisa>summary,html body .card-media .card-play{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
+html body .card-media .card-play{display:flex}
+html body .panel-btn{min-height:24px;min-width:24px}
+html body nav a,html body footer a:not(.orcid-link){display:inline-flex;align-items:center;min-height:24px}
+html body .orcid-link{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
+html body .rel-chip,html body .bd,html body .card-link,html body .rel-lbl,html body details.fisa>summary,html body .card-lang,html body .card-ver,html body .card-media .card-play,html body .sec-intro,html body .ev-lbl,html body .ev-txt,html body .sec-demo,html body .card-data,html body .ev-mode,html body .stat-label,html body .badge,html body .apps-title,html body .page-note,html body .disc-small,html body .skip-link,html body .demo-lead,html body .ux-seg-l,html body .ux-ic,html body .ux-tx,html body .orcid-icon,html body .orcid-link{font-size:max(.75rem,12px)!important}
+html body .nav-links a,html body .nav-links .panel-btn span,html body .nav-logo,html body .stat-value .u,html body .ask-ex>span,html body .ux-btn,html body .ux-btn span,html body .ux-seg button,html body details.legend>summary,html body details.legend p,html body .footer-left span,html body .footer-links a,html body .fx-new,html body .fx-tag{font-size:max(.75rem,12px)!important}
