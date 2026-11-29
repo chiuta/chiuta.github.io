@@ -124,3 +124,23 @@ html body nav a,html body footer a:not(.orcid-link){display:inline-flex;align-it
 html body .orcid-link{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
 html body .rel-chip,html body .bd,html body .card-link,html body .rel-lbl,html body details.fisa>summary,html body .card-lang,html body .card-ver,html body .card-media .card-play,html body .sec-intro,html body .ev-lbl,html body .ev-txt,html body .sec-demo,html body .card-data,html body .ev-mode,html body .stat-label,html body .badge,html body .apps-title,html body .page-note,html body .disc-small,html body .skip-link,html body .demo-lead,html body .ux-seg-l,html body .ux-ic,html body .ux-tx,html body .orcid-icon,html body .orcid-link{font-size:max(.75rem,12px)!important}
 html body .nav-links a,html body .nav-links .panel-btn span,html body .nav-logo,html body .stat-value .u,html body .ask-ex>span,html body .ux-btn,html body .ux-btn span,html body .ux-seg button,html body details.legend>summary,html body details.legend p,html body .footer-left span,html body .footer-links a,html body .fx-new,html body .fx-tag{font-size:max(.75rem,12px)!important}
+
+/* CSP-STYLE: întârzierile de intrare ale cardurilor (înlocuiesc style="animation-delay"), ca style-src să nu mai ceară 'unsafe-inline' */
+html body .app-card[data-ad="00"]{animation-delay:.00s}
+html body .app-card[data-ad="04"]{animation-delay:.04s}
+html body .app-card[data-ad="08"]{animation-delay:.08s}
+html body .app-card[data-ad="12"]{animation-delay:.12s}
+html body .app-card[data-ad="16"]{animation-delay:.16s}
+html body .app-card[data-ad="20"]{animation-delay:.20s}
+html body .app-card[data-ad="24"]{animation-delay:.24s}
+html body .app-card[data-ad="28"]{animation-delay:.28s}
+html body .app-card[data-ad="32"]{animation-delay:.32s}
+html body .app-card[data-ad="36"]{animation-delay:.36s}
+html body .app-card[data-ad="38"]{animation-delay:.38s}
+html body .app-card[data-ad="40"]{animation-delay:.40s}
+html body .app-card[data-ad="43"]{animation-delay:.43s}
+html body .app-card[data-ad="44"]{animation-delay:.44s}
+html body .app-card[data-ad="46"]{animation-delay:.46s}
+html body .app-card[data-ad="49"]{animation-delay:.49s}
+html body .tswatch-bar{position:absolute;top:0;left:0;right:0;height:3px}
+html body .tswatch-dot{position:absolute;bottom:4px;right:5px;width:8px;height:8px;border-radius:50%;opacity:.8}
