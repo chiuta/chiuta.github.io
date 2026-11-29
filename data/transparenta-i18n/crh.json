@@ -71,6 +71,7 @@
   "x_before_n": "{m} ilovadan {n}",
   "x_now_n": "{m} ilovadan {n}",
   "x_apps": "{n} ilova",
+  "x_app1": "{n} ilova",
   "x_self_b": "real ağ hosti olaraq sayıldı",
   "x_self_a": "fff.config.json'da qasten olaraq beyan etilgen, sayılmay",
   "how_sync": "tools/sync-catalog.mjs --check",

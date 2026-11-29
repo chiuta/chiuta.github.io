@@ -1,4 +1,4 @@
-/* Player pentru înregistrările de terminal (format asciicast v2, scris de noi) cu subtitrări în 8 limbi și voce sintetică opțională.
+/* Player pentru înregistrările de terminal (format asciicast v2, scris de noi) cu subtitrări în 27 de limbi și voce sintetică opțională.
    Fără rețea: datele vin din window.NATIV (nativ-data.js sau inline în pagina offline); audio din fișiere locale sau data: URI.
    Sursa: tools/native-demos/nativ.js; build.py o copiază în demo/nativ/. */
 (function () {

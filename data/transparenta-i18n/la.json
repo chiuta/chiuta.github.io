@@ -71,6 +71,7 @@
   "x_before_n": "{n} ex {m}",
   "x_now_n": "{n} ex {m}",
   "x_apps": "{n} applicationes",
+  "x_app1": "{n} applicatio",
   "x_self_b": "ut verus hospes retis numeratus",
   "x_self_a": "in fff.config.json ut consulta declarata, non numerata",
   "how_sync": "tools/sync-catalog.mjs --check",

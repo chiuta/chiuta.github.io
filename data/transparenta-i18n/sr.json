@@ -71,6 +71,7 @@
   "x_before_n": "{n} од {m}",
   "x_now_n": "{n} од {m}",
   "x_apps": "{n} апликација",
+  "x_app1": "{n} апликација",
   "x_self_b": "рачунат као прави мрежни хост",
   "x_self_a": "декларисано као намерно у fff.config.json, не рачуна се",
   "how_sync": "tools/sync-catalog.mjs --check",

@@ -71,6 +71,7 @@
   "x_before_n": "{n} katar {m}",
   "x_now_n": "{n} katar {m}",
   "x_apps": "{n} aplikacie",
+  "x_app1": "{n} aplikacie",
   "x_self_b": "ginavdo sar čačo rjetako host",
   "x_self_a": "phendo sar mangime ando fff.config.json, na ginavdo",
   "how_sync": "tools/sync-catalog.mjs --check",

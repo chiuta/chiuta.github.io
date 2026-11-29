@@ -71,6 +71,7 @@
   "x_before_n": "{n} από {m}",
   "x_now_n": "{n} από {m}",
   "x_apps": "{n} εφαρμογές",
+  "x_app1": "{n} εφαρμογή",
   "x_self_b": "μετρήθηκε ως πραγματικός διακομιστής δικτύου",
   "x_self_a": "δηλώθηκε ως σκόπιμο στο fff.config.json, δεν μετράται",
   "how_sync": "tools/sync-catalog.mjs --check",
