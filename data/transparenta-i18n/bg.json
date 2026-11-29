@@ -71,6 +71,7 @@
   "x_before_n": "{n} от {m}",
   "x_now_n": "{n} от {m}",
   "x_apps": "{n} приложения",
+  "x_app1": "{n} приложение",
   "x_self_b": "отчитан като реален мрежов хост",
   "x_self_a": "деклариран като умишлен във fff.config.json, не се брои",
   "how_sync": "tools/sync-catalog.mjs --check",

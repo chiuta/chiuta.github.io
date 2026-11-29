@@ -71,6 +71,7 @@
   "x_before_n": "{n} z {m}",
   "x_now_n": "{n} z {m}",
   "x_apps": "{n} aplikací",
+  "x_app1": "{n} aplikace",
   "x_self_b": "počítáno jako skutečný síťový hostitel",
   "x_self_a": "deklarováno jako záměrné v fff.config.json, nezapočítává se",
   "how_sync": "tools/sync-catalog.mjs --check",

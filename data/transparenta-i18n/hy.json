@@ -71,6 +71,7 @@
   "x_before_n": "{n}՝ {m}-ից",
   "x_now_n": "{n}՝ {m}-ից",
   "x_apps": "{n} հավելված",
+  "x_app1": "{n} հավելված",
   "x_self_b": "հաշվվել է որպես իրական ցանցային հոսթ",
   "x_self_a": "հայտարարված է որպես միտումնավոր fff.config.json-ում, չի հաշվվում",
   "how_sync": "tools/sync-catalog.mjs --check",

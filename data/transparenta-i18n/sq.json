@@ -71,6 +71,7 @@
   "x_before_n": "{n} nga {m}",
   "x_now_n": "{n} nga {m}",
   "x_apps": "{n} aplikacione",
+  "x_app1": "{n} aplikacion",
   "x_self_b": "numëruar si host i vërtetë rrjeti",
   "x_self_a": "deklaruar si i qëllimshëm te fff.config.json, i panumëruar",
   "how_sync": "tools/sync-catalog.mjs --check",

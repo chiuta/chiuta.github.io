@@ -71,6 +71,7 @@
   "x_before_n": "{n} el {m}",
   "x_now_n": "{n} el {m}",
   "x_apps": "{n} aplikaĵoj",
+  "x_app1": "{n} aplikaĵo",
   "x_self_b": "kalkulita kiel reala reta gastiganto",
   "x_self_a": "deklarita kiel intenca en fff.config.json, ne kalkulita",
   "how_sync": "tools/sync-catalog.mjs --check",

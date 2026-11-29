@@ -242,7 +242,7 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
     // reparat
     h.push('<section aria-labelledby="s-fixed"><h2 id="s-fixed">' + E(t('h_fixed')) + '</h2><div class="tw"><table><thead><tr>' + th('th_item') + th('th_before') + th('th_after') + th('th_how') + '</tr></thead><tbody>');
     var fx = function (k, b, a, how) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td>' + b + '</td><td>' + a + '</td><td>' + E(t(how)) + '</td></tr>'); };
-    var ap = function (n) { return F('x_apps', {n: n}); };
+    var ap = function (n) { return F(n === 1 ? 'x_app1' : 'x_apps', {n: n}); };
     fx('f_sync', F('x_before_n', {n: a1.verDesync, m: a1.verTotal}), F('x_now_n', {n: lv.syncOk ? 0 : '?', m: lv.apps}), 'how_sync');
     fx('f_nosw', F('x_before_n', {n: a1.apps - a1.offline, m: a1.apps}), F('x_now_n', {n: lv.noSw, m: lv.apps}), 'how_label');
     fx('f_fakesw', ap(a2.fakeSw), ap(lv.fakeSw), 'how_label');

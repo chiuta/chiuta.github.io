@@ -71,6 +71,7 @@
   "x_before_n": "{m} içinde {n}",
   "x_now_n": "{m} içinde {n}",
   "x_apps": "{n} uygulama",
+  "x_app1": "{n} uygulama",
   "x_self_b": "gerçek bir ağ sunucusu olarak sayıldı",
   "x_self_a": "fff.config.json içinde kasıtlı olarak bildirildi, sayılmadı",
   "how_sync": "tools/sync-catalog.mjs --check",

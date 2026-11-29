@@ -71,6 +71,7 @@
   "x_before_n": "{n} z {m}",
   "x_now_n": "{n} z {m}",
   "x_apps": "{n} aplikacji",
+  "x_app1": "{n} aplikacja",
   "x_self_b": "liczony jako prawdziwy host sieciowy",
   "x_self_a": "zadeklarowany jako zamierzony w fff.config.json, nie liczony",
   "how_sync": "tools/sync-catalog.mjs --check",

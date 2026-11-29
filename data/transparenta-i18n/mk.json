@@ -71,6 +71,7 @@
   "x_before_n": "{n} од {m}",
   "x_now_n": "{n} од {m}",
   "x_apps": "{n} апликации",
+  "x_app1": "{n} апликација",
   "x_self_b": "сметан за вистински мрежен хост",
   "x_self_a": "декларирано како намерно во fff.config.json, не се брои",
   "how_sync": "tools/sync-catalog.mjs --check",
