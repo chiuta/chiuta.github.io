@@ -41,6 +41,9 @@ node tools/transparenta.mjs build && node tools/transparenta.mjs --check
 # audit adversarial în browser (un depozit pe rând; rezultatele se agregă cu --summary)
 node tools/audit-adversarial.mjs <depozit> --root <apps> --out /tmp/audit-adv && node tools/audit-adversarial.mjs --summary /tmp/audit-adv
 
+# CSP: style-src fără 'unsafe-inline' (hash-uri pentru <style>, fără atribute style="…"; valorile dinamice prin CSSOM)
+node tools/style-csp.mjs && node tools/style-csp.mjs --check
+
 # sitemap: lastmod urmează conținutul paginilor (starea e în data/sitemap-state.json)
 node tools/sitemap-lastmod.mjs && node tools/sitemap-lastmod.mjs --check
 

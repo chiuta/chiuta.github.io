@@ -31,6 +31,7 @@ jobs:
           node tools/make-fixtures.mjs --check
           node tools/sync-catalog.mjs --check --root tests/fixtures/apps
           node tools/transparenta.mjs --check
+          node tools/style-csp.mjs --check
           node tests/envelope.test.mjs
           node tests/relations.test.mjs
           node tests/retro.test.mjs

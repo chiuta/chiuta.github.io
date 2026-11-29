@@ -32,6 +32,9 @@ fs.writeFileSync(indexPath, html);
 // hash-urile CSP ale scripturilor inline
 execFileSync(process.execPath, [path.join(HUB, 'fff-kit', 'build.mjs'), 'fixcsp', indexPath], {stdio: 'inherit'});
 
+// hash-urile CSP ale blocurilor <style> (style-src fără 'unsafe-inline')
+execFileSync(process.execPath, [path.join(HUB, 'tools', 'style-csp.mjs')], {stdio: 'inherit'});
+
 // versiunea service worker-ului = hash-ul paginii (ca în sync-catalog.mjs)
 const final = read(indexPath);
 const version = 'h' + createHash('sha256').update(final).digest('hex').slice(0, 8);
