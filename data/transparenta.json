@@ -1832,7 +1832,7 @@
   }
  ],
  "a8": {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "sources": [
    {
     "id": "ACORDAJ",
@@ -1852,10 +1852,10 @@
     "cad": "viu",
     "st": "schimbat",
     "active": true,
-    "lastOk": "2026-11-23",
+    "lastOk": "2026-11-30",
     "lastFail": null,
     "err": null,
-    "recs": 1366,
+    "recs": 1368,
     "stale": false
    },
    {
@@ -2274,7 +2274,7 @@
    "stopped": 15,
    "stale": 0,
    "failingApps": [],
-   "healthFile": "2026-11-23"
+   "healthFile": "2026-11-30"
   },
   "versions": {
    "cards": 165,

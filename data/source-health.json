@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "sources": {
   "ACORDAJ": {
    "status": "schimbat",
@@ -14,12 +14,12 @@
   },
   "VNTV": {
    "status": "schimbat",
-   "lastOk": "2026-11-23",
+   "lastOk": "2026-11-30",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
-   "records": 1366,
-   "sha256": "3f0c82a991d0"
+   "records": 1368,
+   "sha256": "3b6931041012"
   },
   "AGORA-populatii": {
    "status": "schimbat",
