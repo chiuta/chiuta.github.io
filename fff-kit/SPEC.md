@@ -1,4 +1,4 @@
-# fff-kit — specificație (kit 1.8.1, 19 noiembrie 2026; secțiunile poartă versiunea în care au apărut)
+# fff-kit — specificație (kit 1.8.2, 30 noiembrie 2026; secțiunile poartă versiunea în care au apărut)
 
 Scop: module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build (aplicația rămâne funcțională ca fișier descărcat, offline, fără server). Regula „un singur fișier” NU mai e strictă: sunt permise fișiere auxiliare opționale (manifest, sw.js, icoane, `app.json`, teste, README, capturi), dar `index.html` singur trebuie să rămână complet funcțional offline.
 
@@ -62,6 +62,9 @@ Biblioteca `src/ephem.js`: `FFF.ephem.sun(jd)`, `.moon(jd)`, `.planet(name,jd)` 
 
 ## FFF.store (v1.2.0)
 `src/store.js`. Prefix `<slug>.` (rezervă la citire: `fff.<slug>.`), JSON sigur, erori/cote prinse (`lastError`, `store:error`), `migrate(map,{wrap,dryRun,dropOld})` idempotentă (copiază, verifică, șterge vechiul; nu suprascrie niciodată valori noi). Cheile `<slug>.*` sunt „cunoscute” pentru bundle/freeze. Ordinea modulelor: `core, store, dialog, label, bundle, …`.
+
+## Controale plutitoare discrete (v1.8.2)
+`FFF.share` pornește strâns pe orice ecran (alegerea utilizatorului rămâne). `FFF.donate` (în `core`) ascunde `#tf-donate` până după ~180 s de utilizare activă, îl pune într-un colț fără suprapuneri, îl retrage după ~20 s și îl amână 30 de zile după clic; `<meta name="fff-donate" content="off|secunde">`, `?donate=1`, `?kiosk=1`. Detalii în README, «Novități în 1.8.2».
 
 ## Stocare indisponibilă (v1.8.1)
 `src/core.js`, la începutul scriptului, înainte de orice cod al kitului. Pentru fiecare dintre `localStorage` și `sessionStorage`: dacă citirea proprietății aruncă, valoarea este `null`/`undefined` sau `getItem` aruncă, proprietatea de pe `window` este redefinită (`Object.defineProperty`, `configurable`) cu o stocare doar în memorie (obiect simplu), cu `getItem/setItem/removeItem/clear/key/length`; unde există `Proxy`, `store.cheie = valoare`, `store.cheie`, `cheie in store`, `delete store.cheie` și `Object.keys(store)` lucrează asupra aceleiași memorii. Valorile sunt convertite în șir ca în `Storage`. O stocare care funcționează nu este înlocuită; o eroare la `setItem` (cotă) nu declanșează înlocuirea. `FFF.storageVolatile = true` marchează trecerea pe memorie. Nimic nu se scrie în altă parte (fără cookie, fără `indexedDB`): la închiderea paginii datele dispar. Garanția: pagina nu mai aruncă `SecurityError` la pornire din cauza stocării.

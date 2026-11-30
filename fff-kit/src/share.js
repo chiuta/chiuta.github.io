@@ -1,6 +1,6 @@
 /* fff-kit · FFF.share — bară verticală de distribuire pe rețele sociale, pe marginea din STÂNGA, centrată pe verticală.
  * Fără scripturi sau pixeli de la rețele: fiecare buton e un simplu link către adresa oficială de „share”, deschis doar la clic (target=_blank, rel=noopener noreferrer);
- * pe telefon apare și „Distribuie…” din sistem (navigator.share). Nu trimite nimic înainte de clic și nu reține nimic în afară de starea strânsă/desfăcută (fff.<slug>.share).
+ * pe telefon apare și „Distribuie…” din sistem (navigator.share). Nu trimite nimic înainte de clic și nu reține nimic în afară de starea strânsă/desfăcută (fff.<slug>.share). Implicit este STRÂNSĂ pe orice ecran (desktop, tabletă, telefon): un singur buton mic; alegerea utilizatorului (desfăcută) se păstrează.
  * Distribuie adresa canonică a aplicației (<link rel=canonical> / og:url, altfel adresa paginii, altfel https://chiuta.ro/) și titlul paginii.
  * Elementul stă sub <html> (ca FFF.a11y) și compensează zoom-ul paginii (FFF.view) prin --fff-zinv. Nu apare în iframe, în modul chioșc/încorporat (?kiosk=1, ?embed=1, ?noshare=1),
  * la tipărire și în browsere automatizate (navigator.webdriver; se forțează cu ?fffshare=1). Se oprește cu <meta name="fff-share" content="off">.
@@ -99,7 +99,7 @@
     tog.appendChild(collapsed ? svg('M18 8a3 3 0 1 0-2.8-4M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm12 7a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4', 'stroke') : svg('M15 6l-6 6 6 6', 'stroke'));
     root.classList.toggle('fff-share-closed', collapsed); labels();
   }
-  function load() { try { var R = RAW(), v = R ? R.get(KEY()) : null; if (v === '1') collapsed = true; else if (v === '0') collapsed = false; else collapsed = (innerHeight || 800) < 520; } catch (e) { /* ignorat */ } }
+  function load() { try { var R = RAW(), v = R ? R.get(KEY()) : null; if (v === '1') collapsed = true; else if (v === '0') collapsed = false; else collapsed = true; } catch (e) { /* ignorat */ } }
   function save() { try { var R = RAW(); if (R) R.set(KEY(), collapsed ? '1' : '0'); } catch (e) { /* ignorat */ } }
   function zoomFix() { if (!root) return; var z = parseFloat(de.style.zoom); root.style.zoom = (z && Math.abs(z - 1) > 0.005) ? String(Math.round(1e4 / z) / 1e4) : ''; }
   function wake() { if (!root) return; root.classList.remove('fff-share-idle'); clearTimeout(idleT); idleT = setTimeout(function () { if (root) root.classList.add('fff-share-idle'); }, 5000); }

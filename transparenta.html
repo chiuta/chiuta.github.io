@@ -697,7 +697,7 @@
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-Atx6TqkyPAr2Yqz8FUSXNBgb7PGKg1FXGJKSyCTnSig=' 'sha256-k2bOEPg/mickLFMQ+hICb6nlH/o6Y74x9SEYSY6lorY='; style-src 'sha256-duLgjPIIP/oeidETYnvIt6WBeDtIRAVYA1mPxT4vT6Y='; img-src 'self' data:; connect-src 'none'; font-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-Atx6TqkyPAr2Yqz8FUSXNBgb7PGKg1FXGJKSyCTnSig=' 'sha256-17zy08eKK1zXEaghkdiKYBKaXafgqQ6EmjOM8o5w7U0='; style-src 'sha256-duLgjPIIP/oeidETYnvIt6WBeDtIRAVYA1mPxT4vT6Y='; img-src 'self' data:; connect-src 'none'; font-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="index,follow">
 <title>Transparency · chiuta.ro</title>
@@ -1350,6 +1350,9 @@ if(l!=='en')setLang(l);
  * Rezultatul e un strat translucid (alfa) pus pe fundalul paginii și pe suprafețele mari (carduri, panouri, antete, butoane): culorile aplicației
  * rămân ale ei, se adaugă doar materialul. Plăcile sunt periodice (se repetă fără cusătură); la rezoluție mare se văd fibre, pori, granule, zgârieturi.
  * Panourile ascunse la încărcare (file inactive, <dialog> închis, <details> pliat, modale cu visibility:hidden) primesc textura când devin vizibile (1.1.2).
+ * Contrast (1.2.0): după ce o suprafață primește textura, un paznic măsoară contrastul WCAG real dintre textul ei (culoare, mărime, grosime, opacitate) și fundalul
+ * rezultat (culoarea suprafeței + toate pixelii plăcii) și, dacă un text ar scădea sub 4,5:1 (3:1 la text mare), estompează textura doar la acea suprafață,
+ * cu un strat de culoarea fundalului (cea mai mică opacitate care ajunge; la nevoie textura dispare de acolo). Se reia când se schimbă tema sau conținutul.
  * Reguli: nu rulează în browsere automatizate (navigator.webdriver; se forțează cu ?fffx=1), în iframe, cu contrast ridicat / culori forțate /
  * economie de date / transparență redusă, nici la imprimare; se oprește cu ?notex=1, <meta name="fff-texturi" content="off"> sau din dialogul „Transparență”.
  * Imaginile sunt `data:` (CSP-ul aplicațiilor nu permite `blob:`); stilul se pune prin CSSOM (adoptedStyleSheets), deci nu intră în DOM-ul serializat.
@@ -1363,7 +1366,7 @@ if(l!=='en')setLang(l);
   }
 })(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this), function (root) {
   'use strict';
-  var VERSION = '1.1.2';
+  var VERSION = '1.2.0';
   var DOC = root.document || null;
 
   /* ================= 1. PRESETE DE MATERIALE ================= */
@@ -1721,6 +1724,29 @@ if(l!=='en')setLang(l);
   }
 
   /* ================= 7. TEXTURA FINALĂ ================= */
+  // Eșantioane pentru paznicul de contrast: o grilă de 32×32 + cei mai opaci pixeli de pe fiecare parte (întunecați / luminoși), ca cazul cel mai rău să nu scape.
+  function sampleTile(id) {
+    var d = id.data, w = id.width, h = id.height, out = [], gx = 32, x, y, i, md = 0, ml = 0, n = w * h;
+    for (y = 0; y < gx; y++) for (x = 0; x < gx; x++) { i = ((Math.floor((y + 0.5) * h / gx)) * w + Math.floor((x + 0.5) * w / gx)) * 4; out.push(d[i], d[i + 1], d[i + 2], d[i + 3]); }
+    for (i = 0; i < n; i++) { var L = (d[i * 4] * 77 + d[i * 4 + 1] * 150 + d[i * 4 + 2] * 29) >> 8; if (L < 128) { if (d[i * 4 + 3] > md) md = d[i * 4 + 3]; } else if (d[i * 4 + 3] > ml) ml = d[i * 4 + 3]; }
+    var pd = [], pl = [];
+    for (i = 0; i < n; i++) {
+      var a = d[i * 4 + 3], Lm = (d[i * 4] * 77 + d[i * 4 + 1] * 150 + d[i * 4 + 2] * 29) >> 8;
+      if (Lm < 128 ? (md > 0 && a >= md * 0.92) : (ml > 0 && a >= ml * 0.92)) (Lm < 128 ? pd : pl).push(i);
+    }
+    [pd, pl].forEach(function (L) { var st = Math.max(1, Math.floor(L.length / 48)); for (var k = 0; k < L.length; k += st) { var j = L[k] * 4; out.push(d[j], d[j + 1], d[j + 2], d[j + 3]); } });
+    // cozile de luminanță (cei mai întunecați și mai luminoși ~0,01 % dintre pixelii vizibili): la texturile opace (fractali) acolo e cazul cel mai rău
+    var hist = new Array(256), am = Math.max(md, ml) * 0.3, tot = 0, b;
+    for (b = 0; b < 256; b++) hist[b] = 0;
+    for (i = 0; i < n; i++) if (d[i * 4 + 3] >= am) { hist[(d[i * 4] * 77 + d[i * 4 + 1] * 150 + d[i * 4 + 2] * 29) >> 8]++; tot++; }
+    var tail = Math.max(48, Math.round(tot * 0.0001)), lowT = 0, highT = 255, c = 0;
+    for (b = 0; b < 256; b++) { c += hist[b]; if (c >= tail) { lowT = b; break; } }
+    c = 0; for (b = 255; b >= 0; b--) { c += hist[b]; if (c >= tail) { highT = b; break; } }
+    var tl = [], th = [];
+    for (i = 0; i < n; i++) if (d[i * 4 + 3] >= am) { var Lq = (d[i * 4] * 77 + d[i * 4 + 1] * 150 + d[i * 4 + 2] * 29) >> 8; if (Lq <= lowT) tl.push(i); else if (Lq >= highT) th.push(i); }
+    [tl, th].forEach(function (L) { var st = Math.max(1, Math.floor(L.length / 64)); for (var k = 0; k < L.length; k += st) { var j = L[k] * 4; out.push(d[j], d[j + 1], d[j + 2], d[j + 3]); } });
+    return new Uint8Array(out);
+  }
   function makeTexture(name, o) {
     o = o || {};
     var P = resolve(name, o.over), t0 = now(), w = o.w || o.size || 768, h = o.h || w;
@@ -1732,7 +1758,7 @@ if(l!=='en')setLang(l);
     return run.then(function (id) {
       overlayize(id, ov);
       var out = {w: id.width, h: id.height, backend: backend, ms: Math.round(now() - t0), preset: P.name, mode: mode};
-      if (o.raw || !DOC) out.image = id; else out.url = toURL(id, mode === 'overlay');
+      if (o.raw || !DOC) out.image = id; else { out.url = toURL(id, mode === 'overlay'); out.samples = sampleTile(id); }
       return out;
     });
   }
@@ -1781,7 +1807,7 @@ if(l!=='en')setLang(l);
   // La schimbarea temei (atribute pe html/body sau prefers-color-scheme) fundalul aplicației se poate schimba din culoare plină în gradient sau invers: realege.
   function watchPage() {
     if (S.pobs || !root.MutationObserver) return;
-    var go = function () { clearTimeout(S.ptimer); S.ptimer = setTimeout(function () { S.ptimer = 0; if (S.on && S.tex) applyPage(); }, 150); };
+    var go = function () { clearTimeout(S.ptimer); S.ptimer = setTimeout(function () { S.ptimer = 0; if (S.on && S.tex) { applyPage(); gAll(); } }, 150); };
     S.pobs = new root.MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) if (!/^data-fffx/.test(ms[i].attributeName || '')) return go(); });
     S.pobs.observe(DOC.documentElement, {attributes: true}); if (DOC.body) S.pobs.observe(DOC.body, {attributes: true});
     try { var q = root.matchMedia('(prefers-color-scheme: dark)'); if (q.addEventListener) { q.addEventListener('change', go); S.mq = q; S.mqgo = go; } } catch (e) { /* inert */ }
@@ -1813,7 +1839,7 @@ if(l!=='en')setLang(l);
     var room = Math.max(0, S.st.max - S.st.count), seen = root.Set ? new root.Set() : null, uniq = [];
     cand.sort(function (a, b) { return b.area - a.area; });
     cand.forEach(function (c) { if (seen) { if (seen.has(c.el)) return; seen.add(c.el); } uniq.push(c); });
-    uniq.slice(0, room).forEach(function (c) { c.el.setAttribute('data-fffx', c.big ? 'p' : 'c'); });
+    uniq.slice(0, room).forEach(function (c) { c.el.setAttribute('data-fffx', c.big ? 'p' : 'c'); gq(c.el); });
     S.st.count += Math.min(room, uniq.length);
   }
   /* Panouri ascunse la încărcare (display:none, filă inactivă, <dialog> închis, <details> pliat, secțiune cu height:0): scanarea lor nu găsește nicio dimensiune, deci se urmăresc
@@ -1896,17 +1922,144 @@ if(l!=='en')setLang(l);
       if (i < all.length) return setTimeout(slice, 0);
       cand.sort(function (a, b) { return b.area - a.area; });
       var n = 0, room = Math.max(0, (st.max || 220) - st.count);
-      cand.slice(0, room).forEach(function (c) { c.el.setAttribute('data-fffx', c.big ? 'p' : 'c'); n++; });
+      cand.slice(0, room).forEach(function (c) { c.el.setAttribute('data-fffx', c.big ? 'p' : 'c'); gq(c.el); n++; });
       st.count += n; done(n);
     }
     slice();
   }
+  /* ================= 8b. CONTRAST: text lizibil pe materialul generat (WCAG 2.x) ================= */
+  var LIN = null;
+  function lum(r, g, b) {
+    if (!LIN) { LIN = []; for (var i = 0; i < 256; i++) { var c = i / 255; LIN[i] = c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); } }
+    return 0.2126 * LIN[r < 0 ? 0 : r > 255 ? 255 : Math.round(r)] + 0.7152 * LIN[g < 0 ? 0 : g > 255 ? 255 : Math.round(g)] + 0.0722 * LIN[b < 0 ? 0 : b > 255 ? 255 : Math.round(b)];
+  }
+  var CCACHE = {}, CCV = null;
+  // Orice culoare CSS → [r,g,b,a]; întâi formele rgb()/rgba(), altfel (color(), oklch(), color-mix…) prin canvas, care o convertește în sRGB.
+  function parseColor(str) {
+    str = String(str || ''); if (CCACHE[str]) return CCACHE[str];
+    var m = /^rgba?\(\s*([\d.]+)[ ,]+([\d.]+)[ ,]+([\d.]+)(?:\s*[,\/]\s*([\d.]+)(%?))?\s*\)$/.exec(str), v = null;
+    if (m) v = [+m[1], +m[2], +m[3], m[4] == null ? 1 : (m[5] ? +m[4] / 100 : +m[4])];
+    else if (str === 'transparent') v = [0, 0, 0, 0];
+    else {
+      try {
+        if (!CCV) { var cv = DOC.createElement('canvas'); cv.width = cv.height = 1; CCV = cv.getContext('2d', {willReadFrequently: true}); }
+        CCV.clearRect(0, 0, 1, 1); CCV.fillStyle = '#000'; CCV.fillStyle = str; CCV.fillRect(0, 0, 1, 1);
+        var d = CCV.getImageData(0, 0, 1, 1).data; v = [d[0], d[1], d[2], d[3] / 255];
+      } catch (e) { v = null; }
+    }
+    if (v) CCACHE[str] = v;
+    return v;
+  }
+  // Fundalul opac pe care stă suprafața: culorile ei și ale strămoșilor, compuse până la una opacă (altfel pânza paginii: alb, sau aproape negru pe teme întunecate).
+  function baseOf(el) {
+    var chain = [], e = el, i, r = 255, g = 255, b = 255;
+    while (e && e.nodeType === 1) { chain.push(e); e = e.parentElement; }
+    var cut = chain.length;
+    for (i = 0; i < chain.length; i++) { var c = parseColor(root.getComputedStyle(chain[i]).backgroundColor); if (c && c[3] >= 0.99) { cut = i + 1; break; } }
+    try { var cs = root.getComputedStyle(DOC.documentElement); if (cut === chain.length && /dark/.test(cs.colorScheme || '') && !/light/.test(cs.colorScheme || '')) { r = g = b = 18; } } catch (e0) { /* inert */ }
+    for (i = cut - 1; i >= 0; i--) {
+      var c2 = parseColor(root.getComputedStyle(chain[i]).backgroundColor);
+      if (c2 && c2[3] > 0) { r = c2[0] * c2[3] + r * (1 - c2[3]); g = c2[1] * c2[3] + g * (1 - c2[3]); b = c2[2] * c2[3] + b * (1 - c2[3]); }
+    }
+    return [r, g, b];
+  }
+  // Textele care stau direct pe materialul lui `el` (nu pe un copil cu fundal propriu): {culoare, alfa efectiv, raport cerut}. Cel mult 250 de noduri text și 40 de combinații distincte.
+  function textsOf(el) {
+    var out = {}, cnt = 0, uniq = 0, seen = root.Set ? new root.Set() : null, tw, node;
+    try { tw = DOC.createTreeWalker(el, 4, null); } catch (e) { return []; }
+    while ((node = tw.nextNode()) && cnt < 250 && uniq < 40) {
+      if (!/\S/.test(node.nodeValue)) continue;
+      cnt++;
+      var P = node.parentNode; if (!P || P.nodeType !== 1 || (seen && seen.has(P))) continue;
+      if (seen) seen.add(P);
+      if (/^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE|OPTION)$/.test(P.tagName)) continue;
+      var cs = root.getComputedStyle(P);
+      if (cs.display === 'none' || cs.visibility === 'hidden') continue;
+      var op = parseFloat(cs.opacity); if (!(op > 0.05)) continue;
+      var q = P, own = false;
+      while (q && q !== el) {
+        var qs = q === P ? cs : root.getComputedStyle(q);
+        if (q !== P) op *= parseFloat(qs.opacity) || 1;
+        if (q.hasAttribute('data-fffx') || qs.backgroundImage !== 'none' || alphaOf(qs.backgroundColor) >= 0.6) { own = true; break; }
+        q = q.parentElement;
+      }
+      if (own) continue;
+      var fg = parseColor(cs.color); if (!fg) continue;
+      var a = fg[3] * op, fs = parseFloat(cs.fontSize) || 16, fw = parseInt(cs.fontWeight, 10) || 400, large = fs >= 24 || (fs >= 18.66 && fw >= 700);
+      var key = Math.round(fg[0]) + ',' + Math.round(fg[1]) + ',' + Math.round(fg[2]) + ',' + a.toFixed(2) + (large ? 'L' : 'N');
+      if (!out[key]) { out[key] = {c: fg, a: a, req: large ? 3 : 4.5}; uniq++; }
+    }
+    return Object.keys(out).map(function (k) { return out[k]; });
+  }
+  // Cel mai mic (contrast / cerut) peste toate eșantioanele plăcii, cu stratul de acoperire de opacitate s (0 = textura întreagă, 1 = deloc).
+  function worst(samples, base, fgs, s, opaque) {
+    var n = samples.length >> 2, min = 1e9, i, k;
+    for (i = 0; i < n; i++) {
+      var a = (opaque ? 1 : samples[i * 4 + 3] / 255) * (1 - s);
+      var er = base[0] + a * (samples[i * 4] - base[0]), eg = base[1] + a * (samples[i * 4 + 1] - base[1]), eb = base[2] + a * (samples[i * 4 + 2] - base[2]), Le = lum(er, eg, eb);
+      for (k = 0; k < fgs.length; k++) {
+        var f = fgs[k], Lf = f.a >= 0.999 ? f.L : lum(f.c[0] * f.a + er * (1 - f.a), f.c[1] * f.a + eg * (1 - f.a), f.c[2] * f.a + eb * (1 - f.a));
+        var hiL = Le > Lf ? Le : Lf, loL = Le > Lf ? Lf : Le, r = ((hiL + 0.05) / (loL + 0.05)) / f.req;
+        if (r < min) min = r;
+      }
+    }
+    return min;
+  }
+  var GMARGIN = 1.04;
+  // Cea mai mică opacitate s (în trepte de 0,05) la care toate textele ating contrastul cerut; 0 dacă textura nu strică nimic, 1 dacă numai fără textură se poate.
+  function solveScrim(samples, base, fgs, opaque) {
+    fgs.forEach(function (f) { f.L = lum(f.c[0], f.c[1], f.c[2]); });
+    if (!fgs.length || worst(samples, base, fgs, 0, opaque) >= GMARGIN) return 0;
+    if (worst(samples, base, fgs, 1, opaque) < GMARGIN) return 1;
+    var lo = 0, hi = 1, i;
+    for (i = 0; i < 8; i++) { var mid = (lo + hi) / 2; if (worst(samples, base, fgs, mid, opaque) >= GMARGIN) hi = mid; else lo = mid; }
+    return Math.min(1, Math.ceil(hi * 20) / 20);
+  }
+  // Regulile pe suprafață sunt reguli CSSOM (nu intră în DOM-ul serializat): [data-fffx-q="n"]{--fffx-sc: rgba(fundal, s)}; elementul poartă doar atributul n.
+  function qRule(n, key) { var p = key.split(','); return '[data-fffx-q="' + n + '"]{--fffx-sc:rgba(' + Math.round(p[0]) + ',' + Math.round(p[1]) + ',' + Math.round(p[2]) + ',' + p[3] + ')}'; }
+  function qInsert(rule) {
+    try {
+      if (sheet) sheet.insertRule(rule, sheet.cssRules.length);
+      else if (styleEl && styleEl.sheet) styleEl.sheet.insertRule(rule, styleEl.sheet.cssRules.length);
+    } catch (e) { /* inert */ }
+  }
+  function qSet(el, base, sc) {
+    if (sc < 0.02) { if (el.hasAttribute('data-fffx-q')) el.removeAttribute('data-fffx-q'); return; }
+    var key = Math.round(base[0]) + ',' + Math.round(base[1]) + ',' + Math.round(base[2]) + ',' + sc.toFixed(2), Q = S.q || (S.q = {n: 0, map: {}});
+    var n = Q.map[key]; if (!n) { n = Q.map[key] = ++Q.n; qInsert(qRule(n, key)); }
+    el.setAttribute('data-fffx-q', String(n));
+  }
+  function qReplay() { var Q = S.q; if (!Q) return; Object.keys(Q.map).forEach(function (k) { qInsert(qRule(Q.map[k], k)); }); }
+  function guard(el) {
+    if (!S.on || !S.tex || CFG.guard === false) return 0;
+    var kind = el.getAttribute('data-fffx'); if (!kind || kind === 'b') return 0;
+    var tx = kind === 'h' ? S.tex.hero : kind === 'g' ? S.tex.page : S.tex.panel;
+    if (!tx || !tx.samples) return 0;
+    var base = baseOf(el), fgs = textsOf(el), sc = solveScrim(tx.samples, base, fgs, tx.mode === 'opaque');
+    qSet(el, base, sc);
+    if (sc >= 0.02) S.guarded = (S.guarded || 0) + 1;
+    return sc;
+  }
+  function gq(el) {
+    var Q = S.gqueue || (S.gqueue = []);
+    if (Q.indexOf(el) < 0) Q.push(el);
+    if (!S.gtimer && S.on) S.gtimer = setTimeout(gflush, 40);
+  }
+  function gflush() {
+    S.gtimer = 0;
+    var Q = S.gqueue || [], t0 = now();
+    while (Q.length && now() - t0 < 8) { var el = Q.shift(); if (S.on && DOC.contains(el) && el.hasAttribute('data-fffx')) { try { guard(el); } catch (e) { /* inert */ } } }
+    if (Q.length && S.on) S.gtimer = setTimeout(gflush, 16);
+  }
+  function gAll() { [].forEach.call(DOC.querySelectorAll('[data-fffx]'), function (el) { if (el.getAttribute('data-fffx') !== 'b') gq(el); }); }
+
   function cssText(t) {
     var s = '', c = '!important;background-repeat:repeat!important;background-position:0 0';
-    if (t.page) s += '[data-fffx="g"]{background-image:url("' + t.page.url + '")' + c + '!important;background-size:' + t.pageCss + 'px ' + t.pageCss + 'px!important}';
+    var SC = 'linear-gradient(var(--fffx-sc,transparent),var(--fffx-sc,transparent)),';
+    if (t.page) s += '[data-fffx="g"]{background-image:' + SC + 'url("' + t.page.url + '")' + c + '!important;background-size:' + t.pageCss + 'px ' + t.pageCss + 'px!important}';
     if (t.page) s += '[data-fffx="b"]{display:block!important;position:fixed!important;left:0!important;top:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;z-index:-1!important;pointer-events:none!important;background-image:url("' + t.page.url + '")' + c + '!important;background-size:' + t.pageCss + 'px ' + t.pageCss + 'px!important}';
-    if (t.panel) s += '[data-fffx="p"],[data-fffx="c"]{background-image:url("' + t.panel.url + '")' + c + '!important}[data-fffx="p"]{background-size:' + t.panelCss + 'px ' + t.panelCss + 'px!important}[data-fffx="c"]{background-size:' + Math.round(t.panelCss * 0.55) + 'px ' + Math.round(t.panelCss * 0.55) + 'px!important}';
-    if (t.hero) s += '[data-fffx="h"]{background-image:url("' + t.hero.url + '")!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}';
+    if (t.panel) s += '[data-fffx="p"],[data-fffx="c"]{background-image:' + SC + 'url("' + t.panel.url + '")' + c + '!important}[data-fffx="p"]{background-size:' + t.panelCss + 'px ' + t.panelCss + 'px!important}[data-fffx="c"]{background-size:' + Math.round(t.panelCss * 0.55) + 'px ' + Math.round(t.panelCss * 0.55) + 'px!important}';
+    if (t.hero) s += '[data-fffx="h"]{background-image:' + SC + 'url("' + t.hero.url + '")!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}';
     return s + '@media print,(forced-colors:active),(prefers-contrast:more){[data-fffx]{background-image:none!important}}';
   }
   var sheet = null, styleEl = null;
@@ -1918,14 +2071,14 @@ if(l!=='en')setLang(l);
     removeCSS();
     try {
       if (root.CSSStyleSheet && DOC.adoptedStyleSheets !== undefined && root.CSSStyleSheet.prototype.replaceSync) {
-        sheet = new root.CSSStyleSheet(); sheet.replaceSync(text); DOC.adoptedStyleSheets = DOC.adoptedStyleSheets.concat([sheet]); return;
+        sheet = new root.CSSStyleSheet(); sheet.replaceSync(text); DOC.adoptedStyleSheets = DOC.adoptedStyleSheets.concat([sheet]); qReplay(); return;
       }
     } catch (e) { sheet = null; }
-    styleEl = DOC.createElement('style'); styleEl.id = 'fff-texturi-css'; styleEl.textContent = text; (DOC.head || DOC.documentElement).appendChild(styleEl);
+    styleEl = DOC.createElement('style'); styleEl.id = 'fff-texturi-css'; styleEl.textContent = text; (DOC.head || DOC.documentElement).appendChild(styleEl); qReplay();
   }
 
   /* ================= 9. CONFIGURARE, PORNIRE, INTERFAȚĂ ================= */
-  var CFG = {m: 'parchment', p: '', a: 1, seed: 7, size: 0, hero: null, inc: '', exc: '', max: 220, minArea: 3000, over: null, pover: null, low: null};
+  var CFG = {guard: true, m: 'parchment', p: '', a: 1, seed: 7, size: 0, hero: null, inc: '', exc: '', max: 220, minArea: 3000, over: null, pover: null, low: null};
   var S = {on: false, started: false, booted: false, tex: null, st: null, obs: null, timer: 0, info: null, force: false, bd: false, pobs: null, ptimer: 0, mq: null, mqgo: null,
     dorm: null, ro: null, awake: [], wtimer: 0, vis: null, vtimer: 0};
   function lang() { try { var l = (root.FFF && root.FFF.lang && root.FFF.lang()) || DOC.documentElement.lang || 'en'; l = String(l).slice(0, 2).toLowerCase(); return TXT[l] ? l : 'en'; } catch (e) { return 'en'; } }
@@ -1987,7 +2140,14 @@ if(l!=='en')setLang(l);
       (function next() { var r = roots.shift(); if (!r || !S.on) return arm(); if (!DOC.contains(r)) return next(); scan(r, S.st, next); })();
     }
     S.obs = new root.MutationObserver(function (ms) {
-      ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1 && !n.hasAttribute('data-fffx')) pend.push(n); }); });
+      ms.forEach(function (m) {
+        [].forEach.call(m.addedNodes, function (n) {
+          if (n.nodeType === 1 && !n.hasAttribute('data-fffx')) pend.push(n);
+          var host = n.nodeType === 1 ? n.parentElement : n.parentNode;   // conținut nou într-o suprafață deja texturată: se reia verificarea contrastului ei
+          var anc = host && host.closest ? host.closest('[data-fffx]') : null;
+          if (anc && anc.getAttribute('data-fffx') !== 'b') gq(anc);
+        });
+      });
       if (pend.length > 4000) pend.splice(0, pend.length - 4000);
       arm();
     });
@@ -2011,7 +2171,8 @@ if(l!=='en')setLang(l);
       out.panelCss = sz.css; out.pageCss = Math.round(sz.css * 1.25); S.tex = out;
       installCSS(cssText(out)); DOC.documentElement.setAttribute('data-fffx-on', '');
       var pt = applyPage(); watchPage();
-      if (out.hero && CFG.hero.sel) [].forEach.call(DOC.querySelectorAll(CFG.hero.sel), function (el) { if (root.getComputedStyle(el).backgroundImage === 'none') el.setAttribute('data-fffx', 'h'); });
+      if (out.hero && CFG.hero.sel) [].forEach.call(DOC.querySelectorAll(CFG.hero.sel), function (el) { if (root.getComputedStyle(el).backgroundImage === 'none') { el.setAttribute('data-fffx', 'h'); gq(el); } });
+      if (pt) gq(pt);
       return new Promise(function (ok) {
         scan(DOC.body, S.st, function (n) {
           watch();
@@ -2049,12 +2210,15 @@ if(l!=='en')setLang(l);
     presets: PRESETS, resolve: resolve, _makeH: makeH, makeTexture: makeTexture, cpuRender: cpuRender, overlayize: overlayize, hasGL: function () { return !!DOC && hasGL(); },
     configure: function (c) { if (c) for (var k in c) if (k in CFG && c[k] !== undefined) CFG[k] = c[k]; return CFG; },
     start: start, info: function () { return S.info; }, get: function () { return S.on; },
+    // Paznicul de contrast: câte suprafețe au fost estompate; funcțiile pure (pentru teste) și reluarea manuală.
+    guarded: function () { return S.guarded || 0; }, regard: function () { gAll(); },
+    _contrast: {lum: lum, parseColor: parseColor, worst: worst, solve: solveScrim, sample: sampleTile},
     // Câte panouri ascunse (display:none, închise, pliate) și câte invizibile (visibility:hidden / opacitate ~0) așteaptă să fie texturate când apar.
     pending: function () { return {hidden: S.dorm ? S.dorm.size : 0, later: S.vis ? S.vis.size : 0}; },
     set: function (on) {
       on = !!on;
       try { var F = root.FFF; if (F && F.store && F.store.set) F.store.set('texturi', on ? 'on' : 'off'); else root.localStorage.setItem('fff.texturi', on ? 'on' : 'off'); } catch (e) { /* inert */ }
-      if (on) { S.on = true; if (!S.started) start(); else if (S.tex) { installCSS(cssText(S.tex)); DOC.documentElement.setAttribute('data-fffx-on', ''); applyPage(); watchPage(); watch(); rewake(); } }
+      if (on) { S.on = true; if (!S.started) start(); else if (S.tex) { installCSS(cssText(S.tex)); DOC.documentElement.setAttribute('data-fffx-on', ''); applyPage(); watchPage(); watch(); rewake(); gAll(); } }
       else { S.on = false; removeCSS(); removeBackdrop(); unwatchPage(); unwake(); DOC.documentElement.removeAttribute('data-fffx-on'); if (S.obs) { S.obs.disconnect(); S.obs = null; } }
       return S.on;
     },

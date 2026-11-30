@@ -1,6 +1,6 @@
 # fff-kit
 
-**Versiune:** 1.8.1 · **Ultima actualizare:** 19 noiembrie 2026
+**Versiune:** 1.8.2 · **Ultima actualizare:** 30 noiembrie 2026
 
 Module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build. Aplicația rămâne un fișier care funcționează descărcat, offline, fără server. Nimic din kit nu face cereri de rețea.
 
@@ -106,6 +106,14 @@ LC_ALL=C sed -E 's/data-fff-hash="[0-9a-f]*"/data-fff-hash=""/g; s/"sha256":"[0-
 ```
 
 `sizeBytes` este dimensiunea fișierului final; build-ul găsește prin iterație punctul fix (cifrele lui apar în fișier).
+
+## Novități în 1.8.2 (30 noiembrie 2026)
+
+**Controale plutitoare discrete, pe orice ecran (desktop, tabletă, telefon).**
+
+* **`FFF.share`: strâns implicit.** Bara de distribuire pornește mereu strânsă (un singur buton mic pe marginea din stânga), nu doar pe ecrane joase. Cine o desface o găsește desfăcută data viitoare (starea se ține în `fff.<slug>.share`). Test: `test/share.test.mjs` (4 formate de ecran, desfășurare, persistență).
+* **«Buy Me a Coffee» (`#tf-donate`, pus de fiecare aplicație): apare abia după câteva minute și nu acoperă nimic.** `FFF.donate` (în `core`) ține butonul ascuns (`html.fff-donate`, din prima desenare) până a trecut un timp de utilizare ACTIVĂ — pagina vizibilă și o acțiune în ultimele 30 s — de 180 s. Atunci îl pune într-un colț liber: verifică elementele fixe (bare, butoanele kitului), butoanele, câmpurile și textul de sub el (`elementFromPoint`), încearcă colțurile jos-dreapta, jos-stânga, sus-dreapta, sus-stânga și urcă pe verticală în trepte de 52 px; dacă nu găsește loc, mai încearcă după 12 s. Rămâne ~20 s (cât timp e deasupra lui mouse-ul sau focusul, nu dispare), revine după alte ~10 minute de utilizare, cel mult de 3 ori pe vizită și cel mult o dată la 6 ore; după un clic pe el nu mai apare 30 de zile (`FFF.store` cheia `donate`). Nu apare cât e o fereastră modală deschisă, cât scrii într-un câmp, în kiosk/încorporat (`?kiosk=1`, `?embed=1`, `?nodonate=1`) și la tipărire. Varianta „în flux” (la sfârșitul paginii, nefixă) apare după același prag și rămâne. `<meta name="fff-donate" content="off">` păstrează comportamentul vechi (mereu vizibil), `content="<secunde>"` schimbă pragul; `?donate=1` îl arată imediat (previzualizare). API: `FFF.donate.{show, hide, state}`. Test: `test/donate.test.mjs` (36 de verificări, 3 formate de ecran).
+* Vezi și `fff-texturi` 1.2.0 (tools/fff-texturi.js): paznic de contrast pentru textul de pe suprafețele cu textură fractală; test în `tests/texturi-contrast.test.mjs`.
 
 ## Novități în 1.8.1 (19 noiembrie 2026)
 
@@ -274,6 +282,8 @@ node fff-kit/test/rules.test.mjs     # 51 (native-dialog, unprefixed-storage, cd
 node fff-kit/test/release.test.mjs   # 52 (release/release-all pe copii în /tmp)
 node fff-kit/test/portable-tests.test.mjs # 26
 node fff-kit/test/ci.test.mjs        # 37 (workflow, add-ci, derivă, axe-check)
+node fff-kit/test/share.test.mjs         # kit 1.8.2: bara de distribuire strânsă implicit pe orice ecran (36)
+node fff-kit/test/donate.test.mjs        # kit 1.8.2: «Buy Me a Coffee» după utilizare activă, fără suprapuneri (36)
 node fff-kit/test/storage-guard.test.mjs # kit 1.8.1: stocare în memorie când localStorage/sessionStorage aruncă sau lipsesc (22)
 node fff-kit/test/inline-safe.test.mjs   # kit 1.8.1: codul kitului fără <style>, <script>, <!-- (ștampilatoare cu regex peste tot documentul) (22)
 node fff-kit/test/legacy.test.mjs    # kit 1.8.0: strat de compatibilitate (rezerve de API, regex fără \p/lookbehind, <dialog>, avertisment)

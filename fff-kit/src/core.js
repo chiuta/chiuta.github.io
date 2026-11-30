@@ -96,7 +96,7 @@
       try { if (window.console && console.warn) console.warn('[fff] ' + name + ' indisponibil în acest browser: modificările se păstrează doar până la închiderea paginii'); } catch (e5) { /* ignorat */ }
     });
   })();
-  var KIT_VERSION = '1.8.1';
+  var KIT_VERSION = '1.8.2';
   var F = (window.FFF = window.FFF || {});
   if (F.core && F.core.version) return; // idempotent la dublă încărcare
   var SUP = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'hu', 'de'];
@@ -474,6 +474,131 @@
       i.click();
     });
   };
+
+  /* ---------- «Buy Me a Coffee» discret (kit 1.8.2) ----------
+   * Butonul de susținere (#tf-donate, pus de fiecare aplicație) nu mai stă pe ecran tot timpul: apare abia după câteva minute de utilizare ACTIVĂ
+   * (pagina vizibilă și o acțiune a utilizatorului în ultimele 30 s), într-un colț liber (nu acoperă alte elemente fixe, butoane, câmpuri sau text),
+   * rămâne ~20 s (cât timp e deasupra lui mouse-ul sau focusul nu dispare), mai revine după alte câteva minute de utilizare (cel mult de 3 ori pe vizită,
+   * cel mult o dată la 6 ore) și, după un clic pe el, nu mai apare 30 de zile. Nu se arată în ferestre modale, cât scrii într-un câmp, în kiosk/încorporat.
+   * Starea se ține în FFF.store (cheia «donate»: ultima afișare și amânarea). <meta name="fff-donate" content="off"> păstrează comportamentul vechi (mereu vizibil);
+   * content="<secunde>" schimbă pragul (implicit 180). ?donate=1 îl arată imediat (previzualizare). API: FFF.donate.{show, hide, state}. */
+  (function () {
+    var de = doc.documentElement, Q = location.search || '', SHOW_S = 180, VIS_S = 20, AGAIN_S = 600, MAX = 3, GAP = 6 * 3600e3, SNOOZE = 30 * 864e5;
+    var acc = 0, last = Date.now(), shown = 0, nextAt = SHOW_S, hideT = 0, hov = false, busy = 0, active = false, tick = 0, el = null, off = false;
+    function sget() { try { return F.store && F.store.get ? (F.store.get('donate', null) || {}) : {}; } catch (e) { return {}; } }
+    function sset(o) { try { if (F.store && F.store.set) F.store.set('donate', o); } catch (e) { /* ignorat */ } }
+    de.classList.add('fff-donate');                         // ascuns din prima desenare; fără JS rămâne vizibil ca înainte
+    if (/[?&](kiosk|embed|nodonate)=(1|true)\b/.test(Q)) { var nop = function () { return false; }; F.donate = {show: nop, hide: nop, state: function () { return {active: false, visible: false}; }, _tick: nop, _set: nop}; return; }
+    function metaV() { return (meta('fff-donate') || '').trim().toLowerCase(); }
+    function node() { return el && el.isConnected !== false && doc.contains(el) ? el : (el = doc.getElementById('tf-donate')); }
+    function blocked() {
+      try {
+        if (doc.querySelector('dialog[open], [aria-modal="true"]:not([hidden]), .fff-a11y-panel')) return true;
+        var a = doc.activeElement, t = a && a.tagName;
+        return !!(a && (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || a.isContentEditable));
+      } catch (e) { return false; }
+    }
+    function occupied(h) {
+      if (!h || h === doc.body || h === de) return false;
+      if (h.closest && h.closest('#tf-donate')) return false;
+      if (h.closest && h.closest('a,button,input,select,textarea,summary,label,canvas,video,iframe,img,svg,[role=button],[role=link],[role=tab],[tabindex]')) return true;
+      for (var n = h.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && /\S/.test(n.nodeValue)) return true;
+      return false;
+    }
+    function hits(r, vw, vh) {
+      // grilă deasă (pas ~10 px) pe dreptunghiul mărit cu 6 px: un rând de text sau un buton mic nu trebuie să scape printre puncte
+      var pad = 6, x0 = Math.max(0, r.left - pad), x1 = Math.min(vw - 1, r.right + pad), y0 = Math.max(0, r.top - pad), y1 = Math.min(vh - 1, r.bottom + pad);
+      if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) return true;
+      var nx = Math.max(2, Math.ceil((x1 - x0) / 10)), ny = Math.max(2, Math.ceil((y1 - y0) / 10)), i, j;
+      for (j = 0; j <= ny; j++) for (i = 0; i <= nx; i++) {
+        if (occupied(doc.elementFromPoint(x0 + (x1 - x0) * i / nx, y0 + (y1 - y0) * j / ny))) return true;
+      }
+      return false;
+    }
+    function obstacles(self, vw, vh) {
+      var out = [], all = doc.body ? doc.body.getElementsByTagName('*') : [], n = Math.min(all.length, 6000), i;
+      for (i = 0; i < n; i++) {
+        var e = all[i];
+        if (e === self || (self && self.contains(e)) || e.offsetParent !== null) {
+          if (!(e !== self && /^(HEADER|NAV|ASIDE|FOOTER)$/.test(e.tagName) && e.offsetParent !== null)) continue;
+        }
+        var cs = getComputedStyle(e);
+        if (cs.position !== 'fixed' && cs.position !== 'sticky') continue;
+        if (cs.visibility === 'hidden' || cs.display === 'none' || cs.pointerEvents === 'none' || parseFloat(cs.opacity) < 0.05 || parseInt(cs.zIndex, 10) < 0) continue;
+        var r = e.getBoundingClientRect();
+        if (r.width < 2 || r.height < 2 || r.right <= 0 || r.bottom <= 0 || r.left >= vw || r.top >= vh) continue;
+        if (r.width >= vw * 0.9 && r.height >= vh * 0.9) continue;     // pânză/strat de fundal, nu un obstacol
+        out.push(r);
+      }
+      return out;
+    }
+    function place(e) {
+      var vw = doc.documentElement.clientWidth || innerWidth, vh = innerHeight, cls = ['tf-br', 'tf-bl', 'tf-tr', 'tf-tl'], k, c, m = 6, keep = e.className, keepB = e.style.bottom, keepT = e.style.top;
+      var obs = obstacles(e, vw, vh), prefer = (/\btf-(br|bl|tr|tl)\b/.exec(keep) || [0, 'br'])[1], order = [prefer].concat(['br', 'bl', 'tr', 'tl'].filter(function (x) { return x !== prefer; }));
+      e.classList.add('tf-fx');
+      for (c = 0; c < order.length; c++) {
+        cls.forEach(function (x) { e.classList.remove(x); }); e.classList.add('tf-' + order[c]);
+        var bottomSide = order[c].charAt(0) === 'b';
+        for (k = 0; k < 4; k++) {
+          var off2 = k * 52;
+          if (bottomSide) { e.style.top = ''; e.style.bottom = off2 ? 'calc(' + (12 + off2) + 'px + env(safe-area-inset-bottom,0px))' : ''; }
+          else { e.style.bottom = ''; e.style.top = off2 ? (12 + off2) + 'px' : ''; }
+          var r = e.getBoundingClientRect(), bad = r.width < 2 || r.left < 0 || r.right > vw || r.top < 0 || r.bottom > vh;
+          for (var j = 0; !bad && j < obs.length; j++) { var o = obs[j]; if (r.left < o.right + m && r.right > o.left - m && r.top < o.bottom + m && r.bottom > o.top - m) bad = true; }
+          if (!bad && !hits(r, vw, vh)) return true;
+        }
+      }
+      e.className = keep; e.style.bottom = keepB; e.style.top = keepT;
+      return false;
+    }
+    function hide() { clearTimeout(hideT); var e = node(); if (e) e.classList.remove('tf-on'); }
+    function arm() { clearTimeout(hideT); hideT = setTimeout(function () { if (hov) return arm(); hide(); }, (hov ? 6 : VIS_S) * 1000); }
+    function reveal(force) {
+      var e = node(); if (!e) return false;
+      if (!force && blocked()) return false;
+      var inflow = getComputedStyle(e).position !== 'fixed' && !e.classList.contains('tf-fx');
+      if (!inflow && !place(e)) return false;
+      e.classList.add('tf-on'); shown++; sset({l: Date.now(), x: sget().x || 0});
+      if (!inflow) arm();
+      return true;
+    }
+    function bind(e) {
+      if (e.__fffD) return; e.__fffD = 1;
+      e.addEventListener('mouseenter', function () { hov = true; });
+      e.addEventListener('mouseleave', function () { hov = false; });
+      e.addEventListener('focusin', function () { hov = true; });
+      e.addEventListener('focusout', function () { hov = false; });
+      e.addEventListener('click', function (ev) { var a = ev.target && ev.target.closest ? ev.target.closest('a') : null; if (a) { sset({l: Date.now(), x: Date.now() + SNOOZE}); hide(); } });
+    }
+    function step() {
+      var e = node(); if (!e) return;
+      bind(e);
+      if (de.classList.contains('fff-donate') === false) return;
+      if (doc.hidden || Date.now() - last > 30000) return;
+      acc++;
+      if (acc >= nextAt && !e.classList.contains('tf-on')) {
+        var st = sget();
+        if ((st.x && st.x > Date.now()) || (st.l && Date.now() - st.l < GAP) || shown >= MAX) { if (shown >= MAX || (st.x && st.x > Date.now())) { clearInterval(tick); tick = 0; } else nextAt = acc + 600; return; }
+        if (reveal(false)) nextAt = acc + AGAIN_S; else nextAt = acc + 12;     // blocat/fără loc liber: se reîncearcă curând
+      }
+    }
+    function start() {
+      var v = metaV();
+      if (v === 'off' || v === '0' || v === 'false') { off = true; de.classList.remove('fff-donate'); return; }
+      if (/^\d+$/.test(v)) { SHOW_S = Math.max(5, +v); nextAt = SHOW_S; }
+      if (/[?&]donate=1\b/.test(Q)) { SHOW_S = nextAt = 2; }
+      var mark = function () { last = Date.now(); };
+      ['pointerdown', 'keydown', 'scroll', 'wheel', 'touchstart', 'mousemove'].forEach(function (ev) { doc.addEventListener(ev, mark, {passive: true, capture: true}); });
+      window.addEventListener('resize', function () { var e = node(); if (e && e.classList.contains('tf-on') && getComputedStyle(e).position === 'fixed' && !place(e)) hide(); });
+      tick = setInterval(step, 1000);
+    }
+    F.donate = {
+      show: function () { return reveal(true); }, hide: hide,
+      state: function () { return {active: !off, seconds: acc, next: nextAt, shown: shown, visible: !!(node() && node().classList.contains('tf-on')), store: sget()}; },
+      _tick: step, _set: function (o) { if (o && o.acc != null) acc = o.acc; if (o && o.last != null) last = o.last; if (o && o.next != null) nextAt = o.next; }
+    };
+    if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', start, {once: true}); else start();
+  })();
 
   /* ---------- instalare PWA (doar reținem evenimentul, nu îl blocăm) ---------- */
   var core = F.core = {

@@ -89,3 +89,8 @@ html.fff-no-flexgap .fff-dlg .fff-row{margin:0 -8px 0 0}
 html.fff-no-flexgap .fff-dlg .fff-field>*+*{margin-top:2px}
 html.fff-no-flexgap .fff-toasts>*+*,html.fff-no-flexgap .fff-toast-reg>*+*{margin-top:8px}
 html.fff-no-flexgap .fff-toast>*+*{margin-left:10px}
+/* «Buy Me a Coffee» (#tf-donate, pus de aplicații): ascuns până îl arată FFF.donate (core, 1.8.2); fără JS rămâne vizibil. Clasa fff-donate se pune pe <html> din prima clipă. */
+html.fff-donate #tf-donate{transition:opacity .45s ease}
+html.fff-donate #tf-donate:not(.tf-on){opacity:0;visibility:hidden;pointer-events:none;transition:opacity .45s ease,visibility 0s linear .45s}
+@media (prefers-reduced-motion:reduce){html.fff-donate #tf-donate,html.fff-donate #tf-donate:not(.tf-on){transition:none}}
+@media print{html.fff-donate #tf-donate{display:none}}
