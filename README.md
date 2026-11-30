@@ -1,65 +1,67 @@
-# chiuta.ro: hubul aplicațiilor „fără frontiere”
+# chiuta.ro: the hub of the “without borders” apps
 
-Hubul adună **161 de aplicații single-file** (pagini HTML unice, în mare parte offline) și 4 programe native (OSATURA, VERIGA, TEZAUR, LegatorOCR), kitul lor comun `fff-kit`, plicul `.fff.json` prin care își dau rezultate fără server, și uneltele care țin totul onest: catalogul, auditul, sănătatea surselor. Fără cont, fără telemetrie, fără reclame; licență MIT; interfață în 8 limbi (ro, en, fr, it, es, pt, de, hu).
+**English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
+
+The hub gathers **161 single-file apps** (single HTML pages, mostly offline) and 4 native programs (OSATURA, VERIGA, TEZAUR, LegatorOCR), their shared kit `fff-kit`, the `.fff.json` envelope through which they pass results to each other without a server, and the tools that keep everything honest: the catalog, the audit, source health. No account, no telemetry, no ads; MIT licence; interface in 8 languages (ro, en, fr, it, es, pt, de, hu).
 
 *English in short:* a hub for 161 single-file, trade-free apps (one HTML file each, mostly offline) plus 4 native programs, their shared kit (`fff-kit`), the `.fff.json` envelope that lets them pass results to each other without a server, and the tooling that keeps the portfolio honest (catalog sync, a reproducible measured audit, source-health monitoring). Everything is in Romanian-first documentation; the UI of each app is in 8 languages.
 
-## Ce găsești aici
+## What you will find here
 
-| Cale | Ce este |
+| Path | What it is |
 |---|---|
-| `index.html` | catalogul (carduri, fișe, căutare universală, constelație, planificator „Spune-mi ce ai de făcut”) |
-| `demo/` | filmulețe demo fără sunet (înregistrări reale ale ecranului) cu **subtitrări și transcrieri în 27 de limbi** (traduse cu AI, fără revizie nativă; interfața din imagine rămâne în limbile aplicației); `tools/demo-web/subs-extra.mjs` și `demo-i18n.mjs` le regenerează din `data/demo-i18n/` |
-| `transparenta.html` | rezultatele auditurilor, **sănătatea portofoliului**, **auditul măsurat** (scor pe aplicație), sănătatea surselor externe; 8 limbi |
-| `fff-kit/` | kitul comun (CSP, dialogul „Transparență”, copie de siguranță, i18n, p2p, sync, bridge…) și `build.mjs` |
-| `tools/` | sincronizarea catalogului, motoarele comune `fff-*.js`, injectorul de plic, auditul (`audit-run.mjs`), bateria adversarială (`audit-adversarial.mjs`), tabloul de sănătate (`portfolio-health.mjs`), reîmprospătarea surselor (`refresh/`) |
-| `data/` | `catalog-meta.json` (fișe, relații, acoperire, stare), `score-legacy.json` (arhiva scorului manual depreciat), `flows.json` (fluxuri), `sources.json` + `source-health.json` (surse externe), `transparenta.json` (audit + sănătate) |
-| `docs/` | specificația plicului, descoperire, fluxuri, suita cer–timp, domenii, **ghidul autorilor**, **retrospectiva**, **auditul adversarial** |
-| `tests/` | testele hubului (Node + Chromium, rețea blocată) |
-| `ROADMAP.md` | ce urmează |
+| `index.html` | the catalog (cards, profile sheets, universal search, constellation, the “Tell me what you need to do” planner) |
+| `demo/` | silent demo videos (real screen recordings) with **subtitles and transcripts in 27 languages** (AI-translated, without native review; the interface shown on screen stays in the apps' own languages); `tools/demo-web/subs-extra.mjs` and `demo-i18n.mjs` regenerate them from `data/demo-i18n/` |
+| `transparenta.html` | audit results, **portfolio health**, the **measured audit** (score per app), health of external sources; 8 languages |
+| `fff-kit/` | the shared kit (CSP, the “Transparency” dialog, backup, i18n, p2p, sync, bridge…) and `build.mjs` |
+| `tools/` | catalog synchronisation, the shared `fff-*.js` engines, the envelope injector, the audit (`audit-run.mjs`), the adversarial battery (`audit-adversarial.mjs`), the health dashboard (`portfolio-health.mjs`), source refresh (`refresh/`) |
+| `data/` | `catalog-meta.json` (profile sheets, relations, coverage, status), `score-legacy.json` (archive of the deprecated manual score), `flows.json` (flows), `sources.json` + `source-health.json` (external sources), `transparenta.json` (audit + health) |
+| `docs/` | envelope specification, discovery, flows, the sky–time suite, domains, the **authors' guide**, the **retrospective**, the **adversarial audit** |
+| `tests/` | the hub's tests (Node + Chromium, network blocked) |
+| `ROADMAP.md` | what comes next |
 
-## Documentație
+## Documentation
 
-- [Ghidul autorilor](docs/GHID-AUTORI.md): cum conectezi o aplicație (plic, dovezi, acoperire, relații, surse, motoare comune, teste obligatorii, scorul).
-- [Plicul FFF](docs/FFF-ENVELOPE.md) · [Descoperire](docs/DESCOPERIRE.md) · [Fluxuri](docs/FLUXURI.md) · [Suita cer–timp](docs/SUITA-CER-TIMP.md) · [Domenii](docs/DOMENII.md) · [Decizii ale autorului](docs/DECIZII-AUTOR.md) · [Compatibilitate cu browsere vechi](docs/COMPATIBILITATE.md)
-- [Retrospectiva etapelor 0–8](docs/RETROSPECTIVA.md): ce s-a folosit, ce nu, ce se propune a fi scos (judecat pe date măsurate).
-- [Revizuirea traducerilor automate](docs/TRADUCERI-REVIZIE.md): ce verifică controlul mecanic (`tools/traduceri-control.mjs`), ce s-a corectat, ce fișiere așteaptă vorbitori nativi · [cum corectezi și marchezi „revizuit de <nume>”](docs/TRADUCERI-CONTRIBUTIE.md).
-- [Auditul adversarial din noiembrie 2026](docs/AUDIT-ADVERSARIAL-2026-11.md): ce s-a verificat (150 de aplicații × 8 limbi, stocare ostilă, ecrane mici, CSP, motor vechi simulat), ce s-a găsit pe clase, cazurile instructive, limitele și cum se repetă (`tools/audit-adversarial.mjs`).
+- [Authors' guide](docs/GHID-AUTORI.md): how to connect an app (envelope, evidence, coverage, relations, sources, shared engines, mandatory tests, the score).
+- [The FFF envelope](docs/FFF-ENVELOPE.md) · [Discovery](docs/DESCOPERIRE.md) · [Flows](docs/FLUXURI.md) · [The sky–time suite](docs/SUITA-CER-TIMP.md) · [Domains](docs/DOMENII.md) · [Author's decisions](docs/DECIZII-AUTOR.md) · [Compatibility with old browsers](docs/COMPATIBILITATE.md)
+- [Retrospective of stages 0–8](docs/RETROSPECTIVA.md): what was used, what was not, what is proposed for removal (judged on measured data).
+- [Review of the machine translations](docs/TRADUCERI-REVIZIE.md): what the mechanical check (`tools/traduceri-control.mjs`) verifies, what was corrected, which files are awaiting native speakers · [how to correct and mark “reviewed by <name>”](docs/TRADUCERI-CONTRIBUTIE.md).
+- [The adversarial audit of November 2026](docs/AUDIT-ADVERSARIAL-2026-11.md): what was verified (150 apps × 8 languages, hostile storage, small screens, CSP, simulated old engine), what was found by class, the instructive cases, the limits and how to repeat it (`tools/audit-adversarial.mjs`).
 
-## Comenzi uzuale
+## Common commands
 
 ```bash
-# catalog: sincronizare și verificare (rădăcina cu depozitele aplicațiilor)
+# catalog: synchronisation and check (the root holding the apps' repositories)
 node tools/sync-catalog.mjs --root <apps> && node tools/sync-catalog.mjs --root <apps> --check
 node fff-kit/build.mjs fixcsp index.html
 
-# audit măsurat și sănătatea portofoliului
-node tools/audit-run.mjs --root <apps> --out /tmp/audit7        # build, axe, teste, fapte statice
-node tools/transparenta.mjs audit                                # scor pe aplicație + health + fișele din catalog
+# measured audit and portfolio health
+node tools/audit-run.mjs --root <apps> --out /tmp/audit7        # build, axe, tests, static facts
+node tools/transparenta.mjs audit                                # score per app + health + catalog sheets
 node tools/transparenta.mjs build && node tools/transparenta.mjs --check
 
-# audit adversarial în browser (un depozit pe rând; rezultatele se agregă cu --summary)
+# adversarial audit in the browser (one repository at a time; results are aggregated with --summary)
 node tools/audit-adversarial.mjs <depozit> --root <apps> --out /tmp/audit-adv && node tools/audit-adversarial.mjs --summary /tmp/audit-adv
 
-# CSP: style-src fără 'unsafe-inline' (hash-uri pentru <style>, fără atribute style="…"; valorile dinamice prin CSSOM)
+# CSP: style-src without 'unsafe-inline' (hashes for <style>, no style="…" attributes; dynamic values via CSSOM)
 node tools/style-csp.mjs && node tools/style-csp.mjs --check
 
-# sitemap: lastmod urmează conținutul paginilor (starea e în data/sitemap-state.json)
+# sitemap: lastmod follows the pages' content (state is kept in data/sitemap-state.json)
 node tools/sitemap-lastmod.mjs && node tools/sitemap-lastmod.mjs --check
 
-# surse externe
+# external sources
 node --test tools/refresh/test.mjs
 node tools/refresh/run.mjs --list
 
-# testele hubului (pe rând; sunt lente în paralel)
-node tools/make-fixtures.mjs --root <apps>                       # NU fără --root
+# the hub's tests (one at a time; they are slow in parallel)
+node tools/make-fixtures.mjs --root <apps>                       # NOT without --root
 for t in tests/*.test.mjs; do node $t || break; done
 ```
 
-CI: `hub-test.yml` (catalog, transparență, offline, documente), `refresh-test.yml` (parsere și praguri), `refresh.yml` (reîmprospătarea periodică a surselor; rețeaua se folosește doar aici), `fff-check.yml` (workflow reutilizabil apelat de depozitele aplicațiilor).
+CI: `hub-test.yml` (catalog, transparency, offline, documents), `refresh-test.yml` (parsers and thresholds), `refresh.yml` (periodic refresh of the sources; the network is used only here), `fff-check.yml` (reusable workflow called by the apps' repositories).
 
-## Principii
+## Principles
 
-Offline și fără cont · clean-room · datele rămân ale utilizatorului · confirmare înainte de orice import · onestitate față de utilizator (limite scrise pe fișă) · opt limbi la același nivel · MIT; doar Buy Me a Coffee.
+Offline and without an account · clean-room · the data stays the user's own · confirmation before any import · honesty towards the user (limits written on the profile sheet) · eight languages at the same level · MIT; only Buy Me a Coffee.
 
-Autor: Alexandru-Ionuț Chiuță (Alexio), proiecte personale independente, nu servicii ale vreunei instituții.
+Author: Alexandru-Ionuț Chiuță (Alexio), independent personal projects, not services of any institution.
