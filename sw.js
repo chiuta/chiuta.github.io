@@ -1,11 +1,11 @@
 /* fff-hub sw · generat de tools/sync-catalog.mjs · fără cereri externe, fără importScripts.
-   Atinge DOAR pagina principală a hub-ului și pagina de transparență (index, transparenta.html, manifest, icoane). Orice alt URL (/apps/…, depozitele, linkurile externe)
+   Atinge DOAR pagina principală a hub-ului și paginile statice (index, transparenta, confidentialitate, licente, manifest, icoane). Orice alt URL (/apps/…, depozitele, linkurile externe)
    trece neatins către rețea / către service worker-ul propriu al aplicației. */
 'use strict';
-var VERSION = "h387ef492";
+var VERSION = "h3dff045f";
 var PREFIX = 'fff-chiuta-hub-', CACHE = PREFIX + VERSION;
 var SCOPE = new URL(self.registration.scope);
-var SHELL = ['./', './index.html', './transparenta.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 var OWN = SHELL.map(function (u) { return new URL(u, SCOPE).pathname; });
 OWN.push(new URL('./index.html', SCOPE).pathname);
 
@@ -36,7 +36,8 @@ self.addEventListener('fetch', function (e) {
   var u = new URL(r.url);
   if (u.origin !== self.location.origin || OWN.indexOf(u.pathname) < 0) return;
   var nav = r.mode === 'navigate';
-  var pageUrl = new URL(u.pathname === new URL('./transparenta.html', SCOPE).pathname ? './transparenta.html' : './index.html', SCOPE).href;
+  var pg = ['./transparenta.html', './confidentialitate.html', './licente.html'].filter(function (x) { return u.pathname === new URL(x, SCOPE).pathname; })[0] || './index.html';
+  var pageUrl = new URL(pg, SCOPE).href;
   var key = nav ? new Request(pageUrl) : r;
   function update() {
     return fetch(nav ? pageUrl : r, {cache: 'no-cache'}).then(function (res) {
