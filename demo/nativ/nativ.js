@@ -184,7 +184,7 @@
     document.addEventListener('nativ-play', function (e) { players.forEach(function (p) { if (p !== e.detail && p.playing) p.pause(); }); });
     applyLang();
     window.__nativ = {players: players, setLang: function (l) { sel.value = l; sel.dispatchEvent(new Event('change')); }};
-    var h = decodeURIComponent((location.hash || '').slice(1)); if (h && $(h)) $(h).scrollIntoView();
+    var h; try { h = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { h = ''; } if (h && $(h)) $(h).scrollIntoView();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
