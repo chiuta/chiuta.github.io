@@ -729,13 +729,13 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-HsQ2UDuxW8xHN3JYjlo6QfpF8YBiNMrPM5rvrtnDR8w=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-/5Vy/pORopjSZM5GK22+GLmBLt+9cJbujixyPlkCDhw=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-b4scyDT4diVYh7NK/fm9nSVXwOQbXUJ5yGpQUXMk6pQ=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-/5Vy/pORopjSZM5GK22+GLmBLt+9cJbujixyPlkCDhw=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>A.I. Chiuță — Single-File Architect</title>
-<meta name="description" content="Alexandru-Ionuț Chiuță: 161 free, open single-file tools for education and source checking, mostly offline, plus 4 native programs in Rust (OSATURA, VERIGA, TEZAUR, LegatorOCR). No account, no tracking on this page. Each tool lists any request it makes to third parties.">
+<meta name="description" content="A.I. Chiuță: 161 free, open single-file tools for education and source checking, mostly offline, plus 4 native programs. No account, no tracking.">
 <meta name="author" content="Alexandru-Ionuț Chiuță">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://chiuta.ro/">
@@ -2018,6 +2018,7 @@ function applyLang(lang){ var $c1;
   // re-render cards with new descriptions
   try{ applyContent(lang); }catch(_){}
   try{ if(typeof syncFilter==='function') syncFilter(); }catch(_){}
+  try{ const ts=t('taglineStrong'); if(ts){ document.title='A.I. Chiuță — '+ts; const md=document.querySelector('meta[name=description]'); if(md) md.setAttribute('content', md.dataset.base||(md.dataset.base=md.getAttribute('content'))); if(md&&lang!=='en'&&t('taglineRest')) md.setAttribute('content','Alexandru-Ionuț Chiuță — '+ts+(t('taglineRest')||'')); } }catch(_){}
 }
 
 // Build lang grid
