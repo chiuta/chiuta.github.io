@@ -76,6 +76,23 @@ for (const s of SCREENS) {
 
 console.log('comportament');
 {
+  // a doua zi: amânarea a expirat → după prag apare din nou
+  const {ctx, page} = await open(EXTRA(), SCREENS[0]);
+  await page.evaluate(() => { localStorage.setItem('fff.donate-demo.donate', JSON.stringify({l: Date.now() - 864e5, x: Date.now() - 1000})); });
+  await page.reload(); await sleep(400);
+  await pulse(page, 185); await sleep(600);
+  check('ziua următoare: amânarea expirată → reapare după prag', (await vis(page)).on);
+  await ctx.close();
+}
+{
+  const {ctx, page} = await open(EXTRA(), SCREENS[0]);
+  await page.evaluate(() => { localStorage.setItem('fff.donate-demo.donate', JSON.stringify({l: Date.now() - 3600e3, x: Date.now() + 3600e3})); });
+  await page.reload(); await sleep(400);
+  await pulse(page, 400); await sleep(400);
+  check('în aceeași zi după clic: nu reapare', !(await vis(page)).on);
+  await ctx.close();
+}
+{
   const s = SCREENS[0];
   const {ctx, page} = await open(EXTRA(), s);
   await pulse(page, 185); await sleep(600);
@@ -83,7 +100,8 @@ console.log('comportament');
   await page.evaluate(() => { const a = document.querySelector('#tf-donate a'); a.dispatchEvent(new MouseEvent('click', {bubbles: true, cancelable: true})); });
   await sleep(700);
   const st = await page.evaluate(() => window.FFF.donate.state());
-  check('clic pe link: se retrage și amână 30 de zile (store.x în viitor)', !st.visible && st.store.x > Date.now() + 29 * 864e5, st);
+  const d = new Date(); d.setHours(24, 0, 0, 0);
+  check('clic pe link: se retrage până la începutul zilei următoare (store.x = miezul nopții locale)', !st.visible && Math.abs(st.store.x - d.getTime()) < 5000, st);
   await ctx.close();
 }
 {

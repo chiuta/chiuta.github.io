@@ -479,12 +479,13 @@
    * Butonul de susținere (#tf-donate, pus de fiecare aplicație) nu mai stă pe ecran tot timpul: apare abia după câteva minute de utilizare ACTIVĂ
    * (pagina vizibilă și o acțiune a utilizatorului în ultimele 30 s), într-un colț liber (nu acoperă alte elemente fixe, butoane, câmpuri sau text),
    * rămâne ~20 s (cât timp e deasupra lui mouse-ul sau focusul nu dispare), mai revine după alte câteva minute de utilizare (cel mult de 3 ori pe vizită,
-   * cel mult o dată la 6 ore) și, după un clic pe el, nu mai apare 30 de zile. Nu se arată în ferestre modale, cât scrii într-un câmp, în kiosk/încorporat.
+   * cel mult o dată la 6 ore) și, după un clic pe el dispare până a doua zi (ora locală), apoi reapare după alte câteva minute de utilizare. Nu se arată în ferestre modale, cât scrii într-un câmp, în kiosk/încorporat.
    * Starea se ține în FFF.store (cheia «donate»: ultima afișare și amânarea). <meta name="fff-donate" content="off"> păstrează comportamentul vechi (mereu vizibil);
    * content="<secunde>" schimbă pragul (implicit 180). ?donate=1 îl arată imediat (previzualizare). API: FFF.donate.{show, hide, state}. */
   (function () {
-    var de = doc.documentElement, Q = location.search || '', SHOW_S = 180, VIS_S = 20, AGAIN_S = 600, MAX = 3, GAP = 6 * 3600e3, SNOOZE = 30 * 864e5;
+    var de = doc.documentElement, Q = location.search || '', SHOW_S = 180, VIS_S = 20, AGAIN_S = 600, MAX = 3, GAP = 6 * 3600e3;
     var acc = 0, last = Date.now(), shown = 0, nextAt = SHOW_S, hideT = 0, hov = false, busy = 0, active = false, tick = 0, el = null, off = false;
+    function nextDay() { var d = new Date(); d.setHours(24, 0, 0, 0); return d.getTime(); }      // începutul zilei următoare (ora locală)
     function sget() { try { return F.store && F.store.get ? (F.store.get('donate', null) || {}) : {}; } catch (e) { return {}; } }
     function sset(o) { try { if (F.store && F.store.set) F.store.set('donate', o); } catch (e) { /* ignorat */ } }
     de.classList.add('fff-donate');                         // ascuns din prima desenare; fără JS rămâne vizibil ca înainte
@@ -568,7 +569,7 @@
       e.addEventListener('mouseleave', function () { hov = false; });
       e.addEventListener('focusin', function () { hov = true; });
       e.addEventListener('focusout', function () { hov = false; });
-      e.addEventListener('click', function (ev) { var a = ev.target && ev.target.closest ? ev.target.closest('a') : null; if (a) { sset({l: Date.now(), x: Date.now() + SNOOZE}); hide(); } });
+      e.addEventListener('click', function (ev) { var a = ev.target && ev.target.closest ? ev.target.closest('a') : null; if (a) { sset({l: Date.now(), x: nextDay()}); hide(); } });
     }
     function step() {
       var e = node(); if (!e) return;
@@ -578,7 +579,7 @@
       acc++;
       if (acc >= nextAt && !e.classList.contains('tf-on')) {
         var st = sget();
-        if ((st.x && st.x > Date.now()) || (st.l && Date.now() - st.l < GAP) || shown >= MAX) { if (shown >= MAX || (st.x && st.x > Date.now())) { clearInterval(tick); tick = 0; } else nextAt = acc + 600; return; }
+        if ((st.x && st.x > Date.now()) || (st.l && Date.now() - st.l < GAP && !(st.x && st.x <= Date.now())) || shown >= MAX) { if (shown >= MAX || (st.x && st.x > Date.now())) { clearInterval(tick); tick = 0; } else nextAt = acc + 600; return; }
         if (reveal(false)) nextAt = acc + AGAIN_S; else nextAt = acc + 12;     // blocat/fără loc liber: se reîncearcă curând
       }
     }
