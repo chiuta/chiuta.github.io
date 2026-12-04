@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-04",
  "sources": {
   "ACORDAJ": {
    "status": "schimbat",
@@ -8,9 +8,9 @@
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
-   "lastOk": "2026-11-03",
-   "records": 1132,
-   "sha256": "e8e824860b67"
+   "lastOk": "2026-12-04",
+   "records": 1133,
+   "sha256": "92fd94f8802b"
   },
   "VNTV": {
    "status": "schimbat",
@@ -22,8 +22,8 @@
    "sha256": "3b6931041012"
   },
   "AGORA-populatii": {
-   "status": "schimbat",
-   "lastOk": "2026-11-03",
+   "status": "ok",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
@@ -59,28 +59,29 @@
   },
   "Nexus-modele-Anthropic": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
   },
   "Nexus-modele-OpenAI": {
-   "status": "ok",
+   "status": "alertă",
    "lastOk": "2026-11-03",
-   "errorType": null,
-   "errorMsg": null,
-   "consecutiveFails": 0
+   "errorType": "drift",
+   "errorMsg": "gpt-6-astra: nu mai apare în pagină",
+   "consecutiveFails": 1,
+   "lastFail": "2026-12-04"
   },
   "Nexus-modele-Google": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
   },
   "Anthropic-API-versiune": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
@@ -91,7 +92,7 @@
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
-   "lastOk": "2026-11-03"
+   "lastOk": "2026-12-04"
   },
   "ATINGERE-tessdata": {
    "status": "ok",
@@ -102,15 +103,15 @@
   },
   "fff-kit-astronomia": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
-   "info": "ultima 4.2.0"
+   "info": "ultima 4.3.1"
   },
   "fff-kit-hipparcos": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
@@ -122,18 +123,18 @@
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0,
-   "lastOk": "2026-11-03"
+   "lastOk": "2026-12-04"
   },
   "OmniHost-API": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
   },
   "ScryVeil-API": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
@@ -143,7 +144,7 @@
   },
   "X-fara-cont-Wayback": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2026-12-04",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
