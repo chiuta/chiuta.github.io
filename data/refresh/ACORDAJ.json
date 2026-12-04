@@ -5,9 +5,9 @@
  "source": "https://cursurispirituale.webnode.ro/",
  "parser": "webnode-titles",
  "parserVersion": 1,
- "fetched": "2026-11-03",
- "sha256": "e8e824860b673423a6de434f360e4f98c2f9bf28628c1a620573141014e457e9",
- "count": 1132,
+ "fetched": "2026-12-04",
+ "sha256": "92fd94f8802b01465922f9014e1903867ea12fe85bf945a1de18b86ee508abcb",
+ "count": 1133,
  "structure": "numbered-lines",
  "records": [
   {
@@ -4537,6 +4537,10 @@
   {
    "k": "1133",
    "h": "2884edef87"
+  },
+  {
+   "k": "1134",
+   "h": "fee56c6b04"
   }
  ]
 }
