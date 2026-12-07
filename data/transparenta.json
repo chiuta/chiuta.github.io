@@ -1832,7 +1832,7 @@
   }
  ],
  "a8": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "sources": [
    {
     "id": "ACORDAJ",
@@ -1850,9 +1850,9 @@
     "id": "VNTV",
     "app": "VNTV",
     "cad": "viu",
-    "st": "schimbat",
+    "st": "ok",
     "active": true,
-    "lastOk": "2026-11-30",
+    "lastOk": "2026-12-07",
     "lastFail": null,
     "err": null,
     "recs": 1368,
@@ -2276,7 +2276,7 @@
    "failingApps": [
     "Nexus-fara-frontiere"
    ],
-   "healthFile": "2026-12-04"
+   "healthFile": "2026-12-07"
   },
   "versions": {
    "cards": 165,
