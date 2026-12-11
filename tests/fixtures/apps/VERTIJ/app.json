@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "vertij",
+  "name": "VERTIJ montagne-russe fractal",
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "description": "",
+  "egress": [],
+  "permissions": [
+    "speechSynthesis",
+    "clipboard",
+    "serviceWorker",
+    "localStorage",
+    "WebGL"
+  ],
+  "storageKeys": [],
+  "sizeBytes": 459391,
+  "sha256": "56a891f220b4b0d4c03809ceb17fa502249acc2436e15198f6284a94ef17cbcb",
+  "csp": {
+    "present": true,
+    "directives": {
+      "default-src": "'none'",
+      "script-src": "'self' sha256×4",
+      "style-src": "'unsafe-inline'",
+      "img-src": "'self' data: blob:",
+      "media-src": "'self' data: blob:",
+      "connect-src": "'self'",
+      "worker-src": "'self' blob:",
+      "base-uri": "'none'",
+      "form-action": "'none'",
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
+    },
+    "scriptInline": "hash",
+    "connect": "'self'"
+  },
+  "features": {
+    "export": true,
+    "import": true,
+    "i18n": [],
+    "pwa": {
+      "manifest": true,
+      "serviceWorker": true
+    },
+    "modules": [
+      "core",
+      "store",
+      "dialog",
+      "view",
+      "a11y",
+      "label",
+      "bundle"
+    ]
+  },
+  "kit": {
+    "version": "1.8.2",
+    "modules": [
+      "core",
+      "store",
+      "dialog",
+      "view",
+      "a11y",
+      "label",
+      "bundle"
+    ]
+  },
+  "selfSerializing": false
+}
