@@ -1219,6 +1219,14 @@
    "line": "240 gier planszowych przeciwko komputerowi w terminalu lub oknie graficznym, plus gra dla dwóch osób na jednej klawiaturze lub przez sieć. Napisane w Ruście; silnik i gry nie mają zewnętrznych zależności.",
    "detail": "Kolekcja gier stołowych clean-room napisana w Rust: 240 grywalnych gier przeciwko komputerowi, w terminalu lub w oknie graficznym, plus hot-seat i gra sieciowa dla dwóch graczy. Klasyki abstrakcyjne, gry karciane i w kości, oryginalne warianty nowoczesnych mechanik pod własnymi nazwami, gry kooperacyjne z partnerem AI, gry z ukrytymi rolami, gry towarzyskie i słowne; katalog liczy 1200 wpisów, z zestawem narzędzi do gier fabularnych (kości, karty postaci, generator lochów, symulator bitew). Przeciwnik AI (alfa-beta, MCTS), arena AI przeciw AI, zapisy i powtórki. Interfejs w 8 językach; wersja 0.9; licencja MIT lub Apache-2.0."
   },
+  "PolyArcade": {
+   "tags": [
+    "gry zręcznościowe",
+    "Rust"
+   ],
+   "line": "29 oryginalnych gier logicznych i zręcznościowych w 17 rodzinach, w które gra się w przeglądarce z jednej strony HTML działającej także bez internetu. Napisane w Ruście i skompilowane do WebAssembly, bez zewnętrznych zależności.",
+   "detail": "Kolekcja oryginalnych gier napisana od zera (clean-room) w Ruście i skompilowana do WebAssembly: 29 gier w 17 rodzinach. Gra się w przeglądarce, z jednej strony HTML, która nie wysyła żądań do stron trzecich, albo w terminalu. Każda partia zaczyna się od ziarna, więc można ją powtórzyć identycznie; wynik udostępnia się jako link lub kod QR i sprawdza przez ponowne odtworzenie. Wyzwanie dnia, objaśnione podpowiedzi, widok 2D i 3D. Interfejs kompletny w 11 językach; wersja 0.29; licencja Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "prywatność",

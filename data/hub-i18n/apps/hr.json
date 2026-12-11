@@ -1219,6 +1219,14 @@
    "line": "240 društvenih igara protiv računala u terminalu ili grafičkom prozoru, plus igra za dvoje na jednoj tipkovnici ili preko mreže. Napisano u Rustu; mehanizam i igre nemaju vanjskih ovisnosti.",
    "detail": "Clean-room zbirka stolnih igara napisana u Rustu: 240 igrivih igara protiv računala, u terminalu ili grafičkom prozoru, plus hot-seat i mrežna igra za dvoje. Apstraktni klasici, kartaške igre i igre s kockama, izvorne varijante modernih mehanika pod vlastitim nazivima, kooperativne igre s AI partnerom, igre skrivenih uloga, društvene igre i igre riječima; katalog ima 1200 unosa, s kompletom za igranje uloga (kocke, listovi, generator tamnica, simulator bitaka). AI protivnik (alpha-beta, MCTS), arena AI protiv AI-ja, transkripti i reprize. Sučelje na 8 jezika; inačica 0.9; licenca MIT ili Apache-2.0."
   },
+  "PolyArcade": {
+   "tags": [
+    "arkadne igre",
+    "Rust"
+   ],
+   "line": "29 izvornih logičkih i arkadnih igara u 17 obitelji, koje se igraju u pregledniku s jedne jedine HTML stranice koja radi i bez interneta. Napisano u Rustu i prevedeno u WebAssembly, bez vanjskih ovisnosti.",
+   "detail": "Zbirka izvornih igara napisana od nule (clean-room) u Rustu i prevedena u WebAssembly: 29 igara u 17 obitelji. Igra se u pregledniku, s jedne jedine HTML stranice koja ne šalje zahtjeve trećim stranama, ili u terminalu. Svaka partija polazi od sjemena, pa se može točno ponoviti; rezultat se dijeli kao poveznica ili QR kod i provjerava ponovnim odigravanjem. Dnevni izazov, objašnjeni savjeti, prikaz 2D i 3D. Sučelje je potpuno na 11 jezika; verzija 0.29; licenca Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "privatnost",

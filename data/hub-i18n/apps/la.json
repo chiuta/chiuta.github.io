@@ -1219,6 +1219,14 @@
    "line": "240 ludi tabulares quos contra computatrum ludere potes, in terminali vel in fenestra graphica, itemque ludus duorum lusorum ad unam tabulam clavium vel per rete. In Rust scriptum; motor et ludi dependentias externas non habent.",
    "detail": "Collectio ludorum tabularium clean-room in Rust scripta: 240 ludi ludibiles contra computatrum, in terminali vel in fenestra graphica, itemque ludus vicissim et per rete duorum lusorum. Classica abstracta, ludi chartarum et tesserarum, variantes originales mechanicarum modernarum sub nominibus propriis, ludi cooperativi cum socio AI, ludi rolarum occultarum, ludi convivales et verbales; catalogus 1200 ingressus habet, cum instrumentario ludorum rolarum (tesserae, tabulae, generator carcerum, simulator pugnae). Adversarius AI (alpha-beta, MCTS), arena AI contra AI, transcripta et repetitiones. Interfacies in 8 linguis; versio 0.9; licentia MIT vel Apache-2.0."
   },
+  "PolyArcade": {
+   "tags": [
+    "ludi arcadici",
+    "Rust"
+   ],
+   "line": "29 ludi proprii logici et arcadici in 17 familiis, qui in navigatro ex una pagina HTML luduntur, quae etiam sine interreti operatur. Lingua Rust scriptum et in WebAssembly compilatum, sine dependentiis externis.",
+   "detail": "Collectio ludorum propriorum ab initio (clean-room) lingua Rust scripta et in WebAssembly compilata: 29 ludi in 17 familiis. Luditur in navigatro, ex una pagina HTML quae nullas petitiones ad tertios mittit, aut in terminali. Quisque ludus e semine oritur, itaque eodem modo repeti potest; exitus ut nexus vel signum QR communicatur et relusu probatur. Provocatio cotidiana, indicia explicata, aspectus 2D et 3D. Interfacies plena in 11 linguis; versio 0.29; licentia Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "secretum",

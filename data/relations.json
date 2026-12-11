@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 795,
+ "count": 804,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -3077,6 +3077,13 @@
   },
   {
    "a": "EXIF-CURAT",
+   "b": "PolyArcade",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "EXIF-CURAT",
    "b": "PORUMBEL",
    "reasons": [
     "topic:rust"
@@ -4137,6 +4144,13 @@
   },
   {
    "a": "LegatorOCR",
+   "b": "PolyArcade",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "LegatorOCR",
    "b": "PORUMBEL",
    "reasons": [
     "topic:scan",
@@ -4892,6 +4906,13 @@
   },
   {
    "a": "OSATURA",
+   "b": "PolyArcade",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "OSATURA",
    "b": "PORUMBEL",
    "reasons": [
     "topic:rust"
@@ -4980,6 +5001,44 @@
    ]
   },
   {
+   "a": "PolyArcade",
+   "b": "colibri-companion",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PolyArcade",
+   "b": "PolyTabletop",
+   "reasons": [
+    "pair"
+   ],
+   "why": "două colecții de jocuri scrise de la zero (clean-room) în Rust: PolyTabletop adună jocuri de masă contra calculatorului, PolyArcade jocuri de logică și arcade jucate în browser"
+  },
+  {
+   "a": "PolyArcade",
+   "b": "TEZAUR",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PolyArcade",
+   "b": "TurboCursa",
+   "reasons": [
+    "topic:rust",
+    "pair"
+   ],
+   "why": "două proiecte de jocuri scrise de la zero (clean-room) în Rust: TurboCursa e o cursă arcade, PolyArcade o colecție de 29 de jocuri de logică și arcade"
+  },
+  {
+   "a": "PolyArcade",
+   "b": "VERIGA",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
    "a": "PolyTabletop",
    "b": "regula",
    "reasons": [
@@ -5043,6 +5102,13 @@
   {
    "a": "PORUMBEL",
    "b": "colibri-companion",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PORUMBEL",
+   "b": "PolyArcade",
    "reasons": [
     "topic:rust"
    ]

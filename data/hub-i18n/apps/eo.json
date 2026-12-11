@@ -1219,6 +1219,14 @@
    "line": "240 tabulaj ludoj, kiujn vi povas ludi kontraŭ la komputilo, en la terminalo aŭ en grafika fenestro, plus dupersona ludo ĉe unu klavaro aŭ tra la reto. Skribita en Rust; la motoro kaj la ludoj ne havas eksterajn dependecojn.",
    "detail": "Clean-room kolekto de tabulaj ludoj skribita en Rust: 240 ludeblaj ludoj kontraŭ la komputilo, en la terminalo aŭ en grafika fenestro, plus hot-seat kaj reta dupersona ludo. Abstraktaj klasikaĵoj, kartaj kaj ludkubaj ludoj, originalaj variantoj de modernaj mekanikoj sub propraj nomoj, kunlaboraj ludoj kun AI-kunludanto, ludoj kun kaŝitaj roloj, festaj kaj vortaj ludoj; la katalogo havas 1200 enskribojn, kun ilaro por rolludoj (ludkuboj, folioj, generilo de karceroj, batala simulilo). AI-kontraŭulo (alfa-beta, MCTS), arenao AI-kontraŭ-AI, transskriboj kaj reludoj. Interfaco en 8 lingvoj; versio 0.9; permesilo MIT aŭ Apache-2.0."
   },
+  "PolyArcade": {
+   "tags": [
+    "arkadaj ludoj",
+    "Rust"
+   ],
+   "line": "29 originalaj logikaj kaj arkadaj ludoj en 17 familioj, ludataj en la retumilo el unu sola HTML-paĝo, kiu funkcias ankaŭ sen interreto. Verkita en Rust kaj kompilita al WebAssembly, sen eksteraj dependaĵoj.",
+   "detail": "Kolekto de originalaj ludoj verkita de nulo (clean-room) en Rust kaj kompilita al WebAssembly: 29 ludoj en 17 familioj. Oni ludas en la retumilo, el unu sola HTML-paĝo, kiu sendas neniun peton al triaj partioj, aŭ en la terminalo. Ĉiu partio komenciĝas el semo, do ĝi estas ripetebla idente; la rezulto estas kunhavigata kiel ligilo aŭ QR-kodo kaj kontrolata per reludo. Ĉiutaga defio, klarigitaj konsiletoj, vido 2D kaj 3D. Interfaco kompleta en 11 lingvoj; versio 0.29; permesilo Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "privateco",

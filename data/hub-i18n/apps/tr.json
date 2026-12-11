@@ -1219,6 +1219,14 @@
    "line": "Bilgisayara karşı terminalde ya da grafik pencerede oynayabileceğiniz 240 masa oyunu, ayrıca tek klavyede veya ağ üzerinden iki kişilik oyun. Rust ile yazıldı; motor ve oyunların harici bağımlılığı yok.",
    "detail": "Rust ile yazılmış clean-room bir masa oyunları koleksiyonu: bilgisayara karşı terminalde veya grafik pencerede oynanabilen 240 oyun, ayrıca aynı cihazda sırayla ve iki kişilik ağ oyunu. Soyut klasikler, kart ve zar oyunları, modern mekaniklerin kendi adlarıyla özgün varyantları, yapay zekâ ortaklı kooperatif oyunlar, gizli rol oyunları, parti ve kelime oyunları; katalog 1200 girdidir, bir rol yapma araç takımıyla (zarlar, karakter sayfaları, zindan üreteci, savaş simülatörü). Yapay zekâ rakibi (alfa-beta, MCTS), yapay zekâya karşı yapay zekâ arenası, dökümler ve tekrarlar. Arayüz 8 dilde; sürüm 0.9; MIT veya Apache-2.0 lisansı."
   },
+  "PolyArcade": {
+   "tags": [
+    "arcade oyunları",
+    "Rust"
+   ],
+   "line": "17 ailede 29 özgün mantık ve arcade oyunu; internet olmadan da çalışan tek bir HTML sayfasından tarayıcıda oynanır. Rust ile yazıldı ve WebAssembly’ye derlendi, dış bağımlılığı yok.",
+   "detail": "Rust ile sıfırdan (clean-room) yazılıp WebAssembly’ye derlenen özgün oyun koleksiyonu: 17 ailede 29 oyun. Üçüncü taraflara istek göndermeyen tek bir HTML sayfasından tarayıcıda ya da terminalde oynanır. Her oyun bir tohumdan başlar, bu yüzden aynen tekrarlanabilir; sonuç bağlantı ya da QR kodu olarak paylaşılır ve yeniden oynatılarak doğrulanır. Günlük görev, açıklamalı ipuçları, 2D ve 3D görünüm. Arayüz 11 dilde eksiksiz; sürüm 0.29; Apache-2.0 lisansı."
+  },
   "STRAJA": {
    "tags": [
     "gizlilik",

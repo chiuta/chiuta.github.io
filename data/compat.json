@@ -10,12 +10,12 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 193,
+  "apps": 194,
   "ok": 4,
-  "warn": 189,
+  "warn": 190,
   "fail": 0,
   "smoke": {
-   "ok": 182,
+   "ok": 183,
    "warn": 11,
    "fail": 0,
    "missing": 0
@@ -5558,6 +5558,29 @@
     "backdrop-filter",
     "accent-color",
     "text-wrap",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   }
+  },
+  "PolyArcade:site/index.html": {
+   "file": "site/index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "aspect-ratio",
+    "gap (flex)",
+    "clamp()/min()/max()",
     "scroll-behavior"
    ],
    "smoke": {

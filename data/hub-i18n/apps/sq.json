@@ -1219,6 +1219,14 @@
    "line": "240 lojëra tavoline kundër kompjuterit në terminal ose dritare grafike, plus lojë për dy në të njëjtën tastierë ose përmes rrjetit. Shkruar në Rust; motori dhe lojërat nuk kanë varësi të jashtme.",
    "detail": "Koleksion clean-room lojërash tavoline i shkruar në Rust: 240 lojëra të luajtshme kundër kompjuterit, në terminal ose në dritare grafike, plus lojë hot-seat dhe lojë në rrjet për dy lojtarë. Klasikë abstraktë, lojëra me letra dhe zare, variante origjinale të mekanikave moderne me emra të vetë, lojëra kooperative me partner AI, lojëra me role të fshehura, lojëra festash dhe fjalësh; katalogu ka 1200 hyrje, me një paketë mjetesh për lojëra me role (zare, fleta, gjenerues birucash, simulator betejash). Kundërshtar AI (alfa-beta, MCTS), arenë AI kundër AI, transkriptime dhe riluajtje. Ndërfaqe në 8 gjuhë; version 0.9; licencë MIT ose Apache-2.0."
   },
+  "PolyArcade": {
+   "tags": [
+    "lojëra arcade",
+    "Rust"
+   ],
+   "line": "29 lojëra origjinale logjike dhe arcade në 17 familje, që luhen në shfletues nga një faqe e vetme HTML e cila punon edhe pa internet. Shkruar në Rust dhe përpiluar në WebAssembly, pa varësi të jashtme.",
+   "detail": "Koleksion lojërash origjinale i shkruar nga zeroja (clean-room) në Rust dhe i përpiluar në WebAssembly: 29 lojëra në 17 familje. Luhet në shfletues, nga një faqe e vetme HTML që nuk dërgon kërkesa te palë të treta, ose në terminal. Çdo lojë nis nga një farë, ndaj mund të përsëritet njësoj; rezultati ndahet si lidhje ose kod QR dhe verifikohet duke e riluajtur. Sfidë ditore, këshilla të shpjeguara, pamje 2D dhe 3D. Ndërfaqja e plotë në 11 gjuhë; versioni 0.29; licenca Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "privatësi",

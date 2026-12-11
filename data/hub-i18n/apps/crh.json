@@ -1219,6 +1219,14 @@
    "line": "Kompüterge qarşı, terminalde yaki grafik pencerede oynalğan 240 stol oyunı, ve bir klaviaturada yaki şebeke üzerinden eki oyunşılı oyun. Rust'ta yazılğan; motor ve oyunlar haricî bağımlılıqsız.",
    "detail": "Rust'ta yazılğan clean-room masa oyunları kolleksiyası: kompüterge qarşı, terminalde yaki grafik pencerede oynalğan 240 oyun, ayrıca bir cihazda ve eki oyunçılı ağ oyunı. Abstrakt klassikler, qart ve zar oyunları, öz adlı zemaneviy mexanikalarnıñ original çeşitleri, AI şerikli kooperativ oyunlar, gizli rollü oyunlar, parti ve söz oyunları; katalogta 1200 yazı bar, rol oyunları aletleri (zarlar, varaqlar, zindan yaratıcısı, cenk simulyatorı) ile. AI qarşıdaş (alpha-beta, MCTS), AI-AI arena, yazılar ve qayta oynatuvlar. Interfeys 8 tilde; 0.9 nusqası; MIT yaki Apache-2.0 lisenziyası."
   },
+  "PolyArcade": {
+   "tags": [
+    "arkada oyunları",
+    "Rust"
+   ],
+   "line": "17 ailede 29 özgün mantıq ve arkada oyunı; internetsiz de çalışqan tek bir HTML saifesinden brauzerde oynalır. Rust tilinde yazıldı ve WebAssembly-ge derlendi, tış bağlılıqları yoq.",
+   "detail": "Rust tilinde sıfırdan (clean-room) yazılğan ve WebAssembly-ge derlengen özgün oyunlar toplamı: 17 ailede 29 oyun. Üçünci taraflarğa soratma yibermegen tek bir HTML saifesinden brauzerde ya da terminalda oynalır. Er bir oyun bir urluqtan başlana, şunıñ içün aynı şekilde tekrarlanıp ola; netice bağlantı ya da QR kodu olaraq paylaşıla ve yañıdan oynatıp teşkerile. Künlük vazife, añlatılğan işaretler, 2D ve 3D körüniş. İnterfeys 11 tilde tolu; versiya 0.29; Apache-2.0 litsenziyası."
+  },
   "STRAJA": {
    "tags": [
     "mahremiyet",

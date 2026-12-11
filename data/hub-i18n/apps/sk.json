@@ -1219,6 +1219,14 @@
    "line": "240 stolových hier proti počítaču v termináli alebo grafickom okne, plus hra pre dvoch na jednej klávesnici alebo cez sieť. Napísané v Ruste; engine a hry nemajú externé závislosti.",
    "detail": "Clean-room zbierka stolových hier napísaná v Ruste: 240 hrateľných hier proti počítaču, v termináli alebo v grafickom okne, plus hot-seat a sieťová hra pre dvoch. Abstraktné klasiky, kartové a kockové hry, originálne varianty moderných mechaník pod vlastnými názvami, kooperatívne hry s AI partnerom, hry so skrytými rolami, párty a slovné hry; katalóg má 1200 záznamov, s nástrojmi pre hry na hrdinov (kocky, listy, generátor dungeonov, simulátor bitiek). AI súper (alfa-beta, MCTS), aréna AI proti AI, prepisy a záznamy. Rozhranie v 8 jazykoch; verzia 0.9; licencia MIT alebo Apache-2.0."
   },
+  "PolyArcade": {
+   "tags": [
+    "arkádové hry",
+    "Rust"
+   ],
+   "line": "29 pôvodných logických a arkádových hier v 17 rodinách, ktoré sa hrajú v prehliadači z jedinej stránky HTML fungujúcej aj bez internetu. Napísané v Ruste a skompilované do WebAssembly, bez externých závislostí.",
+   "detail": "Zbierka pôvodných hier napísaná od nuly (clean-room) v Ruste a skompilovaná do WebAssembly: 29 hier v 17 rodinách. Hrá sa v prehliadači, z jedinej stránky HTML, ktorá neposiela požiadavky tretím stranám, alebo v termináli. Každá partia vychádza zo semienka, takže ju možno presne zopakovať; výsledok sa zdieľa ako odkaz alebo QR kód a overuje sa prehraním. Denná výzva, vysvetlené nápovede, zobrazenie 2D a 3D. Rozhranie úplné v 11 jazykoch; verzia 0.29; licencia Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "súkromie",
