@@ -1283,6 +1283,14 @@
    ],
    "line": "Platformo por e-sportaj turniroj, kie nenio estas akceptata nur laŭvorte, kun propra ludo DUEL: ĉiu poentaro rekalkuliĝas el la reludo, sur ajna telefono. Skribita en Rust, kun nur du serialigaj dependecoj.",
    "detail": "Platformo por e-sportaj turniroj skribita de nulo (clean-room) en Rust, kun propra ludo DUEL. Kvin formoj (simpla kaj duobla eliminado, ĉiu kontraŭ ĉiu, svisa sistemo, grupoj sekvataj de finaloj); loka retservilo por la arbitraciisto, partoprenantoj per telefonoj kaj tavoloj por OBS. La arbitracia protokolo estas ĉenita per haketoj kaj subskribita per Ed25519; la lotado naskiĝas el la sekretaj vortoj de ĉiuj partoprenantoj; forestantojn reprezentas fantomo; handikapa aŭkcio; antaŭe ligitaj prognozoj de spektantoj taksitaj per Brier-poentaro; ŝancoj al la titolo. DUEL estas determinisma 1-kontraŭ-1 ludo kun rollback-reta kodo kaj kontroleblaj reludoj, kun robotoj (skripto aŭ WebAssembly), «blinda» reĝimo (nur per sono), parolanta komentisto kaj vibroj. «Poŝa turniro» en unu HTML-dosiero, kun rezultoj subskribitaj de ambaŭ kontraŭuloj. Nur du serialigaj dependecoj. Interfaco, prezenta paĝo kaj dokumentaro en 27 lingvoj (helpe de AI, ne kontrolitaj de denaskaj parolantoj); versio 0.10; licenco Apache-2.0."
+  },
+  "GENEZA": {
+   "tags": [
+    "ĉela aŭtomato",
+    "sunsistemo"
+   ],
+   "line": "Sunsistemo kreskinta el Ludo de Vivo: 3D-a ĉela aŭtomato, en kiu nubo da ĉeloj ekbruligas sunon kaj naskas siajn planedojn. Simbola modelo, ne fizika simulado.",
+   "detail": "Du aplikaĵoj, kiuj funkcias sen interreto, ĉiu en unu sola HTML-dosiero: la klasika Ludo de Vivo (B/S-reguloj, RLE, HashLife sur senlima ebeno) kaj Vivo 3D, ĉela aŭtomato sur polusa krado, kiu trapasas nebulozon, diskon, la ekbruliĝon de la Suno, stabilan sistemon kaj ruĝan giganton. Sur ĉiu planedo ruliĝas alia Ludo de Vivo, kaj la vivo grimpas laŭ stadioj depende de la komplekseco de la surfaco. La breĉoj de Kirkwood en la asteroida zono aperas per si mem. La sama kodo (ekzemple E-4600) donas la saman universon sur ĉiu aparato. Laboratorio: la semo de la tago kun kontrolebla poentaro, la observatorio, la papilia efiko, la atlaso de kolizioj inter glisiloj. Komuna kerno en Rust, en la paĝo per WebAssembly, kaj komandliniaj iloj. La sono kaj realaj telefonoj ne estis kontrolitaj. Interfaco en 27 lingvoj (tradukoj faritaj kun helpo de artefarita inteligento); versio 0.1; permesilo Apache-2.0."
   }
  }
 }

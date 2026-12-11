@@ -547,6 +547,17 @@
    "ext": true
   },
   {
+   "key": "GENEZA",
+   "ver": "0.1.0",
+   "off": "no",
+   "langs": 8,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null,
+   "ext": true
+  },
+  {
    "key": "Cupa-Mondiala-2026",
    "ver": "8.4.3",
    "off": "full",
@@ -2209,7 +2220,7 @@
  },
  "health": {
   "date": "2026-12-11",
-  "apps": 166,
+  "apps": 167,
   "relations": {
    "withRelation": 142,
    "orphans": [
@@ -2220,6 +2231,7 @@
     "Arhiva-LinkedIn",
     "Carti-de-joc-fara-frontiere",
     "Dame-fara-frontiere",
+    "GENEZA",
     "Go-fara-frontiere",
     "Horizons.BeyondLimits",
     "HoroScop",
@@ -2243,7 +2255,7 @@
    "flowApps": 16
   },
   "coverage": {
-   "full8": 163,
+   "full8": 164,
    "partial": 1,
    "single": 2,
    "native": 26,
@@ -2271,8 +2283,8 @@
   },
   "age": {
    "ref": "2026-12-11",
-   "fresh7": 1,
-   "fresh30": 165,
+   "fresh7": 2,
+   "fresh30": 166,
    "stale30": 1,
    "stale90": 0,
    "oldest": "OSATURA (31)"
@@ -2290,7 +2302,7 @@
    "healthFile": "2026-12-07"
   },
   "versions": {
-   "cards": 166,
+   "cards": 167,
    "measured": 138,
    "behind": [
     "ACORDAJ",
@@ -2443,6 +2455,7 @@
     "ECOGRAMA",
     "ERATA",
     "EXIF-CURAT",
+    "GENEZA",
     "GERMEN",
     "LUSTRUM",
     "LegatorOCR",

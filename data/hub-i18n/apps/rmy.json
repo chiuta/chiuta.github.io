@@ -1283,6 +1283,14 @@
    ],
    "line": "Platforma e-sport turnirenqiri, kaj khanči na pharuvel pe lafi, e piro khelipnasa DUEL: sako rezultato ando nevo kalkulirinel pes andar o replay, pe sako telefono. Ramome ando Rust, numa duje serializaciake dependenciensa.",
    "detail": "Platforma e-sport turnirenqiri, ramome katar o zero (clean-room) ando Rust, e piro khelipnasa DUEL. Pandž formati (jekh thaj duj eliminacie, sako save sakones, švajcarako sistemo, grupe thaj pale playoff); lokalno web-servero e sudiake, bahtale pe lengere telefona thaj overleja le OBS-eske. O žurnalo e sudiako si phandlo hašenca thaj semnuime Ed25519-sa; o žrebo avel andar e garavde lava savore bahtalengere; le naj-aver-e reprezentinel jekh duxo; aukcia e handikapiske; angleder phandle prognoze le dikhnengere, punktuime le Brier-skorosa; šansi le titlake. DUEL si deterministično khelipen 1 pe 1 le rollback netcode-sa thaj le provirime replayenca, le botenca (skripto vaj WebAssembly), «pe kore» režimo (numa pe zumi), vakerdo komentatori thaj vibracie. «Turniri anglo xaladino» ande jekh HTML file, le rezultatenca semnuime katar duj protivnikura. Numa duje serializaciake dependencie. Interfejso, prezentaciako lil thaj dokumentacia ande 27 čhiba (le AI-ea, bi te dikhen len le nativne vakerne); versia 0.10; licenca Apache-2.0."
+  },
+  "GENEZA": {
+   "tags": [
+    "automato celularo",
+    "sistemo solaro"
+   ],
+   "line": "Jekh sistemo solaro barjardo anda jekh Khelimos le Trajosko: jekh automato celularo 3D kaj jekh noro celulengo phabarel jekh kham thaj bijanel peske planete. Simboliko modelo, na fizikani simulacia.",
+   "detail": "Duj aplikacii kaj phiren bi internetosko, sako jekh ande jekh korkorro fajlo HTML: o klasiko Khelimos le Trajosko (reguli B/S, RLE, HashLife pe jekh plano bi agoresko) thaj Trajo 3D, jekh automato celularo pe jekh grila polaro kaj nakhel prin nebuloza, disko, o phabarimos le Khamesko, stabilo sistemo thaj lolo giganto. Pe sako planeta phirel aver Khelimos le Trajosko, thaj o trajo ankljel po stadiurja pala e kompleksiteta la sufracaki. Le šuše thana Kirkwood anda e kustik le asteroidengi sikadon korkorre. Sa jekh kodo (sar misal E-4600) del sa jekh universo pe sako aparato. Jekh laboratoro: o sumburr le djesesko jekhe skorosa kaj šaj kontrolil pe, o observatoro, o efekto le fluturosko, o atlaso le koliziengo maškar le planorurja. Jekh nukleo Rust kaj si sa jekh, ande patrin prin WebAssembly, thaj instrumenturja ande linia le komandengi. O suneto thaj le čače telefonurja naj kontrolime. Interfaca ande 27 čhiba (amboldimata kerde le IA-ke ažutimasa); versia 0.1; licenca Apache-2.0."
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 779,
+ "count": 785,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -2113,6 +2113,13 @@
   },
   {
    "a": "CUANTOR",
+   "b": "GENEZA",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "CUANTOR",
    "b": "GERMEN",
    "reasons": [
     "pair"
@@ -3663,6 +3670,41 @@
     "pair"
    ],
    "why": "ambele generează tonuri pe frecvențe alese"
+  },
+  {
+   "a": "GENEZA",
+   "b": "Horizons.BeyondLimits",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "GENEZA",
+   "b": "Hyper4D",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "GENEZA",
+   "b": "IncredibleCosmos",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "GENEZA",
+   "b": "TerRa",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "GENEZA",
+   "b": "Universul-Observabil",
+   "reasons": [
+    "topic:mathviz"
+   ]
   },
   {
    "a": "GERMEN",

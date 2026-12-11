@@ -452,7 +452,8 @@
         "Horizons.BeyondLimits",
         "Universul-Observabil",
         "TerRa",
-        "CUANTOR"
+        "CUANTOR",
+        "GENEZA"
       ],
       "kw": "matematica mathematics fizica physics geometrie geometry 4d dimensiuni dimensions gravitatie gravity simulare simulation vizualizare visualization"
     },
@@ -6792,6 +6793,47 @@
         },
         "hu": {
           "limite": "0.10-es verzió: még nem használták valódi emberekkel és telefonokkal tartott versenyen. A szervernek nincs HTTPS-e, csak helyi hálózatra szánták. A saját SHA-256 és Ed25519 megvalósítást közzétett tesztvektorokkal ellenőrizték, de nem auditálták. Az egy–három meccsből tanult szellemek gyengén játszanak. A zsebverseny prototípus. A fordítások MI-támogatásúak, anyanyelvi beszélők nem ellenőrizték őket."
+        }
+      }
+    },
+    "GENEZA": {
+      "coverage": {
+        "langs": [
+          "ro",
+          "en",
+          "fr",
+          "it",
+          "es",
+          "pt",
+          "de",
+          "hu"
+        ],
+        "platform": "web"
+      },
+      "fisa": {
+        "ro": {
+          "limite": "Este un model simbolic, nu o simulare fizică: gravitația este un potențial local, iar epocile sunt simbolice. Sunetul, vocea povestitorului și comportarea pe un telefon real nu au fost verificate. Traducerile, în afară de română și engleză, sunt asistate de IA și nerevizuite; pachetele de limbă se încarcă din fișiere aflate lângă pagină."
+        },
+        "en": {
+          "limite": "It is a symbolic model, not a physics simulation: gravity is a local potential, and the epochs are symbolic. The sound, the narrator's voice and behaviour on a real phone have not been verified. Translations other than Romanian and English are AI-assisted and unreviewed; language packs load from files placed next to the page."
+        },
+        "fr": {
+          "limite": "C'est un modèle symbolique, pas une simulation physique : la gravité est un potentiel local, et les époques sont symboliques. Le son, la voix du narrateur et le comportement sur un vrai téléphone n'ont pas été vérifiés. Les traductions autres que le roumain et l'anglais sont assistées par IA et n'ont pas été relues ; les paquets de langue se chargent à partir de fichiers placés à côté de la page."
+        },
+        "it": {
+          "limite": "È un modello simbolico, non una simulazione fisica: la gravità è un potenziale locale, e le epoche sono simboliche. Il suono, la voce del narratore e il comportamento su un telefono reale non sono stati verificati. Le traduzioni diverse dal rumeno e dall'inglese sono assistite dall'IA e non riviste; i pacchetti di lingua si caricano da file posti accanto alla pagina."
+        },
+        "es": {
+          "limite": "Es un modelo simbólico, no una simulación física: la gravedad es un potencial local, y las épocas son simbólicas. El sonido, la voz del narrador y el comportamiento en un teléfono real no han sido verificados. Las traducciones distintas del rumano y el inglés están asistidas por IA y no han sido revisadas; los paquetes de idioma se cargan desde archivos situados junto a la página."
+        },
+        "pt": {
+          "limite": "É um modelo simbólico, não uma simulação física: a gravidade é um potencial local, e as épocas são simbólicas. O som, a voz do narrador e o comportamento num telemóvel real não foram verificados. As traduções, com exceção do romeno e do inglês, são assistidas por IA e não foram revistas; os pacotes de língua são carregados a partir de ficheiros colocados ao lado da página."
+        },
+        "de": {
+          "limite": "Es ist ein symbolisches Modell, keine physikalische Simulation: Die Gravitation ist ein lokales Potential, und die Epochen sind symbolisch. Der Ton, die Stimme des Erzählers und das Verhalten auf einem echten Telefon wurden nicht überprüft. Die Übersetzungen außer Rumänisch und Englisch sind KI-gestützt und ungeprüft; Sprachpakete werden aus Dateien geladen, die neben der Seite liegen."
+        },
+        "hu": {
+          "limite": "Jelképes modell, nem fizikai szimuláció: a gravitáció helyi potenciál, a korszakok pedig jelképesek. A hang, a narrátor hangja és a működés valódi telefonon nincs ellenőrizve. A román és az angol kivételével a fordítások MI segítségével készültek, és nincsenek átnézve; a nyelvi csomagok az oldal mellé helyezett fájlokból töltődnek be."
         }
       }
     }
