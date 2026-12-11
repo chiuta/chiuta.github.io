@@ -10,12 +10,12 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 192,
+  "apps": 193,
   "ok": 4,
-  "warn": 188,
+  "warn": 189,
   "fail": 0,
   "smoke": {
-   "ok": 181,
+   "ok": 182,
    "warn": 11,
    "fail": 0,
    "missing": 0
@@ -2447,6 +2447,34 @@
     "legacyErrors": 0
    }
   },
+  "ERATA": {
+   "file": "docs/index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "scroll cu opțiuni",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "accent-color",
+    "prefers-color-scheme",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   }
+  },
   "ETER": {
    "file": "index.html",
    "status": "warn",
@@ -3227,6 +3255,22 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
+   }
+  },
+  "GENEZA": {
+   "file": "index.html",
+   "status": "ok",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [],
+   "cssBeyondFloor": [],
+   "smoke": {
+    "status": "warn",
+    "newErrors": 0,
+    "nativeErrors": 3,
+    "legacyErrors": 3
    }
   },
   "GERMEN": {
@@ -4877,6 +4921,26 @@
     "legacyErrors": 0
    }
   },
+  "ODISEEA:GALERIE.html": {
+   "file": "GALERIE.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [],
+   "cssBeyondFloor": [
+    "aspect-ratio",
+    "gap (flex)",
+    "position: sticky"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   }
+  },
   "ODISEEA:ODISEEA.html": {
    "file": "ODISEEA.html",
    "status": "warn",
@@ -4955,26 +5019,6 @@
     "gap (flex)",
     "clamp()/min()/max()",
     "scroll-behavior"
-   ],
-   "smoke": {
-    "status": "ok",
-    "newErrors": 0,
-    "nativeErrors": 0,
-    "legacyErrors": 0
-   }
-  },
-  "ODISEEA:GALERIE.html": {
-   "file": "GALERIE.html",
-   "status": "warn",
-   "kit": null,
-   "compatLayer": false,
-   "syntaxErrors": [],
-   "postFloor": {},
-   "apiBeyondFloor": [],
-   "cssBeyondFloor": [
-    "aspect-ratio",
-    "gap (flex)",
-    "position: sticky"
    ],
    "smoke": {
     "status": "ok",
@@ -6751,6 +6795,75 @@
     "legacyErrors": 0
    }
   },
+  "TEZAUR:pwa/index.html": {
+   "file": "pwa/index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "Array.flat/flatMap",
+     "covered": true
+    },
+    {
+     "name": "requestIdleCallback",
+     "covered": true
+    },
+    {
+     "name": "Blob.arrayBuffer/text",
+     "covered": true
+    },
+    {
+     "name": "AbortController",
+     "covered": true
+    },
+    {
+     "name": "ResizeObserver",
+     "covered": true
+    },
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    },
+    {
+     "name": "CompressionStream",
+     "covered": false
+    },
+    {
+     "name": "String.padStart/padEnd",
+     "covered": true
+    },
+    {
+     "name": "String.trimStart/trimEnd",
+     "covered": true
+    },
+    {
+     "name": "String.matchAll",
+     "covered": true
+    },
+    {
+     "name": "scroll cu opțiuni",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "prefers-color-scheme",
+    "position: sticky",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   }
+  },
   "TEZAUR:tezaur.html": {
    "file": "tezaur.html",
    "status": "warn",
@@ -6820,66 +6933,32 @@
     "legacyErrors": 0
    }
   },
-  "TEZAUR:pwa/index.html": {
-   "file": "pwa/index.html",
+  "TURNIR": {
+   "file": "index.html",
    "status": "warn",
    "kit": null,
-   "compatLayer": true,
-   "syntaxErrors": [],
+   "compatLayer": false,
+   "syntaxErrors": [
+    {
+     "line": 0,
+     "msg": "folosește API-uri acoperite doar de fff-compat (<dialog>.showModal) dar pagina nu are stratul (tools/compat/lower.mjs --write îl adaugă)"
+    }
+   ],
    "postFloor": {},
    "apiBeyondFloor": [
     {
-     "name": "Array.flat/flatMap",
-     "covered": true
-    },
-    {
-     "name": "requestIdleCallback",
-     "covered": true
-    },
-    {
-     "name": "Blob.arrayBuffer/text",
-     "covered": true
-    },
-    {
-     "name": "AbortController",
-     "covered": true
-    },
-    {
-     "name": "ResizeObserver",
-     "covered": true
-    },
-    {
-     "name": "navigator.clipboard",
-     "covered": true
-    },
-    {
-     "name": "CompressionStream",
-     "covered": false
-    },
-    {
-     "name": "String.padStart/padEnd",
-     "covered": true
-    },
-    {
-     "name": "String.trimStart/trimEnd",
-     "covered": true
-    },
-    {
-     "name": "String.matchAll",
-     "covered": true
-    },
-    {
-     "name": "scroll cu opțiuni",
+     "name": "<dialog>.showModal",
      "covered": true
     }
    ],
    "cssBeyondFloor": [
     ":focus-visible",
     "inset",
+    "aspect-ratio",
     "gap (flex)",
     "clamp()/min()/max()",
+    "text-wrap",
     "prefers-color-scheme",
-    "position: sticky",
     "scroll-behavior"
    ],
    "smoke": {
@@ -6887,6 +6966,10 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
+   },
+   "exception": {
+    "syntax": true,
+    "because": "pagina de prezentare a proiectului nu are stratul fff-compat; singurul API fără strat este <dialog>.showModal, apelat doar la clic pe o captură din galerie (index.html, linia 250), deci pe browsere vechi se strică doar mărirea capturii, nu pagina"
    }
   },
   "Table-fara-frontiere": {
@@ -7736,68 +7819,6 @@
     "because": "m.indices au fallback determinist (blocul fff:idx din web/veriga.html), comparat cu rezultatul nativ pe >240 000 de potriviri în web/tests/indices.test.js"
    }
   },
-  "VERIGA:web/veriga.html": {
-   "file": "web/veriga.html",
-   "status": "warn",
-   "kit": null,
-   "compatLayer": true,
-   "syntaxErrors": [],
-   "postFloor": {},
-   "apiBeyondFloor": [
-    {
-     "name": "Array.flat/flatMap",
-     "covered": true
-    },
-    {
-     "name": "Promise.finally",
-     "covered": true
-    },
-    {
-     "name": "Blob.arrayBuffer/text",
-     "covered": true
-    },
-    {
-     "name": "AbortController",
-     "covered": true
-    },
-    {
-     "name": "navigator.clipboard",
-     "covered": true
-    },
-    {
-     "name": "showOpenFilePicker/FS Access",
-     "covered": false
-    },
-    {
-     "name": "String.matchAll",
-     "covered": true
-    },
-    {
-     "name": "scroll cu opțiuni",
-     "covered": true
-    }
-   ],
-   "cssBeyondFloor": [
-    ":focus-visible",
-    "gap (flex)",
-    "clamp()/min()/max()",
-    "prefers-color-scheme",
-    "position: sticky",
-    "scroll-behavior"
-   ],
-   "smoke": {
-    "status": "ok",
-    "newErrors": 0,
-    "nativeErrors": 0,
-    "legacyErrors": 0
-   },
-   "exception": {
-    "manual": [
-     "regex-d-flag"
-    ],
-    "because": "m.indices au fallback determinist (blocul fff:idx din web/veriga.html), comparat cu rezultatul nativ pe >240 000 de potriviri în web/tests/indices.test.js"
-   }
-  },
   "VERIGA:app/index.html": {
    "file": "app/index.html",
    "status": "warn",
@@ -7922,6 +7943,116 @@
     "because": "m.indices au fallback determinist (blocul fff:idx din web/veriga.html), comparat cu rezultatul nativ pe >240 000 de potriviri în web/tests/indices.test.js"
    }
   },
+  "VERIGA:web/veriga.html": {
+   "file": "web/veriga.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "Array.flat/flatMap",
+     "covered": true
+    },
+    {
+     "name": "Promise.finally",
+     "covered": true
+    },
+    {
+     "name": "Blob.arrayBuffer/text",
+     "covered": true
+    },
+    {
+     "name": "AbortController",
+     "covered": true
+    },
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    },
+    {
+     "name": "showOpenFilePicker/FS Access",
+     "covered": false
+    },
+    {
+     "name": "String.matchAll",
+     "covered": true
+    },
+    {
+     "name": "scroll cu opțiuni",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "prefers-color-scheme",
+    "position: sticky",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   },
+   "exception": {
+    "manual": [
+     "regex-d-flag"
+    ],
+    "because": "m.indices au fallback determinist (blocul fff:idx din web/veriga.html), comparat cu rezultatul nativ pe >240 000 de potriviri în web/tests/indices.test.js"
+   }
+  },
+  "VERTIJ": {
+   "file": "index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [
+    {
+     "line": 0,
+     "msg": "folosește API-uri acoperite doar de fff-compat (IntersectionObserver, navigator.clipboard) dar pagina nu are stratul (tools/compat/lower.mjs --write îl adaugă)"
+    }
+   ],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "IntersectionObserver",
+     "covered": true
+    },
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    },
+    {
+     "name": "navigator.share",
+     "covered": false
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "aspect-ratio",
+    "gap (flex)",
+    "dvh/svh/lvh",
+    "clamp()/min()/max()",
+    "backdrop-filter",
+    "text-wrap",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   },
+   "exception": {
+    "syntax": true,
+    "because": "pagina de prezentare nu are stratul fff-compat; folosește IntersectionObserver, navigator.share și navigator.clipboard doar după verificarea existenței lor, iar aplicația propriu-zisă (vertij.html) este un shader WebGL care cere oricum un browser modern"
+   }
+  },
   "VITALIS": {
    "file": "index.html",
    "status": "warn",
@@ -7975,6 +8106,69 @@
   },
   "VNTV": {
    "file": "index.html",
+   "status": "warn",
+   "kit": "1.8.1",
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "Array.flat/flatMap",
+     "covered": true
+    },
+    {
+     "name": "Promise.finally",
+     "covered": true
+    },
+    {
+     "name": "requestIdleCallback",
+     "covered": true
+    },
+    {
+     "name": "Blob.arrayBuffer/text",
+     "covered": true
+    },
+    {
+     "name": "ResizeObserver",
+     "covered": true
+    },
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    },
+    {
+     "name": "navigator.share",
+     "covered": false
+    },
+    {
+     "name": "String.padStart/padEnd",
+     "covered": true
+    },
+    {
+     "name": "scroll cu opțiuni",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "aspect-ratio",
+    "gap (flex)",
+    "dvh/svh/lvh",
+    "clamp()/min()/max()",
+    "backdrop-filter",
+    "logical props",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "warn",
+    "newErrors": 0,
+    "nativeErrors": 2,
+    "legacyErrors": 2
+   }
+  },
+  "VNTV:deploy/site/index.html": {
+   "file": "deploy/site/index.html",
    "status": "warn",
    "kit": "1.8.1",
    "compatLayer": true,
@@ -8097,69 +8291,6 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
-   }
-  },
-  "VNTV:deploy/site/index.html": {
-   "file": "deploy/site/index.html",
-   "status": "warn",
-   "kit": "1.8.1",
-   "compatLayer": true,
-   "syntaxErrors": [],
-   "postFloor": {},
-   "apiBeyondFloor": [
-    {
-     "name": "Array.flat/flatMap",
-     "covered": true
-    },
-    {
-     "name": "Promise.finally",
-     "covered": true
-    },
-    {
-     "name": "requestIdleCallback",
-     "covered": true
-    },
-    {
-     "name": "Blob.arrayBuffer/text",
-     "covered": true
-    },
-    {
-     "name": "ResizeObserver",
-     "covered": true
-    },
-    {
-     "name": "navigator.clipboard",
-     "covered": true
-    },
-    {
-     "name": "navigator.share",
-     "covered": false
-    },
-    {
-     "name": "String.padStart/padEnd",
-     "covered": true
-    },
-    {
-     "name": "scroll cu opțiuni",
-     "covered": true
-    }
-   ],
-   "cssBeyondFloor": [
-    ":focus-visible",
-    "inset",
-    "aspect-ratio",
-    "gap (flex)",
-    "dvh/svh/lvh",
-    "clamp()/min()/max()",
-    "backdrop-filter",
-    "logical props",
-    "scroll-behavior"
-   ],
-   "smoke": {
-    "status": "warn",
-    "newErrors": 0,
-    "nativeErrors": 2,
-    "legacyErrors": 2
    }
   },
   "ValeaPlopului1972": {
@@ -9476,89 +9607,6 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
-   }
-  },
-  "ERATA": {
-   "file": "docs/index.html",
-   "status": "warn",
-   "kit": null,
-   "compatLayer": true,
-   "syntaxErrors": [],
-   "postFloor": {},
-   "apiBeyondFloor": [
-    {
-     "name": "scroll cu opțiuni",
-     "covered": true
-    }
-   ],
-   "cssBeyondFloor": [
-    ":focus-visible",
-    "gap (flex)",
-    "clamp()/min()/max()",
-    "accent-color",
-    "prefers-color-scheme",
-    "scroll-behavior"
-   ],
-   "smoke": {
-    "status": "ok",
-    "newErrors": 0,
-    "nativeErrors": 0,
-    "legacyErrors": 0
-   }
-  },
-  "TURNIR": {
-   "file": "index.html",
-   "status": "warn",
-   "kit": null,
-   "compatLayer": false,
-   "syntaxErrors": [
-    {
-     "line": 0,
-     "msg": "folosește API-uri acoperite doar de fff-compat (<dialog>.showModal) dar pagina nu are stratul (tools/compat/lower.mjs --write îl adaugă)"
-    }
-   ],
-   "postFloor": {},
-   "apiBeyondFloor": [
-    {
-     "name": "<dialog>.showModal",
-     "covered": true
-    }
-   ],
-   "cssBeyondFloor": [
-    ":focus-visible",
-    "inset",
-    "aspect-ratio",
-    "gap (flex)",
-    "clamp()/min()/max()",
-    "text-wrap",
-    "prefers-color-scheme",
-    "scroll-behavior"
-   ],
-   "smoke": {
-    "status": "ok",
-    "newErrors": 0,
-    "nativeErrors": 0,
-    "legacyErrors": 0
-   },
-   "exception": {
-    "syntax": true,
-    "because": "pagina de prezentare a proiectului nu are stratul fff-compat; singurul API fără strat este <dialog>.showModal, apelat doar la clic pe o captură din galerie (index.html, linia 250), deci pe browsere vechi se strică doar mărirea capturii, nu pagina"
-   }
-  },
-  "GENEZA": {
-   "file": "index.html",
-   "status": "ok",
-   "kit": null,
-   "compatLayer": false,
-   "syntaxErrors": [],
-   "postFloor": {},
-   "apiBeyondFloor": [],
-   "cssBeyondFloor": [],
-   "smoke": {
-    "status": "warn",
-    "newErrors": 0,
-    "nativeErrors": 3,
-    "legacyErrors": 3
    }
   },
   "COMANDOR": {

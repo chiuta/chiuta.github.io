@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 787,
+ "count": 794,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -2180,6 +2180,13 @@
    ]
   },
   {
+   "a": "CUANTOR",
+   "b": "VERTIJ",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
    "a": "Cupa-Mondiala-2026",
    "b": "DataWeave",
    "reasons": [
@@ -3723,6 +3730,13 @@
    ]
   },
   {
+   "a": "GENEZA",
+   "b": "VERTIJ",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
    "a": "GERMEN",
    "b": "colibri-companion",
    "reasons": [
@@ -3845,6 +3859,13 @@
   },
   {
    "a": "Horizons.BeyondLimits",
+   "b": "VERTIJ",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "Horizons.BeyondLimits",
    "b": "VOIAJOR",
    "reasons": [
     "topic:astro"
@@ -3901,6 +3922,13 @@
    "why": "vizualizare spațială interactivă: rotești figura și o privești din unghiuri diferite"
   },
   {
+   "a": "Hyper4D",
+   "b": "VERTIJ",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
    "a": "IncredibleCosmos",
    "b": "orarium",
    "reasons": [
@@ -3920,6 +3948,13 @@
    "b": "Universul-Observabil",
    "reasons": [
     "topic:astro",
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "IncredibleCosmos",
+   "b": "VERTIJ",
+   "reasons": [
     "topic:mathviz"
    ]
   },
@@ -5691,6 +5726,13 @@
   },
   {
    "a": "TerRa",
+   "b": "VERTIJ",
+   "reasons": [
+    "topic:mathviz"
+   ]
+  },
+  {
+   "a": "TerRa",
    "b": "VOIAJOR",
    "reasons": [
     "topic:astro"
@@ -5874,6 +5916,13 @@
    "reasons": [
     "variant",
     "data:ned.ipac.caltech.edu"
+   ]
+  },
+  {
+   "a": "Universul-Observabil",
+   "b": "VERTIJ",
+   "reasons": [
+    "topic:mathviz"
    ]
   },
   {

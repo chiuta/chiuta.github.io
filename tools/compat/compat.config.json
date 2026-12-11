@@ -25,6 +25,10 @@
     "TURNIR": {
       "syntax": true,
       "because": "pagina de prezentare a proiectului nu are stratul fff-compat; singurul API fără strat este <dialog>.showModal, apelat doar la clic pe o captură din galerie (index.html, linia 250), deci pe browsere vechi se strică doar mărirea capturii, nu pagina"
+    },
+    "VERTIJ": {
+      "syntax": true,
+      "because": "pagina de prezentare nu are stratul fff-compat; folosește IntersectionObserver, navigator.share și navigator.clipboard doar după verificarea existenței lor, iar aplicația propriu-zisă (vertij.html) este un shader WebGL care cere oricum un browser modern"
     }
   },
   "$exceptions": "Excepții per aplicație: «syntax»: true ignoră erorile de sintaxă ale auditului (fals pozitive verificate); «manual»: [tipuri] recunoaște ca rezolvate manual notele codemodului de acest tip; «because» este obligatoriu.",

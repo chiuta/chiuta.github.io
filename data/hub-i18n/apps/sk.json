@@ -1292,6 +1292,13 @@
    "line": "Slnečná sústava vyrastená z Hry života: 3D celulárny automat, v ktorom oblak buniek zapáli slnko a zrodí svoje planéty. Symbolický model, nie fyzikálna simulácia.",
    "detail": "Dve aplikácie, ktoré fungujú bez internetu, každá v jedinom súbore HTML: klasická Hra života (pravidlá B/S, RLE, HashLife na neohraničenej rovine) a Život 3D, celulárny automat na polárnej mriežke, ktorý prechádza hmlovinou, diskom, zapálením Slnka, stabilnou sústavou a červeným obrom. Na každej planéte beží ďalšia Hra života a život stúpa po stupňoch podľa zložitosti povrchu. Kirkwoodove medzery v páse asteroidov vznikajú samy. Ten istý kód (napríklad E-4600) dá ten istý vesmír na každom zariadení. Laboratórium: semienko dňa s overiteľným skóre, observatórium, efekt motýlích krídel, atlas zrážok klzákov. Spoločné jadro v jazyku Rust, na stránke cez WebAssembly, a nástroje príkazového riadka. Zvuk a skutočné telefóny neboli overené. Rozhranie v 27 jazykoch (preklady s pomocou umelej inteligencie); verzia 0.1; licencia Apache-2.0."
   },
+  "VERTIJ": {
+   "tags": [
+    "3D"
+   ],
+   "line": "Jazda dlhá 13 kilometrov na kolo priestorom, ktorý celý nakreslila matematika, priamo v prehliadači. Jediný súbor, bez inštalácie, bez účtov, bez reklám.",
+   "detail": "Horská dráha jedenástimi fraktálovými svetmi. Jazda dlhá 13 kilometrov na kolo priestorom, ktorý celý nakreslila matematika, priamo v prehliadači. Jediný súbor, bez inštalácie, bez účtov, bez reklám."
+  },
   "COMANDOR": {
    "tags": [
     "hra na hrdinov",

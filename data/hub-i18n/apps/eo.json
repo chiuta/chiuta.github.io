@@ -1292,6 +1292,13 @@
    "line": "Sunsistemo kreskinta el Ludo de Vivo: 3D-a ĉela aŭtomato, en kiu nubo da ĉeloj ekbruligas sunon kaj naskas siajn planedojn. Simbola modelo, ne fizika simulado.",
    "detail": "Du aplikaĵoj, kiuj funkcias sen interreto, ĉiu en unu sola HTML-dosiero: la klasika Ludo de Vivo (B/S-reguloj, RLE, HashLife sur senlima ebeno) kaj Vivo 3D, ĉela aŭtomato sur polusa krado, kiu trapasas nebulozon, diskon, la ekbruliĝon de la Suno, stabilan sistemon kaj ruĝan giganton. Sur ĉiu planedo ruliĝas alia Ludo de Vivo, kaj la vivo grimpas laŭ stadioj depende de la komplekseco de la surfaco. La breĉoj de Kirkwood en la asteroida zono aperas per si mem. La sama kodo (ekzemple E-4600) donas la saman universon sur ĉiu aparato. Laboratorio: la semo de la tago kun kontrolebla poentaro, la observatorio, la papilia efiko, la atlaso de kolizioj inter glisiloj. Komuna kerno en Rust, en la paĝo per WebAssembly, kaj komandliniaj iloj. La sono kaj realaj telefonoj ne estis kontrolitaj. Interfaco en 27 lingvoj (tradukoj faritaj kun helpo de artefarita inteligento); versio 0.1; permesilo Apache-2.0."
   },
+  "VERTIJ": {
+   "tags": [
+    "3D"
+   ],
+   "line": "Rondo de 13 kilometroj tra spaco tute desegnita de matematiko, rekte en via retumilo. Unu dosiero, sen instalo, sen kontoj, sen reklamoj.",
+   "detail": "Fervojo tra dek unu fraktalaj mondoj. Rondo de 13 kilometroj tra spaco tute desegnita de matematiko, rekte en via retumilo. Unu dosiero, sen instalo, sen kontoj, sen reklamoj."
+  },
   "COMANDOR": {
    "tags": [
     "rolludo",

@@ -1292,6 +1292,13 @@
    "line": "Ayat Oyunından ösken küneş sisteması: üceyreler bulutı küneşni yandırğan ve öz planetalarını doğurğan 3D üceyre avtomatı. Timsaliy model, fizikiy simulâtsiya degil.",
    "detail": "İnternetsiz çalışqan eki programma, er biri tek bir HTML faylında: klassik Ayat Oyunı (B/S qaideleri, RLE, sıñırsız tegizlikte HashLife) ve Life 3D — qutup ağında çalışqan üceyre avtomatı; o dumanlıq, disk, Küneşniñ yanuvı, turğun sistema ve qırmızı dev devirlerinden keçe. Er bir planetada başqa bir Ayat Oyunı çalışa, ayat ise sathnıñ mürekkepligine köre basamaq-basamaq yüksele. Asteroidler quşağındaki Kirkwood boşluqları öz-özünden peyda ola. Aynı kod (meselâ, E-4600) er angi cihazda aynı kâinatnı bere. Laboratoriya: teşkermek mümkün olğan esapnen künniñ urluğı, rasathane, köbelek tesiri, planerler çarpışuvlarınıñ atlası. Ortaq Rust özegi, saifede WebAssembly vastasınen, ve emir satırı aletleri. Ses ve kerçek telefonlar teşkerilmegen. 27 tilde interfeys (süniy zekâ yardımınen yapılğan tercimeler); 0.1 versiyası; Apache-2.0 litsenziyası."
   },
+  "VERTIJ": {
+   "tags": [
+    "3D"
+   ],
+   "line": "Tamamen matematikadan çizilgen bir bosluqta, doğrudan brauzeriñde, 13 kilometrelik tur. Bir fayl; qurmaq, hesap ve reklama yoq.",
+   "detail": "On bir fraktal dünya arasında tezlik treni. Tamamen matematikadan çizilgen bir bosluqta, doğrudan brauzeriñde, 13 kilometrelik tur. Bir fayl; qurmaq, hesap ve reklama yoq."
+  },
   "COMANDOR": {
    "tags": [
     "rol oyunı",
