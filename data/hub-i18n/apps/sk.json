@@ -1274,6 +1274,14 @@
    ],
    "line": "Prehliadačový korektor, ktorý kontroluje pravopis, gramatiku, interpunkciu a typografiu priamo vo vašom počítači: bez účtu, bez servera, bez telemetrie. Najhlbšie pre rumunčinu.",
    "detail": "Rozšírenie pre Chromium a Firefox (zostavenie pre Safari neotestované), napísané od nuly bez kódu, pravidiel či dát z LanguageTool alebo iného kontrolného nástroja. Funguje v poliach textarea, input a contenteditable a podčiarkovanie kreslí bez zmeny stránky. Jazyk rozpoznáva po odsekoch, diakritiku (ro, fr, es, pt) obnovuje len tam, kde je oprava jednoznačná, a má hlboké rumunské pravidlá (čiarka pod ș/ț, „să/sa“, „într-un“, čiarka pred „dar/însă“). Osobný slovník, vlastné pravidlá, prepínač pre jednotlivé weby, import slovníkov Hunspell. Voliteľné prepisovanie cez lokálny model (len localhost, predvolene vypnuté). Rozhranie v 25 jazykoch. Verzia 0.4; licencia MIT."
+  },
+  "COMANDOR": {
+   "tags": [
+    "hra na hrdinov",
+    "bludisko"
+   ],
+   "line": "Hra na hrdinov pre celú sálu v jedinom súbore HTML, offline. Začína sa v tmavej cele a otvára sa krok za krokom: 3D prológ v piatich etapách, bludisko z pohľadu prvej osoby, bitky, kartový turnaj, papierové figúrky a 1001 neľudských druhov.",
+   "detail": "Hra na hrdinov pre celú sálu v jedinom súbore HTML, offline. Začína sa v tmavej cele a otvára sa krok za krokom: 3D prológ v piatich etapách, bludisko z pohľadu prvej osoby, bitky, kartový turnaj, papierové figúrky a 1001 neľudských druhov. Alfa (v0.32); rozhranie v 8 jazykoch; beží v prehliadači a dá sa nainštalovať; licencia Apache-2.0."
   }
  }
 }

@@ -1274,6 +1274,14 @@
    ],
    "line": "Korrektues në shfletues që kontrollon drejtshkrimin, gramatikën, pikësimin dhe tipografinë drejt në kompjuterin tuaj: pa llogari, pa server, pa telemetri. Më i thelli për rumanishten.",
    "detail": "Shtesë për Chromium dhe Firefox (versioni për Safari nuk është testuar), e shkruar nga zero pa kod, rregulla ose të dhëna nga LanguageTool apo ndonjë kontrollues tjetër. Punon në fushat textarea, input dhe contenteditable dhe vizaton nënvizimet pa ndryshuar faqen. Zbulon gjuhën për çdo paragraf, rikthen diakritikët (ro, fr, es, pt) vetëm kur korrigjimi është i qartë, dhe ka rregulla të thella për rumanishten (presje poshtë ș/ț, “să/sa”, “într-un”, presja para “dar/însă”). Fjalor personal, rregulla të personalizuara, çelës për çdo faqe, import fjalorësh Hunspell. Rishkrim opsional përmes një modeli lokal (vetëm localhost, i çaktivizuar si parazgjedhje). Ndërfaqe në 25 gjuhë. Version 0.4; licencë MIT."
+  },
+  "COMANDOR": {
+   "tags": [
+    "lojë me role",
+    "labirint"
+   ],
+   "line": "Lojë me role për një sallë të tërë, në një skedar të vetëm HTML, jashtë linje. Fillon në një qeli të errët dhe hapet hap pas hapi: prolog 3D në pesë etapa, labirint në vetën e parë, beteja, turne me letra, figurina prej letre dhe 1001 specie jonjerëzore.",
+   "detail": "Lojë me role për një sallë të tërë, në një skedar të vetëm HTML, jashtë linje. Fillon në një qeli të errët dhe hapet hap pas hapi: prolog 3D në pesë etapa, labirint në vetën e parë, beteja, turne me letra, figurina prej letre dhe 1001 specie jonjerëzore. Alfa (v0.32); ndërfaqe në 8 gjuhë; punon në shfletues dhe mund të instalohet; licencë Apache-2.0."
   }
  }
 }

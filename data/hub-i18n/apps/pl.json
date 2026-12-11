@@ -1274,6 +1274,14 @@
    ],
    "line": "Korektor w przeglądarce, który sprawdza pisownię, gramatykę, interpunkcję i typografię bezpośrednio na Twoim komputerze: bez konta, bez serwera, bez telemetrii. Najgłębiej dla rumuńskiego.",
    "detail": "Rozszerzenie dla Chromium i Firefoksa (wersja na Safari nie była testowana), napisane od zera, bez kodu, reguł ani danych z LanguageTool ani żadnego innego korektora. Działa w polach textarea, input i contenteditable i rysuje podkreślenia bez zmieniania strony. Wykrywa język w każdym akapicie, przywraca znaki diakrytyczne (ro, fr, es, pt) tylko tam, gdzie poprawka jest jednoznaczna, i ma głębokie reguły dla rumuńskiego (ș/ț z przecinkiem poniżej, „să/sa”, „într-un”, przecinek przed „dar/însă”). Słownik osobisty, własne reguły, przełącznik dla każdej witryny, import słowników Hunspell. Opcjonalne przepisywanie przez lokalny model (tylko localhost, domyślnie wyłączone). Interfejs w 25 językach. Wersja 0.4; licencja MIT."
+  },
+  "COMANDOR": {
+   "tags": [
+    "gra fabularna",
+    "labirynt"
+   ],
+   "line": "Gra fabularna dla całej sali w jednym pliku HTML, offline. Zaczyna się w ciemnej celi i otwiera krok po kroku: prolog 3D w pięciu etapach, labirynt z perspektywy pierwszej osoby, bitwy, turniej karciany, papierowe figurki i 1001 nieludzkich gatunków.",
+   "detail": "Gra fabularna dla całej sali w jednym pliku HTML, offline. Zaczyna się w ciemnej celi i otwiera krok po kroku: prolog 3D w pięciu etapach, labirynt z perspektywy pierwszej osoby, bitwy, turniej karciany, papierowe figurki i 1001 nieludzkich gatunków. Alfa (v0.32); interfejs w 8 językach; działa w przeglądarce i można ją zainstalować; licencja Apache-2.0."
   }
  }
 }

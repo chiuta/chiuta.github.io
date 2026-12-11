@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 774,
+ "count": 776,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -2019,6 +2019,22 @@
    "reasons": [
     "topic:workshop"
    ]
+  },
+  {
+   "a": "COMANDOR",
+   "b": "NOMIA",
+   "reasons": [
+    "pair"
+   ],
+   "why": "COMANDOR folosește catalogul NOMIA de 1001 inteligențe non-umane ca specii de joc, cu etapele trans-X, uplift și post-X"
+  },
+  {
+   "a": "COMANDOR",
+   "b": "PolyTabletop",
+   "reasons": [
+    "pair"
+   ],
+   "why": "două moduri de a juca la masă: PolyTabletop are trusa pentru jocuri de rol (zaruri, fișe, generator de temnițe, simulator de bătălii), iar COMANDOR conduce un eveniment de joc de rol cu mai multe mese, turneu de cărți și figurine"
   },
   {
    "a": "Constelar",

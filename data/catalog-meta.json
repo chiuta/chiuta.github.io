@@ -1443,6 +1443,16 @@
       "ERATA",
       "MarkdownAtelier",
       "cine scrie texte lungi are nevoie de un editor și de un corector: ERATA verifică local ce tastezi, fără să trimită nimic pe un server"
+    ],
+    [
+      "COMANDOR",
+      "NOMIA",
+      "COMANDOR folosește catalogul NOMIA de 1001 inteligențe non-umane ca specii de joc, cu etapele trans-X, uplift și post-X"
+    ],
+    [
+      "COMANDOR",
+      "PolyTabletop",
+      "două moduri de a juca la masă: PolyTabletop are trusa pentru jocuri de rol (zaruri, fișe, generator de temnițe, simulator de bătălii), iar COMANDOR conduce un eveniment de joc de rol cu mai multe mese, turneu de cărți și figurine"
     ]
   ],
   "apps": {
@@ -6728,6 +6738,22 @@
           "limite": "0.4-es verzió: új projekt, felhasználói kör és előzmények nélkül. Nagyjából száz kézzel írt ellenőrzése van, jóval kevesebb nyelvtani szabály, mint a régóta működő ellenőrzőkben, és még nincs független pontosságmérés. Szótár csak egyes nyelvekhez van beépítve; magyarra nincs helyesírás-ellenőrzés. Az automatikus tesztek csak Chromiumon futnak; a Firefox csak a lintet teljesítette, a Safarit nem próbálták ki. Nem működik Google Dokumentumokban, telefonon és irodai programokban. A felület fordításai (17 nyelv) gépiek, anyanyelvi beszélő nem ellenőrizte őket."
         }
       }
+    },
+    "COMANDOR": {
+      "coverage": {
+        "langs": [
+          "ro",
+          "en",
+          "fr",
+          "it",
+          "es",
+          "pt",
+          "de",
+          "hu"
+        ],
+        "platform": "web"
+      },
+      "status": "alpha"
     }
   },
   "dataSources": {

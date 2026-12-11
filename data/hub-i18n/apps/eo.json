@@ -1274,6 +1274,14 @@
    ],
    "line": "Retumila korektilo, kiu kontrolas literumon, gramatikon, interpunkcion kaj tipografion rekte en via komputilo: sen konto, sen servilo, sen telemetrio. Plej profunda por la rumana.",
    "detail": "Etendaĵo por Chromium kaj Firefox (Safari-versio netestita), skribita de nulo sen kodo, reguloj aŭ datumoj de LanguageTool aŭ alia kontrolilo. Ĝi funkcias en kampoj textarea, input kaj contenteditable kaj desegnas siajn substrekojn sen ŝanĝi la paĝon. Ĝi detektas la lingvon laŭ alineo, restarigas diakritajn signojn (ro, fr, es, pt) nur kie la korekto estas senduba, kaj havas profundajn rumanajn regulojn (komo-malsupre ș/ț, “să/sa”, “într-un”, la komo antaŭ “dar/însă”). Persona vortaro, propraj reguloj, ŝaltilo laŭ retejo, importo de vortaroj Hunspell. Laŭvola reverkado per loka modelo (nur localhost, implicite malŝaltita). Interfaco en 25 lingvoj. Versio 0.4; permesilo MIT."
+  },
+  "COMANDOR": {
+   "tags": [
+    "rolludo",
+    "labirinto"
+   ],
+   "line": "Rolludo por tuta salono, en unu sola HTML-dosiero, senrete. Ĝi komenciĝas en malluma ĉelo kaj malfermiĝas paŝon post paŝo: 3D-prologo en kvin etapoj, unuapersona labirinto, bataloj, karta turniro, paperaj figuretoj kaj 1001 nehomaj specioj.",
+   "detail": "Rolludo por tuta salono, en unu sola HTML-dosiero, senrete. Ĝi komenciĝas en malluma ĉelo kaj malfermiĝas paŝon post paŝo: 3D-prologo en kvin etapoj, unuapersona labirinto, bataloj, karta turniro, paperaj figuretoj kaj 1001 nehomaj specioj. Alfa (v0.32); interfaco en 8 lingvoj; funkcias en la retumilo kaj estas instalebla; permesilo Apache-2.0."
   }
  }
 }
