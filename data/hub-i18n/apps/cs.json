@@ -1274,6 +1274,15 @@
    ],
    "line": "Prohlížečový korektor, který kontroluje pravopis, gramatiku, interpunkci a typografii přímo ve vašem počítači: bez účtu, bez serveru, bez telemetrie. Nejhlubší pro rumunštinu.",
    "detail": "Rozšíření pro Chromium a Firefox (sestavení pro Safari netestováno), napsané od nuly bez jakéhokoli kódu, pravidel či dat z LanguageTool nebo jiného kontrolního nástroje. Funguje v polích textarea, input a contenteditable a vykresluje podtržení, aniž by měnilo stránku. Rozpoznává jazyk po odstavcích, obnovuje diakritiku (ro, fr, es, pt) jen tam, kde je oprava jednoznačná, a má hluboká rumunská pravidla (čárka pod ș/ț, „să/sa“, „într-un“, čárka před „dar/însă“). Osobní slovník, vlastní pravidla, přepínač pro jednotlivé weby, import slovníků Hunspell. Volitelné přepisování pomocí lokálního modelu (pouze localhost, ve výchozím stavu vypnuto). Rozhraní v 25 jazycích. Verze 0.4; licence MIT."
+  },
+  "TURNIR": {
+   "tags": [
+    "turnaje",
+    "e-sport",
+    "hra"
+   ],
+   "line": "Platforma pro turnaje v e-sportu, kde se nic nebere na slovo, s vlastní hrou DUEL: každé skóre se přepočítá ze záznamu, na jakémkoli telefonu. Napsaná v Rustu, jen se dvěma závislostmi pro serializaci.",
+   "detail": "Platforma pro turnaje v e-sportu napsaná od nuly (clean-room) v Rustu, s vlastní hrou DUEL. Pět formátů (jednoduchá a dvojitá eliminace, každý s každým, švýcarský systém, skupiny s následným play-off); místní webový server pro rozhodčího, účastníci na telefonech a overlaye pro OBS. Zápis rozhodčího je řetězený hashi a podepsaný Ed25519; los vzniká z tajných slov všech účastníků; nepřítomné zastupuje duch; aukce handicapu; předem zavázané tipy diváků hodnocené Brierovým skóre; šance na titul. DUEL je deterministická hra 1 na 1 s rollback netcode a ověřitelnými záznamy, s boty (skript nebo WebAssembly), režimem „poslepu“ (jen podle zvuku), mluveným komentátorem a vibracemi. „Kapesní turnaj“ v jediném souboru HTML s výsledky podepsanými oběma soupeři. Jen dvě závislosti pro serializaci. Rozhraní, prezentační stránka a dokumentace ve 27 jazycích (s pomocí AI, bez kontroly rodilými mluvčími); verze 0.10; licence Apache-2.0."
   }
  }
 }

@@ -5,8 +5,8 @@
 
 ## Pe scurt
 
-- Aplicații în catalog: **165** (165 în depozite proprii, 0 în `apps/` din hub).
-- Cu **origine proprie** (CNAME `<slug>.chiuta.ro`): **165**.
+- Aplicații în catalog: **166** (166 în depozite proprii, 0 în `apps/` din hub).
+- Cu **origine proprie** (CNAME `<slug>.chiuta.ro`): **166**.
 - Pe **origine partajată** `chiuta.ro`: **0** (0 aplicații din hub + 0 depozit(e) fără CNAME).
 - De mutat pe origine proprie (sensibile, din hub): **0** cu prioritate 1 (), **0** cu prioritate 2 ().
 
@@ -77,7 +77,7 @@ Datele din `localStorage`/`IndexedDB` **nu se mută singure**: noua origine porn
 
 ## Verificare
 
-Stare verificată în Etapa 7 (consolidare): 165 din 165 depozite au CNAME `<slug>.chiuta.ro` și nicio aplicație nu e pe origine partajată (fiecare își păstrează `localStorage`/IndexedDB separat). Ce NU s-a putut verifica din mediul de lucru: rezolvarea DNS (`--dns` dă ENOTFOUND din spatele proxy-ului) și starea GitHub Pages „live”; acestea rămân de confirmat de pe o rețea cu DNS public.
+Stare verificată în Etapa 7 (consolidare): 166 din 166 depozite au CNAME `<slug>.chiuta.ro` și nicio aplicație nu e pe origine partajată (fiecare își păstrează `localStorage`/IndexedDB separat). Ce NU s-a putut verifica din mediul de lucru: rezolvarea DNS (`--dns` dă ENOTFOUND din spatele proxy-ului) și starea GitHub Pages „live”; acestea rămân de confirmat de pe o rețea cu DNS public.
 
 ```
 node tools/cname-inventory.mjs --check   # documentul corespunde depozitelor de pe disc
@@ -105,6 +105,7 @@ node tools/cname-inventory.mjs --dns     # informativ: interoghează DNS-ul publ
 | colibri-companion | depozit | `colibri-companion.chiuta.ro` | proprie: https://colibri-companion.chiuta.ro/ | — |  |
 | TurboCursa | depozit | `turbocursa.chiuta.ro` | proprie: https://turbocursa.chiuta.ro/ | — |  |
 | PolyTabletop | depozit | `polytabletop.chiuta.ro` | proprie: https://polytabletop.chiuta.ro/ | — |  |
+| TURNIR | depozit | `turnir.chiuta.ro` | proprie: https://turnir.chiuta.ro/ | — |  |
 | ARBITRU | depozit | `arbitru.chiuta.ro` | proprie: https://arbitru.chiuta.ro/ | — |  |
 | CUANTOR | depozit | `cuantor.chiuta.ro` | proprie: https://cuantor.chiuta.ro/ | — | proiect Rust, site propriu; depozit chiuta/CUANTOR |
 | ASTROLABIU | depozit | `astrolabiu.chiuta.ro` | proprie: https://astrolabiu.chiuta.ro/ | — |  |

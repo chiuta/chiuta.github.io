@@ -1274,6 +1274,15 @@
    ],
    "line": "Korektor w przeglądarce, który sprawdza pisownię, gramatykę, interpunkcję i typografię bezpośrednio na Twoim komputerze: bez konta, bez serwera, bez telemetrii. Najgłębiej dla rumuńskiego.",
    "detail": "Rozszerzenie dla Chromium i Firefoksa (wersja na Safari nie była testowana), napisane od zera, bez kodu, reguł ani danych z LanguageTool ani żadnego innego korektora. Działa w polach textarea, input i contenteditable i rysuje podkreślenia bez zmieniania strony. Wykrywa język w każdym akapicie, przywraca znaki diakrytyczne (ro, fr, es, pt) tylko tam, gdzie poprawka jest jednoznaczna, i ma głębokie reguły dla rumuńskiego (ș/ț z przecinkiem poniżej, „să/sa”, „într-un”, przecinek przed „dar/însă”). Słownik osobisty, własne reguły, przełącznik dla każdej witryny, import słowników Hunspell. Opcjonalne przepisywanie przez lokalny model (tylko localhost, domyślnie wyłączone). Interfejs w 25 językach. Wersja 0.4; licencja MIT."
+  },
+  "TURNIR": {
+   "tags": [
+    "turnieje",
+    "e-sport",
+    "gra"
+   ],
+   "line": "Platforma turniejów e-sportowych, na której nic nie bierze się na słowo, z własną grą DUEL: każdy wynik jest przeliczany ponownie z powtórki, na dowolnym telefonie. Napisana w Rust, z zaledwie dwiema zależnościami do serializacji.",
+   "detail": "Platforma turniejów e-sportowych napisana od zera (clean-room) w Rust, z własną grą DUEL. Pięć formatów (pojedyncza i podwójna eliminacja, każdy z każdym, system szwajcarski, grupy z fazą pucharową); lokalny serwer WWW dla sędziego, uczestnicy na telefonach i nakładki do OBS. Dziennik sędziego jest łańcuchem skrótów podpisanym Ed25519; losowanie powstaje z tajnych słów wszystkich uczestników; nieobecnych reprezentuje duch; aukcja handicapu; z góry zobowiązane typy widzów oceniane wynikiem Briera; szanse na tytuł. DUEL to deterministyczna gra 1 na 1 z netcodem z rollbackiem i weryfikowalnymi powtórkami, z botami (skrypt lub WebAssembly), trybem „na ślepo” (tylko na słuch), mówionym komentatorem i wibracjami. „Kieszonkowy turniej” w jednym pliku HTML, z wynikami podpisanymi przez obu przeciwników. Tylko dwie zależności do serializacji. Interfejs, strona prezentacyjna i dokumentacja w 27 językach (przy pomocy AI, bez weryfikacji przez native speakerów); wersja 0.10; licencja Apache-2.0."
   }
  }
 }

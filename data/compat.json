@@ -10,12 +10,12 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 189,
+  "apps": 190,
   "ok": 3,
-  "warn": 186,
+  "warn": 187,
   "fail": 0,
   "smoke": {
-   "ok": 180,
+   "ok": 181,
    "warn": 9,
    "fail": 0,
    "missing": 0
@@ -9504,6 +9504,45 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
+   }
+  },
+  "TURNIR": {
+   "file": "index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [
+    {
+     "line": 0,
+     "msg": "folosește API-uri acoperite doar de fff-compat (<dialog>.showModal) dar pagina nu are stratul (tools/compat/lower.mjs --write îl adaugă)"
+    }
+   ],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "<dialog>.showModal",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "aspect-ratio",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "text-wrap",
+    "prefers-color-scheme",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   },
+   "exception": {
+    "syntax": true,
+    "because": "pagina de prezentare a proiectului nu are stratul fff-compat; singurul API fără strat este <dialog>.showModal, apelat doar la clic pe o captură din galerie (index.html, linia 250), deci pe browsere vechi se strică doar mărirea capturii, nu pagina"
    }
   }
  }

@@ -1274,6 +1274,15 @@
    ],
    "line": "Yazımı, dil bilgisini, noktalamayı ve tipografiyi doğrudan bilgisayarınızda denetleyen tarayıcı düzeltmeni: hesap yok, sunucu yok, telemetri yok. En derin destek Romence için.",
    "detail": "Chromium ve Firefox için (Safari sürümü denenmedi), LanguageTool'dan veya başka bir denetleyiciden hiçbir kod, kural ya da veri almadan sıfırdan yazılmış bir uzantı. textarea, input ve contenteditable alanlarında çalışır ve altı çizgileri sayfayı değiştirmeden çizer. Dili paragraf başına algılar, aksanlı harfleri (ro, fr, es, pt) yalnızca düzeltme belirsiz olmadığında geri yükler ve derin Romence kurallarına sahiptir (virgüllü ș/ț, “să/sa”, “într-un”, “dar/însă” öncesindeki virgül). Kişisel sözlük, özel kurallar, site başına anahtar, Hunspell sözlüklerini içe aktarma. Yerel bir model aracılığıyla isteğe bağlı yeniden yazım (yalnızca localhost, varsayılan olarak kapalı). Arayüz 25 dilde. Sürüm 0.4; MIT lisansı."
+  },
+  "TURNIR": {
+   "tags": [
+    "turnuvalar",
+    "e-spor",
+    "oyun"
+   ],
+   "line": "Hiçbir şeyin söze dayanmadığı bir e-spor turnuva platformu, kendi oyunu DUEL ile: her skor tekrardan yeniden hesaplanır, her telefonda. Rust ile yazıldı, yalnızca iki serileştirme bağımlılığı var.",
+   "detail": "Rust ile sıfırdan (clean-room) yazılmış, kendi oyunu DUEL olan bir e-spor turnuva platformu. Beş biçim (tek ve çift eleme, herkes herkesle, İsviçre sistemi, gruplar ve ardından play-off); hakem için yerel web sunucusu, telefonlarındaki katılımcılar ve OBS katmanları. Hakem günlüğü özetlerle zincirlenmiş ve Ed25519 ile imzalanmıştır; kura tüm katılımcıların gizli sözcüklerinden çıkar; yokları bir hayalet temsil eder; handikap müzayedesi; önceden taahhüt edilmiş seyirci tahminleri Brier skoruyla puanlanır; şampiyonluk olasılıkları. DUEL, geri sarma ağ koduna ve doğrulanabilir tekrarlara sahip, botlu (betik veya WebAssembly), «kör» kipli (yalnızca sesle), konuşan spikerli ve titreşimli deterministik bir 1'e 1 oyundur. Tek bir HTML dosyasında, sonuçları iki rakip tarafından imzalanan bir «cep turnuvası». Yalnızca iki serileştirme bağımlılığı. Arayüz, tanıtım sayfası ve belgeler 27 dilde (yapay zekâ destekli, ana dili konuşanlarca gözden geçirilmedi); sürüm 0.10; Apache-2.0 lisansı."
   }
  }
 }

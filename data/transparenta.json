@@ -1629,6 +1629,17 @@
    "ext": true
   },
   {
+   "key": "TURNIR",
+   "ver": "0.10.0",
+   "off": "no",
+   "langs": 8,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null,
+   "ext": true
+  },
+  {
    "key": "Undava",
    "ver": "2.4.3",
    "off": "full",
@@ -2197,10 +2208,10 @@
   ]
  },
  "health": {
-  "date": "2026-11-28",
-  "apps": 165,
+  "date": "2026-12-11",
+  "apps": 166,
   "relations": {
-   "withRelation": 141,
+   "withRelation": 142,
    "orphans": [
     "ACORDAJ",
     "API-fara-frontiere",
@@ -2227,15 +2238,15 @@
     "Table-fara-frontiere",
     "VNTV"
    ],
-   "pairs": 140,
+   "pairs": 145,
    "flows": 4,
    "flowApps": 16
   },
   "coverage": {
-   "full8": 162,
+   "full8": 163,
    "partial": 1,
    "single": 2,
-   "native": 25,
+   "native": 26,
    "avg": 3.96
   },
   "score": {
@@ -2259,12 +2270,12 @@
    ]
   },
   "age": {
-   "ref": "2026-11-28",
-   "fresh7": 157,
+   "ref": "2026-12-11",
+   "fresh7": 1,
    "fresh30": 165,
-   "stale30": 0,
+   "stale30": 1,
    "stale90": 0,
-   "oldest": "OSATURA (18)"
+   "oldest": "OSATURA (31)"
   },
   "sources": {
    "total": 30,
@@ -2279,7 +2290,7 @@
    "healthFile": "2026-12-07"
   },
   "versions": {
-   "cards": 165,
+   "cards": 166,
    "measured": 138,
    "behind": [
     "ACORDAJ",
@@ -2445,6 +2456,7 @@
     "STRAJA",
     "TACTIL",
     "TEZAUR",
+    "TURNIR",
     "TurboCursa",
     "VERIGA",
     "colibri-companion",
