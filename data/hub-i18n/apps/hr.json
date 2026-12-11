@@ -1284,6 +1284,14 @@
    "line": "Platforma za e-sport turnire na kojoj se ništa ne prihvaća na riječ, s vlastitom igrom DUEL: svaki se rezultat ponovno izračunava iz snimke, na bilo kojem telefonu. Napisana u Rustu, sa samo dvije ovisnosti za serijalizaciju.",
    "detail": "Platforma za e-sport turnire napisana od nule (clean-room) u Rustu, s vlastitom igrom DUEL. Pet formata (jednostruka i dvostruka eliminacija, svatko sa svakim, švicarski sustav, skupine s doigravanjem); lokalni web poslužitelj za suca, sudionici na telefonima i overlayi za OBS. Sučev dnevnik povezan je hashevima i potpisan Ed25519; ždrijeb nastaje iz tajnih riječi svih sudionika; odsutne predstavlja duh; dražba hendikepa; unaprijed zaključane prognoze gledatelja ocijenjene Brierovim rezultatom; izgledi za naslov. DUEL je deterministička igra 1 na 1 s rollback netcodeom i provjerljivim snimkama, s botovima (skripta ili WebAssembly), načinom „na slijepo“ (samo po zvuku), govornim komentatorom i vibracijama. „Džepni turnir“ u jednoj HTML datoteci s rezultatima koje potpisuju oba protivnika. Samo dvije ovisnosti za serijalizaciju. Sučelje, prezentacijska stranica i dokumentacija na 27 jezika (uz pomoć umjetne inteligencije, bez provjere izvornih govornika); verzija 0.10; licenca Apache-2.0."
   },
+  "GENEZA": {
+   "tags": [
+    "stanični automat",
+    "sunčev sustav"
+   ],
+   "line": "Sunčev sustav izrastao iz Igre života: 3D stanični automat u kojem oblak stanica pali sunce i rađa svoje planete. Simboličan model, a ne fizikalna simulacija.",
+   "detail": "Dvije aplikacije koje rade bez interneta, svaka u jednoj HTML datoteci: klasična Igra života (B/S pravila, RLE, HashLife na neograničenoj ravnini) i Život 3D, stanični automat na polarnoj mreži koji prolazi kroz maglicu, disk, paljenje Sunca, stabilan sustav i crvenog diva. Na svakom planetu teče još jedna Igra života, a život se uspinje kroz stupnjeve prema složenosti površine. Kirkwoodove pukotine u asteroidnom pojasu pojavljuju se same. Isti kod (na primjer E-4600) daje isti svemir na svakom uređaju. Laboratorij: sjeme dana s provjerljivim rezultatom, opservatorij, leptirov učinak, atlas sudara jedrilica. Zajednička Rust jezgra, na stranici preko WebAssemblyja, i alati naredbenog retka. Zvuk i stvarni telefoni nisu provjereni. Sučelje na 27 jezika (prijevodi nastali uz pomoć umjetne inteligencije); verzija 0.1; licencija Apache-2.0."
+  },
   "COMANDOR": {
    "tags": [
     "igra uloga",

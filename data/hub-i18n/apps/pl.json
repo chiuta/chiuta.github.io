@@ -1284,6 +1284,14 @@
    "line": "Platforma turniejów e-sportowych, na której nic nie bierze się na słowo, z własną grą DUEL: każdy wynik jest przeliczany ponownie z powtórki, na dowolnym telefonie. Napisana w Rust, z zaledwie dwiema zależnościami do serializacji.",
    "detail": "Platforma turniejów e-sportowych napisana od zera (clean-room) w Rust, z własną grą DUEL. Pięć formatów (pojedyncza i podwójna eliminacja, każdy z każdym, system szwajcarski, grupy z fazą pucharową); lokalny serwer WWW dla sędziego, uczestnicy na telefonach i nakładki do OBS. Dziennik sędziego jest łańcuchem skrótów podpisanym Ed25519; losowanie powstaje z tajnych słów wszystkich uczestników; nieobecnych reprezentuje duch; aukcja handicapu; z góry zobowiązane typy widzów oceniane wynikiem Briera; szanse na tytuł. DUEL to deterministyczna gra 1 na 1 z netcodem z rollbackiem i weryfikowalnymi powtórkami, z botami (skrypt lub WebAssembly), trybem „na ślepo” (tylko na słuch), mówionym komentatorem i wibracjami. „Kieszonkowy turniej” w jednym pliku HTML, z wynikami podpisanymi przez obu przeciwników. Tylko dwie zależności do serializacji. Interfejs, strona prezentacyjna i dokumentacja w 27 językach (przy pomocy AI, bez weryfikacji przez native speakerów); wersja 0.10; licencja Apache-2.0."
   },
+  "GENEZA": {
+   "tags": [
+    "automat komórkowy",
+    "układ słoneczny"
+   ],
+   "line": "Układ słoneczny wyrosły z Gry w życie: automat komórkowy 3D, w którym obłok komórek zapala słońce i rodzi swoje planety. Model symboliczny, nie symulacja fizyczna.",
+   "detail": "Dwie aplikacje działające bez internetu, każda w jednym pliku HTML: klasyczna Gra w życie (reguły B/S, RLE, HashLife na nieograniczonej płaszczyźnie) oraz Życie 3D, automat komórkowy na siatce biegunowej, który przechodzi przez mgławicę, dysk, zapłon Słońca, układ stabilny i czerwonego olbrzyma. Na każdej planecie działa kolejna Gra w życie, a życie wspina się po stadiach zależnie od złożoności powierzchni. Przerwy Kirkwooda w pasie planetoid pojawiają się same. Ten sam kod (na przykład E-4600) daje ten sam wszechświat na każdym urządzeniu. Laboratorium: ziarno dnia z wynikiem, który można sprawdzić, obserwatorium, efekt motyla, atlas zderzeń szybowców. Wspólne jądro w języku Rust, na stronie przez WebAssembly, oraz narzędzia wiersza poleceń. Dźwięk i prawdziwe telefony nie zostały sprawdzone. Interfejs w 27 językach (tłumaczenia powstałe z pomocą SI); wersja 0.1; licencja Apache-2.0."
+  },
   "COMANDOR": {
    "tags": [
     "gra fabularna",

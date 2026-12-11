@@ -1284,6 +1284,14 @@
    "line": "Hiçbir şeyin söze dayanmadığı bir e-spor turnuva platformu, kendi oyunu DUEL ile: her skor tekrardan yeniden hesaplanır, her telefonda. Rust ile yazıldı, yalnızca iki serileştirme bağımlılığı var.",
    "detail": "Rust ile sıfırdan (clean-room) yazılmış, kendi oyunu DUEL olan bir e-spor turnuva platformu. Beş biçim (tek ve çift eleme, herkes herkesle, İsviçre sistemi, gruplar ve ardından play-off); hakem için yerel web sunucusu, telefonlarındaki katılımcılar ve OBS katmanları. Hakem günlüğü özetlerle zincirlenmiş ve Ed25519 ile imzalanmıştır; kura tüm katılımcıların gizli sözcüklerinden çıkar; yokları bir hayalet temsil eder; handikap müzayedesi; önceden taahhüt edilmiş seyirci tahminleri Brier skoruyla puanlanır; şampiyonluk olasılıkları. DUEL, geri sarma ağ koduna ve doğrulanabilir tekrarlara sahip, botlu (betik veya WebAssembly), «kör» kipli (yalnızca sesle), konuşan spikerli ve titreşimli deterministik bir 1'e 1 oyundur. Tek bir HTML dosyasında, sonuçları iki rakip tarafından imzalanan bir «cep turnuvası». Yalnızca iki serileştirme bağımlılığı. Arayüz, tanıtım sayfası ve belgeler 27 dilde (yapay zekâ destekli, ana dili konuşanlarca gözden geçirilmedi); sürüm 0.10; Apache-2.0 lisansı."
   },
+  "GENEZA": {
+   "tags": [
+    "hücresel otomat",
+    "güneş sistemi"
+   ],
+   "line": "Bir Hayat Oyunu'ndan büyüyen güneş sistemi: bir hücre bulutunun bir güneş yaktığı ve gezegenlerini doğurduğu 3D bir hücresel otomat. Simgesel bir model, fizik simülasyonu değil.",
+   "detail": "Çevrimdışı çalışan, her biri tek bir HTML dosyasından oluşan iki uygulama: klasik Hayat Oyunu (B/S kuralları, RLE, sınırsız bir düzlemde HashLife) ve Life 3D; bu, kutupsal bir ızgara üzerinde bulutsu, disk, Güneş'in tutuşması, kararlı sistem ve kırmızı dev evrelerinden geçen bir hücresel otomattır. Her gezegende başka bir Hayat Oyunu çalışır ve yaşam, yüzeyin karmaşıklığına göre aşama aşama tırmanır. Asteroit kuşağındaki Kirkwood boşlukları kendiliğinden ortaya çıkar. Aynı kod (örneğin E-4600) her cihazda aynı evreni verir. Bir laboratuvar: doğrulanabilir puanlı günün tohumu, gözlemevi, kelebek etkisi, planör çarpışmaları atlası. Ortak bir Rust çekirdek, sayfada WebAssembly ile, ve komut satırı araçları. Ses ve gerçek telefonlar doğrulanmadı. 27 dilde arayüz (yapay zekâ destekli çeviriler); sürüm 0.1; Apache-2.0 lisansı."
+  },
   "COMANDOR": {
    "tags": [
     "rol yapma oyunu",
