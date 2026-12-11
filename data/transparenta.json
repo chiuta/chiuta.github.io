@@ -135,16 +135,16 @@
  },
  "live": {
   "apps": 133,
-  "sw": 124,
-  "noSw": 9,
+  "sw": 12,
+  "noSw": 121,
   "fakeSw": 0,
-  "emptyI18n": 1,
-  "badHost": 19,
+  "emptyI18n": 0,
+  "badHost": 0,
   "kitGe114": 0,
   "kitCount": 0,
-  "cnames": 133,
-  "shared": 0,
-  "syncOk": true
+  "cnames": 0,
+  "shared": 12,
+  "syncOk": false
  },
  "apps": [
   {
@@ -152,7 +152,7 @@
    "ver": "5.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 14,
+   "hosts": 0,
    "score": 7.6,
    "hm": 2,
    "l": 4
@@ -192,7 +192,7 @@
    "ver": "2.4.5",
    "off": "part",
    "langs": 8,
-   "hosts": 16,
+   "hosts": 0,
    "score": 9.1,
    "hm": 0,
    "l": 4
@@ -243,7 +243,7 @@
    "ver": "2.1.4",
    "off": "part",
    "langs": 8,
-   "hosts": 67,
+   "hosts": 0,
    "score": 8.8,
    "hm": 0,
    "l": 5
@@ -274,7 +274,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 9.2,
    "hm": 0,
    "l": 3
@@ -284,7 +284,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 9.1,
    "hm": 0,
    "l": 3
@@ -294,7 +294,7 @@
    "ver": "2.4.4",
    "off": "part",
    "langs": 8,
-   "hosts": 1,
+   "hosts": 0,
    "score": 8.8,
    "hm": 0,
    "l": 4
@@ -325,7 +325,7 @@
    "ver": "0.2.1",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": null,
    "hm": null,
    "l": null
@@ -335,7 +335,7 @@
    "ver": "1.6.4",
    "off": "part",
    "langs": 8,
-   "hosts": 5,
+   "hosts": 0,
    "score": 8.8,
    "hm": 0,
    "l": 3
@@ -416,7 +416,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 1,
+   "hosts": 0,
    "score": 9.1,
    "hm": 0,
    "l": 3
@@ -531,7 +531,7 @@
    "ver": "2.2.6",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": 6.7,
    "hm": 1,
    "l": 5
@@ -623,7 +623,7 @@
    "ver": "15.1.4",
    "off": "part",
    "langs": 8,
-   "hosts": 12,
+   "hosts": 0,
    "score": null,
    "hm": null,
    "l": null
@@ -767,7 +767,7 @@
    "ver": "2.2.4",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 8.8,
    "hm": 0,
    "l": 4
@@ -798,7 +798,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": 8.3,
    "hm": 0,
    "l": 6
@@ -967,9 +967,9 @@
   },
   {
    "key": "LAURI",
-   "ver": "1.2.0",
+   "ver": "1.5.0",
    "off": "full",
-   "langs": 1,
+   "langs": 8,
    "hosts": 0,
    "score": null,
    "hm": null,
@@ -980,7 +980,7 @@
    "ver": "14.1.5",
    "off": "part",
    "langs": 8,
-   "hosts": 8,
+   "hosts": 0,
    "score": null,
    "hm": null,
    "l": null
@@ -1021,7 +1021,7 @@
    "ver": "2.4.5",
    "off": "part",
    "langs": 8,
-   "hosts": 7,
+   "hosts": 0,
    "score": 3.6,
    "hm": 3,
    "l": 7
@@ -1125,7 +1125,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 5,
+   "hosts": 0,
    "score": 8.5,
    "hm": 0,
    "l": 5
@@ -1155,7 +1155,7 @@
    "ver": "2.1.4",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 8.5,
    "hm": 0,
    "l": 6
@@ -1196,7 +1196,7 @@
    "ver": "2.4.4",
    "off": "no",
    "langs": 8,
-   "hosts": 4,
+   "hosts": 0,
    "score": 2.6,
    "hm": 3,
    "l": 10
@@ -1247,7 +1247,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": 9.2,
    "hm": 0,
    "l": 4
@@ -1264,7 +1264,7 @@
   },
   {
    "key": "PELICULA",
-   "ver": "0.1.0-alpha.6",
+   "ver": "0.1.0-alpha.7",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1285,7 +1285,7 @@
   },
   {
    "key": "PolyArcade",
-   "ver": "0.31.0",
+   "ver": "0.32.0",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1321,7 +1321,7 @@
    "ver": "2.4.4",
    "off": "part",
    "langs": 8,
-   "hosts": 1,
+   "hosts": 0,
    "score": null,
    "hm": null,
    "l": null
@@ -1331,7 +1331,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 4,
+   "hosts": 0,
    "score": 6.1,
    "hm": 1,
    "l": 9
@@ -1492,7 +1492,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 7,
+   "hosts": 0,
    "score": 8.9,
    "hm": 0,
    "l": 4
@@ -1512,7 +1512,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": 8.5,
    "hm": 0,
    "l": 5
@@ -1574,7 +1574,7 @@
    "ver": "2.4.4",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 9.5,
    "hm": 0,
    "l": 2
@@ -1615,7 +1615,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 1,
+   "hosts": 0,
    "score": 7.5,
    "hm": 0,
    "l": 5
@@ -1636,7 +1636,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 5,
+   "hosts": 0,
    "score": 9.1,
    "hm": 0,
    "l": 3
@@ -1656,7 +1656,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": 7.3,
    "hm": 2,
    "l": 5
@@ -1673,7 +1673,7 @@
   },
   {
    "key": "TurboCursa",
-   "ver": "1.20.1",
+   "ver": "1.21.0",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1810,7 +1810,7 @@
    "ver": "20.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 10,
+   "hosts": 0,
    "score": 8.3,
    "hm": 0,
    "l": 7
@@ -1840,7 +1840,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 9.5,
    "hm": 0,
    "l": 2
@@ -1850,7 +1850,7 @@
    "ver": "3.1.3",
    "off": "part",
    "langs": 8,
-   "hosts": 2,
+   "hosts": 0,
    "score": 8.9,
    "hm": 0,
    "l": 4
@@ -1871,7 +1871,7 @@
    "ver": "2.2.4",
    "off": "part",
    "langs": 8,
-   "hosts": 1,
+   "hosts": 0,
    "score": 8.5,
    "hm": 0,
    "l": 5
@@ -1881,7 +1881,7 @@
    "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 3,
+   "hosts": 0,
    "score": 9.5,
    "hm": 0,
    "l": 2
