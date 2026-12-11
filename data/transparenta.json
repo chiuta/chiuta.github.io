@@ -1752,6 +1752,17 @@
    "ext": true
   },
   {
+   "key": "VERTIJ",
+   "ver": "1.0.0",
+   "off": "no",
+   "langs": 8,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null,
+   "ext": true
+  },
+  {
    "key": "VietAR",
    "ver": "20.3.3",
    "off": "part",
@@ -2220,7 +2231,7 @@
  },
  "health": {
   "date": "2026-12-11",
-  "apps": 167,
+  "apps": 168,
   "relations": {
    "withRelation": 142,
    "orphans": [
@@ -2248,6 +2259,7 @@
     "SEOptimum",
     "Scopone-fara-frontiere",
     "Table-fara-frontiere",
+    "VERTIJ",
     "VNTV"
    ],
    "pairs": 145,
@@ -2255,7 +2267,7 @@
    "flowApps": 16
   },
   "coverage": {
-   "full8": 164,
+   "full8": 165,
    "partial": 1,
    "single": 2,
    "native": 26,
@@ -2283,8 +2295,8 @@
   },
   "age": {
    "ref": "2026-12-11",
-   "fresh7": 2,
-   "fresh30": 166,
+   "fresh7": 3,
+   "fresh30": 167,
    "stale30": 1,
    "stale90": 0,
    "oldest": "OSATURA (31)"
@@ -2302,7 +2314,7 @@
    "healthFile": "2026-12-07"
   },
   "versions": {
-   "cards": 167,
+   "cards": 168,
    "measured": 138,
    "behind": [
     "ACORDAJ",
@@ -2472,6 +2484,7 @@
     "TURNIR",
     "TurboCursa",
     "VERIGA",
+    "VERTIJ",
     "colibri-companion",
     "ecou-spectral-rs"
    ]

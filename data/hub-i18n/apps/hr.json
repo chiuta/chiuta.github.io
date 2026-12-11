@@ -1291,6 +1291,13 @@
    ],
    "line": "Sunčev sustav izrastao iz Igre života: 3D stanični automat u kojem oblak stanica pali sunce i rađa svoje planete. Simboličan model, a ne fizikalna simulacija.",
    "detail": "Dvije aplikacije koje rade bez interneta, svaka u jednoj HTML datoteci: klasična Igra života (B/S pravila, RLE, HashLife na neograničenoj ravnini) i Život 3D, stanični automat na polarnoj mreži koji prolazi kroz maglicu, disk, paljenje Sunca, stabilan sustav i crvenog diva. Na svakom planetu teče još jedna Igra života, a život se uspinje kroz stupnjeve prema složenosti površine. Kirkwoodove pukotine u asteroidnom pojasu pojavljuju se same. Isti kod (na primjer E-4600) daje isti svemir na svakom uređaju. Laboratorij: sjeme dana s provjerljivim rezultatom, opservatorij, leptirov učinak, atlas sudara jedrilica. Zajednička Rust jezgra, na stranici preko WebAssemblyja, i alati naredbenog retka. Zvuk i stvarni telefoni nisu provjereni. Sučelje na 27 jezika (prijevodi nastali uz pomoć umjetne inteligencije); verzija 0.1; licencija Apache-2.0."
+  },
+  "VERTIJ": {
+   "tags": [
+    "3D"
+   ],
+   "line": "Vožnja od 13 kilometara po krugu kroz prostor koji u cijelosti crta matematika, izravno u tvom pregledniku. Jedna datoteka, bez instalacije, bez računa, bez reklama.",
+   "detail": "Tobogan kroz jedanaest fraktalnih svjetova. Vožnja od 13 kilometara po krugu kroz prostor koji u cijelosti crta matematika, izravno u tvom pregledniku. Jedna datoteka, bez instalacije, bez računa, bez reklama."
   }
  }
 }

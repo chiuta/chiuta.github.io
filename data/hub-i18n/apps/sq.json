@@ -1291,6 +1291,13 @@
    ],
    "line": "Një sistem diellor i rritur nga një Lojë e Jetës: një automat qelizor 3D në të cilin një re qelizash ndez një diell dhe lind planetët e vet. Model simbolik, jo simulim fizik.",
    "detail": "Dy aplikacione që punojnë pa internet, secili në një skedar të vetëm HTML: Loja e Jetës klasike (rregulla B/S, RLE, HashLife në një rrafsh të pakufizuar) dhe Life 3D, një automat qelizor në një rrjetë polare që kalon nëpër mjegullnajë, disk, ndezjen e Diellit, sistem të qëndrueshëm dhe gjigant të kuq. Në çdo planet ekzekutohet një tjetër Lojë e Jetës, dhe jeta ngjitet në stade sipas kompleksitetit të sipërfaqes. Boshllëqet e Kirkwood-it në brezin e asteroidëve shfaqen vetë. I njëjti kod (për shembull E-4600) jep të njëjtin univers në çdo pajisje. Një laborator: fara e ditës me rezultat të verifikueshëm, observatori, efekti flutur, atlasi i përplasjeve mes planerëve. Bërthamë e përbashkët në Rust, në faqe përmes WebAssembly, dhe vegla për rreshtin e komandave. Tingulli dhe telefonat e vërtetë nuk janë verifikuar. Ndërfaqe në 27 gjuhë (përkthime të bëra me ndihmën e IA-së); versioni 0.1; licenca Apache-2.0."
+  },
+  "VERTIJ": {
+   "tags": [
+    "3D"
+   ],
+   "line": "Një xhiro 13 kilometra nëpër një hapësirë të vizatuar tërësisht nga matematika, drejt në shfletuesin tënd. Një skedar i vetëm, pa instalim, pa llogari, pa reklama.",
+   "detail": "Slitë ruse nëpër njëmbëdhjetë botë fraktale. Një xhiro 13 kilometra nëpër një hapësirë të vizatuar tërësisht nga matematika, drejt në shfletuesin tënd. Një skedar i vetëm, pa instalim, pa llogari, pa reklama."
   }
  }
 }

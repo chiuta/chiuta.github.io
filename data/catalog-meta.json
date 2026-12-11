@@ -453,7 +453,8 @@
         "Universul-Observabil",
         "TerRa",
         "CUANTOR",
-        "GENEZA"
+        "GENEZA",
+        "VERTIJ"
       ],
       "kw": "matematica mathematics fizica physics geometrie geometry 4d dimensiuni dimensions gravitatie gravity simulare simulation vizualizare visualization"
     },
@@ -6836,6 +6837,48 @@
           "limite": "Jelképes modell, nem fizikai szimuláció: a gravitáció helyi potenciál, a korszakok pedig jelképesek. A hang, a narrátor hangja és a működés valódi telefonon nincs ellenőrizve. A román és az angol kivételével a fordítások MI segítségével készültek, és nincsenek átnézve; a nyelvi csomagok az oldal mellé helyezett fájlokból töltődnek be."
         }
       }
+    },
+    "VERTIJ": {
+      "coverage": {
+        "langs": [
+          "ro",
+          "en",
+          "fr",
+          "it",
+          "es",
+          "pt",
+          "de",
+          "hu"
+        ],
+        "platform": "web"
+      },
+      "fisa": {
+        "ro": {
+          "limite": "Versiunea 1.0, experimentală: a fost verificată doar într-un browser fără placă grafică reală. Telefoanele, sunetul și modurile cu mai multe dispozitive nu au fost încă încercate. Imaginea se mișcă repede și pulsează: dacă ești sensibil la lumini intermitente sau la rău de mișcare, folosește modul „Fără amețeală” sau nu folosi aplicația. Traducerile interfeței (27 de limbi) sunt făcute cu ajutorul IA și n-au fost revizuite de vorbitori nativi."
+        },
+        "en": {
+          "limite": "Version 1.0, experimental: it has only been checked in a browser without a real graphics card. Phones, sound and the multi-device modes have not been tried yet. The picture moves fast and pulses: if you are sensitive to flashing lights or motion sickness, use the “No dizziness” mode or skip the app. The interface translations (27 languages) are AI-assisted and not reviewed by native speakers."
+        },
+        "fr": {
+          "limite": "Version 1.0, expérimentale : elle n’a été vérifiée que dans un navigateur sans vraie carte graphique. Les téléphones, le son et les modes à plusieurs appareils n’ont pas encore été essayés. L’image bouge vite et pulse : si tu es sensible aux lumières clignotantes ou au mal des transports, active le mode « Sans vertige » ou n’utilise pas l’application. Les traductions de l’interface (27 langues) sont faites avec l’aide de l’IA et n’ont pas été relues par des locuteurs natifs."
+        },
+        "it": {
+          "limite": "Versione 1.0, sperimentale: è stata verificata solo in un browser senza una vera scheda grafica. Telefoni, audio e modalità con più dispositivi non sono ancora stati provati. L’immagine si muove veloce e pulsa: se sei sensibile alle luci lampeggianti o al mal d’auto, attiva la modalità «Senza vertigini» o non usare l’app. Le traduzioni dell’interfaccia (27 lingue) sono fatte con l’aiuto dell’IA e non sono state riviste da madrelingua."
+        },
+        "es": {
+          "limite": "Versión 1.0, experimental: solo se ha comprobado en un navegador sin tarjeta gráfica real. Los teléfonos, el sonido y los modos con varios dispositivos aún no se han probado. La imagen se mueve rápido y pulsa: si eres sensible a las luces intermitentes o al mareo, activa el modo «Sin mareo» o no uses la aplicación. Las traducciones de la interfaz (27 idiomas) se han hecho con ayuda de la IA y no las han revisado hablantes nativos."
+        },
+        "pt": {
+          "limite": "Versão 1.0, experimental: só foi verificada num navegador sem placa gráfica real. Os telemóveis, o som e os modos com vários dispositivos ainda não foram experimentados. A imagem move-se depressa e pulsa: se és sensível a luzes intermitentes ou a enjoo de movimento, ativa o modo «Sem tonturas» ou não uses a aplicação. As traduções da interface (27 línguas) foram feitas com a ajuda da IA e não foram revistas por falantes nativos."
+        },
+        "de": {
+          "limite": "Version 1.0, experimentell: sie wurde nur in einem Browser ohne echte Grafikkarte geprüft. Telefone, Ton und die Modi mit mehreren Geräten sind noch nicht erprobt. Das Bild bewegt sich schnell und pulsiert: Wenn du empfindlich auf Flackerlicht oder Bewegungskrankheit reagierst, nutze den Modus „Ohne Schwindel“ oder verwende die App nicht. Die Übersetzungen der Oberfläche (27 Sprachen) sind KI-gestützt und wurden nicht von Muttersprachlern geprüft."
+        },
+        "hu": {
+          "limite": "1.0-s verzió, kísérleti: csak valódi grafikus kártya nélküli böngészőben ellenőriztük. Telefonon, hanggal és a több eszközös módokban még nem próbáltuk ki. A kép gyorsan mozog és lüktet: ha érzékeny vagy a villogó fényekre vagy az utazási betegségre, kapcsold be a „Szédülésmentes” módot, vagy ne használd az alkalmazást. A felület fordításai (27 nyelv) MI segítségével készültek, anyanyelvi beszélők nem ellenőrizték őket."
+        }
+      },
+      "status": "experimental"
     }
   },
   "dataSources": {

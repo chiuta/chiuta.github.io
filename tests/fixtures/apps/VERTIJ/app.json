@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "egress": [
+    {
+      "host": "fonts.googleapis.com",
+      "via": [
+        "css"
+      ]
+    },
+    {
+      "host": "fonts.gstatic.com",
+      "via": [
+        "css"
+      ]
+    }
+  ],
+  "features": {
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
+    "pwa": {
+      "serviceWorker": true
+    }
+  }
+}

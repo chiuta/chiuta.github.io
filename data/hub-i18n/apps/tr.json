@@ -1291,6 +1291,13 @@
    ],
    "line": "Bir Hayat Oyunu'ndan büyüyen güneş sistemi: bir hücre bulutunun bir güneş yaktığı ve gezegenlerini doğurduğu 3D bir hücresel otomat. Simgesel bir model, fizik simülasyonu değil.",
    "detail": "Çevrimdışı çalışan, her biri tek bir HTML dosyasından oluşan iki uygulama: klasik Hayat Oyunu (B/S kuralları, RLE, sınırsız bir düzlemde HashLife) ve Life 3D; bu, kutupsal bir ızgara üzerinde bulutsu, disk, Güneş'in tutuşması, kararlı sistem ve kırmızı dev evrelerinden geçen bir hücresel otomattır. Her gezegende başka bir Hayat Oyunu çalışır ve yaşam, yüzeyin karmaşıklığına göre aşama aşama tırmanır. Asteroit kuşağındaki Kirkwood boşlukları kendiliğinden ortaya çıkar. Aynı kod (örneğin E-4600) her cihazda aynı evreni verir. Bir laboratuvar: doğrulanabilir puanlı günün tohumu, gözlemevi, kelebek etkisi, planör çarpışmaları atlası. Ortak bir Rust çekirdek, sayfada WebAssembly ile, ve komut satırı araçları. Ses ve gerçek telefonlar doğrulanmadı. 27 dilde arayüz (yapay zekâ destekli çeviriler); sürüm 0.1; Apache-2.0 lisansı."
+  },
+  "VERTIJ": {
+   "tags": [
+    "3D"
+   ],
+   "line": "Tamamen matematikle çizilmiş bir uzayda, doğrudan tarayıcında, turu 13 kilometrelik bir yarış. Tek dosya; kurulum, hesap ve reklam yok.",
+   "detail": "On bir fraktal dünyadan geçen hız treni. Tamamen matematikle çizilmiş bir uzayda, doğrudan tarayıcında, turu 13 kilometrelik bir yarış. Tek dosya; kurulum, hesap ve reklam yok."
   }
  }
 }
