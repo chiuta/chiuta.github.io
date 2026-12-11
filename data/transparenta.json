@@ -2310,11 +2310,11 @@
    "flowApps": 16
   },
   "coverage": {
-   "full8": 168,
+   "full8": 169,
    "partial": 1,
-   "single": 3,
+   "single": 2,
    "native": 28,
-   "avg": 3.94
+   "avg": 3.96
   },
   "score": {
    "measured": 139,
@@ -2338,7 +2338,7 @@
   },
   "age": {
    "ref": "2026-12-11",
-   "fresh7": 7,
+   "fresh7": 8,
    "fresh30": 171,
    "stale30": 1,
    "stale90": 0,
@@ -2418,6 +2418,7 @@
     "IncredibleCosmos",
     "Index-fara-frontiere",
     "Inforenergetica",
+    "LAURI",
     "LECTOR",
     "Lexicon",
     "Limpezimea",

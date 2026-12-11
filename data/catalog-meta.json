@@ -7051,34 +7051,41 @@
     "LAURI": {
       "coverage": {
         "langs": [
-          "ro"
+          "ro",
+          "en",
+          "fr",
+          "it",
+          "es",
+          "pt",
+          "de",
+          "hu"
         ],
         "platform": "web"
       },
       "fisa": {
         "ro": {
-          "limite": "Uneltele sunt modele didactice simplificate, inspirate de tema sau de genul fiecărei lucrări. Nu reproduc lucrările, care nu au fost citite. Doar 3 unelte din 70 au fost comparate cu o sursă (criteriile de convergență, termenele procedurale, braille-ul românesc); niciuna nu a fost verificată de autorul lucrării. Fiecare unealtă își arată treapta de încredere. Navigarea, numele uneltelor și prezentarea sunt în 27 de limbi, dar conținutul din interiorul uneltelor și jocul sunt doar în română."
+          "limite": "Uneltele sunt modele didactice simplificate, inspirate de tema sau de genul fiecărei lucrări. Nu reproduc lucrările, care nu au fost citite. Doar 3 unelte din 70 au fost comparate cu o sursă (criteriile de convergență, termenele procedurale, braille-ul românesc); niciuna nu a fost verificată de autorul lucrării. Fiecare unealtă își arată treapta de încredere. Navigarea, numele și conținutul uneltelor și prezentarea sunt în 27 de limbi; textele calculate în timpul folosirii și jocul sunt doar în română."
         },
         "en": {
-          "limite": "The tools are simplified teaching models inspired by the theme or genre of each work. They do not reproduce the works, which were not read. Only 3 of 70 tools were compared with a source (convergence criteria, procedural time limits, Romanian braille); none was checked by the author of the work. Every tool shows its trust level. Navigation, tool names and the presentation page are in 27 languages, but the content inside the tools and the game are in Romanian only."
+          "limite": "The tools are simplified teaching models inspired by the theme or genre of each work. They do not reproduce the works, which were not read. Only 3 of 70 tools were compared with a source (convergence criteria, procedural time limits, Romanian braille); none was checked by the author of the work. Every tool shows its trust level. Navigation, tool names, tool contents and the presentation page are in 27 languages; texts computed while you use a tool and the game are in Romanian only."
         },
         "fr": {
-          "limite": "Les outils sont des modèles didactiques simplifiés, inspirés du thème ou du genre de chaque travail. Ils ne reproduisent pas les travaux, qui n'ont pas été lus. Seuls 3 outils sur 70 ont été comparés à une source (critères de convergence, délais de procédure, braille roumain) ; aucun n'a été vérifié par l'auteur du travail. Chaque outil affiche son niveau de confiance. La navigation, les noms des outils et la présentation existent en 27 langues, mais le contenu des outils et le jeu sont uniquement en roumain."
+          "limite": "Les outils sont des modèles didactiques simplifiés, inspirés du thème ou du genre de chaque travail. Ils ne reproduisent pas les travaux, qui n'ont pas été lus. Seuls 3 outils sur 70 ont été comparés à une source (critères de convergence, délais de procédure, braille roumain) ; aucun n'a été vérifié par l'auteur du travail. Chaque outil affiche son niveau de confiance. La navigation, les noms et le contenu des outils et la présentation existent en 27 langues ; les textes calculés pendant l'usage d'un outil et le jeu sont uniquement en roumain."
         },
         "it": {
-          "limite": "Gli strumenti sono modelli didattici semplificati, ispirati al tema o al genere di ogni opera. Non riproducono le opere, che non sono state lette. Solo 3 strumenti su 70 sono stati confrontati con una fonte (criteri di convergenza, termini processuali, braille romeno); nessuno è stato verificato dall'autore dell'opera. Ogni strumento mostra il suo livello di fiducia. La navigazione, i nomi degli strumenti e la presentazione sono in 27 lingue, ma il contenuto degli strumenti e il gioco sono solo in romeno."
+          "limite": "Gli strumenti sono modelli didattici semplificati, ispirati al tema o al genere di ogni opera. Non riproducono le opere, che non sono state lette. Solo 3 strumenti su 70 sono stati confrontati con una fonte (criteri di convergenza, termini processuali, braille romeno); nessuno è stato verificato dall'autore dell'opera. Ogni strumento mostra il suo livello di fiducia. La navigazione, i nomi e il contenuto degli strumenti e la presentazione sono in 27 lingue; i testi calcolati durante l'uso di uno strumento e il gioco sono solo in romeno."
         },
         "es": {
-          "limite": "Las herramientas son modelos didácticos simplificados, inspirados en el tema o el género de cada obra. No reproducen las obras, que no se han leído. Solo 3 de las 70 herramientas se compararon con una fuente (criterios de convergencia, plazos procesales, braille rumano); ninguna fue verificada por el autor de la obra. Cada herramienta muestra su nivel de confianza. La navegación, los nombres de las herramientas y la presentación están en 27 idiomas, pero el contenido de las herramientas y el juego solo están en rumano."
+          "limite": "Las herramientas son modelos didácticos simplificados, inspirados en el tema o el género de cada obra. No reproducen las obras, que no se han leído. Solo 3 de las 70 herramientas se compararon con una fuente (criterios de convergencia, plazos procesales, braille rumano); ninguna fue verificada por el autor de la obra. Cada herramienta muestra su nivel de confianza. La navegación, los nombres y el contenido de las herramientas y la presentación están en 27 idiomas; los textos calculados durante el uso de una herramienta y el juego solo están en rumano."
         },
         "pt": {
-          "limite": "As ferramentas são modelos didáticos simplificados, inspirados no tema ou no género de cada obra. Não reproduzem as obras, que não foram lidas. Apenas 3 das 70 ferramentas foram comparadas com uma fonte (critérios de convergência, prazos processuais, braille romeno); nenhuma foi verificada pelo autor da obra. Cada ferramenta mostra o seu nível de confiança. A navegação, os nomes das ferramentas e a apresentação estão em 27 línguas, mas o conteúdo das ferramentas e o jogo só estão em romeno."
+          "limite": "As ferramentas são modelos didáticos simplificados, inspirados no tema ou no género de cada obra. Não reproduzem as obras, que não foram lidas. Apenas 3 das 70 ferramentas foram comparadas com uma fonte (critérios de convergência, prazos processuais, braille romeno); nenhuma foi verificada pelo autor da obra. Cada ferramenta mostra o seu nível de confiança. A navegação, os nomes e o conteúdo das ferramentas e a apresentação estão em 27 línguas; os textos calculados durante o uso de uma ferramenta e o jogo só estão em romeno."
         },
         "de": {
-          "limite": "Die Werkzeuge sind vereinfachte Lehrmodelle, angeregt vom Thema oder der Gattung jeder Arbeit. Sie geben die Arbeiten nicht wieder; diese wurden nicht gelesen. Nur 3 von 70 Werkzeugen wurden mit einer Quelle verglichen (Konvergenzkriterien, Verfahrensfristen, rumänische Brailleschrift); keines wurde vom Autor der Arbeit geprüft. Jedes Werkzeug zeigt seine Vertrauensstufe. Navigation, Werkzeugnamen und Präsentation gibt es in 27 Sprachen, der Inhalt der Werkzeuge und das Spiel nur auf Rumänisch."
+          "limite": "Die Werkzeuge sind vereinfachte Lehrmodelle, angeregt vom Thema oder der Gattung jeder Arbeit. Sie geben die Arbeiten nicht wieder; diese wurden nicht gelesen. Nur 3 von 70 Werkzeugen wurden mit einer Quelle verglichen (Konvergenzkriterien, Verfahrensfristen, rumänische Brailleschrift); keines wurde vom Autor der Arbeit geprüft. Jedes Werkzeug zeigt seine Vertrauensstufe. Navigation, Werkzeugnamen, Werkzeuginhalte und Präsentation gibt es in 27 Sprachen; während der Nutzung berechnete Texte und das Spiel nur auf Rumänisch."
         },
         "hu": {
-          "limite": "Az eszközök egyszerűsített oktatási modellek, amelyeket az egyes munkák témája vagy műfaja ihletett. Nem adják vissza a munkákat, amelyeket nem olvastunk el. A 70 eszközből csak 3-at vetettünk össze forrással (konvergenciakritériumok, eljárási határidők, román Braille-írás); egyiket sem ellenőrizte a munka szerzője. Minden eszköz megmutatja a megbízhatósági szintjét. A navigáció, az eszközök nevei és a bemutató 27 nyelven érhető el, de az eszközök tartalma és a játék csak románul."
+          "limite": "Az eszközök egyszerűsített oktatási modellek, amelyeket az egyes munkák témája vagy műfaja ihletett. Nem adják vissza a munkákat, amelyeket nem olvastunk el. A 70 eszközből csak 3-at vetettünk össze forrással (konvergenciakritériumok, eljárási határidők, román Braille-írás); egyiket sem ellenőrizte a munka szerzője. Minden eszköz megmutatja a megbízhatósági szintjét. A navigáció, az eszközök nevei és tartalma, valamint a bemutató 27 nyelven érhető el; a használat közben számolt szövegek és a játék csak románul."
         }
       }
     }
