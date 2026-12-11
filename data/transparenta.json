@@ -1862,6 +1862,17 @@
    "score": 9,
    "hm": 0,
    "l": 4
+  },
+  {
+   "key": "COMANDOR",
+   "ver": "0.33.0",
+   "off": "full",
+   "langs": 27,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null,
+   "ext": true
   }
  ],
  "a8": {
@@ -2231,9 +2242,9 @@
  },
  "health": {
   "date": "2026-12-11",
-  "apps": 168,
+  "apps": 169,
   "relations": {
-   "withRelation": 142,
+   "withRelation": 143,
    "orphans": [
     "ACORDAJ",
     "API-fara-frontiere",
@@ -2262,12 +2273,12 @@
     "VERTIJ",
     "VNTV"
    ],
-   "pairs": 145,
+   "pairs": 148,
    "flows": 4,
    "flowApps": 16
   },
   "coverage": {
-   "full8": 165,
+   "full8": 166,
    "partial": 1,
    "single": 2,
    "native": 26,
@@ -2295,8 +2306,8 @@
   },
   "age": {
    "ref": "2026-12-11",
-   "fresh7": 3,
-   "fresh30": 167,
+   "fresh7": 4,
+   "fresh30": 168,
    "stale30": 1,
    "stale90": 0,
    "oldest": "OSATURA (31)"
@@ -2314,7 +2325,7 @@
    "healthFile": "2026-12-07"
   },
   "versions": {
-   "cards": 168,
+   "cards": 169,
    "measured": 138,
    "behind": [
     "ACORDAJ",
@@ -2460,6 +2471,7 @@
     "ANTENA",
     "ARBITRU",
     "ASTROLABIU",
+    "COMANDOR",
     "CUANTOR",
     "CUPLAJ",
     "CartaColibri",

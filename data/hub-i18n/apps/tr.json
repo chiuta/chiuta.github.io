@@ -1298,6 +1298,14 @@
    ],
    "line": "Tamamen matematikle çizilmiş bir uzayda, doğrudan tarayıcında, turu 13 kilometrelik bir yarış. Tek dosya; kurulum, hesap ve reklam yok.",
    "detail": "On bir fraktal dünyadan geçen hız treni. Tamamen matematikle çizilmiş bir uzayda, doğrudan tarayıcında, turu 13 kilometrelik bir yarış. Tek dosya; kurulum, hesap ve reklam yok."
+  },
+  "COMANDOR": {
+   "tags": [
+    "rol yapma",
+    "Apache-2.0"
+   ],
+   "line": "Tüm bir salon için bir rol yapma gecesi; çevrimdışı çalışan tek bir HTML dosyasında. Karanlık bir hücrede başlar ve adım adım açılır: beş aşamalı 3B bir prolog, birinci şahıs bir labirent, savaşlar, bir kart turnuvası, kâğıt minyatürler ve 1001 insan dışı tür. Alfa; denge gerçek masalardan değil, otomatik oyundan gelir.",
+   "detail": "Çok masalı masaüstü etkinliği: otomatik 4–5 kişilik masalar, ortak savunma, alarm ve tasmayla üç perde, kod, QR veya sesle raporlar, izleyici oyları, yazdırılabilir kâğıt set, sekiz arayüz dili ve ondokuz dil paketi. Her şey tarayıcıda fraktallardan çizilir; hiçbir yere hiçbir şey gönderilmez."
   }
  }
 }

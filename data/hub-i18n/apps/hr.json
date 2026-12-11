@@ -1298,6 +1298,14 @@
    ],
    "line": "Vožnja od 13 kilometara po krugu kroz prostor koji u cijelosti crta matematika, izravno u tvom pregledniku. Jedna datoteka, bez instalacije, bez računa, bez reklama.",
    "detail": "Tobogan kroz jedanaest fraktalnih svjetova. Vožnja od 13 kilometara po krugu kroz prostor koji u cijelosti crta matematika, izravno u tvom pregledniku. Jedna datoteka, bez instalacije, bez računa, bez reklama."
+  },
+  "COMANDOR": {
+   "tags": [
+    "igra uloga",
+    "Apache-2.0"
+   ],
+   "line": "Noć igre uloga za cijelu dvoranu, u jednoj HTML datoteci koja radi izvan mreže. Počinje u mračnoj ćeliji i otvara se korak po korak: 3D prolog u pet faza, labirint iz prvog lica, bitke, kartaški turnir, papirnate minijature i 1001 nehumana vrsta. Alfa; ravnoteža dolazi iz automatske igre, a ne sa stvarnih stolova.",
+   "detail": "Događaj za više stolova: automatski stolovi od 4–5, tri čina sa zajedničkom stražom, uzbunom i povocem, izvješća kodom, QR-om ili zvukom, glasovi publike, papirnati komplet za ispis, osam jezika sučelja plus devetnaest jezičnih paketa. Sve se crta iz fraktala u pregledniku; ništa se nikamo ne šalje."
   }
  }
 }

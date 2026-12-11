@@ -1470,6 +1470,21 @@
       "TURNIR",
       "proiector-fara-frontiere",
       "ambele folosesc telefoanele participanților din jurul unui ecran comun dintr-o încăpere: proiector-fara-frontiere pentru prezentări, TURNIR pentru tabloul, scorurile și pronosticurile unui turneu"
+    ],
+    [
+      "COMANDOR",
+      "NOMIA",
+      "același catalog de 1001 inteligențe non-umane: NOMIA îl descrie ca protocol de contact, COMANDOR îl pune la masa de joc"
+    ],
+    [
+      "COMANDOR",
+      "PolyTabletop",
+      "două feluri de joc la masă: o colecție de jocuri clasice și o seară de joc de rol cu mai multe mese, ambele clean-room"
+    ],
+    [
+      "COMANDOR",
+      "Zaruri-fara-frontiere",
+      "zarurile unei seri de joc de rol: una le aruncă și le explică, cealaltă conduce seara care le folosește"
     ]
   ],
   "apps": {
@@ -6879,6 +6894,35 @@
         }
       },
       "status": "experimental"
+    },
+    "COMANDOR": {
+      "status": "alpha",
+      "fisa": {
+        "ro": {
+          "limite": "Versiune alpha (0.x): cifrele de echilibru vin din joc automat, niciun grup real nu a jucat-o încă. Funcțiile cu microfon, cameră, voce și vibrații depind de telefon și nu au fost încercate într-o sală. Interfața e completă în 8 limbi; celelalte 19 sunt pachete traduse cu IA, nerevizuite de vorbitori nativi. Nu poartă kitul comun al portofoliului (fără dialogul „Transparență”, fără CSP strict, fără plicul .fff.json). „COMANDOR” este un nume de lucru."
+        },
+        "en": {
+          "limite": "Alpha (0.x): balance numbers come from automated play; no real group has played it yet. Microphone, camera, speech and vibration features depend on the phone and have not been tried in a hall. The interface is complete in 8 languages; the other 19 are AI-translated packs not reviewed by native speakers. It does not carry the portfolio's shared kit (no “Transparency” dialog, no strict CSP, no .fff.json envelope). “COMANDOR” is a working name."
+        },
+        "fr": {
+          "limite": "Version alpha (0.x) : les chiffres d'équilibre viennent de parties automatiques ; aucun vrai groupe n'y a encore joué. Les fonctions micro, caméra, voix et vibration dépendent du téléphone et n'ont pas été essayées dans une salle. L'interface est complète en 8 langues ; les 19 autres sont des packs traduits par IA, non relus par des locuteurs natifs. Elle ne porte pas le kit commun du portefeuille (pas de dialogue « Transparence », pas de CSP strict, pas d'enveloppe .fff.json). « COMANDOR » est un nom de travail."
+        },
+        "it": {
+          "limite": "Versione alpha (0.x): i numeri di bilanciamento vengono da partite automatiche; nessun gruppo reale ci ha ancora giocato. Le funzioni con microfono, fotocamera, voce e vibrazione dipendono dal telefono e non sono state provate in una sala. L'interfaccia è completa in 8 lingue; le altre 19 sono pacchetti tradotti con IA, non rivisti da madrelingua. Non porta il kit comune del portafoglio (niente dialogo «Trasparenza», niente CSP rigido, niente busta .fff.json). «COMANDOR» è un nome di lavoro."
+        },
+        "es": {
+          "limite": "Versión alpha (0.x): las cifras de equilibrio proceden de partidas automáticas; ningún grupo real ha jugado todavía. Las funciones de micrófono, cámara, voz y vibración dependen del teléfono y no se han probado en una sala. La interfaz está completa en 8 idiomas; los otros 19 son paquetes traducidos con IA, sin revisar por hablantes nativos. No lleva el kit común del portafolio (sin diálogo «Transparencia», sin CSP estricto, sin sobre .fff.json). «COMANDOR» es un nombre de trabajo."
+        },
+        "pt": {
+          "limite": "Versão alpha (0.x): os números de equilíbrio vêm de jogo automático; nenhum grupo real a jogou ainda. As funções de microfone, câmara, voz e vibração dependem do telemóvel e não foram experimentadas numa sala. A interface está completa em 8 línguas; as outras 19 são pacotes traduzidos com IA, não revistos por falantes nativos. Não traz o kit comum do portefólio (sem diálogo «Transparência», sem CSP estrito, sem envelope .fff.json). «COMANDOR» é um nome de trabalho."
+        },
+        "de": {
+          "limite": "Alpha (0.x): Die Balance-Zahlen stammen aus automatischem Spiel; keine echte Gruppe hat es bisher gespielt. Mikrofon-, Kamera-, Sprach- und Vibrationsfunktionen hängen vom Telefon ab und wurden nicht in einem Saal erprobt. Die Oberfläche ist in 8 Sprachen vollständig; die übrigen 19 sind KI-übersetzte Pakete ohne muttersprachliche Prüfung. Es trägt nicht das gemeinsame Kit des Portfolios (kein „Transparenz“-Dialog, keine strikte CSP, kein .fff.json-Umschlag). „COMANDOR“ ist ein Arbeitstitel."
+        },
+        "hu": {
+          "limite": "Alfa (0.x): az egyensúly számai gépi játékból származnak; valódi csoport még nem játszott vele. A mikrofont, kamerát, beszédet és rezgést használó funkciók a telefontól függenek, és teremben nem próbáltuk ki őket. A felület 8 nyelven teljes; a másik 19 MI-fordítású csomag, amelyet nem nézett át anyanyelvi beszélő. Nem hordozza a portfólió közös készletét (nincs „Átláthatóság” párbeszéd, nincs szigorú CSP, nincs .fff.json boríték). A „COMANDOR” munkacím."
+        }
+      }
     }
   },
   "dataSources": {

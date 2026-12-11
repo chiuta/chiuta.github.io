@@ -10,13 +10,13 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 192,
+  "apps": 193,
   "ok": 4,
-  "warn": 188,
+  "warn": 189,
   "fail": 0,
   "smoke": {
    "ok": 182,
-   "warn": 10,
+   "warn": 11,
    "fail": 0,
    "missing": 0
   }
@@ -9607,6 +9607,29 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
+   }
+  },
+  "COMANDOR": {
+   "file": "index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "gap (flex)",
+    "dvh/svh/lvh",
+    "clamp()/min()/max()",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "warn",
+    "newErrors": 0,
+    "nativeErrors": 1,
+    "legacyErrors": 1
    }
   }
  }

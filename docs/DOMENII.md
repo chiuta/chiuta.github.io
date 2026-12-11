@@ -5,9 +5,9 @@
 
 ## Pe scurt
 
-- Aplicații în catalog: **168** (168 în depozite proprii, 0 în `apps/` din hub).
+- Aplicații în catalog: **169** (169 în depozite proprii, 0 în `apps/` din hub).
 - Cu **origine proprie** (CNAME `<slug>.chiuta.ro`): **168**.
-- Pe **origine partajată** `chiuta.ro`: **0** (0 aplicații din hub + 0 depozit(e) fără CNAME).
+- Pe **origine partajată** `chiuta.ro`: **1** (0 aplicații din hub + 1 depozit(e) fără CNAME: COMANDOR).
 - De mutat pe origine proprie (sensibile, din hub): **0** cu prioritate 1 (), **0** cu prioritate 2 ().
 
 ## De ce contează originea
@@ -24,6 +24,8 @@ Rezolvarea gratuită pe GitHub Pages: fiecare depozit își primește propriul s
 Celelalte aplicații din hub () nu păstrează date personale sau secrete; pot rămâne pe origine partajată, dar ar urma același traseu dacă se schimbă acest lucru.
 
 Deja pe origine proprie și sensibile (corect): AcademiSearch (cheie în sessionStorage); TranslateHub (cheie în sessionStorage); VaultCrypt (seif criptat); Nexus-fara-frontiere (chei API pentru modele AI); PromptVault (seif de prompturi); Constelar (cheie API în clar în localStorage (confirmat la audit)).
+
+Depozite fără CNAME (origine partajată cu hub-ul, de aliniat la convenție): COMANDOR → `comandor.chiuta.ro`.
 
 ## Pași exacți: DNS și verificarea domeniului chiuta.ro
 
@@ -77,7 +79,7 @@ Datele din `localStorage`/`IndexedDB` **nu se mută singure**: noua origine porn
 
 ## Verificare
 
-Stare verificată în Etapa 7 (consolidare): 168 din 168 depozite au CNAME `<slug>.chiuta.ro` și nicio aplicație nu e pe origine partajată (fiecare își păstrează `localStorage`/IndexedDB separat). Ce NU s-a putut verifica din mediul de lucru: rezolvarea DNS (`--dns` dă ENOTFOUND din spatele proxy-ului) și starea GitHub Pages „live”; acestea rămân de confirmat de pe o rețea cu DNS public.
+Stare verificată în Etapa 7 (consolidare): 168 din 169 depozite au CNAME `<slug>.chiuta.ro` și nicio aplicație nu e pe origine partajată (fiecare își păstrează `localStorage`/IndexedDB separat). Ce NU s-a putut verifica din mediul de lucru: rezolvarea DNS (`--dns` dă ENOTFOUND din spatele proxy-ului) și starea GitHub Pages „live”; acestea rămân de confirmat de pe o rețea cu DNS public.
 
 ```
 node tools/cname-inventory.mjs --check   # documentul corespunde depozitelor de pe disc
@@ -204,6 +206,7 @@ node tools/cname-inventory.mjs --dns     # informativ: interoghează DNS-ul publ
 | Gospodar | depozit | `gospodar.chiuta.ro` | proprie: https://gospodar.chiuta.ro/ | da, dar deja pe origine proprie |  |
 | Orar | depozit | `orar.chiuta.ro` | proprie: https://orar.chiuta.ro/ | da, dar deja pe origine proprie |  |
 | PatruZeci | depozit | `patruzeci.chiuta.ro` | proprie: https://patruzeci.chiuta.ro/ | — |  |
+| COMANDOR | depozit | — | partajată: https://chiuta.ro/COMANDOR/ (proiect fără CNAME, aceeași origine cu hub-ul) | — | fără CNAME; propus `comandor.chiuta.ro` |
 | Belot-fara-frontiere | depozit | `belot-fara-frontiere.chiuta.ro` | proprie: https://belot-fara-frontiere.chiuta.ro/ | — |  |
 | Carti-de-joc-fara-frontiere | depozit | `carti-de-joc-fara-frontiere.chiuta.ro` | proprie: https://carti-de-joc-fara-frontiere.chiuta.ro/ | — |  |
 | Dame-fara-frontiere | depozit | `dame-fara-frontiere.chiuta.ro` | proprie: https://dame-fara-frontiere.chiuta.ro/ | — |  |

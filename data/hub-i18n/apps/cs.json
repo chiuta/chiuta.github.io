@@ -1298,6 +1298,14 @@
    ],
    "line": "Jízda dlouhá 13 kilometrů na kolo prostorem, který celý nakreslila matematika, přímo v prohlížeči. Jediný soubor, bez instalace, bez účtů, bez reklam.",
    "detail": "Horská dráha jedenácti fraktálními světy. Jízda dlouhá 13 kilometrů na kolo prostorem, který celý nakreslila matematika, přímo v prohlížeči. Jediný soubor, bez instalace, bez účtů, bez reklam."
+  },
+  "COMANDOR": {
+   "tags": [
+    "hra na hrdiny",
+    "Apache-2.0"
+   ],
+   "line": "Noc hry na hrdiny pro celý sál, v jednom souboru HTML, který běží offline. Začíná v temné cele a otevírá se krok za krokem: pětifázový 3D prolog, labyrint z první osoby, bitvy, karetní turnaj, papírové miniatury a 1001 nelidských druhů. Alfa; vyváženost vychází z automatické hry, ne ze skutečných stolů.",
+   "detail": "Vícestolová stolní událost: automatické stoly po 4–5, tři dějství se sdílenou stráží, poplachem a vodítkem, hlášení kódem, QR nebo zvukem, hlasy publika, tisknutelná papírová sada, osm jazyků rozhraní plus devatenáct jazykových balíčků. Vše se kreslí z fraktálů v prohlížeči; nic se nikam neodesílá."
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 792,
+ "count": 795,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -2027,6 +2027,30 @@
    "reasons": [
     "topic:workshop"
    ]
+  },
+  {
+   "a": "COMANDOR",
+   "b": "NOMIA",
+   "reasons": [
+    "pair"
+   ],
+   "why": "același catalog de 1001 inteligențe non-umane: NOMIA îl descrie ca protocol de contact, COMANDOR îl pune la masa de joc"
+  },
+  {
+   "a": "COMANDOR",
+   "b": "PolyTabletop",
+   "reasons": [
+    "pair"
+   ],
+   "why": "două feluri de joc la masă: o colecție de jocuri clasice și o seară de joc de rol cu mai multe mese, ambele clean-room"
+  },
+  {
+   "a": "COMANDOR",
+   "b": "Zaruri-fara-frontiere",
+   "reasons": [
+    "pair"
+   ],
+   "why": "zarurile unei seri de joc de rol: una le aruncă și le explică, cealaltă conduce seara care le folosește"
   },
   {
    "a": "Constelar",
