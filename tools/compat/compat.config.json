@@ -29,6 +29,10 @@
     "VERTIJ": {
       "syntax": true,
       "because": "pagina de prezentare nu are stratul fff-compat; folosește IntersectionObserver, navigator.share și navigator.clipboard doar după verificarea existenței lor, iar aplicația propriu-zisă (vertij.html) este un shader WebGL care cere oricum un browser modern"
+    },
+    "PELICULA": {
+      "syntax": true,
+      "because": "pagina de prezentare nu are stratul fff-compat; singurul API fără strat este navigator.clipboard, apelat doar la clic pe butonul „copiază” și învelit în try/catch (site/build.py, linia 197), deci pe browsere vechi se pierde doar copierea, nu pagina"
     }
   },
   "$exceptions": "Excepții per aplicație: «syntax»: true ignoră erorile de sintaxă ale auditului (fals pozitive verificate); «manual»: [tipuri] recunoaște ca rezolvate manual notele codemodului de acest tip; «because» este obligatoriu.",
@@ -91,6 +95,9 @@
       "site-carta/index.html"
     ],
     "CUANTOR": [
+      "site/index.html"
+    ],
+    "PELICULA": [
       "site/index.html"
     ],
     "PolyArcade": [

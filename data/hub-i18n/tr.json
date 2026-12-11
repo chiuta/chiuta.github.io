@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: yerel motorlar ve araçlar",
-   "intro": "Rust ile yazılmış programlar, HTML dosyası değil: OSATURA (2D animasyon motoru, alpha), VERIGA (bağlantı denetleyicisi), LegatorOCR (taramalar → aranabilir PDF, sürüm 0.x), PORUMBEL (telefon fotoğrafları bilgisayarınıza) ve devam eden çalışmalar MARTOR ile EXIF-CURAT."
+   "intro": "Rust ile yazılmış programlar, HTML dosyası değil: OSATURA (2D animasyon motoru, alpha), VERIGA (bağlantı denetleyicisi), LegatorOCR (taramalar → aranabilir PDF, sürüm 0.x), PELICULA (ekran kaydedici), PORUMBEL (telefon fotoğrafları bilgisayarınıza) ve devam eden çalışmalar MARTOR ile EXIF-CURAT."
   },
   "verificare": {
    "title": "Doğrulama, kaynaklar ve web izleri",

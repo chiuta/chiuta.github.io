@@ -1227,6 +1227,14 @@
    "line": "29 pôvodných logických a arkádových hier v 17 rodinách, ktoré sa hrajú v prehliadači z jedinej stránky HTML fungujúcej aj bez internetu. Napísané v Ruste a skompilované do WebAssembly, bez externých závislostí.",
    "detail": "Zbierka pôvodných hier napísaná od nuly (clean-room) v Ruste a skompilovaná do WebAssembly: 29 hier v 17 rodinách. Hrá sa v prehliadači, z jedinej stránky HTML, ktorá neposiela požiadavky tretím stranám, alebo v termináli. Každá partia vychádza zo semienka, takže ju možno presne zopakovať; výsledok sa zdieľa ako odkaz alebo QR kód a overuje sa prehraním. Denná výzva, vysvetlené nápovede, zobrazenie 2D a 3D. Rozhranie úplné v 27 jazykoch; verzia 0.30; licencia Apache-2.0."
   },
+  "PELICULA": {
+   "tags": [
+    "záznam obrazovky",
+    "Rust"
+   ],
+   "line": "Záznamník obrazovky, ktorý strihá pauzy, zakrýva citlivé údaje, približuje pri každom kliknutí a z nahraného píše návody krok za krokom, to všetko lokálne. Napísané v Ruste, bez účtu a bez telemetrie.",
+   "detail": "Záznamník obrazovky napísaný od nuly (clean-room) v Ruste. Nahráva obrazovku, zvuk a kliknutia; strihá pauzy, delí klip na kapitoly, upravuje ho pre sociálne siete (9:16, 1:1, 4:5) alebo ho komprimuje na cieľovú veľkosť. Citlivé údaje (e-mail, karty, IBAN, kľúče) automaticky zakrýva pomocou OCR ešte predtým, než sa dostanú na disk, a pri každom kliknutí približuje. Z nahraných kliknutí a klávesov vytvára návody krok za krokom (HTML alebo Markdown), s kontrolou, verziami reťazenými hashmi, balíkom SCORM, testom a interaktívnou ukážkou; rozprávanie a zvukový opis s lokálnym hlasom, titulky vo viacerých jazykoch. Podpísaný pôvod (a manifest C2PA), zapečatený reťazec blokov, priamy prenos pomocou lístka, bez servera. Všetko beží lokálne: bez účtu, bez telemetrie. Rozhranie, pomocník v príkazovom riadku, návody a prezentačná stránka v 27 jazykoch (s pomocou AI, bez kontroly rodenými hovorcami); verzia 0.1.0-alpha.6; licencia Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "súkromie",

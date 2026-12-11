@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 804,
+ "count": 813,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -3077,6 +3077,15 @@
   },
   {
    "a": "EXIF-CURAT",
+   "b": "PELICULA",
+   "reasons": [
+    "topic:rust",
+    "pair"
+   ],
+   "why": "două unelte native în Rust care protejează ce publici: PELICULA acoperă datele sensibile din înregistrări, EXIF-CURAT curăță metadatele pozelor"
+  },
+  {
+   "a": "EXIF-CURAT",
    "b": "PolyArcade",
    "reasons": [
     "topic:rust"
@@ -4144,6 +4153,15 @@
   },
   {
    "a": "LegatorOCR",
+   "b": "PELICULA",
+   "reasons": [
+    "topic:rust",
+    "pair"
+   ],
+   "why": "două unelte native scrise de la zero (clean-room) în Rust, care lucrează local: PELICULA înregistrează ecranul, LegatorOCR transformă scanările în PDF cu text căutabil"
+  },
+  {
+   "a": "LegatorOCR",
    "b": "PolyArcade",
    "reasons": [
     "topic:rust"
@@ -4906,6 +4924,13 @@
   },
   {
    "a": "OSATURA",
+   "b": "PELICULA",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "OSATURA",
    "b": "PolyArcade",
    "reasons": [
     "topic:rust"
@@ -4985,6 +5010,48 @@
     "pair"
    ],
    "why": "două fețe ale întreținerii unui site: răspunde? și ce linkuri sunt stricate?"
+  },
+  {
+   "a": "PELICULA",
+   "b": "colibri-companion",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PELICULA",
+   "b": "PolyArcade",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PELICULA",
+   "b": "PORUMBEL",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PELICULA",
+   "b": "TEZAUR",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PELICULA",
+   "b": "TurboCursa",
+   "reasons": [
+    "topic:rust"
+   ]
+  },
+  {
+   "a": "PELICULA",
+   "b": "VERIGA",
+   "reasons": [
+    "topic:rust"
+   ]
   },
   {
    "a": "Pendulul",

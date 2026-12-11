@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: natywne silniki i narzędzia",
-   "intro": "Programy napisane w Rust, nie pliki HTML: OSATURA (silnik animacji 2D, alfa), VERIGA (sprawdzacz linków), LegatorOCR (skany → przeszukiwalny PDF, wersja 0.x), PORUMBEL (zdjęcia z telefonu na komputer) oraz prace w toku MARTOR i EXIF-CURAT."
+   "intro": "Programy napisane w Rust, nie pliki HTML: OSATURA (silnik animacji 2D, alfa), VERIGA (sprawdzacz linków), LegatorOCR (skany → przeszukiwalny PDF, wersja 0.x), PELICULA (rejestrator ekranu), PORUMBEL (zdjęcia z telefonu na komputer) oraz prace w toku MARTOR i EXIF-CURAT."
   },
   "verificare": {
    "title": "Weryfikacja, źródła i ślady w sieci",

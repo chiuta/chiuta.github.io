@@ -1227,6 +1227,14 @@
    "line": "17 ailede 29 özgün mantıq ve arkada oyunı; internetsiz de çalışqan tek bir HTML saifesinden brauzerde oynalır. Rust tilinde yazıldı ve WebAssembly-ge derlendi, tış bağlılıqları yoq.",
    "detail": "Rust tilinde sıfırdan (clean-room) yazılğan ve WebAssembly-ge derlengen özgün oyunlar toplamı: 17 ailede 29 oyun. Üçünci taraflarğa soratma yibermegen tek bir HTML saifesinden brauzerde ya da terminalda oynalır. Er bir oyun bir urluqtan başlana, şunıñ içün aynı şekilde tekrarlanıp ola; netice bağlantı ya da QR kodu olaraq paylaşıla ve yañıdan oynatıp teşkerile. Künlük vazife, añlatılğan işaretler, 2D ve 3D körüniş. İnterfeys 27 tilde tolu; versiya 0.30; Apache-2.0 litsenziyası."
   },
+  "PELICULA": {
+   "tags": [
+    "ekran yazması",
+    "Rust"
+   ],
+   "line": "Toqtamalarnı kesken, hassas malümatnı yapqan, er bir basuvda yaqınlaştırğan ve yazılğandan adım-adım qılavuzlar yazğan ekran yazıcısı, er şey yerli. Rust tilinde yazıldı, hesapsız ve telemetriyasız.",
+   "detail": "Rust tilinde sıfırdan (clean-room) yazılğan ekran yazıcısı. Ekrannı, sesni ve basuvlarnı yaza; toqtamalarnı keser, klipni bölümlerge böler, ictimaiy tarmaqlar içün (9:16, 1:1, 4:5) yañıdan tertipleyr yaki maqsat ölçüsine qadar sıqışdıra. Hassas malümatnı (e-poçta, kartalar, IBAN, açqıçlar) OCR ile, diskke yetmesinden evel, özü yapa ve er bir basuvda yaqınlaştıra. Yazılğan basuvlardan ve tuşlardan adım-adım qılavuzlar (HTML yaki Markdown) çıqara; tekşerüv, hash'lerle bağlanğan versiyalar, SCORM paketi, test ve interaktiv körsetüv; yerli ses ile hikâye ve sesli tasvir, bir qaç tilde subtitrler. Imzalanğan çıqış (ve C2PA manifesti), mühürlengen blok zinciri, bilet ile doğrudan aktarım, serversiz. Er şey yerli çalışa: hesapsız, telemetriyasız. Interfeys, komanda satırı yardımı, qılavuzlar ve tanıtma saifesi 27 tilde (YZ yardımı ile, ana tilli qonuşqanlar tarafından tekşerilmegen); versiya 0.1.0-alpha.6; Apache-2.0 litsenziyası."
+  },
   "STRAJA": {
    "tags": [
     "mahremiyet",

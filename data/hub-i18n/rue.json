@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: натівны двиґуны і інштрументы",
-   "intro": "Програмы, написаны на Rust, не файлы HTML: OSATURA (двиґун 2D анімації, alpha), VERIGA (перевіряч посилань), LegatorOCR (скены → PDF з пошуком, версія 0.x), PORUMBEL (фото з телефона на ваш компютер) і розроблёваны MARTOR і EXIF-CURAT."
+   "intro": "Програмы, написаны на Rust, не файлы HTML: OSATURA (двиґун 2D анімації, alpha), VERIGA (перевіряч посилань), LegatorOCR (скены → PDF з пошуком, версія 0.x), PELICULA (запис екрана), PORUMBEL (фото з телефона на ваш компютер) і розроблёваны MARTOR і EXIF-CURAT."
   },
   "verificare": {
    "title": "Перевірьованя, жрідла і слїды в веб",

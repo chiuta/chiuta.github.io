@@ -1227,6 +1227,14 @@
    "line": "29 ludi proprii logici et arcadici in 17 familiis, qui in navigatro ex una pagina HTML luduntur, quae etiam sine interreti operatur. Lingua Rust scriptum et in WebAssembly compilatum, sine dependentiis externis.",
    "detail": "Collectio ludorum propriorum ab initio (clean-room) lingua Rust scripta et in WebAssembly compilata: 29 ludi in 17 familiis. Luditur in navigatro, ex una pagina HTML quae nullas petitiones ad tertios mittit, aut in terminali. Quisque ludus e semine oritur, itaque eodem modo repeti potest; exitus ut nexus vel signum QR communicatur et relusu probatur. Provocatio cotidiana, indicia explicata, aspectus 2D et 3D. Interfacies plena in 27 linguis; versio 0.30; licentia Apache-2.0."
   },
+  "PELICULA": {
+   "tags": [
+    "captio tabulae",
+    "Rust"
+   ],
+   "line": "Instrumentum quod tabulam recipit, pausas secat, data sensitiva obtegit, ad omnem pulsum propius ostendit et ex recepto praecepta gradatim scribit, omnia localiter. Lingua Rust scriptum, sine ratione et sine telemetria.",
+   "detail": "Instrumentum tabulae recipiendae ab initio (clean-room) lingua Rust scriptum. Tabulam, sonum et pulsus recipit; pausas secat, fragmentum in capita dividit, ad retia socialia (9:16, 1:1, 4:5) reformat aut ad magnitudinem propositam comprimit. Data sensitiva (epistulam electronicam, cartas, IBAN, claves) per OCR sponte obtegit, etiam antequam ad discum perveniunt, et ad omnem pulsum propius ostendit. Ex pulsibus et clavibus receptis praecepta gradatim (HTML aut Markdown) conficit, cum verificatione, versionibus hashibus catenatis, fasciculo SCORM, quaestionario et demonstratione interactiva; narrationem et descriptionem sonoram voce locali, subtitulos pluribus linguis. Origo signata (et manifestum C2PA), catena impedimentorum signata, translatio directa per tesseram, sine servitore. Omnia localiter fiunt: sine ratione, sine telemetria. Interfacies, auxilium lineae mandatorum, praecepta et pagina praesentationis in 27 linguis (ope intellegentiae artificialis, a loquentibus nativis non recognita); versio 0.1.0-alpha.6; licentia Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "secretum",

@@ -172,7 +172,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
   ok(info.variantsVisible === 0 && info.nAll - info.nLive === 3, 'variantele Universului Observabil trebuie ascunse (3)');
   ok(info.noBadges.length === 0, 'fără insigne/fișă: ' + info.noBadges.join(', '));
   ok(info.osCat === 'rust' && info.osSection === 'rust' && info.osStatus === 'alpha', 'OSATURA nu e în secțiunea Rust: ' + JSON.stringify([info.osCat, info.osSection, info.osStatus]));
-  ok(info.rustCards === 'OSATURA,VERIGA,LegatorOCR,PORUMBEL,MARTOR,EXIF-CURAT', 'secțiunea Rust: ' + info.rustCards);
+  ok(info.rustCards === 'OSATURA,VERIGA,LegatorOCR,PELICULA,PORUMBEL,MARTOR,EXIF-CURAT', 'secțiunea Rust: ' + info.rustCards);
   // ordinea cerută de autor: aplicații mobile, extensii, Rust, apoi categoriile single-file HTML
   ok(info.groupOrder.startsWith('mobil,extensii,rust,rust-ai,rust-jocuri,rust-stiinta,'), 'ordinea grupurilor: ' + info.groupOrder);
   ok(info.groups.mobil === 'STRAJA,CUPLAJ,LUSTRUM' && info.groups.extensii === 'Claritas,TEZAUR,ERATA', 'mobil/extensii: ' + JSON.stringify(info.groups));
@@ -180,7 +180,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
   ok(info.nativeOutside === '' && info.htmlInNative === '', 'programe native în afara primelor grupuri: [' + info.nativeOutside + '] / aplicații HTML în ele: [' + info.htmlInNative + ']');
   ok(info.uoVariantLinks.length === 3 && info.uoVariantLinks.every((u) => /Universul-Observabil-[123]D\/?$/.test(u)), 'fișa hub-ului nu listează cele 3 variante: ' + info.uoVariantLinks.join(','));
   ok(info.shots === 0, 'nu trebuie să existe capturi dacă nu sunt declarate');
-  ok([...info.statuses.alpha].sort().join() === 'ANTENA,ARBITRU,ASTROLABIU,COMANDOR,CUANTOR,CartaColibri,ECOGRAMA,ERATA,EXIF-CURAT,GENEZA,GERMEN,LUSTRUM,LegatorOCR,MARTOR,NEAMURI,OSATURA,PORUMBEL,PolyArcade,PolyTabletop,TACTIL,TEZAUR,TURNIR,atelier-verificare,balanta,calendarium,colibri-companion,ecou-spectral-rs,glosar,graiul,indicativ-international,proiector-fara-frontiere,regula,vietar-packs' && [...info.statuses.experimental].sort().join() === 'CUPLAJ,Provenienta,STENOGRAMA,VERTIJ' && info.statuses.stable.length > 100, 'stări: ' + JSON.stringify(info.statuses).slice(0, 200));
+  ok([...info.statuses.alpha].sort().join() === 'ANTENA,ARBITRU,ASTROLABIU,COMANDOR,CUANTOR,CartaColibri,ECOGRAMA,ERATA,EXIF-CURAT,GENEZA,GERMEN,LUSTRUM,LegatorOCR,MARTOR,NEAMURI,OSATURA,PELICULA,PORUMBEL,PolyArcade,PolyTabletop,TACTIL,TEZAUR,TURNIR,atelier-verificare,balanta,calendarium,colibri-companion,ecou-spectral-rs,glosar,graiul,indicativ-international,proiector-fara-frontiere,regula,vietar-packs' && [...info.statuses.experimental].sort().join() === 'CUPLAJ,Provenienta,STENOGRAMA,VERTIJ' && info.statuses.stable.length > 100, 'stări: ' + JSON.stringify(info.statuses).slice(0, 200));
   ok(info.statuses.lab.join() === 'LocalMind,OmniHost', 'laborator: ' + info.statuses.lab.join());
   ok(info.recom.length >= 5 && info.recom.every((r, i) => r[2] !== 'lab' && r[1] >= 5 && (i === 0 || info.recom[i - 1][1] >= r[1])), 'Recomandate nu e ordonată după scorul măsurat / conține laborator: ' + JSON.stringify(info.recom));
   ok(info.verText === 0, 'data de sincronizare în masă nu mai apare pe carduri');

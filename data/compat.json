@@ -10,12 +10,12 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 194,
+  "apps": 195,
   "ok": 4,
-  "warn": 190,
+  "warn": 191,
   "fail": 0,
   "smoke": {
-   "ok": 183,
+   "ok": 184,
    "warn": 11,
    "fail": 0,
    "missing": 0
@@ -9653,6 +9653,45 @@
     "newErrors": 0,
     "nativeErrors": 1,
     "legacyErrors": 1
+   }
+  },
+  "PELICULA:site/index.html": {
+   "file": "site/index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [
+    {
+     "line": 0,
+     "msg": "folosește API-uri acoperite doar de fff-compat (navigator.clipboard) dar pagina nu are stratul (tools/compat/lower.mjs --write îl adaugă)"
+    }
+   ],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "accent-color",
+    "prefers-color-scheme",
+    "logical props",
+    "scroll-behavior"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   },
+   "exception": {
+    "syntax": true,
+    "because": "pagina de prezentare nu are stratul fff-compat; singurul API fără strat este navigator.clipboard, apelat doar la clic pe butonul „copiază” și învelit în try/catch (site/build.py, linia 197), deci pe browsere vechi se pierde doar copierea, nu pagina"
    }
   }
  }

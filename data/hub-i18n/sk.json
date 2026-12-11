@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: natívne enginy a nástroje",
-   "intro": "Programy napísané v jazyku Rust, nie súbory HTML: OSATURA (2D animačný engine, alpha), VERIGA (kontrolór odkazov), LegatorOCR (skeny → PDF s vyhľadávaním, verzia 0.x), PORUMBEL (fotografie z telefónu do vášho počítača) a rozpracované MARTOR a EXIF-CURAT."
+   "intro": "Programy napísané v jazyku Rust, nie súbory HTML: OSATURA (2D animačný engine, alpha), VERIGA (kontrolór odkazov), LegatorOCR (skeny → PDF s vyhľadávaním, verzia 0.x), PELICULA (záznam obrazovky), PORUMBEL (fotografie z telefónu do vášho počítača) a rozpracované MARTOR a EXIF-CURAT."
   },
   "verificare": {
    "title": "Overovanie, zdroje a stopy na webe",

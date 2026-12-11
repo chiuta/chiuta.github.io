@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: εγγενείς μηχανές και εργαλεία",
-   "intro": "Προγράμματα γραμμένα σε Rust, όχι αρχεία HTML: OSATURA (μηχανή 2D animation, alpha), VERIGA (έλεγχος συνδέσμων), LegatorOCR (σαρώσεις → PDF με δυνατότητα αναζήτησης, έκδοση 0.x), PORUMBEL (φωτογραφίες τηλεφώνου στον υπολογιστή σας) και τα έργα σε εξέλιξη MARTOR και EXIF-CURAT."
+   "intro": "Προγράμματα γραμμένα σε Rust, όχι αρχεία HTML: OSATURA (μηχανή 2D animation, alpha), VERIGA (έλεγχος συνδέσμων), LegatorOCR (σαρώσεις → PDF με δυνατότητα αναζήτησης, έκδοση 0.x), PELICULA (εγγραφή οθόνης), PORUMBEL (φωτογραφίες τηλεφώνου στον υπολογιστή σας) και τα έργα σε εξέλιξη MARTOR και EXIF-CURAT."
   },
   "verificare": {
    "title": "Επαλήθευση, πηγές και ίχνη στον ιστό",

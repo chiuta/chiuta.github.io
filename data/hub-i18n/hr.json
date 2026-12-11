@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: nativni pogoni i alati",
-   "intro": "Programi napisani u Rustu, a ne HTML datoteke: OSATURA (pogon za 2D animaciju, alpha), VERIGA (provjera poveznica), LegatorOCR (skenovi → PDF koji se može pretraživati, inačica 0.x), PORUMBEL (fotografije s telefona na vaše računalo) te radovi u tijeku MARTOR i EXIF-CURAT."
+   "intro": "Programi napisani u Rustu, a ne HTML datoteke: OSATURA (pogon za 2D animaciju, alpha), VERIGA (provjera poveznica), LegatorOCR (skenovi → PDF koji se može pretraživati, inačica 0.x), PELICULA (snimač zaslona), PORUMBEL (fotografije s telefona na vaše računalo) te radovi u tijeku MARTOR i EXIF-CURAT."
   },
   "verificare": {
    "title": "Provjera, izvori i tragovi na webu",

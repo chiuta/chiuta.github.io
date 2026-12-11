@@ -1227,6 +1227,14 @@
    "line": "29 lojëra origjinale logjike dhe arcade në 17 familje, që luhen në shfletues nga një faqe e vetme HTML e cila punon edhe pa internet. Shkruar në Rust dhe përpiluar në WebAssembly, pa varësi të jashtme.",
    "detail": "Koleksion lojërash origjinale i shkruar nga zeroja (clean-room) në Rust dhe i përpiluar në WebAssembly: 29 lojëra në 17 familje. Luhet në shfletues, nga një faqe e vetme HTML që nuk dërgon kërkesa te palë të treta, ose në terminal. Çdo lojë nis nga një farë, ndaj mund të përsëritet njësoj; rezultati ndahet si lidhje ose kod QR dhe verifikohet duke e riluajtur. Sfidë ditore, këshilla të shpjeguara, pamje 2D dhe 3D. Ndërfaqja e plotë në 27 gjuhë; versioni 0.30; licenca Apache-2.0."
   },
+  "PELICULA": {
+   "tags": [
+    "regjistrim ekrani",
+    "Rust"
+   ],
+   "line": "Regjistrues ekrani që pret pauzat, mbulon të dhënat e ndjeshme, zmadhon në çdo klikim dhe shkruan udhëzues hap pas hapi nga ajo që regjistrove, gjithçka lokalisht. Shkruar në Rust, pa llogari dhe pa telemetri.",
+   "detail": "Regjistrues ekrani i shkruar nga e para (clean-room) në Rust. Regjistron ekranin, zërin dhe klikimet; pret pauzat, e ndan klipin në kapituj, e përshtat për rrjetet sociale (9:16, 1:1, 4:5) ose e ngjesh në një madhësi të synuar. Mbulon automatikisht të dhënat e ndjeshme (e-mail, karta, IBAN, çelësa) me OCR, edhe para se të arrijnë në disk, dhe zmadhon në çdo klikim. Nga klikimet dhe tastet e regjistruara ndërton udhëzues hap pas hapi (HTML ose Markdown), me kontroll, versione të lidhura me hash, paketë SCORM, kuiz dhe demonstrim ndërveprues; rrëfim dhe audiopërshkrim me zë lokal, titra në disa gjuhë. Prejardhje e nënshkruar (dhe manifest C2PA), zinxhir blloqesh i vulosur, transferim i drejtpërdrejtë me biletë, pa server. Gjithçka punon lokalisht: pa llogari, pa telemetri. Ndërfaqja, ndihma e rreshtit të komandës, udhëzuesit dhe faqja e prezantimit në 27 gjuhë (me ndihmën e IA-së, pa rishikim nga folës amtarë); versioni 0.1.0-alpha.6; licenca Apache-2.0."
+  },
   "STRAJA": {
    "tags": [
     "privatësi",

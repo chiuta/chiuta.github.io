@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: motorë dhe mjete vendase",
-   "intro": "Programe të shkruara në Rust, jo skedarë HTML: OSATURA (motor animacioni 2D, alfa), VERIGA (kontrollues lidhjesh), LegatorOCR (skanime → PDF i kërkueshëm, version 0.x), PORUMBEL (foto nga telefoni në kompjuterin tuaj) dhe MARTOR e EXIF-CURAT, në punë e sipër."
+   "intro": "Programe të shkruara në Rust, jo skedarë HTML: OSATURA (motor animacioni 2D, alfa), VERIGA (kontrollues lidhjesh), LegatorOCR (skanime → PDF i kërkueshëm, version 0.x), PELICULA (regjistrues ekrani), PORUMBEL (foto nga telefoni në kompjuterin tuaj) dhe MARTOR e EXIF-CURAT, në punë e sipër."
   },
   "verificare": {
    "title": "Verifikim, burime dhe gjurmë në rrjet",

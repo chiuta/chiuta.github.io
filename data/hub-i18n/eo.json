@@ -137,7 +137,7 @@
  "sections": {
   "rust": {
    "title": "Rust: denaskaj motoroj kaj iloj",
-   "intro": "Programoj skribitaj en Rust, ne HTML-dosieroj: OSATURA (2D-animada motoro, alfa), VERIGA (kontrolilo de ligiloj), LegatorOCR (skanaĵoj → serĉebla PDF, versio 0.x), PORUMBEL (telefonaj fotoj al via komputilo) kaj la laboroj en progreso MARTOR kaj EXIF-CURAT."
+   "intro": "Programoj skribitaj en Rust, ne HTML-dosieroj: OSATURA (2D-animada motoro, alfa), VERIGA (kontrolilo de ligiloj), LegatorOCR (skanaĵoj → serĉebla PDF, versio 0.x), PELICULA (ekranregistrilo), PORUMBEL (telefonaj fotoj al via komputilo) kaj la laboroj en progreso MARTOR kaj EXIF-CURAT."
   },
   "verificare": {
    "title": "Kontrolo, fontoj kaj retaj spuroj",
