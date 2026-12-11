@@ -1322,6 +1322,14 @@
    ],
    "line": "Noć igre uloga za cijelu dvoranu, u jednoj HTML datoteci koja radi izvan mreže. Počinje u mračnoj ćeliji i otvara se korak po korak: 3D prolog u pet faza, labirint iz prvog lica, bitke, kartaški turnir, papirnate minijature i 1001 nehumana vrsta. Alfa; ravnoteža dolazi iz automatske igre, a ne sa stvarnih stolova.",
    "detail": "Događaj za više stolova: automatski stolovi od 4–5, tri čina sa zajedničkom stražom, uzbunom i povocem, izvješća kodom, QR-om ili zvukom, glasovi publike, papirnati komplet za ispis, osam jezika sučelja plus devetnaest jezičnih paketa. Sve se crta iz fraktala u pregledniku; ništa se nikamo ne šalje."
+  },
+  "LAURI": {
+   "tags": [
+    "akademske nagrade",
+    "alati"
+   ],
+   "line": "Što danas možete učiniti s istraživanjima nagrađenima od Rumunjske akademije? 70 alata, od pretvorbe mjernih jedinica do dizalice koja uči sama, i igra u kojoj svaki rad dodaje sloj svemiru. Pojednostavljeni didaktički modeli.",
+   "detail": "Nagrade Rumunjske akademije za 2024., pretvorene u alate: 70 interaktivnih alata za 77 nagrađenih radova, na pet razina, od pretvorbi do simulacija, s obrnutim pretraživanjem, nesigurnošću, dnevnikom i vlastitom radionicom, te igra „Universul laurilor”, u kojoj svaki rad dodaje sloj svemiru. Navigacija, nazivi alata i stranica predstavljanja dostupni su na 27 jezika; sadržaj unutar alata i igra samo su na rumunjskom. Pojednostavljeni didaktički modeli: samo 3 od 70 alata uspoređena su s izvorom. HTML datoteke koje rade izvan mreže i mogu se instalirati; licencija Apache-2.0."
   }
  }
 }

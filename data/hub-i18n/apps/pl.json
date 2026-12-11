@@ -1322,6 +1322,14 @@
    ],
    "line": "Noc fabularna dla całej sali, w jednym pliku HTML działającym offline. Zaczyna się w ciemnej celi i otwiera krok po kroku: pięcioetapowy prolog 3D, labirynt z perspektywy pierwszej osoby, bitwy, turniej kart, papierowe miniatury i 1001 nieludzkich gatunków. Alfa; balans pochodzi z automatycznej gry, nie z prawdziwych stołów.",
    "detail": "Wielostołowe wydarzenie RPG: automatyczne stoły po 4–5, trzy akty ze wspólną strażą, alarmem i smyczą, raporty kodem, QR lub dźwiękiem, głosy widowni, zestaw papierowy do druku, osiem języków interfejsu plus dziewiętnaście pakietów językowych. Wszystko jest rysowane z fraktali w przeglądarce; nic nie jest nigdzie wysyłane."
+  },
+  "LAURI": {
+   "tags": [
+    "nagrody akademickie",
+    "narzędzia"
+   ],
+   "line": "Co możesz dziś zrobić z badaniami nagrodzonymi przez Akademię Rumuńską? 70 narzędzi, od przeliczania jednostek po żuraw, który uczy się sam, oraz gra, w której każda praca dodaje warstwę do wszechświata. Uproszczone modele dydaktyczne.",
+   "detail": "Nagrody Akademii Rumuńskiej za rok 2024, zamienione w narzędzia: 70 interaktywnych narzędzi do 77 nagrodzonych prac, na pięciu poziomach, od przeliczeń po symulacje, z wyszukiwaniem odwrotnym, niepewnością, dziennikiem i własną pracownią, a także gra „Universul laurilor”, w której każda praca dodaje warstwę do wszechświata. Nawigacja, nazwy narzędzi i strona prezentacji są w 27 językach; zawartość narzędzi i gra są tylko po rumuńsku. Uproszczone modele dydaktyczne: tylko 3 z 70 narzędzi porównano ze źródłem. Pliki HTML działające offline, które można zainstalować; licencja Apache-2.0."
   }
  }
 }

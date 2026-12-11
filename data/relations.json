@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 813,
+ "count": 817,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -1099,6 +1099,14 @@
     "envelope:passport/fff",
     "module:fff-pasaport"
    ]
+  },
+  {
+   "a": "ATINGERE",
+   "b": "LAURI",
+   "reasons": [
+    "pair"
+   ],
+   "why": "amândouă redau text în braille românesc; LAURI pentru etichete scurte de hartă, ATINGERE pentru cărți întregi"
   },
   {
    "a": "ATINGERE",
@@ -4099,6 +4107,30 @@
    "reasons": [
     "topic:traditions"
    ]
+  },
+  {
+   "a": "LAURI",
+   "b": "calendarium",
+   "reasons": [
+    "pair"
+   ],
+   "why": "amândouă convertesc date între calendarul iulian și cel gregorian; calendarium acoperă unsprezece calendare"
+  },
+  {
+   "a": "LAURI",
+   "b": "orarium",
+   "reasons": [
+    "pair"
+   ],
+   "why": "amândouă pun sub fiecare rezultat limitele modelului și o foaie de calcul care se poate reface"
+  },
+  {
+   "a": "LAURI",
+   "b": "proiector-fara-frontiere",
+   "reasons": [
+    "pair"
+   ],
+   "why": "unealta „Clasă” din LAURI adună de mână măsurătorile unui grup, lucru pe care proiectorul îl face direct de pe telefoane"
   },
   {
    "a": "LECTOR",

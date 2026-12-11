@@ -432,6 +432,16 @@
    "l": null
   },
   {
+   "key": "LAURI",
+   "ver": "1.2.0",
+   "off": "full",
+   "langs": 1,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null
+  },
+  {
    "key": "CalmWaves",
    "ver": "2.2.3",
    "off": "full",
@@ -2264,9 +2274,9 @@
  },
  "health": {
   "date": "2026-12-11",
-  "apps": 171,
+  "apps": 172,
   "relations": {
-   "withRelation": 145,
+   "withRelation": 146,
    "orphans": [
     "ACORDAJ",
     "API-fara-frontiere",
@@ -2295,23 +2305,23 @@
     "VERTIJ",
     "VNTV"
    ],
-   "pairs": 152,
+   "pairs": 156,
    "flows": 4,
    "flowApps": 16
   },
   "coverage": {
    "full8": 168,
    "partial": 1,
-   "single": 2,
+   "single": 3,
    "native": 28,
-   "avg": 3.96
+   "avg": 3.94
   },
   "score": {
-   "measured": 138,
+   "measured": 139,
    "mean": 9.34,
    "median": 9.5,
    "bands": {
-    "b9": 115,
+    "b9": 116,
     "b8": 22,
     "b7": 1,
     "b6": 0
@@ -2328,8 +2338,8 @@
   },
   "age": {
    "ref": "2026-12-11",
-   "fresh7": 6,
-   "fresh30": 170,
+   "fresh7": 7,
+   "fresh30": 171,
    "stale30": 1,
    "stale90": 0,
    "oldest": "OSATURA (31)"
@@ -2347,8 +2357,8 @@
    "healthFile": "2026-12-07"
   },
   "versions": {
-   "cards": 171,
-   "measured": 138,
+   "cards": 172,
+   "measured": 139,
    "behind": [
     "ACORDAJ",
     "AGORA",
@@ -2527,7 +2537,7 @@
   }
  },
  "a7": {
-  "date": "2026-11-17",
+  "date": "2026-12-11",
   "apps": [
    {
     "key": "AcademiSearch",
@@ -3373,6 +3383,19 @@
     "off": 1,
     "langs": 8,
     "kb": 1084
+   },
+   {
+    "key": "LAURI",
+    "ver": "1.2.0",
+    "score": 10,
+    "build": true,
+    "axe": 0,
+    "tests": 1,
+    "testsOk": 1,
+    "csp": 1.5,
+    "off": 1,
+    "langs": 8,
+    "kb": 365
    },
    {
     "key": "LECTOR",
@@ -4324,12 +4347,12 @@
     "kb": 5318
    }
   ],
-  "scored": 138,
+  "scored": 139,
   "mean": 9.34,
   "median": 9.5,
-  "builds": 138,
-  "axe": 138,
-  "allTests": 130,
+  "builds": 139,
+  "axe": 139,
+  "allTests": 131,
   "noTests": 0,
   "incomplete": 0,
   "weights": {

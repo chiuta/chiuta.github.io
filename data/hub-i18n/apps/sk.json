@@ -1322,6 +1322,14 @@
    ],
    "line": "Noc hry na hrdinov pre celú sálu, v jedinom súbore HTML, ktorý beží offline. Začína sa v tmavej cele a otvára sa krok za krokom: päťfázový 3D prológ, labyrint z pohľadu prvej osoby, bitky, kartový turnaj, papierové miniatúry a 1001 neľudských druhov. Alfa; vyváženie vychádza z automatickej hry, nie zo skutočných stolov.",
    "detail": "Viacstolová stolová udalosť: automatické stoly po 4–5, tri dejstvá so spoločnou stráž, poplachom a vodítkom, hlásenia kódom, QR alebo zvukom, hlasy publika, tlačiteľná papierová súprava, osem jazykov rozhrania plus devätnásť jazykových balíkov. Všetko sa kreslí z fraktálov v prehliadači; nič sa nikam neposiela."
+  },
+  "LAURI": {
+   "tags": [
+    "akademické ceny",
+    "nástroje"
+   ],
+   "line": "Čo môžete dnes robiť s výskumom ocenených Rumunskou akadémiou? 70 nástrojov, od prevodu jednotiek až po žeriav, ktorý sa učí sám, a hra, v ktorej každá práca pridáva vrstvu do vesmíru. Zjednodušené didaktické modely.",
+   "detail": "Ceny Rumunskej akadémie za rok 2024 premenené na nástroje: 70 interaktívnych nástrojov k 77 ocenených prác, na piatich úrovniach, od prevodov po simulácie, s opačným vyhľadávaním, neistotou, denníkom a vlastnou dielňou, a k tomu hra „Universul laurilor“, v ktorej každá práca pridáva vrstvu do vesmíru. Navigácia, názvy nástrojov a prezentačná stránka sú v 27 jazykoch; obsah vnútri nástrojov a hra sú iba v rumunčine. Zjednodušené didaktické modely: iba 3 zo 70 nástrojov boli porovnané so zdrojom. Súbory HTML, ktoré fungujú offline a dajú sa nainštalovať; licencia Apache-2.0."
   }
  }
 }

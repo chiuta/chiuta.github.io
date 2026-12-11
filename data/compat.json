@@ -10,12 +10,12 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 195,
+  "apps": 198,
   "ok": 4,
-  "warn": 191,
+  "warn": 194,
   "fail": 0,
   "smoke": {
-   "ok": 184,
+   "ok": 187,
    "warn": 11,
    "fail": 0,
    "missing": 0
@@ -9692,6 +9692,102 @@
    "exception": {
     "syntax": true,
     "because": "pagina de prezentare nu are stratul fff-compat; singurul API fără strat este navigator.clipboard, apelat doar la clic pe butonul „copiază” și învelit în try/catch (site/build.py, linia 197), deci pe browsere vechi se pierde doar copierea, nu pagina"
+   }
+  },
+  "LAURI": {
+   "file": "index.html",
+   "status": "warn",
+   "kit": "1.8.2",
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "Object.fromEntries",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "text-wrap"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   }
+  },
+  "LAURI:app/index.html": {
+   "file": "app/index.html",
+   "status": "warn",
+   "kit": "1.8.2",
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "Object.fromEntries",
+     "covered": true
+    },
+    {
+     "name": "Array.flat/flatMap",
+     "covered": true
+    },
+    {
+     "name": "BigInt",
+     "covered": false
+    },
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    },
+    {
+     "name": "scroll cu opțiuni",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "gap (flex)",
+    "color-mix()",
+    "text-wrap",
+    "prefers-color-scheme"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   }
+  },
+  "LAURI:univers/index.html": {
+   "file": "univers/index.html",
+   "status": "warn",
+   "kit": "1.8.2",
+   "compatLayer": true,
+   "syntaxErrors": [],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "inset",
+    "gap (flex)",
+    "text-wrap"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
    }
   }
  }

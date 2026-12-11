@@ -5,9 +5,10 @@
 
 ## Pe scurt
 
-- Aplicații în catalog: **171** (171 în depozite proprii, 0 în `apps/` din hub).
+- Aplicații în catalog: **172** (172 în depozite proprii, 0 în `apps/` din hub).
 - Cu **origine proprie** (CNAME `<slug>.chiuta.ro`): **170**.
-- Pe **origine partajată** `chiuta.ro`: **1** (0 aplicații din hub + 1 depozit(e) fără CNAME: COMANDOR).
+- Pe **origine partajată** `chiuta.ro`: **2** (0 aplicații din hub + 2 depozit(e) fără CNAME: PELICULA, COMANDOR).
+- CNAME-uri care nu urmează convenția: colibri-companion → `colibri-companion.philosai.net` (intenționat, caracterele nepermise în slug devin „-”).
 - De mutat pe origine proprie (sensibile, din hub): **0** cu prioritate 1 (), **0** cu prioritate 2 ().
 
 ## De ce contează originea
@@ -25,7 +26,7 @@ Celelalte aplicații din hub () nu păstrează date personale sau secrete; pot r
 
 Deja pe origine proprie și sensibile (corect): AcademiSearch (cheie în sessionStorage); TranslateHub (cheie în sessionStorage); VaultCrypt (seif criptat); Nexus-fara-frontiere (chei API pentru modele AI); PromptVault (seif de prompturi); Constelar (cheie API în clar în localStorage (confirmat la audit)).
 
-Depozite fără CNAME (origine partajată cu hub-ul, de aliniat la convenție): COMANDOR → `comandor.chiuta.ro`.
+Depozite fără CNAME (origine partajată cu hub-ul, de aliniat la convenție): PELICULA → `pelicula.chiuta.ro`, COMANDOR → `comandor.chiuta.ro`.
 
 ## Pași exacți: DNS și verificarea domeniului chiuta.ro
 
@@ -79,7 +80,7 @@ Datele din `localStorage`/`IndexedDB` **nu se mută singure**: noua origine porn
 
 ## Verificare
 
-Stare verificată în Etapa 7 (consolidare): 170 din 171 depozite au CNAME `<slug>.chiuta.ro` și nicio aplicație nu e pe origine partajată (fiecare își păstrează `localStorage`/IndexedDB separat). Ce NU s-a putut verifica din mediul de lucru: rezolvarea DNS (`--dns` dă ENOTFOUND din spatele proxy-ului) și starea GitHub Pages „live”; acestea rămân de confirmat de pe o rețea cu DNS public.
+Stare verificată în Etapa 7 (consolidare): 170 din 172 depozite au CNAME `<slug>.chiuta.ro` și nicio aplicație nu e pe origine partajată (fiecare își păstrează `localStorage`/IndexedDB separat). Ce NU s-a putut verifica din mediul de lucru: rezolvarea DNS (`--dns` dă ENOTFOUND din spatele proxy-ului) și starea GitHub Pages „live”; acestea rămân de confirmat de pe o rețea cu DNS public.
 
 ```
 node tools/cname-inventory.mjs --check   # documentul corespunde depozitelor de pe disc
@@ -99,13 +100,13 @@ node tools/cname-inventory.mjs --dns     # informativ: interoghează DNS-ul publ
 | OSATURA | depozit | `osatura.chiuta.ro` | proprie: https://osatura.chiuta.ro/ | — | proiect Rust, site propriu; depozit chiuta/OSATURA |
 | VERIGA | depozit | `veriga.chiuta.ro` | proprie: https://veriga.chiuta.ro/ | — | proiect Rust, site propriu; depozit chiuta/VERIGA |
 | LegatorOCR | depozit | `legatorocr.chiuta.ro` | proprie: https://legatorocr.chiuta.ro/ | — | proiect Rust, site propriu; depozit chiuta/LegatorOCR |
-| PELICULA | depozit | `pelicula.chiuta.ro` | proprie: https://pelicula.chiuta.ro/ | — |  |
+| PELICULA | depozit | — | partajată: https://chiuta.ro/PELICULA/ (proiect fără CNAME, aceeași origine cu hub-ul) | — | fără CNAME; propus `pelicula.chiuta.ro` |
 | PORUMBEL | depozit | `porumbel.chiuta.ro` | proprie: https://porumbel.chiuta.ro/ | — |  |
 | MARTOR | depozit | `martor.chiuta.ro` | proprie: https://martor.chiuta.ro/ | — |  |
 | EXIF-CURAT | depozit | `exif-curat.chiuta.ro` | proprie: https://exif-curat.chiuta.ro/ | — |  |
 | GERMEN | depozit | `germen.chiuta.ro` | proprie: https://germen.chiuta.ro/ | — |  |
 | CartaColibri | depozit | `cartacolibri.chiuta.ro` | proprie: https://cartacolibri.chiuta.ro/ | — | proiect Rust, site propriu; depozit chiuta/CartaColibri |
-| colibri-companion | depozit | `colibri-companion.chiuta.ro` | proprie: https://colibri-companion.chiuta.ro/ | — |  |
+| colibri-companion | depozit | `colibri-companion.philosai.net` | proprie: https://colibri-companion.philosai.net/ | — | CNAME diferă de convenția `colibri-companion.chiuta.ro` |
 | TurboCursa | depozit | `turbocursa.chiuta.ro` | proprie: https://turbocursa.chiuta.ro/ | — |  |
 | PolyTabletop | depozit | `polytabletop.chiuta.ro` | proprie: https://polytabletop.chiuta.ro/ | — |  |
 | PolyArcade | depozit | `polyarcade.chiuta.ro` | proprie: https://polyarcade.chiuta.ro/ | — |  |
@@ -187,6 +188,7 @@ node tools/cname-inventory.mjs --dns     # informativ: interoghează DNS-ul publ
 | ANTROPOS | depozit | `antropos.chiuta.ro` | proprie: https://antropos.chiuta.ro/ | — |  |
 | ODISEEA | depozit | `odiseea.chiuta.ro` | proprie: https://odiseea.chiuta.ro/ | — |  |
 | GENEZA | depozit | `geneza.chiuta.ro` | proprie: https://geneza.chiuta.ro/ | — |  |
+| LAURI | depozit | `lauri.chiuta.ro` | proprie: https://lauri.chiuta.ro/ | — |  |
 | ExploratoriiEco | depozit | `exploratoriieco.chiuta.ro` | proprie: https://exploratoriieco.chiuta.ro/ | — |  |
 | FieldObserver | depozit | `fieldobserver.chiuta.ro` | proprie: https://fieldobserver.chiuta.ro/ | — |  |
 | Poteca | depozit | `poteca.chiuta.ro` | proprie: https://poteca.chiuta.ro/ | da, dar deja pe origine proprie |  |
