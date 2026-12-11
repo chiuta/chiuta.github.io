@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 776,
+ "count": 781,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -645,6 +645,14 @@
    "reasons": [
     "topic:cards"
    ]
+  },
+  {
+   "a": "ARBITRU",
+   "b": "TURNIR",
+   "reasons": [
+    "pair"
+   ],
+   "why": "ambele țin de arbitrajul jocurilor: ARBITRU va fi un motor universal de reguli (încă schelet), TURNIR are deja un arbitru cu jurnal semnat, care verifică scorurile din replay"
   },
   {
    "a": "Arbore",
@@ -4932,6 +4940,14 @@
   },
   {
    "a": "PolyTabletop",
+   "b": "TURNIR",
+   "reasons": [
+    "pair"
+   ],
+   "why": "două programe Rust de jocuri: PolyTabletop are 240 de jocuri de masă de jucat contra calculatorului, TURNIR organizează turnee și are propriul joc 1 contra 1, DUEL"
+  },
+  {
+   "a": "PolyTabletop",
    "b": "Zaruri-fara-frontiere",
    "reasons": [
     "topic:board",
@@ -5724,6 +5740,30 @@
    "reasons": [
     "topic:rust"
    ]
+  },
+  {
+   "a": "TURNIR",
+   "b": "proiector-fara-frontiere",
+   "reasons": [
+    "pair"
+   ],
+   "why": "ambele folosesc telefoanele participanților din jurul unui ecran comun dintr-o încăpere: proiector-fara-frontiere pentru prezentări, TURNIR pentru tabloul, scorurile și pronosticurile unui turneu"
+  },
+  {
+   "a": "TURNIR",
+   "b": "regula",
+   "reasons": [
+    "pair"
+   ],
+   "why": "într-una joci, în cealaltă concurezi: regula e o pagină HTML offline cu jocuri clasice contra calculatorului, TURNIR organizează turnee pentru jocuri"
+  },
+  {
+   "a": "TURNIR",
+   "b": "TurboCursa",
+   "reasons": [
+    "pair"
+   ],
+   "why": "două proiecte Rust de jocuri scrise de la zero: TurboCursa e un joc de curse arcade, TURNIR organizează turnee în care scorul fiecărui meci DUEL se recalculează din replay"
   },
   {
    "a": "Undava",

@@ -1275,6 +1275,15 @@
    "line": "Corrector in navigatro qui orthographiam, grammaticam, interpunctionem et typographiam in ipso computatro tuo inspicit: sine conto, sine servatro, sine telemetria. Profundissimus pro lingua Romaniana.",
    "detail": "Extensio pro Chromium et Firefox (versio Safari non probata), a fundamentis scripta sine ullo codice, regulis vel datis ex LanguageTool vel alio inspectore. In campis textarea, input et contenteditable operatur et subliniationes suas sine pagina mutanda delineat. Linguam per paragraphum detegit, diacritica (ro, fr, es, pt) restituit tantum ubi correctio non ambigua est, et regulas Romanianas profundas habet (virgula inferior ș/ț, “să/sa”, “într-un”, virgula ante “dar/însă”). Dictionarium personale, regulae propriae, commutator per situm, importatio dictionariorum Hunspell. Reformulatio optionalis per exemplar locale (localhost tantum, ex defectu exstincta). Interfacies in 25 linguis. Versio 0.4; licentia MIT."
   },
+  "TURNIR": {
+   "tags": [
+    "certamina",
+    "ludi electronici",
+    "ludus"
+   ],
+   "line": "Suggestus certaminum e-sports ubi nihil verbo creditur, cum ludo proprio DUEL: omnis numerus ex repetitione denuo computatur, in quovis telephono. In Rust scriptus, cum duabus tantum dependentiis serializationis.",
+   "detail": "Suggestus certaminum e-sports a principio (clean-room) in Rust scriptus, cum ludo proprio DUEL. Quinque formae (eliminatio simplex et duplex, omnes contra omnes, systema Helveticum, greges cum certaminibus finalibus); servitor interretialis localis pro arbitro, participes in telephonis et superpositiones pro OBS. Acta arbitri hashibus catenata et Ed25519 signata sunt; sortitio ex verbis secretis omnium participum nascitur; absentes umbra repraesentat; licitatio impedimenti; praedictiones spectatorum ante obligatae et nota Brier aestimatae; spes tituli. DUEL ludus est determinatus unus contra unum cum netcode rollback et repetitionibus verificabilibus, cum automatis (scriptum vel WebAssembly), modo «caeco» (solo sono), commentatore loquente et vibrationibus. «Certamen marsupii» in uno fasciculo HTML, cum eventibus ab utroque adversario signatis. Duae tantum dependentiae serializationis. Interfacies, pagina praesentationis et documenta in 27 linguis (ope intellegentiae artificialis, a loquentibus nativis non recognita); versio 0.10; licentia Apache-2.0."
+  },
   "COMANDOR": {
    "tags": [
     "ludus personarum",

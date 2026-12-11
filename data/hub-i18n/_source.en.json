@@ -205,7 +205,7 @@
   },
   "rust-jocuri": {
    "title": "Rust: games",
-   "intro": "Games and rules engines in Rust: TurboCursa (arcade racing), PolyTabletop (240 tabletop games) and ARBITRU (rules engine, work in progress)."
+   "intro": "Games and rules engines in Rust: TurboCursa (arcade racing), PolyTabletop (240 tabletop games), TURNIR (e-sports tournaments, with its own game DUEL) and ARBITRU (rules engine, work in progress)."
   },
   "rust-stiinta": {
    "title": "Rust: science, sound and culture",

@@ -1275,6 +1275,15 @@
    "line": "Prehliadačový korektor, ktorý kontroluje pravopis, gramatiku, interpunkciu a typografiu priamo vo vašom počítači: bez účtu, bez servera, bez telemetrie. Najhlbšie pre rumunčinu.",
    "detail": "Rozšírenie pre Chromium a Firefox (zostavenie pre Safari neotestované), napísané od nuly bez kódu, pravidiel či dát z LanguageTool alebo iného kontrolného nástroja. Funguje v poliach textarea, input a contenteditable a podčiarkovanie kreslí bez zmeny stránky. Jazyk rozpoznáva po odsekoch, diakritiku (ro, fr, es, pt) obnovuje len tam, kde je oprava jednoznačná, a má hlboké rumunské pravidlá (čiarka pod ș/ț, „să/sa“, „într-un“, čiarka pred „dar/însă“). Osobný slovník, vlastné pravidlá, prepínač pre jednotlivé weby, import slovníkov Hunspell. Voliteľné prepisovanie cez lokálny model (len localhost, predvolene vypnuté). Rozhranie v 25 jazykoch. Verzia 0.4; licencia MIT."
   },
+  "TURNIR": {
+   "tags": [
+    "turnaje",
+    "e-šport",
+    "hra"
+   ],
+   "line": "Platforma pre e-športové turnaje, kde sa nič neberie na slovo, s vlastnou hrou DUEL: každé skóre sa prepočíta zo záznamu, na akomkoľvek telefóne. Napísaná v Ruste, len s dvoma závislosťami na serializáciu.",
+   "detail": "Platforma pre e-športové turnaje napísaná od nuly (clean-room) v Ruste, s vlastnou hrou DUEL. Päť formátov (jednoduchá a dvojitá eliminácia, každý s každým, švajčiarsky systém, skupiny s následným play-off); lokálny webový server pre rozhodcu, účastníci na telefónoch a overlaye pre OBS. Záznam rozhodcu je reťazený hashmi a podpísaný Ed25519; žrebovanie vzniká z tajných slov všetkých účastníkov; neprítomných zastupuje duch; aukcia hendikepu; vopred zaviazané tipy divákov hodnotené Brierovým skóre; šance na titul. DUEL je deterministická hra 1 na 1 s rollback netcode a overiteľnými záznamami, s botmi (skript alebo WebAssembly), režimom „naslepo“ (len podľa zvuku), hovoreným komentátorom a vibráciami. „Vreckový turnaj“ v jedinom súbore HTML s výsledkami podpísanými oboma súpermi. Len dve závislosti na serializáciu. Rozhranie, prezentačná stránka a dokumentácia v 27 jazykoch (s pomocou AI, bez kontroly rodenými hovorcami); verzia 0.10; licencia Apache-2.0."
+  },
   "COMANDOR": {
    "tags": [
     "hra na hrdinov",

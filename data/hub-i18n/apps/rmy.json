@@ -1275,6 +1275,15 @@
    "line": "Koretori ando browseri so dikhel e ramosaripe, gramatika, punktuacia thaj tipografia pe tiro korkoro kompjuteri: bi konto, bi server, bi telemetria. Sa maj dungo vaš o romano.",
    "detail": "Jek ekstensia vaš Chromium thaj Firefox (o Safari build na si probime), ramo katar o zero bi kodo, regule vaj datura katar LanguageTool vaj aver koretori. Kerel buči ande textarea, input thaj contenteditable thana thaj kheldel e ćirdimata bi te paruvel e pagina. Arakhel e čhib pe sako paragrafo, thovel pale e diakritike (ro, fr, es, pt) numa kana o pačipe si jekhutno, thaj si le dungo romane regule (zarnako-tele ș/ț, “să/sa”, “într-un”, o zarno angle “dar/însă”). Personalo lekšikono, korkore regule, kontrolo vaš sako sajto, importo e Hunspell lekšikonenqo. Opcionalo paruvipe e tekstosqo e jek lokalo modelosa (numa localhost, na si startime pe default). Interfejso ande 25 čhiba. Verzia 0.4; licenca MIT."
   },
+  "TURNIR": {
+   "tags": [
+    "turniri",
+    "e-sport",
+    "khelipen"
+   ],
+   "line": "Platforma e-sport turnirenqiri, kaj khanči na pharuvel pe lafi, e piro khelipnasa DUEL: sako rezultato ando nevo kalkulirinel pes andar o replay, pe sako telefono. Ramome ando Rust, numa duje serializaciake dependenciensa.",
+   "detail": "Platforma e-sport turnirenqiri, ramome katar o zero (clean-room) ando Rust, e piro khelipnasa DUEL. Pandž formati (jekh thaj duj eliminacie, sako save sakones, švajcarako sistemo, grupe thaj pale playoff); lokalno web-servero e sudiake, bahtale pe lengere telefona thaj overleja le OBS-eske. O žurnalo e sudiako si phandlo hašenca thaj semnuime Ed25519-sa; o žrebo avel andar e garavde lava savore bahtalengere; le naj-aver-e reprezentinel jekh duxo; aukcia e handikapiske; angleder phandle prognoze le dikhnengere, punktuime le Brier-skorosa; šansi le titlake. DUEL si deterministično khelipen 1 pe 1 le rollback netcode-sa thaj le provirime replayenca, le botenca (skripto vaj WebAssembly), «pe kore» režimo (numa pe zumi), vakerdo komentatori thaj vibracie. «Turniri anglo xaladino» ande jekh HTML file, le rezultatenca semnuime katar duj protivnikura. Numa duje serializaciake dependencie. Interfejso, prezentaciako lil thaj dokumentacia ande 27 čhiba (le AI-ea, bi te dikhen len le nativne vakerne); versia 0.10; licenca Apache-2.0."
+  },
   "COMANDOR": {
    "tags": [
     "rolaki khel",

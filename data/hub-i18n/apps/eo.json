@@ -1275,6 +1275,15 @@
    "line": "Retumila korektilo, kiu kontrolas literumon, gramatikon, interpunkcion kaj tipografion rekte en via komputilo: sen konto, sen servilo, sen telemetrio. Plej profunda por la rumana.",
    "detail": "Etendaĵo por Chromium kaj Firefox (Safari-versio netestita), skribita de nulo sen kodo, reguloj aŭ datumoj de LanguageTool aŭ alia kontrolilo. Ĝi funkcias en kampoj textarea, input kaj contenteditable kaj desegnas siajn substrekojn sen ŝanĝi la paĝon. Ĝi detektas la lingvon laŭ alineo, restarigas diakritajn signojn (ro, fr, es, pt) nur kie la korekto estas senduba, kaj havas profundajn rumanajn regulojn (komo-malsupre ș/ț, “să/sa”, “într-un”, la komo antaŭ “dar/însă”). Persona vortaro, propraj reguloj, ŝaltilo laŭ retejo, importo de vortaroj Hunspell. Laŭvola reverkado per loka modelo (nur localhost, implicite malŝaltita). Interfaco en 25 lingvoj. Versio 0.4; permesilo MIT."
   },
+  "TURNIR": {
+   "tags": [
+    "turniroj",
+    "e-sporto",
+    "ludo"
+   ],
+   "line": "Platformo por e-sportaj turniroj, kie nenio estas akceptata nur laŭvorte, kun propra ludo DUEL: ĉiu poentaro rekalkuliĝas el la reludo, sur ajna telefono. Skribita en Rust, kun nur du serialigaj dependecoj.",
+   "detail": "Platformo por e-sportaj turniroj skribita de nulo (clean-room) en Rust, kun propra ludo DUEL. Kvin formoj (simpla kaj duobla eliminado, ĉiu kontraŭ ĉiu, svisa sistemo, grupoj sekvataj de finaloj); loka retservilo por la arbitraciisto, partoprenantoj per telefonoj kaj tavoloj por OBS. La arbitracia protokolo estas ĉenita per haketoj kaj subskribita per Ed25519; la lotado naskiĝas el la sekretaj vortoj de ĉiuj partoprenantoj; forestantojn reprezentas fantomo; handikapa aŭkcio; antaŭe ligitaj prognozoj de spektantoj taksitaj per Brier-poentaro; ŝancoj al la titolo. DUEL estas determinisma 1-kontraŭ-1 ludo kun rollback-reta kodo kaj kontroleblaj reludoj, kun robotoj (skripto aŭ WebAssembly), «blinda» reĝimo (nur per sono), parolanta komentisto kaj vibroj. «Poŝa turniro» en unu HTML-dosiero, kun rezultoj subskribitaj de ambaŭ kontraŭuloj. Nur du serialigaj dependecoj. Interfaco, prezenta paĝo kaj dokumentaro en 27 lingvoj (helpe de AI, ne kontrolitaj de denaskaj parolantoj); versio 0.10; licenco Apache-2.0."
+  },
   "COMANDOR": {
    "tags": [
     "rolludo",

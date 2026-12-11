@@ -1445,6 +1445,31 @@
       "cine scrie texte lungi are nevoie de un editor și de un corector: ERATA verifică local ce tastezi, fără să trimită nimic pe un server"
     ],
     [
+      "TURNIR",
+      "PolyTabletop",
+      "două programe Rust de jocuri: PolyTabletop are 240 de jocuri de masă de jucat contra calculatorului, TURNIR organizează turnee și are propriul joc 1 contra 1, DUEL"
+    ],
+    [
+      "TURNIR",
+      "TurboCursa",
+      "două proiecte Rust de jocuri scrise de la zero: TurboCursa e un joc de curse arcade, TURNIR organizează turnee în care scorul fiecărui meci DUEL se recalculează din replay"
+    ],
+    [
+      "TURNIR",
+      "ARBITRU",
+      "ambele țin de arbitrajul jocurilor: ARBITRU va fi un motor universal de reguli (încă schelet), TURNIR are deja un arbitru cu jurnal semnat, care verifică scorurile din replay"
+    ],
+    [
+      "TURNIR",
+      "regula",
+      "într-una joci, în cealaltă concurezi: regula e o pagină HTML offline cu jocuri clasice contra calculatorului, TURNIR organizează turnee pentru jocuri"
+    ],
+    [
+      "TURNIR",
+      "proiector-fara-frontiere",
+      "ambele folosesc telefoanele participanților din jurul unui ecran comun dintr-o încăpere: proiector-fara-frontiere pentru prezentări, TURNIR pentru tabloul, scorurile și pronosticurile unui turneu"
+    ],
+    [
       "COMANDOR",
       "NOMIA",
       "COMANDOR folosește catalogul NOMIA de 1001 inteligențe non-umane ca specii de joc, cu etapele trans-X, uplift și post-X"
@@ -6736,6 +6761,47 @@
         },
         "hu": {
           "limite": "0.4-es verzió: új projekt, felhasználói kör és előzmények nélkül. Nagyjából száz kézzel írt ellenőrzése van, jóval kevesebb nyelvtani szabály, mint a régóta működő ellenőrzőkben, és még nincs független pontosságmérés. Szótár csak egyes nyelvekhez van beépítve; magyarra nincs helyesírás-ellenőrzés. Az automatikus tesztek csak Chromiumon futnak; a Firefox csak a lintet teljesítette, a Safarit nem próbálták ki. Nem működik Google Dokumentumokban, telefonon és irodai programokban. A felület fordításai (17 nyelv) gépiek, anyanyelvi beszélő nem ellenőrizte őket."
+        }
+      }
+    },
+    "TURNIR": {
+      "coverage": {
+        "langs": [
+          "ro",
+          "en",
+          "fr",
+          "it",
+          "es",
+          "pt",
+          "de",
+          "hu"
+        ],
+        "platform": "native"
+      },
+      "fisa": {
+        "ro": {
+          "limite": "Versiunea 0.10: nu a fost încă folosit la un turneu cu oameni și telefoane reale. Serverul nu are HTTPS și e gândit doar pentru o rețea locală. Implementările proprii de SHA-256 și Ed25519 sunt testate pe vectori publicați, dar nu au fost auditate. Fantomele învățate din unul până la trei meciuri joacă slab. Turneul de buzunar este un prototip. Traducerile sunt asistate de IA și nerevizuite de vorbitori nativi."
+        },
+        "en": {
+          "limite": "Version 0.10: it has not yet been used at a tournament with real people and phones. The server has no HTTPS and is meant for a local network only. The project's own SHA-256 and Ed25519 implementations are tested against published vectors but have not been audited. Ghosts learned from one to three matches play weakly. The pocket tournament is a prototype. Translations are AI-assisted and have not been reviewed by native speakers."
+        },
+        "fr": {
+          "limite": "Version 0.10 : pas encore utilisé lors d'un tournoi avec de vraies personnes et de vrais téléphones. Le serveur n'a pas de HTTPS et n'est prévu que pour un réseau local. Les implémentations maison de SHA-256 et d'Ed25519 sont testées sur des vecteurs publiés, mais n'ont pas été auditées. Les fantômes appris sur un à trois matchs jouent faiblement. Le tournoi de poche est un prototype. Les traductions sont assistées par IA et n'ont pas été relues par des locuteurs natifs."
+        },
+        "it": {
+          "limite": "Versione 0.10: non è ancora stato usato in un torneo con persone e telefoni reali. Il server non ha HTTPS ed è pensato solo per una rete locale. Le implementazioni proprie di SHA-256 ed Ed25519 sono testate su vettori pubblicati, ma non sono state sottoposte ad audit. I fantasmi appresi da uno a tre incontri giocano male. Il torneo tascabile è un prototipo. Le traduzioni sono assistite dall'IA e non sono state riviste da madrelingua."
+        },
+        "es": {
+          "limite": "Versión 0.10: todavía no se ha usado en un torneo con personas y teléfonos reales. El servidor no tiene HTTPS y está pensado solo para una red local. Las implementaciones propias de SHA-256 y Ed25519 están probadas con vectores publicados, pero no han sido auditadas. Los fantasmas aprendidos de uno a tres partidos juegan mal. El torneo de bolsillo es un prototipo. Las traducciones están asistidas por IA y no las han revisado hablantes nativos."
+        },
+        "pt": {
+          "limite": "Versão 0.10: ainda não foi usado num torneio com pessoas e telemóveis reais. O servidor não tem HTTPS e destina-se apenas a uma rede local. As implementações próprias de SHA-256 e Ed25519 foram testadas com vetores publicados, mas não foram auditadas. Os fantasmas aprendidos com um a três jogos jogam mal. O torneio de bolso é um protótipo. As traduções são assistidas por IA e não foram revistas por falantes nativos."
+        },
+        "de": {
+          "limite": "Version 0.10: noch nicht bei einem Turnier mit echten Menschen und Handys eingesetzt. Der Server hat kein HTTPS und ist nur für ein lokales Netz gedacht. Die eigenen Implementierungen von SHA-256 und Ed25519 sind mit veröffentlichten Testvektoren geprüft, aber nicht auditiert. Geister, die aus einem bis drei Spielen gelernt haben, spielen schwach. Das Taschenturnier ist ein Prototyp. Die Übersetzungen sind KI-gestützt und nicht von Muttersprachlern geprüft."
+        },
+        "hu": {
+          "limite": "0.10-es verzió: még nem használták valódi emberekkel és telefonokkal tartott versenyen. A szervernek nincs HTTPS-e, csak helyi hálózatra szánták. A saját SHA-256 és Ed25519 megvalósítást közzétett tesztvektorokkal ellenőrizték, de nem auditálták. Az egy–három meccsből tanult szellemek gyengén játszanak. A zsebverseny prototípus. A fordítások MI-támogatásúak, anyanyelvi beszélők nem ellenőrizték őket."
         }
       }
     },

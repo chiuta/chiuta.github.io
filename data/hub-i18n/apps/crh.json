@@ -1275,6 +1275,15 @@
    "line": "Imlâ, grammatika, noqtalama ve tipografiyanı toğrudan kompüteriñizde teşkergen brauzer tüzeticisi: hesap yoq, server yoq, telemetriya yoq. Romen tili içün eñ teren.",
    "detail": "Chromium ve Firefox içün kengeytme (Safari nusqası sınalmağan), LanguageTool'dan yaki diger teşkericiden kod, qaide yaki veri almadan, sıfırdan yazılğan. textarea, input ve contenteditable sahalarında çalışa ve saifeni deñiştirmeden astını çize. Tilni abzac boyunca tanıy, diakritikanı (ro, fr, es, pt) faqat tüzetüv añlaşıqlı olğanda qaytara ve teren Romen qaideleri bar (comma-below ș/ț, “să/sa”, “într-un”, “dar/însă” aldındaki vergül). Şahsiy lugat, öz qaideler, saytqa köre almaştırğıç, Hunspell lugatlarını ithal etüv. İstege köre yerli model vastasınen yañıdan yazuv (faqat localhost, ögünden qapalı). Interfeys 25 tilde. 0.4 nusqası; MIT lisenziyası."
   },
+  "TURNIR": {
+   "tags": [
+    "turnirler",
+    "e-sport",
+    "oyun"
+   ],
+   "line": "Hiç bir şey söz ile qabul etilmegen e-sport turnir platforması, öz oyunı DUEL ile: er bir hesap tekrardan yañıdan esaplana, er telefonda. Rust'ta yazılğan, yalñız eki serializatsiya bağlılığı bar.",
+   "detail": "Rust'ta noldan yazılğan (clean-room) e-sport turnir platforması, öz oyunı DUEL ile. Beş format (bir ve eki kere çetleştirme, er kes er kes ile, isviçre sistemi, taypalar ve ondan soñ plei-of); ög'ünyetçi içün yerli web-server, telefonlarında iştirakçiler ve OBS içün overleyler. Ög'ünyetçiniñ jurnalı hash'lerle bağlanğan ve Ed25519 ile imzalanğan; qur'a bütün iştirakçilerniñ gizli sözlerinden çıqa; bulunmağanlarnı bir ruh temsil ete; handikap müzayedesi; evelden bağlanğan seyirci tahminleri Brier puanı ile degerlendirile; unvan ihtimalleri. DUEL — rollback netcode ve tekşerilebilir tekrarlar ile deterministik 1'e 1 oyun; botlar (skript yaki WebAssembly), «közsüz» rejim (yalıñız ses ile), sesli yorumcı ve titreşimler bar. Bir HTML fayl içinde «cep turniri», netice eki rakip tarafından imzalana. Serializatsiya içün yalıñız eki bağlılıq. Interfeys, tanıtma saifesi ve vesiqalar 27 tilde (YZ yardımı ile, ana tilli qonuşqanlar tarafından tekşerilmegen); 0.10 versiyası; Apache-2.0 ruhsatı."
+  },
   "COMANDOR": {
    "tags": [
     "rol oyunı",
