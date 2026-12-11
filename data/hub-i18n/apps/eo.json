@@ -1225,7 +1225,7 @@
     "Rust"
    ],
    "line": "29 originalaj logikaj kaj arkadaj ludoj en 17 familioj, ludataj en la retumilo el unu sola HTML-paĝo, kiu funkcias ankaŭ sen interreto. Verkita en Rust kaj kompilita al WebAssembly, sen eksteraj dependaĵoj.",
-   "detail": "Kolekto de originalaj ludoj verkita de nulo (clean-room) en Rust kaj kompilita al WebAssembly: 29 ludoj en 17 familioj. Oni ludas en la retumilo, el unu sola HTML-paĝo, kiu sendas neniun peton al triaj partioj, aŭ en la terminalo. Ĉiu partio komenciĝas el semo, do ĝi estas ripetebla idente; la rezulto estas kunhavigata kiel ligilo aŭ QR-kodo kaj kontrolata per reludo. Ĉiutaga defio, klarigitaj konsiletoj, vido 2D kaj 3D. Interfaco kompleta en 11 lingvoj; versio 0.29; permesilo Apache-2.0."
+   "detail": "Kolekto de originalaj ludoj verkita de nulo (clean-room) en Rust kaj kompilita al WebAssembly: 29 ludoj en 17 familioj. Oni ludas en la retumilo, el unu sola HTML-paĝo, kiu sendas neniun peton al triaj partioj, aŭ en la terminalo. Ĉiu partio komenciĝas el semo, do ĝi estas ripetebla idente; la rezulto estas kunhavigata kiel ligilo aŭ QR-kodo kaj kontrolata per reludo. Ĉiutaga defio, klarigitaj konsiletoj, vido 2D kaj 3D. Interfaco kompleta en 27 lingvoj; versio 0.30; permesilo Apache-2.0."
   },
   "STRAJA": {
    "tags": [

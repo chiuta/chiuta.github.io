@@ -1225,7 +1225,7 @@
     "Rust"
    ],
    "line": "29 oryginalnych gier logicznych i zręcznościowych w 17 rodzinach, w które gra się w przeglądarce z jednej strony HTML działającej także bez internetu. Napisane w Ruście i skompilowane do WebAssembly, bez zewnętrznych zależności.",
-   "detail": "Kolekcja oryginalnych gier napisana od zera (clean-room) w Ruście i skompilowana do WebAssembly: 29 gier w 17 rodzinach. Gra się w przeglądarce, z jednej strony HTML, która nie wysyła żądań do stron trzecich, albo w terminalu. Każda partia zaczyna się od ziarna, więc można ją powtórzyć identycznie; wynik udostępnia się jako link lub kod QR i sprawdza przez ponowne odtworzenie. Wyzwanie dnia, objaśnione podpowiedzi, widok 2D i 3D. Interfejs kompletny w 11 językach; wersja 0.29; licencja Apache-2.0."
+   "detail": "Kolekcja oryginalnych gier napisana od zera (clean-room) w Ruście i skompilowana do WebAssembly: 29 gier w 17 rodzinach. Gra się w przeglądarce, z jednej strony HTML, która nie wysyła żądań do stron trzecich, albo w terminalu. Każda partia zaczyna się od ziarna, więc można ją powtórzyć identycznie; wynik udostępnia się jako link lub kod QR i sprawdza przez ponowne odtworzenie. Wyzwanie dnia, objaśnione podpowiedzi, widok 2D i 3D. Interfejs kompletny w 27 językach; wersja 0.30; licencja Apache-2.0."
   },
   "STRAJA": {
    "tags": [

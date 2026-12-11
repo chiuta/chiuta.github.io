@@ -1225,7 +1225,7 @@
     "Rust"
    ],
    "line": "29 lojëra origjinale logjike dhe arcade në 17 familje, që luhen në shfletues nga një faqe e vetme HTML e cila punon edhe pa internet. Shkruar në Rust dhe përpiluar në WebAssembly, pa varësi të jashtme.",
-   "detail": "Koleksion lojërash origjinale i shkruar nga zeroja (clean-room) në Rust dhe i përpiluar në WebAssembly: 29 lojëra në 17 familje. Luhet në shfletues, nga një faqe e vetme HTML që nuk dërgon kërkesa te palë të treta, ose në terminal. Çdo lojë nis nga një farë, ndaj mund të përsëritet njësoj; rezultati ndahet si lidhje ose kod QR dhe verifikohet duke e riluajtur. Sfidë ditore, këshilla të shpjeguara, pamje 2D dhe 3D. Ndërfaqja e plotë në 11 gjuhë; versioni 0.29; licenca Apache-2.0."
+   "detail": "Koleksion lojërash origjinale i shkruar nga zeroja (clean-room) në Rust dhe i përpiluar në WebAssembly: 29 lojëra në 17 familje. Luhet në shfletues, nga një faqe e vetme HTML që nuk dërgon kërkesa te palë të treta, ose në terminal. Çdo lojë nis nga një farë, ndaj mund të përsëritet njësoj; rezultati ndahet si lidhje ose kod QR dhe verifikohet duke e riluajtur. Sfidë ditore, këshilla të shpjeguara, pamje 2D dhe 3D. Ndërfaqja e plotë në 27 gjuhë; versioni 0.30; licenca Apache-2.0."
   },
   "STRAJA": {
    "tags": [
