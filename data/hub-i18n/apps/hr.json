@@ -1224,8 +1224,8 @@
     "arkadne igre",
     "Rust"
    ],
-   "line": "29 izvornih logičkih i arkadnih igara u 17 obitelji, koje se igraju u pregledniku s jedne jedine HTML stranice koja radi i bez interneta. Napisano u Rustu i prevedeno u WebAssembly, bez vanjskih ovisnosti.",
-   "detail": "Zbirka izvornih igara napisana od nule (clean-room) u Rustu i prevedena u WebAssembly: 29 igara u 17 obitelji. Igra se u pregledniku, s jedne jedine HTML stranice koja ne šalje zahtjeve trećim stranama, ili u terminalu. Svaka partija polazi od sjemena, pa se može točno ponoviti; rezultat se dijeli kao poveznica ili QR kod i provjerava ponovnim odigravanjem. Dnevni izazov, objašnjeni savjeti, prikaz 2D i 3D. Sučelje je potpuno na 27 jezika; verzija 0.30; licenca Apache-2.0."
+   "line": "30 izvornih logičkih i arkadnih igara u 17 obitelji, koje se igraju u pregledniku s jedne jedine HTML stranice koja radi i bez interneta. Napisano u Rustu i prevedeno u WebAssembly, bez vanjskih ovisnosti.",
+   "detail": "Zbirka izvornih igara napisana od nule (clean-room) u Rustu i prevedena u WebAssembly: 30 igara u 17 obitelji. Igra se u pregledniku, s jedne jedine HTML stranice koja ne šalje zahtjeve trećim stranama, ili u terminalu. Svaka partija polazi od sjemena, pa se može točno ponoviti; rezultat se dijeli kao poveznica ili QR kod i provjerava ponovnim odigravanjem. Dnevni izazov, objašnjeni savjeti, prikaz 2D i 3D. Sučelje je potpuno na 27 jezika; verzija 0.31; licenca Apache-2.0."
   },
   "PELICULA": {
    "tags": [

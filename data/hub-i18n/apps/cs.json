@@ -1224,8 +1224,8 @@
     "arkádové hry",
     "Rust"
    ],
-   "line": "29 původních logických a arkádových her v 17 rodinách, které se hrají v prohlížeči z jediné stránky HTML fungující i bez internetu. Napsáno v Rustu a zkompilováno do WebAssembly, bez externích závislostí.",
-   "detail": "Sbírka původních her napsaná od nuly (clean-room) v Rustu a zkompilovaná do WebAssembly: 29 her v 17 rodinách. Hraje se v prohlížeči, z jediné stránky HTML, která neposílá požadavky třetím stranám, nebo v terminálu. Každá partie vychází ze semínka, takže ji lze přesně zopakovat; výsledek se sdílí jako odkaz nebo QR kód a ověřuje se přehráním. Denní výzva, vysvětlené nápovědy, zobrazení 2D a 3D. Rozhraní úplné v 27 jazycích; verze 0.30; licence Apache-2.0."
+   "line": "30 původních logických a arkádových her v 17 rodinách, které se hrají v prohlížeči z jediné stránky HTML fungující i bez internetu. Napsáno v Rustu a zkompilováno do WebAssembly, bez externích závislostí.",
+   "detail": "Sbírka původních her napsaná od nuly (clean-room) v Rustu a zkompilovaná do WebAssembly: 30 her v 17 rodinách. Hraje se v prohlížeči, z jediné stránky HTML, která neposílá požadavky třetím stranám, nebo v terminálu. Každá partie vychází ze semínka, takže ji lze přesně zopakovat; výsledek se sdílí jako odkaz nebo QR kód a ověřuje se přehráním. Denní výzva, vysvětlené nápovědy, zobrazení 2D a 3D. Rozhraní úplné v 27 jazycích; verze 0.31; licence Apache-2.0."
   },
   "PELICULA": {
    "tags": [

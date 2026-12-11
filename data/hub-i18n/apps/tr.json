@@ -1224,8 +1224,8 @@
     "arcade oyunları",
     "Rust"
    ],
-   "line": "17 ailede 29 özgün mantık ve arcade oyunu; internet olmadan da çalışan tek bir HTML sayfasından tarayıcıda oynanır. Rust ile yazıldı ve WebAssembly’ye derlendi, dış bağımlılığı yok.",
-   "detail": "Rust ile sıfırdan (clean-room) yazılıp WebAssembly’ye derlenen özgün oyun koleksiyonu: 17 ailede 29 oyun. Üçüncü taraflara istek göndermeyen tek bir HTML sayfasından tarayıcıda ya da terminalde oynanır. Her oyun bir tohumdan başlar, bu yüzden aynen tekrarlanabilir; sonuç bağlantı ya da QR kodu olarak paylaşılır ve yeniden oynatılarak doğrulanır. Günlük görev, açıklamalı ipuçları, 2D ve 3D görünüm. Arayüz 27 dilde eksiksiz; sürüm 0.30; Apache-2.0 lisansı."
+   "line": "17 ailede 30 özgün mantık ve arcade oyunu; internet olmadan da çalışan tek bir HTML sayfasından tarayıcıda oynanır. Rust ile yazıldı ve WebAssembly’ye derlendi, dış bağımlılığı yok.",
+   "detail": "Rust ile sıfırdan (clean-room) yazılıp WebAssembly’ye derlenen özgün oyun koleksiyonu: 17 ailede 30 oyun. Üçüncü taraflara istek göndermeyen tek bir HTML sayfasından tarayıcıda ya da terminalde oynanır. Her oyun bir tohumdan başlar, bu yüzden aynen tekrarlanabilir; sonuç bağlantı ya da QR kodu olarak paylaşılır ve yeniden oynatılarak doğrulanır. Günlük görev, açıklamalı ipuçları, 2D ve 3D görünüm. Arayüz 27 dilde eksiksiz; sürüm 0.31; Apache-2.0 lisansı."
   },
   "PELICULA": {
    "tags": [

@@ -134,32 +134,32 @@
   "smallNew": 41
  },
  "live": {
-  "apps": 132,
-  "sw": 12,
-  "noSw": 120,
+  "apps": 133,
+  "sw": 124,
+  "noSw": 9,
   "fakeSw": 0,
-  "emptyI18n": 0,
-  "badHost": 0,
+  "emptyI18n": 1,
+  "badHost": 19,
   "kitGe114": 0,
   "kitCount": 0,
-  "cnames": 0,
-  "shared": 12,
-  "syncOk": false
+  "cnames": 133,
+  "shared": 0,
+  "syncOk": true
  },
  "apps": [
   {
    "key": "AcademiSearch",
-   "ver": "5.3.3",
+   "ver": "5.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 14,
    "score": 7.6,
    "hm": 2,
    "l": 4
   },
   {
    "key": "ACORDAJ",
-   "ver": "3.1.3",
+   "ver": "3.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -169,7 +169,7 @@
   },
   {
    "key": "Afrodisiace-fara-frontiere",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -179,7 +179,7 @@
   },
   {
    "key": "AGORA",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -189,17 +189,17 @@
   },
   {
    "key": "AI-Liber",
-   "ver": "2.4.4",
+   "ver": "2.4.5",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 16,
    "score": 9.1,
    "hm": 0,
    "l": 4
   },
   {
    "key": "Akasha",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -209,7 +209,7 @@
   },
   {
    "key": "Alfabete",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -230,7 +230,7 @@
   },
   {
    "key": "ANTROPOS",
-   "ver": "1.2.3",
+   "ver": "1.2.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -240,10 +240,10 @@
   },
   {
    "key": "API-fara-frontiere",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 67,
    "score": 8.8,
    "hm": 0,
    "l": 5
@@ -261,7 +261,7 @@
   },
   {
    "key": "Arbore",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -271,37 +271,37 @@
   },
   {
    "key": "ARENA",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.2,
    "hm": 0,
    "l": 3
   },
   {
    "key": "Arhiva-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.1,
    "hm": 0,
    "l": 3
   },
   {
    "key": "Arhiva-LinkedIn",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 8.8,
    "hm": 0,
    "l": 4
   },
   {
    "key": "ASMR",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -325,24 +325,24 @@
    "ver": "0.2.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": null,
    "hm": null,
    "l": null
   },
   {
    "key": "ATINGERE",
-   "ver": "1.6.3",
+   "ver": "1.6.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 5,
    "score": 8.8,
    "hm": 0,
    "l": 3
   },
   {
    "key": "Aurora",
-   "ver": "1.4.3",
+   "ver": "1.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -362,7 +362,7 @@
   },
   {
    "key": "Belot-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -372,7 +372,7 @@
   },
   {
    "key": "Bioenergoterapie",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -382,7 +382,7 @@
   },
   {
    "key": "Bolta",
-   "ver": "2.5.3",
+   "ver": "2.5.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -392,7 +392,7 @@
   },
   {
    "key": "BorderlessMelodies",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -402,7 +402,7 @@
   },
   {
    "key": "BRAZDA",
-   "ver": "1.8.2",
+   "ver": "1.8.3",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -413,29 +413,19 @@
   },
   {
    "key": "Cadraj",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 9.1,
    "hm": 0,
    "l": 3
   },
   {
    "key": "calendarium",
-   "ver": "0.2.1",
+   "ver": "0.2.2",
    "off": "full",
    "langs": 8,
-   "hosts": 0,
-   "score": null,
-   "hm": null,
-   "l": null
-  },
-  {
-   "key": "LAURI",
-   "ver": "1.2.0",
-   "off": "full",
-   "langs": 1,
    "hosts": 0,
    "score": null,
    "hm": null,
@@ -443,7 +433,7 @@
   },
   {
    "key": "CalmWaves",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -464,7 +454,7 @@
   },
   {
    "key": "Carti-de-joc-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -474,7 +464,7 @@
   },
   {
    "key": "CHIROMANTIA",
-   "ver": "2.6.3",
+   "ver": "2.6.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -496,7 +486,7 @@
   },
   {
    "key": "CLEPSIDRA",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -506,7 +496,7 @@
   },
   {
    "key": "Clopotel",
-   "ver": "2.2.12",
+   "ver": "2.2.13",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -538,17 +528,17 @@
   },
   {
    "key": "Constelar",
-   "ver": "2.2.5",
+   "ver": "2.2.6",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 6.7,
    "hm": 1,
    "l": 5
   },
   {
    "key": "Cronosala",
-   "ver": "3.2.3",
+   "ver": "3.2.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -569,7 +559,7 @@
   },
   {
    "key": "Cupa-Mondiala-2026",
-   "ver": "8.4.3",
+   "ver": "8.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -590,7 +580,7 @@
   },
   {
    "key": "Curatitor",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -600,7 +590,7 @@
   },
   {
    "key": "Dame-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -610,7 +600,7 @@
   },
   {
    "key": "DataWeave",
-   "ver": "8.4.3",
+   "ver": "8.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -620,7 +610,7 @@
   },
   {
    "key": "Decibel",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -630,17 +620,17 @@
   },
   {
    "key": "DECUPAJ",
-   "ver": "15.1.3",
+   "ver": "15.1.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 12,
    "score": null,
    "hm": null,
    "l": null
   },
   {
    "key": "DESCANTAR",
-   "ver": "1.4.3",
+   "ver": "1.4.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -650,7 +640,7 @@
   },
   {
    "key": "Domino-fara-frontiere",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -660,7 +650,7 @@
   },
   {
    "key": "ECLIPSA",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -670,7 +660,7 @@
   },
   {
    "key": "Eclipsa-2027",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -702,7 +692,7 @@
   },
   {
    "key": "EcoulSpectral",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -723,7 +713,7 @@
   },
   {
    "key": "ETER",
-   "ver": "5.4.3",
+   "ver": "5.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -744,7 +734,7 @@
   },
   {
    "key": "ExploratoriiEco",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -754,7 +744,7 @@
   },
   {
    "key": "Fabrica",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -764,7 +754,7 @@
   },
   {
    "key": "FARFURIA",
-   "ver": "1.1.3",
+   "ver": "1.1.5",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -774,17 +764,17 @@
   },
   {
    "key": "FASCICUL",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 8.8,
    "hm": 0,
    "l": 4
   },
   {
    "key": "Fenarium",
-   "ver": "9.1.10",
+   "ver": "9.1.11",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -795,7 +785,7 @@
   },
   {
    "key": "FieldObserver",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -805,17 +795,17 @@
   },
   {
    "key": "FreeDetect",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 8.3,
    "hm": 0,
    "l": 6
   },
   {
    "key": "FrequencyLaboratory",
-   "ver": "5.3.3",
+   "ver": "5.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -825,7 +815,7 @@
   },
   {
    "key": "generator-frecvente",
-   "ver": "3.3.3",
+   "ver": "3.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -867,7 +857,7 @@
   },
   {
    "key": "Go-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -877,7 +867,7 @@
   },
   {
    "key": "Gospodar",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -897,7 +887,7 @@
   },
   {
    "key": "Horizons.BeyondLimits",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -907,7 +897,7 @@
   },
   {
    "key": "HoroScop",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -917,7 +907,7 @@
   },
   {
    "key": "Hyper4D",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -927,7 +917,7 @@
   },
   {
    "key": "IncredibleCosmos",
-   "ver": "2.2.5",
+   "ver": "2.2.6",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -937,7 +927,7 @@
   },
   {
    "key": "Index-fara-frontiere",
-   "ver": "1.2.3",
+   "ver": "1.2.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -947,7 +937,7 @@
   },
   {
    "key": "INDICATIV",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -967,7 +957,7 @@
   },
   {
    "key": "Inforenergetica",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -976,11 +966,21 @@
    "l": 2
   },
   {
+   "key": "LAURI",
+   "ver": "1.2.0",
+   "off": "full",
+   "langs": 1,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null
+  },
+  {
    "key": "LECTOR",
-   "ver": "14.1.4",
+   "ver": "14.1.5",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 8,
    "score": null,
    "hm": null,
    "l": null
@@ -998,7 +998,7 @@
   },
   {
    "key": "Lexicon",
-   "ver": "2.5.3",
+   "ver": "2.5.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1008,7 +1008,7 @@
   },
   {
    "key": "Limpezimea",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1018,10 +1018,10 @@
   },
   {
    "key": "LocalMind",
-   "ver": "2.4.4",
+   "ver": "2.4.5",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 7,
    "score": 3.6,
    "hm": 3,
    "l": 7
@@ -1039,7 +1039,7 @@
   },
   {
    "key": "Mahjong-fara-frontiere",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1049,7 +1049,7 @@
   },
   {
    "key": "MarkdownAtelier",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1070,7 +1070,7 @@
   },
   {
    "key": "MENSURA",
-   "ver": "1.6.11",
+   "ver": "1.6.12",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1081,7 +1081,7 @@
   },
   {
    "key": "MIRAJ",
-   "ver": "1.2.3",
+   "ver": "1.2.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1091,7 +1091,7 @@
   },
   {
    "key": "Monstrarium",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1112,7 +1112,7 @@
   },
   {
    "key": "Nemurirea",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1122,17 +1122,17 @@
   },
   {
    "key": "Nexus-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 5,
    "score": 8.5,
    "hm": 0,
    "l": 5
   },
   {
    "key": "NOMIA",
-   "ver": "1.1.4",
+   "ver": "1.1.5",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1142,7 +1142,7 @@
   },
   {
    "key": "Nota-Zero",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1152,17 +1152,17 @@
   },
   {
    "key": "NumeroLogIA",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 8.5,
    "hm": 0,
    "l": 6
   },
   {
    "key": "Numerologie",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1172,7 +1172,7 @@
   },
   {
    "key": "OAZA",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1193,17 +1193,17 @@
   },
   {
    "key": "OmniHost",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "no",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 4,
    "score": 2.6,
    "hm": 3,
    "l": 10
   },
   {
    "key": "Orar",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1213,7 +1213,7 @@
   },
   {
    "key": "orarium",
-   "ver": "2.3.4",
+   "ver": "2.3.5",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1223,7 +1223,7 @@
   },
   {
    "key": "Origami",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1244,17 +1244,17 @@
   },
   {
    "key": "OUTPOST",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 9.2,
    "hm": 0,
    "l": 4
   },
   {
    "key": "PatruZeci",
-   "ver": "3.8.3",
+   "ver": "3.8.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1285,7 +1285,7 @@
   },
   {
    "key": "PolyArcade",
-   "ver": "0.30.0",
+   "ver": "0.31.0",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1307,7 +1307,7 @@
   },
   {
    "key": "PORUMBEL",
-   "ver": "0.1.0-alpha.1",
+   "ver": "0.2.0-alpha.6",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1318,27 +1318,27 @@
   },
   {
    "key": "Poteca",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": null,
    "hm": null,
    "l": null
   },
   {
    "key": "PrintreInteligente",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 4,
    "score": 6.1,
    "hm": 1,
    "l": 9
   },
   {
    "key": "Profund",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1358,7 +1358,7 @@
   },
   {
    "key": "PromptVault",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1368,7 +1368,7 @@
   },
   {
    "key": "Provenienta",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1378,7 +1378,7 @@
   },
   {
    "key": "PULS",
-   "ver": "2.7.3",
+   "ver": "2.7.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1388,7 +1388,7 @@
   },
   {
    "key": "PUNCTUM",
-   "ver": "2.6.3",
+   "ver": "2.6.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1399,7 +1399,7 @@
   },
   {
    "key": "QSO",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1409,7 +1409,7 @@
   },
   {
    "key": "Radiestezie",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1419,7 +1419,7 @@
   },
   {
    "key": "RegexLab",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1429,7 +1429,7 @@
   },
   {
    "key": "regula",
-   "ver": "0.2.1",
+   "ver": "0.2.2",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1439,7 +1439,7 @@
   },
   {
    "key": "Reiki",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1449,7 +1449,7 @@
   },
   {
    "key": "Remi-fara-frontiere",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1459,7 +1459,7 @@
   },
   {
    "key": "REZONANTA",
-   "ver": "1.2.3",
+   "ver": "1.2.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1469,7 +1469,7 @@
   },
   {
    "key": "Sah-fara-frontiere",
-   "ver": "15.3.3",
+   "ver": "15.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1479,7 +1479,7 @@
   },
   {
    "key": "Scopone-fara-frontiere",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1489,17 +1489,17 @@
   },
   {
    "key": "ScryVeil",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 7,
    "score": 8.9,
    "hm": 0,
    "l": 4
   },
   {
    "key": "ScutSonor",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1509,17 +1509,17 @@
   },
   {
    "key": "SEOptimum",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 8.5,
    "hm": 0,
    "l": 5
   },
   {
    "key": "SEVA",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1529,7 +1529,7 @@
   },
   {
    "key": "Solitaire-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1561,7 +1561,7 @@
   },
   {
    "key": "Sudoku-fara-frontiere",
-   "ver": "2.3.4",
+   "ver": "2.3.5",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1571,17 +1571,17 @@
   },
   {
    "key": "Surveyor",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.5,
    "hm": 0,
    "l": 2
   },
   {
    "key": "Table-fara-frontiere",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1602,7 +1602,7 @@
   },
   {
    "key": "Tarot",
-   "ver": "2.1.3",
+   "ver": "2.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1612,10 +1612,10 @@
   },
   {
    "key": "TerRa",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 7.5,
    "hm": 0,
    "l": 5
@@ -1633,17 +1633,17 @@
   },
   {
    "key": "Threads-fara-cont",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 5,
    "score": 9.1,
    "hm": 0,
    "l": 3
   },
   {
    "key": "Trade-Free-Link-Guardian",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1653,17 +1653,17 @@
   },
   {
    "key": "TranslateHub",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 7.3,
    "hm": 2,
    "l": 5
   },
   {
    "key": "Trusa-fara-frontiere",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1695,7 +1695,7 @@
   },
   {
    "key": "Undava",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1705,7 +1705,7 @@
   },
   {
    "key": "Universul-Observabil",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1715,7 +1715,7 @@
   },
   {
    "key": "Universul-Observabil-1D",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1725,7 +1725,7 @@
   },
   {
    "key": "Universul-Observabil-2D",
-   "ver": "6.3.3",
+   "ver": "6.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1735,7 +1735,7 @@
   },
   {
    "key": "Universul-Observabil-3D",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1745,7 +1745,7 @@
   },
   {
    "key": "URME",
-   "ver": "2.4.3",
+   "ver": "2.4.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1755,7 +1755,7 @@
   },
   {
    "key": "ValeaPlopului1972",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1765,7 +1765,7 @@
   },
   {
    "key": "VATRA",
-   "ver": "2.3.4",
+   "ver": "2.3.5",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1775,7 +1775,7 @@
   },
   {
    "key": "VaultCrypt",
-   "ver": "3.2.3",
+   "ver": "3.2.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1807,10 +1807,10 @@
   },
   {
    "key": "VietAR",
-   "ver": "20.3.3",
+   "ver": "20.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 10,
    "score": 8.3,
    "hm": 0,
    "l": 7
@@ -1827,7 +1827,7 @@
   },
   {
    "key": "VITALIS",
-   "ver": "1.1.3",
+   "ver": "1.1.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1837,10 +1837,10 @@
   },
   {
    "key": "Vitrina",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.5,
    "hm": 0,
    "l": 2
@@ -1850,14 +1850,14 @@
    "ver": "3.1.3",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 8.9,
    "hm": 0,
    "l": 4
   },
   {
    "key": "VOIAJOR",
-   "ver": "1.3.3",
+   "ver": "1.3.4",
    "off": "no",
    "langs": 8,
    "hosts": 0,
@@ -1868,27 +1868,27 @@
   },
   {
    "key": "VoiceAtelier",
-   "ver": "2.2.3",
+   "ver": "2.2.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 8.5,
    "hm": 0,
    "l": 5
   },
   {
    "key": "X-fara-cont",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 9.5,
    "hm": 0,
    "l": 2
   },
   {
    "key": "Zaruri-fara-frontiere",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
@@ -1898,7 +1898,7 @@
   },
   {
    "key": "Zicala",
-   "ver": "2.3.3",
+   "ver": "2.3.4",
    "off": "full",
    "langs": 8,
    "hosts": 0,
