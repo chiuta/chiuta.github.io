@@ -222,7 +222,11 @@
   "github": "GitHub",
   "live": "Наживо",
   "open": "Отворити",
-  "nativeDemo": "Демо в терміналї"
+  "nativeDemo": "Демо в терміналї",
+  "supportTitle": "Як підтримати проєкт",
+  "supportGithub": "GitHub",
+  "supportCoffee": "Пригостьте мене кавов",
+  "suggestApp": "Запропонуйте додаток або повідьте про хыбу"
  },
  "dateFmt": "{d}.{n}.{y}"
 }

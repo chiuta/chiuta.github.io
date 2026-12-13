@@ -222,7 +222,11 @@
   "github": "GitHub",
   "live": "In directo",
   "open": "Aperi",
-  "nativeDemo": "Demonstratio terminalis"
+  "nativeDemo": "Demonstratio terminalis",
+  "supportTitle": "Quomodo inceptum adiuves",
+  "supportGithub": "GitHub",
+  "supportCoffee": "Eme mihi capulum",
+  "suggestApp": "Applicationem suade vel errorem nuntia"
  },
  "dateFmt": "{d} {m} {y}",
  "months": [
