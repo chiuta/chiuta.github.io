@@ -224,6 +224,11 @@
   "open": "Otwórz",
   "nativeDemo": "Pokaz w terminalu",
   "startHere": "Zacznij tutaj",
-  "startHereSub": "Osiem aplikacji na początek: bez konta, bez telemetrii, zawsze za darmo."
+  "startHereSub": "Osiem aplikacji na początek: bez konta, bez telemetrii, zawsze za darmo.",
+  "statStable": "stabilna",
+  "statAlpha": "alfa",
+  "statExperimental": "eksperymentalna",
+  "statLab": "laboratorium",
+  "navLabel": "Nawigacja główna"
  }
 }

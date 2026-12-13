@@ -224,6 +224,11 @@
   "open": "Otvori",
   "nativeDemo": "Demonstracija u terminalu",
   "startHere": "Počnite ovdje",
-  "startHereSub": "Osam aplikacija s kojima možete početi: bez računa, bez telemetrije, uvijek besplatne."
+  "startHereSub": "Osam aplikacija s kojima možete početi: bez računa, bez telemetrije, uvijek besplatne.",
+  "statStable": "stabilan",
+  "statAlpha": "alfa",
+  "statExperimental": "eksperimentalan",
+  "statLab": "laboratorij",
+  "navLabel": "Glavna navigacija"
  }
 }

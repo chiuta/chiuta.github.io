@@ -224,7 +224,12 @@
   "open": "Hap",
   "nativeDemo": "Demonstrim në terminal",
   "startHere": "Fillo këtu",
-  "startHereSub": "Tetë aplikacione me të cilat mund të fillosh: pa llogari, pa telemetri, gjithmonë falas."
+  "startHereSub": "Tetë aplikacione me të cilat mund të fillosh: pa llogari, pa telemetri, gjithmonë falas.",
+  "statStable": "i qëndrueshëm",
+  "statAlpha": "alfa",
+  "statExperimental": "eksperimental",
+  "statLab": "laborator",
+  "navLabel": "Navigimi kryesor"
  },
  "months": [
   "janar",

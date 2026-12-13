@@ -224,7 +224,12 @@
   "open": "Aç",
   "nativeDemo": "Terminalde körsetüv",
   "startHere": "Mında başla",
-  "startHereSub": "Başlamaq içün sekiz ilova: hesapsız, telemetriyasız, daima parasız."
+  "startHereSub": "Başlamaq içün sekiz ilova: hesapsız, telemetriyasız, daima parasız.",
+  "statStable": "sabit",
+  "statAlpha": "alfa",
+  "statExperimental": "tecribeli",
+  "statLab": "laboratoriya",
+  "navLabel": "Asıl navigatsiya"
  },
  "months": [
   "yanvar",

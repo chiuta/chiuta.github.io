@@ -224,6 +224,11 @@
   "open": "Otvoriť",
   "nativeDemo": "Ukážka v termináli",
   "startHere": "Začnite tu",
-  "startHereSub": "Osem aplikácií, s ktorými môžete začať: bez účtu, bez telemetrie, vždy zadarmo."
+  "startHereSub": "Osem aplikácií, s ktorými môžete začať: bez účtu, bez telemetrie, vždy zadarmo.",
+  "statStable": "stabilný",
+  "statAlpha": "alfa",
+  "statExperimental": "experimentálny",
+  "statLab": "laboratórium",
+  "navLabel": "Hlavná navigácia"
  }
 }

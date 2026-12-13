@@ -224,7 +224,12 @@
   "open": "Malfermi",
   "nativeDemo": "Terminala demonstro",
   "startHere": "Komencu ĉi tie",
-  "startHereSub": "Ok aplikaĵoj per kiuj vi povas komenci: sen konto, sen telemetrio, ĉiam senpagaj."
+  "startHereSub": "Ok aplikaĵoj per kiuj vi povas komenci: sen konto, sen telemetrio, ĉiam senpagaj.",
+  "statStable": "stabila",
+  "statAlpha": "alfa",
+  "statExperimental": "eksperimenta",
+  "statLab": "laboratorio",
+  "navLabel": "Ĉefa navigado"
  },
  "dateFmt": "{d}-a de {m} {y}",
  "months": [

@@ -224,6 +224,11 @@
   "open": "Aç",
   "nativeDemo": "Terminal gösterimi",
   "startHere": "Buradan başlayın",
-  "startHereSub": "Başlayabileceğiniz sekiz uygulama: hesapsız, telemetrisiz, her zaman ücretsiz."
+  "startHereSub": "Başlayabileceğiniz sekiz uygulama: hesapsız, telemetrisiz, her zaman ücretsiz.",
+  "statStable": "kararlı",
+  "statAlpha": "alfa",
+  "statExperimental": "deneysel",
+  "statLab": "laboratuvar",
+  "navLabel": "Ana gezinme"
  }
 }

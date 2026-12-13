@@ -224,7 +224,12 @@
   "open": "Aperi",
   "nativeDemo": "Demonstratio terminalis",
   "startHere": "Hinc incipe",
-  "startHereSub": "Octo applicationes unde incipere potes: sine ratione, sine telemetria, semper gratuitae."
+  "startHereSub": "Octo applicationes unde incipere potes: sine ratione, sine telemetria, semper gratuitae.",
+  "statStable": "stabile",
+  "statAlpha": "alpha",
+  "statExperimental": "experimentale",
+  "statLab": "officina",
+  "navLabel": "Navigatio principalis"
  },
  "dateFmt": "{d} {m} {y}",
  "months": [

@@ -72,6 +72,26 @@ await T('sync-catalog --check: carduri, versiuni, linkuri, hash-uri CSP, sw.js',
   tool('sync-catalog.mjs', '--check');
 });
 
+await T('a11y: starea din sr-only și aria-label-ul navigației urmează limba interfeței (ro → en), 172 carduri', async () => {
+  const {ctx, page} = await open('ro');
+  const read = () => page.evaluate(() => {
+    const cs = [...document.querySelectorAll('.app-card')];
+    const w = {ro: {stable: 'stabil', alpha: 'alfa', experimental: 'experimental', lab: 'laborator'}, en: {stable: 'stable', alpha: 'alpha', experimental: 'experimental', lab: 'lab'}}[document.documentElement.lang] || {};
+    const bad = cs.filter((c) => { const s = c.querySelector('.card-top > .sr-only'); return !s || s.textContent !== w[c.dataset.status] + '. ' || s.lang !== document.documentElement.lang; }).length;
+    return {n: cs.length, bad, nav: document.querySelector('nav').getAttribute('aria-label'), first: cs[0].querySelector('.card-top > .sr-only').textContent};
+  });
+  try {
+    await page.waitForFunction(() => document.documentElement.lang === 'ro');
+    const a = await read();
+    ok(a.n === 172 && a.bad === 0, 'ro: ' + JSON.stringify(a));
+    ok(a.nav === 'Navigare principală', 'ro nav: ' + a.nav);
+    await page.evaluate(() => { document.querySelector('[data-lang="en"].lang-opt').click(); });
+    await page.waitForFunction(() => document.documentElement.lang === 'en' && document.querySelector('nav').getAttribute('aria-label') === 'Main navigation');
+    const b = await read();
+    ok(b.n === 172 && b.bad === 0, 'en: ' + JSON.stringify(b));
+  } finally { await ctx.close(); }
+});
+
 await T('catalog: filtrele există, nu scapă chei de traducere, în toate cele 8 limbi', async () => {
   for (const l of LANGS) {
     const {ctx, page, errors, external} = await open(l);

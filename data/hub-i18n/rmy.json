@@ -224,7 +224,12 @@
   "open": "Putar",
   "nativeDemo": "Demo ando terminali",
   "startHere": "Prinjar katar kaja",
-  "startHereSub": "Oxto aplikaciji kaj shaj kames te prinjares: bi kontosko, bi telemetriyako, sagda bi love."
+  "startHereSub": "Oxto aplikaciji kaj shaj kames te prinjares: bi kontosko, bi telemetriyako, sagda bi love.",
+  "statStable": "stabilno",
+  "statAlpha": "alfa",
+  "statExperimental": "eksperimentalno",
+  "statLab": "laboratorija",
+  "navLabel": "Glavni navigacija"
  },
  "dateFmt": "{d}.{n}.{y}"
 }
