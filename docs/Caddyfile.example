@@ -1,0 +1,40 @@
+# Caddyfile.example - self-hosting chiuta.ro behind a reverse proxy that adds security headers.
+# See docs/security-headers.md for the reasoning. Replace the upstream if you host the files yourself.
+#
+# Validate:  caddy validate --config Caddyfile.example --adapter caddyfile
+
+chiuta.ro, www.chiuta.ro {
+	encode zstd gzip
+
+	header {
+		# Header CSP: carries what <meta> CSP cannot (frame-ancestors) and a bounded baseline.
+		# Pages keep their own stricter <meta> CSP (hash-based script-src); browsers enforce BOTH,
+		# so the effective policy is the intersection. 'unsafe-inline' here only lets those
+		# hash-pinned inline scripts reach the (stricter) meta policy; it does not weaken it.
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()"
+		Cross-Origin-Opener-Policy "same-origin"
+		Cross-Origin-Resource-Policy "same-origin"
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+		-X-Powered-By
+	}
+
+	# Service worker must never be served stale and may only control its own scope.
+	@sw path /sw.js
+	header @sw {
+		Cache-Control "no-cache"
+		Service-Worker-Allowed "/"
+	}
+
+	# Option 1: proxy the GitHub Pages origin (headers above are added on top).
+	reverse_proxy https://chiuta.github.io {
+		header_up Host chiuta.github.io
+	}
+
+	# Option 2: serve a checkout directly instead of proxying.
+	# root * /srv/chiuta.github.io
+	# file_server
+}
