@@ -224,7 +224,11 @@
   "open": "Aperi",
   "nativeDemo": "Demonstratio terminalis",
   "startHere": "Hinc incipe",
-  "startHereSub": "Octo applicationes unde incipere potes: sine ratione, sine telemetria, semper gratuitae."
+  "startHereSub": "Octo applicationes unde incipere potes: sine ratione, sine telemetria, semper gratuitae.",
+  "supportTitle": "Quomodo inceptum adiuves",
+  "supportGithub": "GitHub",
+  "supportCoffee": "Eme mihi capulum",
+  "suggestApp": "Applicationem suade vel errorem nuntia"
  },
  "dateFmt": "{d} {m} {y}",
  "months": [

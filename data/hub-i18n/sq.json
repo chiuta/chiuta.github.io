@@ -224,7 +224,11 @@
   "open": "Hap",
   "nativeDemo": "Demonstrim në terminal",
   "startHere": "Fillo këtu",
-  "startHereSub": "Tetë aplikacione me të cilat mund të fillosh: pa llogari, pa telemetri, gjithmonë falas."
+  "startHereSub": "Tetë aplikacione me të cilat mund të fillosh: pa llogari, pa telemetri, gjithmonë falas.",
+  "supportTitle": "Si ta mbështesni projektin",
+  "supportGithub": "GitHub",
+  "supportCoffee": "Më qeroni një kafe",
+  "suggestApp": "Sugjeroni një aplikacion ose raportoni një gabim"
  },
  "months": [
   "janar",
