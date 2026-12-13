@@ -433,6 +433,18 @@ await T('catalog: depozitul se găsește indiferent de majuscule (BRAZDA ↔ Bra
   } finally { fs.rmSync(tmp, {recursive: true, force: true}); }
 });
 
+await T('?lang=hu deschide hubul în maghiară (și o limbă necunoscută nu strică nimic)', async () => {
+  const {ctx, page, errors} = await open('ro', '?lang=hu');
+  try {
+    await page.waitForFunction(() => document.documentElement.lang === 'hu');
+    ok(await page.evaluate(() => localStorage.getItem('lang') === 'hu'), '?lang=hu nu s-a păstrat în localStorage');
+    ok(await page.evaluate(() => document.querySelector('nav').getAttribute('aria-label') !== 'Navigare principală' && document.querySelector('nav').getAttribute('aria-label') !== 'Main navigation'), 'interfața nu e în maghiară');
+    await page.goto(BASE + '?lang=xx'); // valoarea necunoscută e ignorată: rămâne limba din localStorage (setată de open() la ro)
+    await page.waitForFunction(() => document.documentElement.lang === 'ro');
+    ok(errors.length === 0, 'erori de pagină: ' + errors.join(' | '));
+  } finally { await ctx.close(); }
+});
+
 await browser.close(); server.close();
 const bad = results.filter((r) => !r[1]);
 console.log(`\n${results.length - bad.length}/${results.length} teste trecute`);

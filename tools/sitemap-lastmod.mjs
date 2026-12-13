@@ -19,8 +19,17 @@ const di = args.indexOf('--date');
 const today = di >= 0 ? args[di + 1] : new Date().toISOString().slice(0, 10);
 if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) { console.error('data trebuie să fie AAAA-LL-ZZ'); process.exit(2); }
 
-const xml = fs.readFileSync(SITEMAP, 'utf8');
-const urls = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod><\/url>/g)].map((m) => ({loc: m[1], lastmod: m[2]}));
+// paginile pe limbă (<limbă>/index.html, tools/lang-pages.mjs) și rădăcina poartă alternate hreflang (xhtml:link), aceleași în toate
+const reg = JSON.parse(fs.readFileSync(path.join(HUB, 'data', 'limbi.json'), 'utf8'));
+const alts = reg.order.map((l) => `<xhtml:link rel="alternate" hreflang="${reg.languages[l].bcp47 || l}" href="${ORIGIN}${l}/"/>`).concat(`<xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}"/>`);
+const altBlock = '\n' + alts.map((a) => '    ' + a).join('\n') + '\n  ';
+let xml = fs.readFileSync(SITEMAP, 'utf8');
+xml = xml.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">');
+const stripAlt = (x) => x.replace(/(<url><loc>[^<]+<\/loc><lastmod>[^<]+<\/lastmod>)[\s\S]*?<\/url>/g, '$1</url>');
+xml = stripAlt(xml);
+for (const l of reg.order) if (!xml.includes(`<loc>${ORIGIN}${l}/</loc>`)) xml = xml.replace('</urlset>', `  <url><loc>${ORIGIN}${l}/</loc><lastmod>${today}</lastmod></url>\n</urlset>`);
+xml = xml.replace(new RegExp(`(<url><loc>(?:${ORIGIN.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}|${ORIGIN.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}(?:${reg.order.join('|')})/)</loc><lastmod>[^<]+</lastmod>)</url>`, 'g'), `$1${altBlock}</url>`);
+const urls = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map((m) => ({loc: m[1], lastmod: m[2]}));
 if (!urls.length) { console.error('sitemap.xml nu conține intrări <url>'); process.exit(2); }
 const fileOf = (loc) => { const p = loc.slice(ORIGIN.length); return p === '' || p.endsWith('/') ? p + 'index.html' : p; };
 const sha = (f) => createHash('sha256').update(fs.readFileSync(path.join(HUB, f))).digest('hex');
@@ -39,6 +48,7 @@ for (const u of urls) {
 }
 if (check) {
   if (stale.length) { console.error('lastmod învechit pentru:\n  ' + stale.join('\n  ') + '\nrulează: node tools/sitemap-lastmod.mjs'); process.exit(1); }
+  if (xml !== fs.readFileSync(SITEMAP, 'utf8')) { console.error('sitemap.xml fără intrările pe limbă / alternate: rulează: node tools/sitemap-lastmod.mjs'); process.exit(1); }
   console.log('sitemap-lastmod ok · ' + urls.length + ' pagini');
   process.exit(0);
 }

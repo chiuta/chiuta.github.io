@@ -10,6 +10,7 @@ Hubul adună **168 de aplicații single-file** (pagini HTML unice, în mare part
 |---|---|
 | `index.html` | catalogul (carduri, fișe, căutare universală, constelație, planificator „Spune-mi ce ai de făcut”) |
 | `demo/` | filmulețe demo fără sunet (înregistrări reale ale ecranului) cu **subtitrări și transcrieri în 27 de limbi** (traduse cu AI, fără revizie nativă; interfața din imagine rămâne în limbile aplicației); `tools/demo-web/subs-extra.mjs` și `demo-i18n.mjs` le regenerează din `data/demo-i18n/` |
+| `<limbă>/index.html` | 27 de pagini statice de intrare (una pe limbă, fără JavaScript, cu lista celor 172 de aplicații), generate de `tools/lang-pages.mjs`; stil comun în `lang-pages.css` |
 | `transparenta.html` | rezultatele auditurilor, **sănătatea portofoliului**, **auditul măsurat** (scor pe aplicație), sănătatea surselor externe; 8 limbi |
 | `fff-kit/` | kitul comun (CSP, dialogul „Transparență”, copie de siguranță, i18n, p2p, sync, bridge…) și `build.mjs` |
 | `tools/` | sincronizarea catalogului, motoarele comune `fff-*.js`, injectorul de plic, auditul (`audit-run.mjs`), bateria adversarială (`audit-adversarial.mjs`), tabloul de sănătate (`portfolio-health.mjs`), reîmprospătarea surselor (`refresh/`) |
@@ -46,6 +47,12 @@ node tools/style-csp.mjs && node tools/style-csp.mjs --check
 
 # sitemap: lastmod urmează conținutul paginilor (starea e în data/sitemap-state.json)
 node tools/sitemap-lastmod.mjs && node tools/sitemap-lastmod.mjs --check
+
+# pagini pe limbă (hreflang): hubul schimbă limba prin JavaScript pe un singur URL, deci motoarele de căutare nu pot lega limbile între ele.
+# Fiecare limbă are în plus o pagină statică <limbă>/index.html (texte din index.html și data/hub-i18n/, engleza ca rezervă; linkurile vin din carduri),
+# cu alternate hreflang pentru toate cele 27 de limbi + x-default (→ https://chiuta.ro/), repetate în index.html și în sitemap.xml (xhtml:link).
+# ?lang=xx pe pagina principală deschide hubul în limba respectivă. Traducerile sunt asistate de IA, nerevizuite de vorbitori nativi. sw.js nu le pune în cache.
+node tools/lang-pages.mjs && node tools/lang-pages.mjs --check && node tests/lang-pages.test.mjs
 
 # surse externe
 node --test tools/refresh/test.mjs

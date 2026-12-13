@@ -1,0 +1,25 @@
+/* Foaie de stil comună paginilor statice pe limbă (<limbă>/index.html), generate de tools/lang-pages.mjs. Fără JavaScript, fără resurse externe. */
+:root { color-scheme: light dark; --bg: #fff; --fg: #1a1a1f; --mut: #50505c; --acc: #0b5cad; --line: #d6d6de; --card: #f5f5f8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #121217; --fg: #ececf1; --mut: #b0b0bc; --acc: #7db7ff; --line: #34343e; --card: #1b1b22; } }
+* { box-sizing: border-box; }
+html { font-size: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+header, main, footer { max-width: 60rem; margin: 0 auto; padding: 0.75rem 1rem; }
+.skip { position: absolute; inset-inline-start: 0.5rem; top: -4rem; background: var(--acc); color: var(--bg); padding: 0.5rem 0.75rem; border-radius: 0.25rem; z-index: 10; }
+.skip:focus { top: 0.5rem; }
+a { color: var(--acc); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+.brand { margin: 0; color: var(--mut); font-weight: 600; letter-spacing: 0.03em; }
+h1 { font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.2; margin: 0.25rem 0 0; }
+h2 { font-size: 1.35rem; margin: 2rem 0 0.25rem; border-bottom: 1px solid var(--line); padding-bottom: 0.25rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.2rem; }
+.intro { color: var(--mut); max-width: 46rem; }
+.cta { display: inline-block; margin: 0.5rem 0 0.5rem; padding: 0.75rem 1.1rem; background: var(--acc); color: var(--bg); border-radius: 0.5rem; font-weight: 700; text-decoration: none; }
+.cta:hover { text-decoration: underline; }
+.apps { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.75rem; }
+.apps li { background: var(--card); border: 1px solid var(--line); border-radius: 0.5rem; padding: 0.75rem 0.9rem; }
+.apps p { margin: 0 0 0.35rem; }
+.links { font-size: 0.9rem; margin: 0; }
+footer { border-top: 1px solid var(--line); margin-top: 2rem; color: var(--mut); }
+@media (prefers-reduced-motion: no-preference) { a { transition: color 0.15s; } .cta { transition: background-color 0.15s; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
