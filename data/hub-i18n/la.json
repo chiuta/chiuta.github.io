@@ -222,7 +222,9 @@
   "github": "GitHub",
   "live": "In directo",
   "open": "Aperi",
-  "nativeDemo": "Demonstratio terminalis"
+  "nativeDemo": "Demonstratio terminalis",
+  "startHere": "Hinc incipe",
+  "startHereSub": "Octo applicationes unde incipere potes: sine ratione, sine telemetria, semper gratuitae."
  },
  "dateFmt": "{d} {m} {y}",
  "months": [

@@ -222,7 +222,9 @@
   "github": "GitHub",
   "live": "Dživdo",
   "open": "Putar",
-  "nativeDemo": "Demo ando terminali"
+  "nativeDemo": "Demo ando terminali",
+  "startHere": "Prinjar katar kaja",
+  "startHereSub": "Oxto aplikaciji kaj shaj kames te prinjares: bi kontosko, bi telemetriyako, sagda bi love."
  },
  "dateFmt": "{d}.{n}.{y}"
 }
