@@ -384,6 +384,18 @@ await T('catalog: depozitul se găsește indiferent de majuscule (BRAZDA ↔ Bra
   } finally { fs.rmSync(tmp, {recursive: true, force: true}); }
 });
 
+await T('subsol: blocul „Cum susții proiectul” are 3 linkuri; butonul Buy Me a Coffee plutitor este ascuns la încărcare, linkul din subsol rămâne vizibil', async () => {
+  const {ctx, page} = await open('ro');
+  await page.waitForSelector('#support-block');
+  const hrefs = await page.$$eval('#support-block a', (a) => a.map((x) => x.href));
+  ok(hrefs.length === 3, 'linkuri în bloc: ' + hrefs.length);
+  ok(hrefs.includes('https://github.com/chiuta') && hrefs.includes('https://buymeacoffee.com/echo.of.the.strings') && hrefs.includes('https://github.com/chiuta/chiuta.github.io/issues/new'), 'linkuri greșite: ' + hrefs.join(' '));
+  ok(await page.isVisible('#support-block'), 'blocul nu e vizibil');
+  ok(!(await page.isVisible('#tf-donate')), 'butonul plutitor trebuie să fie ascuns la încărcare');
+  ok(!/patreon/i.test(await page.$eval('#support-block', (e) => e.innerHTML)), 'Patreon nu trebuie să apară');
+  await ctx.close();
+});
+
 await browser.close(); server.close();
 const bad = results.filter((r) => !r[1]);
 console.log(`\n${results.length - bad.length}/${results.length} teste trecute`);

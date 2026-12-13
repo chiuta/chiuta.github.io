@@ -222,7 +222,11 @@
   "github": "GitHub",
   "live": "Rete",
   "open": "Malfermi",
-  "nativeDemo": "Terminala demonstro"
+  "nativeDemo": "Terminala demonstro",
+  "supportTitle": "Kiel subteni la projekton",
+  "supportGithub": "GitHub",
+  "supportCoffee": "Aĉetu al mi kafon",
+  "suggestApp": "Proponu aplikaĵon aŭ raportu eraron"
  },
  "dateFmt": "{d}-a de {m} {y}",
  "months": [
