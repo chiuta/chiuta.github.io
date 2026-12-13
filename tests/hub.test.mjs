@@ -422,6 +422,17 @@ await T('subsol: blocul „Cum susții proiectul” are 3 linkuri; butonul Buy M
   ok(await page.isVisible('#support-block'), 'blocul nu e vizibil');
   ok(!(await page.isVisible('#tf-donate')), 'butonul plutitor trebuie să fie ascuns la încărcare');
   ok(!/patreon/i.test(await page.$eval('#support-block', (e) => e.innerHTML)), 'Patreon nu trebuie să apară');
+  // cronometrul: cu ceas fals, butonul apare după ~180 s de filă vizibilă, iar după clic rămâne ascuns până la miezul nopții
+  const p2 = await ctx.newPage();
+  await p2.clock.install();
+  await p2.goto(page.url());
+  await p2.waitForSelector('#tf-donate', {state: 'attached'});
+  ok(!(await p2.isVisible('#tf-donate')), 'ascuns la încărcare (pagină nouă)');
+  await p2.clock.runFor(185000);
+  ok(await p2.isVisible('#tf-donate'), 'butonul Buy Me a Coffee nu apare după ~3 minute');
+  await p2.$eval('#tf-donate a', (a) => { a.addEventListener('click', (e) => e.preventDefault()); a.click(); });
+  ok(!(await p2.isVisible('#tf-donate')), 'butonul trebuie să dispară după clic');
+  ok(await p2.evaluate(() => +localStorage.getItem('hub.coffee.until') > Date.now()), 'hub.coffee.until nu e setat în viitor');
   await ctx.close();
 });
 

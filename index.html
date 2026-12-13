@@ -729,7 +729,7 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-hyGOYxF/ZEF0x9Qx8fc3kgmcND5HPdaDs0Ri7lLY21A=' 'sha256-uP+aGwBhwXdua9HJE9+qQPSuqmAuwXxsh+kj5+GLysY=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-GV1p7uLFQ0Zv/RjK9x33UU++6+frOw2bLTR9IcKmj6M=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Sz1vRcivR8xGhbts5nsWnhK1ll9Wc+erZswK2DJjB0I=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY='; style-src-attr 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-hyGOYxF/ZEF0x9Qx8fc3kgmcND5HPdaDs0Ri7lLY21A=' 'sha256-uP+aGwBhwXdua9HJE9+qQPSuqmAuwXxsh+kj5+GLysY=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-Iy8Uca1WhacWsXoSWOgRuZmsNH1D/RdqePV80FxQHlY=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Sz1vRcivR8xGhbts5nsWnhK1ll9Wc+erZswK2DJjB0I=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY='; style-src-attr 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
@@ -973,6 +973,7 @@ footer{border-top:1px solid var(--border);flex-shrink:0;transition:border-color 
 .support-block strong{color:var(--text);font-weight:600}
 .support-block a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 .support-block a:hover{color:var(--text)}
+@media(max-width:720px){.support-block{padding-bottom:5rem}}
 @media print{.support-block{display:none}}
 .orcid-link{color:var(--accent)!important;display:flex;align-items:center;gap:.3rem}
 .orcid-icon{width:14px;height:14px;border-radius:50%;background:#a6ce39;display:inline-flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:#fff;font-family:sans-serif;flex-shrink:0}
@@ -2957,6 +2958,24 @@ init();
 });
 </script>
 
+<div id="tf-donate" hidden role="complementary" aria-label="Buy Me a Coffee"><style>
+#tf-donate{box-sizing:border-box;display:flex;justify-content:center;width:100%;padding:18px 12px calc(18px + env(safe-area-inset-bottom,0px));margin:0;position:relative;z-index:2147483000;background:none;color:inherit;font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;clear:both;flex:0 0 auto}
+#tf-donate.tf-lift{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+#tf-donate.tf-fx{position:fixed;width:auto;padding:0;margin:0}
+#tf-donate.tf-br{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+#tf-donate.tf-bl{left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+#tf-donate.tf-tr{right:12px;top:12px}
+#tf-donate.tf-tl{left:12px;top:12px}
+#tf-donate a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#ffdd00;color:#1a1a1a;text-decoration:none;font:inherit;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+#tf-donate a:hover{filter:brightness(1.06)}
+#tf-donate a:focus-visible{outline:2px solid #4a90d9;outline-offset:2px}
+#tf-donate svg{width:16px;height:16px;display:block}
+#tf-donate[hidden]{display:none}
+#tf-donate.tf-in{animation:tf-fade .45s ease both}
+@keyframes tf-fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#tf-donate.tf-in{animation:none}}
+@media print{#tf-donate{display:none}}
+</style><a href="https://buymeacoffee.com/echo.of.the.strings" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h11v6.5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8z"/><path d="M16 9.5h2.2a2.3 2.3 0 0 1 0 4.6H16"/><path d="M7.5 4.5V3M11.5 4.5V3"/></svg>Buy Me a Coffee</a></div>
 <script>
 /* Buy Me a Coffee: apare după ~3 minute de folosire (fila vizibilă); după clic rămâne ascuns până a doua zi. Linkul din subsol rămâne mereu vizibil. */
 (function(){
@@ -2976,24 +2995,6 @@ init();
   });
 })();
 </script>
-<div id="tf-donate" hidden role="complementary" aria-label="Buy Me a Coffee"><style>
-#tf-donate{box-sizing:border-box;display:flex;justify-content:center;width:100%;padding:18px 12px calc(18px + env(safe-area-inset-bottom,0px));margin:0;position:relative;z-index:2147483000;background:none;color:inherit;font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;clear:both;flex:0 0 auto}
-#tf-donate.tf-lift{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
-#tf-donate.tf-fx{position:fixed;width:auto;padding:0;margin:0}
-#tf-donate.tf-br{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
-#tf-donate.tf-bl{left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
-#tf-donate.tf-tr{right:12px;top:12px}
-#tf-donate.tf-tl{left:12px;top:12px}
-#tf-donate a{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#ffdd00;color:#1a1a1a;text-decoration:none;font:inherit;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.25)}
-#tf-donate a:hover{filter:brightness(1.06)}
-#tf-donate a:focus-visible{outline:2px solid #4a90d9;outline-offset:2px}
-#tf-donate svg{width:16px;height:16px;display:block}
-#tf-donate[hidden]{display:none}
-#tf-donate.tf-in{animation:tf-fade .45s ease both}
-@keyframes tf-fade{from{opacity:0}to{opacity:1}}
-@media (prefers-reduced-motion:reduce){#tf-donate.tf-in{animation:none}}
-@media print{#tf-donate{display:none}}
-</style><a href="https://buymeacoffee.com/echo.of.the.strings" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h11v6.5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8z"/><path d="M16 9.5h2.2a2.3 2.3 0 0 1 0 4.6H16"/><path d="M7.5 4.5V3M11.5 4.5V3"/></svg>Buy Me a Coffee</a></div>
 <!--DISC:DIALOG:START-->
 <dialog id="cs-dlg" aria-labelledby="cs-h">
   <div class="cs-box">
