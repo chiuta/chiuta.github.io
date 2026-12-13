@@ -33,14 +33,14 @@ Fiecare punct de mai jos nu poate fi „reparat” tehnic fără o hotărâre a 
 
 ### 1.1 ATINGERE: tabelul kanji → hiragana derivat din pykakasi (GPL-3.0)
 
-**Context.** `index.html` conține un tabel derivat din pykakasi, care este GPL-3.0 (după cum notează propriul `NOTICE.md`). Datele derivate pot purta aceleași condiții. Fișierul este distribuit ca un singur HTML, deci tabelul face parte din „opera combinată”. Codul propriu este MIT / Trade-Free; MIT poate fi inclus într-o operă GPL, dar atunci întreaga operă distribuită trebuie oferită sub GPL-3.0, cu sursa.
+**Context.** `index.html` conține un tabel derivat din pykakasi, care este GPL-3.0 (după cum notează propriul `NOTICE.md`). Datele derivate pot purta aceleași condiții. Fișierul este distribuit ca un singur HTML, deci tabelul face parte din „opera combinată”. Codul propriu este Apache-2.0 / Trade-Free; Apache-2.0 poate fi inclus într-o operă GPL-3.0 (nu și într-una GPL-2.0-only), dar atunci întreaga operă distribuită trebuie oferită sub GPL-3.0, cu sursa.
 
 **Opțiuni.**
 
-1. **Declari ATINGERE GPL-3.0.** Schimbi `LICENSE`, antetul din `index.html`, README-urile, `NOTICE.md` și eticheta tehnică. Pro: nimic de rescris. Contra: contrazice poziționarea „Trade-Free + MIT” a colecției și obligă pe oricine reutilizează ATINGERE.
-2. **Înlocuiești tabelul cu date permisive.** Surse posibile: coloanele de lectură din Unihan (`kJapaneseKun`, `kJapaneseOn`, sub licența Unicode, permisivă), sau Kanjidic2 / JMdict (CC BY-SA 4.0: cer atribuire și share-alike pentru date, mai puțin potrivite). Pro: păstrezi MIT. Contra: calitate mai slabă pentru lecturi contextuale (Unihan dă lecturi pe caracter, nu pe cuvânt); trebuie reîncercate testele de braille japonez.
+1. **Declari ATINGERE GPL-3.0.** Schimbi `LICENSE`, antetul din `index.html`, README-urile, `NOTICE.md` și eticheta tehnică. Pro: nimic de rescris. Contra: contrazice poziționarea „Trade-Free + Apache-2.0” a colecției și obligă pe oricine reutilizează ATINGERE.
+2. **Înlocuiești tabelul cu date permisive.** Surse posibile: coloanele de lectură din Unihan (`kJapaneseKun`, `kJapaneseOn`, sub licența Unicode, permisivă), sau Kanjidic2 / JMdict (CC BY-SA 4.0: cer atribuire și share-alike pentru date, mai puțin potrivite). Pro: păstrezi Apache-2.0. Contra: calitate mai slabă pentru lecturi contextuale (Unihan dă lecturi pe caracter, nu pe cuvânt); trebuie reîncercate testele de braille japonez.
 3. **Scoți limba japoneză** (și tabelul) până la rezolvare. Pro: imediat și sigur. Contra: pierzi o funcție.
-4. **Tabel descărcat la cerere, ca fișier separat sub GPL-3.0.** Pro: codul rămâne MIT. Contra: nu rezolvă sigur situația (zona gri a „legării” între cod și date), cere un depozit de date separat. Nu o recomand fără aviz juridic.
+4. **Tabel descărcat la cerere, ca fișier separat sub GPL-3.0.** Pro: codul rămâne Apache-2.0. Contra: nu rezolvă sigur situația (zona gri a „legării” între cod și date), cere un depozit de date separat. Nu o recomand fără aviz juridic.
 5. **Contactezi autorii pykakasi** pentru o licență separată sau pentru confirmarea că datele tale nu sunt derivate (dacă tabelul a fost construit altfel). Pro: poate rezolva totul. Contra: depinde de răspuns.
 
 **Recomandare.** Opțiunea 3 imediat (dacă aplicația este deja publică cu tabelul), apoi opțiunea 2. Fă 5 în paralel dacă vrei să păstrezi tabelul actual.

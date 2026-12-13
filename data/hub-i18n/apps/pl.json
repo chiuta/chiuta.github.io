@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "wydarzenia",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Mieść się w czasie na konferencji lub warsztatach: scenowy minutnik z Twoim programem i sygnał, gdy zbliża się koniec. Po rumuńsku i angielsku.",
    "detail": "Zegar sceniczny z agendą mówców (import tekstu/CSV) i sygnałem ostrzegawczym, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "warsztat",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Zaplanuj warsztat tworzenia potworów z materiałów z recyklingu: aplikacja liczy materiały i sesje, oferuje 50 potworów z dźwiękiem, 3D i grą edukacyjną.",
    "detail": "Planer warsztatu potworów z materiałów z recyklingu: sam wylicza materiały, harmonogram według serii, 50 oryginalnych potworów z dźwiękami, 3D i gra edukacyjna."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "media",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Odtwarzaj zwiastuny VideoNeat jak nieprzerwany kanał telewizyjny. Wymaga internetu; w trybie P2P Twój adres jest widoczny dla innych widzów.",
    "detail": "Zwiastuny VideoNeat jako ciągły program telewizyjny, plus dodatek do Stremio. Wymaga internetu (videoneat.com, videos.trom.tf); w trybie P2P Twój adres IP jest widoczny dla innych widzów."
@@ -685,7 +685,7 @@
     "offline"
    ],
    "line": "Oblicz pozycje planet dla daty i miejsca, potem poznaj mapę urodzeniową, aspekty i zgodność. Astrologia symboliczna, bez podstaw naukowych. Działa offline.",
-   "detail": "Osobista efemeryda offline: pozycje planet obliczane w przeglądarce (zmniejszona dokładność), wykres urodzeniowy, aspekty, synastria. Astrologia symboliczna, bez naukowej walidacji; licencja MIT."
+   "detail": "Osobista efemeryda offline: pozycje planet obliczane w przeglądarce (zmniejszona dokładność), wykres urodzeniowy, aspekty, synastria. Astrologia symboliczna, bez naukowej walidacji; licencja Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "relaks"
    ],
    "line": "Słuchaj uspokajających tonów i lekko pulsujących dźwięków oraz podążaj za przewodnikiem oddechu. Tylko do relaksu, nie jest to leczenie. Działa bez internetu.",
-   "detail": "Sanktuarium dźwięku: tony czakr, dudnienia binauralne i przewodnik oddechu, offline. Tylko relaks, nie medycyna; częstotliwości nie mają naukowej walidacji. Licencja MIT; projekt niezależny."
+   "detail": "Sanktuarium dźwięku: tony czakr, dudnienia binauralne i przewodnik oddechu, offline. Tylko relaks, nie medycyna; częstotliwości nie mają naukowej walidacji. Licencja Apache-2.0; projekt niezależny."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "offline"
    ],
    "line": "Dowiedz się, co numerologia, chińska astrologia BaZi i biorytm mówią o Twojej dacie urodzenia, z wyjaśnionym każdym obliczeniem. System symboliczny, bez podstaw naukowych.",
-   "detail": "Numerologia pitagorejska/chaldejska, BaZi i biorytm w 7 językach, obliczenia krok po kroku, portrety eksportowalne jako JSON; opcjonalna wyrocznia AI z Twoim własnym modelem. System symboliczny, bez naukowej walidacji; licencja MIT."
+   "detail": "Numerologia pitagorejska/chaldejska, BaZi i biorytm w 7 językach, obliczenia krok po kroku, portrety eksportowalne jako JSON; opcjonalna wyrocznia AI z Twoim własnym modelem. System symboliczny, bez naukowej walidacji; licencja Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "150 pytań, które wyprowadzają rozmowę poza pogaduszki — wśród przyjaciół lub w rodzinie. Graj na ekranie lub wydrukuj, z opcjonalnym minutnikiem.",
-   "detail": "Gra ze 150 pytaniami do sensownych rozmów (RO/EN/FR), online lub do wydruku, z graczami i opcjonalnym timerem; zaadaptowana z deepcards.org, oryginały pozostają własnością ich właścicieli praw (MIT tylko dla kodu i części oryginalnej)."
+   "detail": "Gra ze 150 pytaniami do sensownych rozmów (RO/EN/FR), online lub do wydruku, z graczami i opcjonalnym timerem; zaadaptowana z deepcards.org, oryginały pozostają własnością ich właścicieli praw (Apache-2.0 tylko dla kodu i części oryginalnej)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "sprawdzanie linków",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Znajduje zepsute linki i osierocone pliki na stronie lub w folderze. Działa na Windowsie, macOS i Linuksie; wymaga odrobiny obycia z komputerem.",
-   "detail": "Sprawdzacz linków (clean-room) dla witryn i folderów lokalnych, napisany w Rust: wiersz poleceń, natywna aplikacja desktopowa (egui) i wersja HTML w jednym pliku. Sprawdza linki HTML i CSS, przekierowania, kotwice #fragment, pliki osierocone, robots.txt i mapę witryny. Windows, macOS i Linux; licencja MIT."
+   "detail": "Sprawdzacz linków (clean-room) dla witryn i folderów lokalnych, napisany w Rust: wiersz poleceń, natywna aplikacja desktopowa (egui) i wersja HTML w jednym pliku. Sprawdza linki HTML i CSS, przekierowania, kotwice #fragment, pliki osierocone, robots.txt i mapę witryny. Windows, macOS i Linux; licencja Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "badania",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Asystent pracy dyplomowej, który pisze wyłącznie na podstawie Twoich własnych książek i artykułów, z weryfikowalnymi cytatami. Działa na Twoim komputerze; Twoje dokumenty nigdy go nie opuszczają. W rozwoju.",
-   "detail": "Lokalny asystent badawczy do pisania pracy dyplomowej, napisany w Rust, z odpowiedziami opartymi na cytatach: indeksuje Twoje książki i artykuły (PDF, EPUB, DOCX, txt), wyszukuje fragmenty i pisze wyłącznie na ich podstawie, ze sprawdzanymi cytowaniami [n] i listą literatury. Działa na Twoim komputerze z modelem lokalnym (Ollama, Jan, LM Studio); Twoje dokumenty nigdy go nie opuszczają. Wersja 0.x; licencja MIT."
+   "detail": "Lokalny asystent badawczy do pisania pracy dyplomowej, napisany w Rust, z odpowiedziami opartymi na cytatach: indeksuje Twoje książki i artykuły (PDF, EPUB, DOCX, txt), wyszukuje fragmenty i pisze wyłącznie na ich podstawie, ze sprawdzanymi cytowaniami [n] i listą literatury. Działa na Twoim komputerze z modelem lokalnym (Ollama, Jan, LM Studio); Twoje dokumenty nigdy go nie opuszczają. Wersja 0.x; licencja Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "skanowanie",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Zeskanuj książkę i uzyskaj czysty PDF z poprawionymi stronami i przeszukiwalnym tekstem. Działa na Windowsie, macOS i Linuksie; Twoje skany zostają u Ciebie.",
-   "detail": "Postprocesor clean-room napisany w Rust dla zeskanowanych książek: dzieli rozkładówki, prostuje pochylenie, przycina, ustawia marginesy, czyści i binaryzuje, po czym eksportuje PDF lub obrazy z przeszukiwalną warstwą tekstu OCR. Aplikacja graficzna (Windows, macOS, Linux) i wiersz poleceń, w 8 językach. Rozpoznawanie tekstu (OCR) wymaga osobnego programu Tesseract; reszta działa bez niego. Wersja 0.x; licencja MIT."
+   "detail": "Postprocesor clean-room napisany w Rust dla zeskanowanych książek: dzieli rozkładówki, prostuje pochylenie, przycina, ustawia marginesy, czyści i binaryzuje, po czym eksportuje PDF lub obrazy z przeszukiwalną warstwą tekstu OCR. Aplikacja graficzna (Windows, macOS, Linux) i wiersz poleceń, w 8 językach. Rozpoznawanie tekstu (OCR) wymaga osobnego programu Tesseract; reszta działa bez niego. Wersja 0.x; licencja Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "percepcja",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Atlas i pracownia subiektywnych wrażeń we wszystkich zmysłach, począwszy od fosfenizmu: kurs z 13 modułami, prowadzone eksperymenty, symulator wizualny i laboratorium samoeksperymentów A/B z randomizacją. Edukacyjne, nie jest wyrobem medycznym.",
    "detail": "Atlas fenów (fosfeny, powidoki, dźwięki podobne do szumów usznych i inne), 13-modułowy kurs, laboratorium autoeksperymentów; to nie wyrób medyczny."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "testy",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Zmierz IQ, EQ, CQ, RQ, funkcje wykonawcze i zmysły w 6 obszarach za pomocą 18 testów, wskaźników złożonych i 95% przedziałów ufności. Normy tymczasowe, tylko orientacyjnie, nie jest to diagnoza.",
    "detail": "18 testów w 6 dziedzinach (IQ, EQ, CQ, RQ, funkcje wykonawcze, zmysły), wskaźniki z przedziałami ufności, eksport/import JSON; normy tymczasowe."
@@ -1193,7 +1193,7 @@
     "transfer"
    ],
    "line": "Automatycznie przenosi zdjęcia zrobione w Open Camera na telefonie do folderu na komputerze, jeden folder na sesję, i otwiera je w LegatorOCR. Bez konta, bez chmury, bez crate'ów stron trzecich.",
-   "detail": "Mały program napisany w Rust, bez zewnętrznych crate’ów (Windows, macOS, Linux), który przenosi zdjęcia robione w Open Camera na Twój komputer: przez Wi-Fi (strona przesyłania lub WebDAV, z kodem QR), przez ADB (USB lub Wi-Fi) albo z synchronizowanego folderu (Syncthing itd.). Układa zdjęcia w jednym folderze na sesję zdjęciową i otwiera każdą zakończoną sesję w LegatorOCR (podział, prostowanie, przycinanie, PDF z OCR). Lokalny panel sterowania i polecenie „porumbel doctor” do diagnostyki; nic nie opuszcza Twojej sieci. Wersja 0.x; licencja MIT."
+   "detail": "Mały program napisany w Rust, bez zewnętrznych crate’ów (Windows, macOS, Linux), który przenosi zdjęcia robione w Open Camera na Twój komputer: przez Wi-Fi (strona przesyłania lub WebDAV, z kodem QR), przez ADB (USB lub Wi-Fi) albo z synchronizowanego folderu (Syncthing itd.). Układa zdjęcia w jednym folderze na sesję zdjęciową i otwiera każdą zakończoną sesję w LegatorOCR (podział, prostowanie, przycinanie, PDF z OCR). Lokalny panel sterowania i polecenie „porumbel doctor” do diagnostyki; nic nie opuszcza Twojej sieci. Wersja 0.x; licencja Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "biblioteka"
    ],
    "line": "Lokalna biblioteka SI na silniku Colibrì: indeksuje wybrane przez Ciebie foldery, wyszukuje natychmiast i prosi lokalny model o streszczenie, wyodrębnienie danych lub syntezę, zawsze wskazując plik źródłowy. Nic nie opuszcza Twojego komputera.",
-   "detail": "Program napisany w Rust, z lokalną stroną (127.0.0.1) i wierszem poleceń. Indeksuje wybrane przez Ciebie foldery (oryginały są tylko czytane, nigdy zmieniane), przeszukuje pełny tekst (słowa, „frazy”, przedrostek*, AND/OR/NOT, filtry według typu, rozmiaru, lokalizacji) i grupuje pliki. Lokalny model Colibrì streszcza, wyodrębnia (tabela lub JSON, „NIE ZNALEZIONO” zamiast domysłów), syntetyzuje lub porównuje, zawsze z cytowanymi źródłami [S1], [S2] i wynikiem ugruntowania. Ma też małą przeglądarkę web-grab, serwer MCP tylko do odczytu, importy (zakładki, Obsidian, Zotero, RSS) i sprawdzanie własnego tekstu względem biblioteki. Bez konta, bez telemetrii; interfejs w 8 językach; wersja alfa 0.2; licencja MIT."
+   "detail": "Program napisany w Rust, z lokalną stroną (127.0.0.1) i wierszem poleceń. Indeksuje wybrane przez Ciebie foldery (oryginały są tylko czytane, nigdy zmieniane), przeszukuje pełny tekst (słowa, „frazy”, przedrostek*, AND/OR/NOT, filtry według typu, rozmiaru, lokalizacji) i grupuje pliki. Lokalny model Colibrì streszcza, wyodrębnia (tabela lub JSON, „NIE ZNALEZIONO” zamiast domysłów), syntetyzuje lub porównuje, zawsze z cytowanymi źródłami [S1], [S2] i wynikiem ugruntowania. Ma też małą przeglądarkę web-grab, serwer MCP tylko do odczytu, importy (zakładki, Obsidian, Zotero, RSS) i sprawdzanie własnego tekstu względem biblioteki. Bez konta, bez telemetrii; interfejs w 8 językach; wersja alfa 0.2; licencja Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 gier planszowych przeciwko komputerowi w terminalu lub oknie graficznym, plus gra dla dwóch osób na jednej klawiaturze lub przez sieć. Napisane w Ruście; silnik i gry nie mają zewnętrznych zależności.",
-   "detail": "Kolekcja gier stołowych clean-room napisana w Rust: 240 grywalnych gier przeciwko komputerowi, w terminalu lub w oknie graficznym, plus hot-seat i gra sieciowa dla dwóch graczy. Klasyki abstrakcyjne, gry karciane i w kości, oryginalne warianty nowoczesnych mechanik pod własnymi nazwami, gry kooperacyjne z partnerem AI, gry z ukrytymi rolami, gry towarzyskie i słowne; katalog liczy 1200 wpisów, z zestawem narzędzi do gier fabularnych (kości, karty postaci, generator lochów, symulator bitew). Przeciwnik AI (alfa-beta, MCTS), arena AI przeciw AI, zapisy i powtórki. Interfejs w 8 językach; wersja 0.9; licencja MIT lub Apache-2.0."
+   "detail": "Kolekcja gier stołowych clean-room napisana w Rust: 240 grywalnych gier przeciwko komputerowi, w terminalu lub w oknie graficznym, plus hot-seat i gra sieciowa dla dwóch graczy. Klasyki abstrakcyjne, gry karciane i w kości, oryginalne warianty nowoczesnych mechanik pod własnymi nazwami, gry kooperacyjne z partnerem AI, gry z ukrytymi rolami, gry towarzyskie i słowne; katalog liczy 1200 wpisów, z zestawem narzędzi do gier fabularnych (kości, karty postaci, generator lochów, symulator bitew). Przeciwnik AI (alfa-beta, MCTS), arena AI przeciw AI, zapisy i powtórki. Interfejs w 8 językach; wersja 0.9; licencja Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefon"
    ],
    "line": "Tarcza przed agentami SI czytającymi Twój telefon: pokazuje, które aplikacje mogą czytać Twoje powiadomienia, ekran, zdjęcia i SMS-y, ostrzega, gdy nowa uzyska dostęp, i prowadzi do ustawień, gdzie cofniesz uprawnienie. Bez konta, bez uprawnienia INTERNET.",
-   "detail": "Aplikacja na Androida (APK) i iPhone’a (niepodpisany IPA). Na Androidzie wylicza aplikacje z dostępem do powiadomień, usługami dostępności, rolą asystenta oraz uprawnieniami do multimediów i SMS, z oceną ryzyka dla każdej aplikacji i dla całego telefonu; okresowy monitor porównuje telefon z punktem odniesienia i powiadamia o każdym nowym dostępie. Otwiera dokładną stronę ustawień systemu, aby cofnąć dostęp, i nigdy niczego nie zmienia po cichu. Tymczasowy dostęp z przypomnieniem oraz 12-punktowy przewodnik ochrony. Na iPhonie nie ma audytu (iOS ukrywa uprawnienia innych aplikacji), tylko przewodnik, ręczny rejestr i przypomnienia. Nie może zatrzymać agenta. Bez uprawnienia INTERNET, bez kopii zapasowej; 8 języków; wersja 1.0; licencja MIT."
+   "detail": "Aplikacja na Androida (APK) i iPhone’a (niepodpisany IPA). Na Androidzie wylicza aplikacje z dostępem do powiadomień, usługami dostępności, rolą asystenta oraz uprawnieniami do multimediów i SMS, z oceną ryzyka dla każdej aplikacji i dla całego telefonu; okresowy monitor porównuje telefon z punktem odniesienia i powiadamia o każdym nowym dostępie. Otwiera dokładną stronę ustawień systemu, aby cofnąć dostęp, i nigdy niczego nie zmienia po cichu. Tymczasowy dostęp z przypomnieniem oraz 12-punktowy przewodnik ochrony. Na iPhonie nie ma audytu (iOS ukrywa uprawnienia innych aplikacji), tylko przewodnik, ręczny rejestr i przypomnienia. Nie może zatrzymać agenta. Bez uprawnienia INTERNET, bez kopii zapasowej; 8 języków; wersja 1.0; licencja Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefonia"
    ],
    "line": "Telefonia ze wspólną linią dla teatru immersyjnego: flota zwykłych telefonów z Androidem staje się prywatną centralą przez Wi-Fi miejsca; bez chmury, bez kont, bez reklam. Cechą charakterystyczną jest «cuplaj»: wspólna linia telefonów stacjonarnych od lat 80. do około 2006.",
-   "detail": "Aplikacja na Androida (APK) i na iPhone’a/iPada (niepodpisany IPA). Organizatorzy i aktorzy rozmawiają z widzami przez lokalne Wi-Fi; jeden telefon (sterujący) jest centralą. Sześć epok telefonii (1985 tarczowy, 1995 klawiszowy, 2003 komórkowy, 2025 smartfon, 2045 urządzenia noszone, 2080 wspólny umysł), linia wspólna, w której dwóch abonentów dzieli jedną linię, prawdziwe rozmowy, nagłośnienie push-to-talk, kanał za kulisami, hasła (pełnoekranowy tekst, wibracja, dzwonek, błysk, głos mówiony, połączenie widmo) oraz scenariusz z GO i PLAY. Bez infrastruktury, opcjonalny klucz sieciowy AES-128-GCM, bezpośrednie połączenia P2P. Bez analityki, bez serwerów, bez kont. 8 języków; wersja 1.10; licencja MIT."
+   "detail": "Aplikacja na Androida (APK) i na iPhone’a/iPada (niepodpisany IPA). Organizatorzy i aktorzy rozmawiają z widzami przez lokalne Wi-Fi; jeden telefon (sterujący) jest centralą. Sześć epok telefonii (1985 tarczowy, 1995 klawiszowy, 2003 komórkowy, 2025 smartfon, 2045 urządzenia noszone, 2080 wspólny umysł), linia wspólna, w której dwóch abonentów dzieli jedną linię, prawdziwe rozmowy, nagłośnienie push-to-talk, kanał za kulisami, hasła (pełnoekranowy tekst, wibracja, dzwonek, błysk, głos mówiony, połączenie widmo) oraz scenariusz z GO i PLAY. Bez infrastruktury, opcjonalny klucz sieciowy AES-128-GCM, bezpośrednie połączenia P2P. Bez analityki, bez serwerów, bez kont. 8 języków; wersja 1.10; licencja Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Odzyskaj miejsce w telefonie: znajduje zbędne pliki, duplikaty, podobne zdjęcia i resztki aplikacji i czyści je tylko za Twoją zgodą. Nie ma uprawnienia INTERNET, więc fizycznie nie może niczego nigdzie wysłać.",
-   "detail": "Aplikacja na Androida (Kotlin). Pamięć według typu pliku, duże, stare i zbędne pliki, dokładne duplikaty (rozmiar, szybki odcisk, potem SHA-256), podobne zdjęcia (hashowanie percepcyjne), pozostałości po odinstalowanych aplikacjach, kompresja JPEG, pamięci podręczne, nieostre i ciemne zdjęcia, Swiper (w lewo = usuń, w prawo = zachowaj), czyszczenie według harmonogramu i 30-dniowy kosz LUSTRUM do cofania. Bez uprawnienia INTERNET: nic nie opuszcza telefonu. Bez magii na poziomie roota: Android 11+ trzyma każdą zwykłą aplikację z dala od folderów danych innych aplikacji. 8 języków (tłumaczenia maszynowe); wersja beta 0.8; licencja MIT."
+   "detail": "Aplikacja na Androida (Kotlin). Pamięć według typu pliku, duże, stare i zbędne pliki, dokładne duplikaty (rozmiar, szybki odcisk, potem SHA-256), podobne zdjęcia (hashowanie percepcyjne), pozostałości po odinstalowanych aplikacjach, kompresja JPEG, pamięci podręczne, nieostre i ciemne zdjęcia, Swiper (w lewo = usuń, w prawo = zachowaj), czyszczenie według harmonogramu i 30-dniowy kosz LUSTRUM do cofania. Bez uprawnienia INTERNET: nic nie opuszcza telefonu. Bez magii na poziomie roota: Android 11+ trzyma każdą zwykłą aplikację z dala od folderów danych innych aplikacji. 8 języków (tłumaczenia maszynowe); wersja beta 0.8; licencja Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "audio"
    ],
    "line": "Transkrypcja długiego audio bezpośrednio w przeglądarce z lokalnym Whisperem: jeden plik HTML, bez konta, bez serwera, bez znaku wodnego. Twoje audio nigdy nie opuszcza urządzenia; pobiera się tylko model Whisper, raz.",
-   "detail": "Czyta MP3 i WAV we fragmentach (więc długość nie jest ograniczona pamięcią); inne formaty (M4A, OGG/Opus, MP4, FLAC) są dekodowane w całości. Każdy odcinek jest cięty na pauzie, aby nie dzielić słów; postęp jest zapisywany, więc można przerwać i wznowić. Edytor na stronie (kliknij czas, aby usłyszeć miejsce), usuwanie typowych „zjawowych” fraz Whispera, eksport do .txt, .srt, .vtt, .docx lub schowka. Używa WebGPU, gdy jest dostępne, w przeciwnym razie procesora (WASM). Instalowalna PWA; model zostaje w pamięci podręcznej po pierwszym pobraniu. Biblioteka jest ładowana z jsDelivr przy pierwszej transkrypcji, sprawdzana przez SHA-384. Interfejs w 7 językach; licencja MIT."
+   "detail": "Czyta MP3 i WAV we fragmentach (więc długość nie jest ograniczona pamięcią); inne formaty (M4A, OGG/Opus, MP4, FLAC) są dekodowane w całości. Każdy odcinek jest cięty na pauzie, aby nie dzielić słów; postęp jest zapisywany, więc można przerwać i wznowić. Edytor na stronie (kliknij czas, aby usłyszeć miejsce), usuwanie typowych „zjawowych” fraz Whispera, eksport do .txt, .srt, .vtt, .docx lub schowka. Używa WebGPU, gdy jest dostępne, w przeciwnym razie procesora (WASM). Instalowalna PWA; model zostaje w pamięci podręcznej po pierwszym pobraniu. Biblioteka jest ładowana z jsDelivr przy pierwszej transkrypcji, sprawdzana przez SHA-384. Interfejs w 7 językach; licencja Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Trenuj mały model językowy od zera w czystym Ruście na zwykłym procesorze: bez Pythona, bez CUDA, bez konta, bez dostępu do sieci, bez telemetrii. Jeden plik binarny, jeden plik tekstowy, jedno polecenie.",
-   "detail": "Program w Rust (na Burn, z jego czysto rustowym backendem CPU), który trenuje sieć w stylu GPT na bajtach lub na słowniku BPE nauczonym z Twojego własnego tekstu, a następnie generuje tekst z wytrenowanego modelu. GERMEN Studio: lokalne okno (127.0.0.1) z krzywą strat, prędkością i próbkami tekstu, w 8 językach. Polecenia do pomiaru szybkości komputera oraz do sprawdzania i naprawy plików modelu. To warsztat do nauki i eksperymentów, nie fabryka chatbotów: model o 1–25 milionach parametrów uczy się formy tekstu, nie wiedzy o świecie. Bez GPU, bez mieszanej precyzji. Wersja 0.6; licencja MIT."
+   "detail": "Program w Rust (na Burn, z jego czysto rustowym backendem CPU), który trenuje sieć w stylu GPT na bajtach lub na słowniku BPE nauczonym z Twojego własnego tekstu, a następnie generuje tekst z wytrenowanego modelu. GERMEN Studio: lokalne okno (127.0.0.1) z krzywą strat, prędkością i próbkami tekstu, w 8 językach. Polecenia do pomiaru szybkości komputera oraz do sprawdzania i naprawy plików modelu. To warsztat do nauki i eksperymentów, nie fabryka chatbotów: model o 1–25 milionach parametrów uczy się formy tekstu, nie wiedzy o świecie. Bez GPU, bez mieszanej precyzji. Wersja 0.6; licencja Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "rozszerzenie"
    ],
    "line": "Korektor w przeglądarce, który sprawdza pisownię, gramatykę, interpunkcję i typografię bezpośrednio na Twoim komputerze: bez konta, bez serwera, bez telemetrii. Najgłębiej dla rumuńskiego.",
-   "detail": "Rozszerzenie dla Chromium i Firefoksa (wersja na Safari nie była testowana), napisane od zera, bez kodu, reguł ani danych z LanguageTool ani żadnego innego korektora. Działa w polach textarea, input i contenteditable i rysuje podkreślenia bez zmieniania strony. Wykrywa język w każdym akapicie, przywraca znaki diakrytyczne (ro, fr, es, pt) tylko tam, gdzie poprawka jest jednoznaczna, i ma głębokie reguły dla rumuńskiego (ș/ț z przecinkiem poniżej, „să/sa”, „într-un”, przecinek przed „dar/însă”). Słownik osobisty, własne reguły, przełącznik dla każdej witryny, import słowników Hunspell. Opcjonalne przepisywanie przez lokalny model (tylko localhost, domyślnie wyłączone). Interfejs w 25 językach. Wersja 0.4; licencja MIT."
+   "detail": "Rozszerzenie dla Chromium i Firefoksa (wersja na Safari nie była testowana), napisane od zera, bez kodu, reguł ani danych z LanguageTool ani żadnego innego korektora. Działa w polach textarea, input i contenteditable i rysuje podkreślenia bez zmieniania strony. Wykrywa język w każdym akapicie, przywraca znaki diakrytyczne (ro, fr, es, pt) tylko tam, gdzie poprawka jest jednoznaczna, i ma głębokie reguły dla rumuńskiego (ș/ț z przecinkiem poniżej, „să/sa”, „într-un”, przecinek przed „dar/însă”). Słownik osobisty, własne reguły, przełącznik dla każdej witryny, import słowników Hunspell. Opcjonalne przepisywanie przez lokalny model (tylko localhost, domyślnie wyłączone). Interfejs w 25 językach. Wersja 0.4; licencja Apache-2.0."
   },
   "TURNIR": {
    "tags": [

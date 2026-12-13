@@ -73,9 +73,9 @@ export function renderReadme(old, spec, l) {
     if (!body.includes(first)) body = body.replace(/\s+$/, '') + '\n' + extra;
   }
   const rest = sections.slice(iContrib + 1);
-  // secțiunea de licență (singura de după contribuție care pomenește «MIT»): se rescrie doar dacă specificația dă `license`
+  // secțiunea de licență (prima de după contribuție care pomenește «Apache-2.0» sau, pentru texte vechi/terțe, «MIT»): se rescrie doar dacă specificația dă `license`
   if (spec.license) {
-    const j = rest.findIndex((s) => /\bMIT\b/.test(s.body));
+    const j = rest.findIndex((s) => /\b(?:Apache-2\.0|MIT)(?![\w])/.test(s.body));
     if (j < 0) throw new Error('README: nu găsesc secțiunea de licență (' + l + ')');
     rest[j] = {title: rest[j].title, body: req(spec, 'license', l)};
   }

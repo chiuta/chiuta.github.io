@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "události",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Stíhejte čas na konferenci nebo workshopu: jevištní časovač s vaším programem a signál, když se blíží konec. V rumunštině a angličtině.",
    "detail": "Časovač pro pódium s programem řečníků (import textu/CSV) a varovným signálem, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "workshop",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Naplánujte workshop výroby příšer z recyklovaného materiálu: aplikace počítá materiál a sezení, nabízí 50 příšer se zvukem, 3D a vzdělávací hrou.",
    "detail": "Plánovač dílny na monstra z recyklovaných materiálů: sám vypočítá materiály, harmonogram po sériích, 50 původních monster se zvuky, 3D a vzdělávací hra."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "média",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Přehrávejte trailery VideoNeat jako nekonečný televizní kanál. Vyžaduje internet; v režimu P2P je vaše adresa viditelná pro ostatní diváky.",
    "detail": "Upoutávky VideoNeat jako nepřetržitý televizní program, plus doplněk pro Stremio. Vyžaduje internet (videoneat.com, videos.trom.tf); v režimu P2P je vaše IP adresa viditelná ostatním divákům."
@@ -685,7 +685,7 @@
     "offline"
    ],
    "line": "Vypočítejte polohy planet pro datum a místo, pak prozkoumejte natální mapu, aspekty a kompatibilitu. Symbolická astrologie, bez vědeckého základu. Funguje offline.",
-   "detail": "Offline osobní efemeridy: polohy planet počítané v prohlížeči (snížená přesnost), natální horoskop, aspekty, synastrie. Symbolická astrologie, bez vědeckého ověření; licence MIT."
+   "detail": "Offline osobní efemeridy: polohy planet počítané v prohlížeči (snížená přesnost), natální horoskop, aspekty, synastrie. Symbolická astrologie, bez vědeckého ověření; licence Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "relaxace"
    ],
    "line": "Poslouchejte uklidňující tóny a jemně pulzující zvuky a sledujte dechového průvodce. Jen pro uvolnění, není to léčba. Funguje bez internetu.",
-   "detail": "Zvukové útočiště: tóny čaker, binaurální rytmy a průvodce dýcháním, offline. Pouze relaxace, nikoli medicína; frekvence nemají vědecké ověření. Licence MIT; nezávislý projekt."
+   "detail": "Zvukové útočiště: tóny čaker, binaurální rytmy a průvodce dýcháním, offline. Pouze relaxace, nikoli medicína; frekvence nemají vědecké ověření. Licence Apache-2.0; nezávislý projekt."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "offline"
    ],
    "line": "Zjistěte, co numerologie, čínská astrologie BaZi a biorytmus říkají o vašem datu narození, s vysvětleným každým výpočtem. Symbolický systém, bez vědeckého základu.",
-   "detail": "Pythagorejská/chaldejská numerologie, BaZi a biorytmy v 7 jazycích, výpočty krok za krokem, portréty exportovatelné jako JSON; volitelné AI orákulum přes váš vlastní model. Symbolický systém, bez vědeckého ověření; licence MIT."
+   "detail": "Pythagorejská/chaldejská numerologie, BaZi a biorytmy v 7 jazycích, výpočty krok za krokem, portréty exportovatelné jako JSON; volitelné AI orákulum přes váš vlastní model. Symbolický systém, bez vědeckého ověření; licence Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "150 otázek, které posunou rozhovor za malé řeči — mezi přáteli nebo v rodině. Hrajte na obrazovce nebo vytiskněte, s volitelným časovačem.",
-   "detail": "Hra se 150 otázkami pro smysluplné rozhovory (RO/EN/FR), online nebo vytištěná, s hráči a volitelným časovačem; převzato z deepcards.org, originály zůstávají majetkem jejich držitelů práv (MIT jen pro kód a původní část)."
+   "detail": "Hra se 150 otázkami pro smysluplné rozhovory (RO/EN/FR), online nebo vytištěná, s hráči a volitelným časovačem; převzato z deepcards.org, originály zůstávají majetkem jejich držitelů práv (Apache-2.0 jen pro kód a původní část)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "kontrola odkazů",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Najde rozbité odkazy a osiřelé soubory na webu nebo ve složce. Funguje na Windows, macOS a Linuxu; vyžaduje trochu znalosti počítače.",
-   "detail": "Kontrola odkazů (clean-room) pro weby a lokální složky, napsaná v Rustu: příkazový řádek, nativní desktopová aplikace (egui) a verze v jediném souboru HTML. Kontroluje odkazy HTML a CSS, přesměrování, kotvy #fragment, osiřelé soubory, robots.txt a sitemap. Windows, macOS a Linux; licence MIT."
+   "detail": "Kontrola odkazů (clean-room) pro weby a lokální složky, napsaná v Rustu: příkazový řádek, nativní desktopová aplikace (egui) a verze v jediném souboru HTML. Kontroluje odkazy HTML a CSS, přesměrování, kotvy #fragment, osiřelé soubory, robots.txt a sitemap. Windows, macOS a Linux; licence Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "výzkum",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Asistent pro diplomovou práci, který píše jen na základě vašich vlastních knih a článků, s ověřitelnými citacemi. Běží na vašem počítači; vaše dokumenty ho nikdy neopustí. Ve vývoji.",
-   "detail": "Lokální výzkumný asistent pro psaní závěrečné práce, napsaný v Rustu, s odpověďmi opřenými o citace: indexuje vaše knihy a články (PDF, EPUB, DOCX, txt), vyhledává pasáže a píše pouze z nich, s ověřenými citacemi [n] a seznamem literatury. Běží na vašem počítači s lokálním modelem (Ollama, Jan, LM Studio); vaše dokumenty ho neopustí. Verze 0.x; licence MIT."
+   "detail": "Lokální výzkumný asistent pro psaní závěrečné práce, napsaný v Rustu, s odpověďmi opřenými o citace: indexuje vaše knihy a články (PDF, EPUB, DOCX, txt), vyhledává pasáže a píše pouze z nich, s ověřenými citacemi [n] a seznamem literatury. Běží na vašem počítači s lokálním modelem (Ollama, Jan, LM Studio); vaše dokumenty ho neopustí. Verze 0.x; licence Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "skenování",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Naskenujte knihu a získejte čisté PDF s opravenými stránkami a prohledávatelným textem. Funguje na Windows, macOS a Linuxu; vaše skeny zůstávají u vás.",
-   "detail": "Clean-room postprocesor napsaný v Rustu pro skenované knihy: dělí dvoustrany, narovnává zešikmení, ořezává, nastavuje okraje, čistí a binarizuje, poté exportuje PDF nebo obrázky s prohledávatelnou textovou vrstvou OCR. Grafická aplikace (Windows, macOS, Linux) a příkazový řádek, v 8 jazycích. Rozpoznávání textu (OCR) vyžaduje samostatný program Tesseract; vše ostatní funguje bez něj. Verze 0.x; licence MIT."
+   "detail": "Clean-room postprocesor napsaný v Rustu pro skenované knihy: dělí dvoustrany, narovnává zešikmení, ořezává, nastavuje okraje, čistí a binarizuje, poté exportuje PDF nebo obrázky s prohledávatelnou textovou vrstvou OCR. Grafická aplikace (Windows, macOS, Linux) a příkazový řádek, v 8 jazycích. Rozpoznávání textu (OCR) vyžaduje samostatný program Tesseract; vše ostatní funguje bez něj. Verze 0.x; licence Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "vnímání",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Atlas a dílna subjektivních vjemů přes všechny smysly, počínaje fosfenismem: kurz se 13 moduly, vedené experimenty, vizuální simulátor a laboratoř A/B sebeexperimentů s randomizací. Vzdělávací, není zdravotnický prostředek.",
    "detail": "Atlas fénů (fosfeny, následné obrazy, zvuky podobné tinnitu a další), 13modulový kurz, laboratoř pro sebeexperimenty; není to zdravotnický prostředek."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "testy",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Změřte IQ, EQ, CQ, RQ, exekutivní funkce a smysly v 6 oblastech pomocí 18 testů, složených indexů a 95% intervalů spolehlivosti. Předběžné normy, jen orientačně, není to diagnóza.",
    "detail": "18 testů v 6 oblastech (IQ, EQ, CQ, RQ, exekutivní funkce, smysly), indexy s intervaly spolehlivosti, export/import JSON; předběžné normy."
@@ -1193,7 +1193,7 @@
     "přenos"
    ],
    "line": "Automaticky přenáší fotografie pořízené v Open Camera na telefonu do složky v počítači, jedna složka na relaci, a otevírá je v LegatorOCR. Bez účtu, bez cloudu, bez cratů třetích stran.",
-   "detail": "Malý program napsaný v Rustu, bez knihoven třetích stran (Windows, macOS, Linux), který přenáší fotografie pořízené aplikací Open Camera do vašeho počítače: přes Wi-Fi (stránka pro nahrávání nebo WebDAV, s QR kódem), přes ADB (USB nebo Wi-Fi) nebo ze synchronizované složky (Syncthing atd.). Třídí fotografie do jedné složky na každou focenou relaci a každou dokončenou relaci otevře v LegatorOCR (dělení, narovnání, ořez, PDF s OCR). Lokální ovládací panel a příkaz „porumbel doctor“ pro diagnostiku; nic neopouští vaši síť. Verze 0.x; licence MIT."
+   "detail": "Malý program napsaný v Rustu, bez knihoven třetích stran (Windows, macOS, Linux), který přenáší fotografie pořízené aplikací Open Camera do vašeho počítače: přes Wi-Fi (stránka pro nahrávání nebo WebDAV, s QR kódem), přes ADB (USB nebo Wi-Fi) nebo ze synchronizované složky (Syncthing atd.). Třídí fotografie do jedné složky na každou focenou relaci a každou dokončenou relaci otevře v LegatorOCR (dělení, narovnání, ořez, PDF s OCR). Lokální ovládací panel a příkaz „porumbel doctor“ pro diagnostiku; nic neopouští vaši síť. Verze 0.x; licence Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "knihovna"
    ],
    "line": "Lokální knihovna UI na enginu Colibrì: indexuje složky, které vyberete, okamžitě vyhledává a žádá lokální model o shrnutí, extrakci údajů nebo syntézu, vždy s uvedením zdrojového souboru. Nic neopustí váš počítač.",
-   "detail": "Program napsaný v Rustu, s lokální stránkou (127.0.0.1) a příkazovým řádkem. Indexuje složky, které zvolíte (originály se jen čtou, nikdy nemění), prohledává fulltext (slova, „fráze“, prefix*, AND/OR/NOT, filtry podle typu, velikosti, umístění) a seskupuje soubory. Lokální model Colibrì shrnuje, extrahuje (tabulka nebo JSON, „NOT FOUND“ místo odhadů), syntetizuje nebo porovnává, vždy s citovanými zdroji [S1], [S2] a skóre ukotvení. Má také malý webový prohlížeč web-grab, MCP server jen pro čtení, importy (záložky, Obsidian, Zotero, RSS) a kontrolu vašeho vlastního textu vůči knihovně. Bez účtu, bez telemetrie; rozhraní v 8 jazycích; alfa verze 0.2; licence MIT."
+   "detail": "Program napsaný v Rustu, s lokální stránkou (127.0.0.1) a příkazovým řádkem. Indexuje složky, které zvolíte (originály se jen čtou, nikdy nemění), prohledává fulltext (slova, „fráze“, prefix*, AND/OR/NOT, filtry podle typu, velikosti, umístění) a seskupuje soubory. Lokální model Colibrì shrnuje, extrahuje (tabulka nebo JSON, „NOT FOUND“ místo odhadů), syntetizuje nebo porovnává, vždy s citovanými zdroji [S1], [S2] a skóre ukotvení. Má také malý webový prohlížeč web-grab, MCP server jen pro čtení, importy (záložky, Obsidian, Zotero, RSS) a kontrolu vašeho vlastního textu vůči knihovně. Bez účtu, bez telemetrie; rozhraní v 8 jazycích; alfa verze 0.2; licence Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 stolních her proti počítači v terminálu nebo grafickém okně, plus hra pro dva na jedné klávesnici nebo přes síť. Napsáno v Rustu; engine a hry nemají externí závislosti.",
-   "detail": "Clean-room sbírka stolních her napsaná v Rustu: 240 hratelných her proti počítači, v terminálu nebo v grafickém okně, plus hot-seat a hra dvou hráčů po síti. Abstraktní klasiky, karetní a kostkové hry, původní varianty moderních mechanik pod vlastními názvy, kooperativní hry s AI partnerem, hry se skrytými rolemi, párty a slovní hry; katalog má 1200 položek, s nástroji pro hry na hrdiny (kostky, listy, generátor dungeonů, simulátor bitev). AI soupeř (alfa-beta, MCTS), aréna AI proti AI, přepisy a záznamy. Rozhraní v 8 jazycích; verze 0.9; licence MIT nebo Apache-2.0."
+   "detail": "Clean-room sbírka stolních her napsaná v Rustu: 240 hratelných her proti počítači, v terminálu nebo v grafickém okně, plus hot-seat a hra dvou hráčů po síti. Abstraktní klasiky, karetní a kostkové hry, původní varianty moderních mechanik pod vlastními názvy, kooperativní hry s AI partnerem, hry se skrytými rolemi, párty a slovní hry; katalog má 1200 položek, s nástroji pro hry na hrdiny (kostky, listy, generátor dungeonů, simulátor bitev). AI soupeř (alfa-beta, MCTS), aréna AI proti AI, přepisy a záznamy. Rozhraní v 8 jazycích; verze 0.9; licence Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefon"
    ],
    "line": "Štít proti agentům UI čtoucím váš telefon: ukáže, které aplikace mohou číst vaše notifikace, obrazovku, fotografie a SMS, upozorní, když nová získá přístup, a zavede vás do nastavení, kde oprávnění odvoláte. Bez účtu, bez oprávnění INTERNET.",
-   "detail": "Aplikace pro Android (APK) a iPhone (nepodepsaný IPA). Na Androidu vypíše aplikace s přístupem k oznámením, službami přístupnosti, rolí asistenta a oprávněními k médiím a SMS, s rizikovým skóre pro každou aplikaci i pro celý telefon; periodický monitor porovnává telefon se základní hodnotou a upozorní vás na každý nový přístup. Otevře přesnou stránku systémového nastavení pro odebrání přístupu a nikdy nic potichu nemění. Dočasný přístup s připomenutím a 12bodový průvodce ochranou. Na iPhonu audit není (iOS skrývá oprávnění jiných aplikací), jen průvodce, ruční registr a připomenutí. Agenta zastavit nemůže. Bez oprávnění INTERNET, bez zálohování; 8 jazyků; verze 1.0; licence MIT."
+   "detail": "Aplikace pro Android (APK) a iPhone (nepodepsaný IPA). Na Androidu vypíše aplikace s přístupem k oznámením, službami přístupnosti, rolí asistenta a oprávněními k médiím a SMS, s rizikovým skóre pro každou aplikaci i pro celý telefon; periodický monitor porovnává telefon se základní hodnotou a upozorní vás na každý nový přístup. Otevře přesnou stránku systémového nastavení pro odebrání přístupu a nikdy nic potichu nemění. Dočasný přístup s připomenutím a 12bodový průvodce ochranou. Na iPhonu audit není (iOS skrývá oprávnění jiných aplikací), jen průvodce, ruční registr a připomenutí. Agenta zastavit nemůže. Bez oprávnění INTERNET, bez zálohování; 8 jazyků; verze 1.0; licence Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefonie"
    ],
    "line": "Telefonie se sdílenou linkou pro pohlcující divadlo: flotila obyčejných telefonů s Androidem se stane soukromou ústřednou přes Wi-Fi místa; bez cloudu, bez účtů, bez reklam. Charakteristická funkce je «cuplaj»: sdílená linka pevných telefonů od 80. let do roku 2006.",
-   "detail": "Aplikace pro Android (APK) a iPhone/iPad (nepodepsaný IPA). Organizátoři a herci mluví s diváky přes lokální Wi-Fi; jeden telefon (řídicí) je ústředna. Šest telefonních dob (1985 s číselníkem, 1995 s klávesnicí, 2003 mobil, 2025 chytrý telefon, 2045 nositelná zařízení, 2080 sdílená mysl), společná linka, kde dva účastníci sdílejí jednu linku, skutečné hovory, veřejné hlášení push-to-talk, kanál zákulisí, narážky (text na celou obrazovku, vibrace, zvonění, blesk, mluvený hlas, fantomový hovor) a scénář s GO a PLAY. Bez infrastruktury, volitelný síťový klíč AES-128-GCM, přímé hovory P2P. Bez analytiky, bez serverů, bez účtů. 8 jazyků; verze 1.10; licence MIT."
+   "detail": "Aplikace pro Android (APK) a iPhone/iPad (nepodepsaný IPA). Organizátoři a herci mluví s diváky přes lokální Wi-Fi; jeden telefon (řídicí) je ústředna. Šest telefonních dob (1985 s číselníkem, 1995 s klávesnicí, 2003 mobil, 2025 chytrý telefon, 2045 nositelná zařízení, 2080 sdílená mysl), společná linka, kde dva účastníci sdílejí jednu linku, skutečné hovory, veřejné hlášení push-to-talk, kanál zákulisí, narážky (text na celou obrazovku, vibrace, zvonění, blesk, mluvený hlas, fantomový hovor) a scénář s GO a PLAY. Bez infrastruktury, volitelný síťový klíč AES-128-GCM, přímé hovory P2P. Bez analytiky, bez serverů, bez účtů. 8 jazyků; verze 1.10; licence Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Získejte zpět místo v telefonu: najde nepotřebné soubory, duplikáty, podobné fotografie a zbytky aplikací a vyčistí je jen s vaším souhlasem. Nemá oprávnění INTERNET, takže fyzicky nemůže nic nikam odeslat.",
-   "detail": "Aplikace pro Android (Kotlin). Úložiště podle typu souboru, velké, staré a nepotřebné soubory, přesné duplicity (velikost, rychlý otisk, poté SHA-256), podobné fotografie (percepční hashování), zbytky odinstalovaných aplikací, komprese JPEG, mezipaměti, rozmazané a tmavé fotografie, Swiper (vlevo = smazat, vpravo = ponechat), plánované čištění a 30denní koš LUSTRUM pro vrácení. Bez oprávnění INTERNET: nic neopouští telefon. Žádná kouzla na úrovni roota: Android 11+ drží každou běžnou aplikaci mimo datové složky jiných aplikací. 8 jazyků (strojové překlady); beta verze 0.8; licence MIT."
+   "detail": "Aplikace pro Android (Kotlin). Úložiště podle typu souboru, velké, staré a nepotřebné soubory, přesné duplicity (velikost, rychlý otisk, poté SHA-256), podobné fotografie (percepční hashování), zbytky odinstalovaných aplikací, komprese JPEG, mezipaměti, rozmazané a tmavé fotografie, Swiper (vlevo = smazat, vpravo = ponechat), plánované čištění a 30denní koš LUSTRUM pro vrácení. Bez oprávnění INTERNET: nic neopouští telefon. Žádná kouzla na úrovni roota: Android 11+ drží každou běžnou aplikaci mimo datové složky jiných aplikací. 8 jazyků (strojové překlady); beta verze 0.8; licence Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "audio"
    ],
    "line": "Přepis dlouhého audia přímo v prohlížeči s lokálním Whisperem: jeden HTML soubor, bez účtu, bez serveru, bez vodoznaku. Vaše audio nikdy neopustí zařízení; stáhne se jen model Whisper, jednou.",
-   "detail": "Čte MP3 a WAV po částech (délka tedy není omezena pamětí); jiné formáty (M4A, OGG/Opus, MP4, FLAC) se dekódují celé. Každý úsek se řeže na pauze, aby se slova nerozdělila; průběh se ukládá, takže můžete přerušit a pokračovat. Editor na stránce (kliknutím na čas uslyšíte dané místo), odstranění typických „duchových“ frází Whisperu, export do .txt, .srt, .vtt, .docx nebo do schránky. Používá WebGPU, je-li dostupné, jinak procesor (WASM). Instalovatelná PWA; model zůstane po prvním stažení v mezipaměti. Knihovna se při prvním přepisu načítá z jsDelivr, kontrolováno pomocí SHA-384. Rozhraní v 7 jazycích; licence MIT."
+   "detail": "Čte MP3 a WAV po částech (délka tedy není omezena pamětí); jiné formáty (M4A, OGG/Opus, MP4, FLAC) se dekódují celé. Každý úsek se řeže na pauze, aby se slova nerozdělila; průběh se ukládá, takže můžete přerušit a pokračovat. Editor na stránce (kliknutím na čas uslyšíte dané místo), odstranění typických „duchových“ frází Whisperu, export do .txt, .srt, .vtt, .docx nebo do schránky. Používá WebGPU, je-li dostupné, jinak procesor (WASM). Instalovatelná PWA; model zůstane po prvním stažení v mezipaměti. Knihovna se při prvním přepisu načítá z jsDelivr, kontrolováno pomocí SHA-384. Rozhraní v 7 jazycích; licence Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Trénujte malý jazykový model od nuly v čistém Rustu na běžném procesoru: bez Pythonu, bez CUDA, bez účtu, bez přístupu k síti, bez telemetrie. Jeden binární soubor, jeden textový soubor, jeden příkaz.",
-   "detail": "Program v Rustu (na Burn, s jeho čistě rustovým backendem CPU), který trénuje síť typu GPT nad bajty nebo nad slovníkem BPE naučeným z vašeho vlastního textu a poté z natrénovaného modelu generuje text. GERMEN Studio: lokální okno (127.0.0.1) s křivkou ztráty, rychlostí a ukázkami textu, v 8 jazycích. Příkazy pro změření rychlosti vašeho počítače a pro kontrolu a opravu souborů modelu. Je to dílna pro učení a experimentování, nikoli továrna na chatboty: model o 1–25 milionech parametrů se učí formu textu, nikoli znalosti o světě. Bez GPU, bez smíšené přesnosti. Verze 0.6; licence MIT."
+   "detail": "Program v Rustu (na Burn, s jeho čistě rustovým backendem CPU), který trénuje síť typu GPT nad bajty nebo nad slovníkem BPE naučeným z vašeho vlastního textu a poté z natrénovaného modelu generuje text. GERMEN Studio: lokální okno (127.0.0.1) s křivkou ztráty, rychlostí a ukázkami textu, v 8 jazycích. Příkazy pro změření rychlosti vašeho počítače a pro kontrolu a opravu souborů modelu. Je to dílna pro učení a experimentování, nikoli továrna na chatboty: model o 1–25 milionech parametrů se učí formu textu, nikoli znalosti o světě. Bez GPU, bez smíšené přesnosti. Verze 0.6; licence Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "rozšíření"
    ],
    "line": "Prohlížečový korektor, který kontroluje pravopis, gramatiku, interpunkci a typografii přímo ve vašem počítači: bez účtu, bez serveru, bez telemetrie. Nejhlubší pro rumunštinu.",
-   "detail": "Rozšíření pro Chromium a Firefox (sestavení pro Safari netestováno), napsané od nuly bez jakéhokoli kódu, pravidel či dat z LanguageTool nebo jiného kontrolního nástroje. Funguje v polích textarea, input a contenteditable a vykresluje podtržení, aniž by měnilo stránku. Rozpoznává jazyk po odstavcích, obnovuje diakritiku (ro, fr, es, pt) jen tam, kde je oprava jednoznačná, a má hluboká rumunská pravidla (čárka pod ș/ț, „să/sa“, „într-un“, čárka před „dar/însă“). Osobní slovník, vlastní pravidla, přepínač pro jednotlivé weby, import slovníků Hunspell. Volitelné přepisování pomocí lokálního modelu (pouze localhost, ve výchozím stavu vypnuto). Rozhraní v 25 jazycích. Verze 0.4; licence MIT."
+   "detail": "Rozšíření pro Chromium a Firefox (sestavení pro Safari netestováno), napsané od nuly bez jakéhokoli kódu, pravidel či dat z LanguageTool nebo jiného kontrolního nástroje. Funguje v polích textarea, input a contenteditable a vykresluje podtržení, aniž by měnilo stránku. Rozpoznává jazyk po odstavcích, obnovuje diakritiku (ro, fr, es, pt) jen tam, kde je oprava jednoznačná, a má hluboká rumunská pravidla (čárka pod ș/ț, „să/sa“, „într-un“, čárka před „dar/însă“). Osobní slovník, vlastní pravidla, přepínač pro jednotlivé weby, import slovníků Hunspell. Volitelné přepisování pomocí lokálního modelu (pouze localhost, ve výchozím stavu vypnuto). Rozhraní v 25 jazycích. Verze 0.4; licence Apache-2.0."
   },
   "TURNIR": {
    "tags": [

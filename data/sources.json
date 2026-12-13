@@ -110,7 +110,7 @@
     "maxChanged": 10
    },
    "persist": "id, titlu, dată, an, trailer",
-   "licenta": "Pluginul VideoNeat Index: MIT (wp-plugin/videoneat-index). Metadatele de catalog (titlu, an, link) sunt ale VideoNeat/TROM; trailerele aparțin producătorilor (PBS, BBC ș.a.).",
+   "licenta": "Pluginul VideoNeat Index: Apache-2.0 (wp-plugin/videoneat-index). Metadatele de catalog (titlu, an, link) sunt ale VideoNeat/TROM; trailerele aparțin producătorilor (PBS, BBC ș.a.).",
    "termeni": "Serviciu al aceluiași ecosistem TROM/VideoNeat, cu CORS deschis și cache 12 h, destinat clienților trade-free. De confirmat: NOTICE.md VNTV spune că nu e documentată o permisiune a producătorilor de trailere sau a TROM pentru afișarea trailerelor.",
    "robots": {
     "mode": "verifică",

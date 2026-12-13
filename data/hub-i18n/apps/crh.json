@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "tedbirler",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Konferentsiya yaki atölyeñizni vaqtında tutuñız: gündemli saña taymeri ve soñ yaqınlaşqanda ihtar bergen sinyal. Romence ve inglizce.",
    "detail": "Çıqış yapqanlarnıñ cedveli (metin/CSV ithalı) ve ihtar sinyalı ile sahne taymeri, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "atölye",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Qullanılmış materiallardan canavar yapqan atölyeni planlañız: ilova materialnı ve oturışlarnı hesaplay ve ses, 3D ve talim oyunı ile 50 canavar teklif ete.",
    "detail": "Qayta işlengen materiallardan canavarlar atölyesi içün planlayıcı: materialnı özü esaplay, serialarğa köre cedvel, sesli 50 original canavar, 3D ve talim oyunı."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "medya",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "VideoNeat fragmentlerini hiç toqtamağan TV kanalı kibi oynatıñız. İnternet kerek; P2P rejiminde adresiñiz diger izleyicilerge körüne.",
    "detail": "VideoNeat treylerleri üzüksiz TV proğramı kibi, ayrıca Stremio addonu. İnternet kerek (videoneat.com, videos.trom.tf); P2P rejiminde IP-adresiñiz diger tamaşacılarğa körüne."
@@ -685,7 +685,7 @@
     "internetsiz"
    ],
    "line": "Tarih ve yer içün sayyare mevqilerini hesaplañız, soñ natal harita, aspektler ve uyğunlıqnı keşfediñiz. Sembolik astrologiya, ilmiy esassız. İnternetsiz.",
-   "detail": "Oflayn şahsiy efemerida: brauzerde esaplanğan sayyare yerleri (azaltılğan aniqlıq), natal harita, aspektler, sinastriya. Nişanlı astrologiya, ilmiy tasdiqsız; MIT lisenziyası."
+   "detail": "Oflayn şahsiy efemerida: brauzerde esaplanğan sayyare yerleri (azaltılğan aniqlıq), natal harita, aspektler, sinastriya. Nişanlı astrologiya, ilmiy tasdiqsız; Apache-2.0 lisenziyası."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "rahatlav"
    ],
    "line": "Rahatlatıcı tonlarnı, yumuşaqça urğan sesler dinleñiz ve nefes qılavuzına uyıñız. Faqat rahatlav içün, şifa degil. İnternetsiz çalışa.",
-   "detail": "Ses panahı: çakra urğuları, binaural urğular ve nefes qılavuzı, oflayn. Faqat rahatlama, ilâç degil; çoqluqlarnıñ ilmiy tasdiqı yoq. MIT lisenziyası; musteqil proyekt."
+   "detail": "Ses panahı: çakra urğuları, binaural urğular ve nefes qılavuzı, oflayn. Faqat rahatlama, ilâç degil; çoqluqlarnıñ ilmiy tasdiqı yoq. Apache-2.0 lisenziyası; musteqil proyekt."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "internetsiz"
    ],
    "line": "Numerologiyanıñ, Çin BaZi astrologiyasınıñ ve biyoritmniñ doğğan künüñiz haqqında ne dügenini keşfediñiz, her hesaplav adım-adım añlatılğan. Sembolik sistema, ilmiy esassız.",
-   "detail": "7 tilde Pifagor/Kaldey numerologiyası, BaZi ve biyoritm, basamaq-basamaq esaplavlar, JSON'ğa ihraç etilir portretler; öz modeliñiz ile istege köre AI oraqulı. Nişanlı sistema, ilmiy tasdiqsız; MIT lisenziyası."
+   "detail": "7 tilde Pifagor/Kaldey numerologiyası, BaZi ve biyoritm, basamaq-basamaq esaplavlar, JSON'ğa ihraç etilir portretler; öz modeliñiz ile istege köre AI oraqulı. Nişanlı sistema, ilmiy tasdiqsız; Apache-2.0 lisenziyası."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "Dostlar arasında yaki ailede lafnı küçük lafnıñ tışına çıqarğan 150 sual. Ekranda oynañız yaki basıp çıqarıñız, ihtiyariy taymer ile.",
-   "detail": "Mänalı söyleşüv içün 150 sualli oyun (RO/EN/FR), onlayn yaki basılğan, oyunçılar ve istege köre taymer ile; deepcards.org'dan uyğunlaştırılğan, aslları hüquq saipleriniñ mülkü olıp qala (MIT faqat kod ve original qısım içün)."
+   "detail": "Mänalı söyleşüv içün 150 sualli oyun (RO/EN/FR), onlayn yaki basılğan, oyunçılar ve istege köre taymer ile; deepcards.org'dan uyğunlaştırılğan, aslları hüquq saipleriniñ mülkü olıp qala (Apache-2.0 faqat kod ve original qısım içün)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "bağlantı teşkerüvi",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Web saytta yaki paqqada bozuq bağlantılarnı ve maqsatsız qalğan fayllarnı tapa. Windows, macOS ve Linux'ta çalışa; bir qadar kompüter bilgisi kerek.",
-   "detail": "Web saytlar ve yerli papkalar içün bağlantı teşkerici (clean-room), Rust'ta yazılğan: komanda satırı, yerli masaüstü ilova (egui) ve bir faylda HTML nusqası. HTML ve CSS bağlantılarını, yöneltmelerni, #fragment ankerlerni, yetim fayllarnı, robots.txt ve sitemap'nı teşkere. Windows, macOS ve Linux; MIT lisenziyası."
+   "detail": "Web saytlar ve yerli papkalar içün bağlantı teşkerici (clean-room), Rust'ta yazılğan: komanda satırı, yerli masaüstü ilova (egui) ve bir faylda HTML nusqası. HTML ve CSS bağlantılarını, yöneltmelerni, #fragment ankerlerni, yetim fayllarnı, robots.txt ve sitemap'nı teşkere. Windows, macOS ve Linux; Apache-2.0 lisenziyası."
   },
   "TEZAUR": {
    "tags": [
     "tedqiqat",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Tezisiñiz içün yalıñız öz kitaplarıñızdan ve maqalelerinizden yazğan, teşkerilebilgen alıntılı yardımcı. Kompüteriñizde çalışa; hüccetleriñiz hiç bir vaqıt onı terk etmey. Devam etken iş.",
-   "detail": "Tez yazuv içün yerli tedqiqat yardımcısı, Rust'ta yazılğan, alıntığa dayanğan cevaplar ile: kitaplarıñıznı ve maqalelerıñıznı (PDF, EPUB, DOCX, txt) indeksley, parçalarnı tapa ve faqat olardan yaza, teşkerilgen [n] alıntılar ve menbalar tizimi ile. Öz kompüteriñizde yerli model (Ollama, Jan, LM Studio) ile çalışa; hüjetleriñiz onı terk etmey. 0.x nusqası; MIT lisenziyası."
+   "detail": "Tez yazuv içün yerli tedqiqat yardımcısı, Rust'ta yazılğan, alıntığa dayanğan cevaplar ile: kitaplarıñıznı ve maqalelerıñıznı (PDF, EPUB, DOCX, txt) indeksley, parçalarnı tapa ve faqat olardan yaza, teşkerilgen [n] alıntılar ve menbalar tizimi ile. Öz kompüteriñizde yerli model (Ollama, Jan, LM Studio) ile çalışa; hüjetleriñiz onı terk etmey. 0.x nusqası; Apache-2.0 lisenziyası."
   },
   "LegatorOCR": {
    "tags": [
     "skanerlev",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Kitapnı skanerlep, tüzetilgen saifeli ve izlenebilgen metinli temiz PDF alıñız. Windows, macOS ve Linux'ta çalışa; skanlarıñız sizde qala.",
-   "detail": "Tarılğan kitaplar içün Rust'ta yazılğan clean-room soñki işlevci: eki saifelik yayılmalarnı böle, eğriligi tüzete, kese, kenarlarnı sala, temizley ve binarizatsiya yapa, soñra PDF yaki aranabilir OCR metin qatlamlı resimlerni ihraç ete. Grafik ilova (Windows, macOS, Linux) ve komanda satırı, 8 tilde. Metinni tanıtuv (OCR) ayrı Tesseract proğramını talap ete; qalğan er şey onsız çalışa. 0.x nusqası; MIT lisenziyası."
+   "detail": "Tarılğan kitaplar içün Rust'ta yazılğan clean-room soñki işlevci: eki saifelik yayılmalarnı böle, eğriligi tüzete, kese, kenarlarnı sala, temizley ve binarizatsiya yapa, soñra PDF yaki aranabilir OCR metin qatlamlı resimlerni ihraç ete. Grafik ilova (Windows, macOS, Linux) ve komanda satırı, 8 tilde. Metinni tanıtuv (OCR) ayrı Tesseract proğramını talap ete; qalğan er şey onsız çalışa. 0.x nusqası; Apache-2.0 lisenziyası."
   },
   "Fenarium": {
    "tags": [
     "qabul etüv",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Fosfenizmden başlap bütün hislerdeki subyektiv qabul etüvlerniñ atlası ve atölyesi: 13 modullı kurs, idare etilgen tecribeler, körüv simulyatorı ve tesadüfiy A/B öz-tecribe laboratoriyası. Talim, tibbiy cihaz degil.",
    "detail": "Fenler atlası (fosfenler, soñki körüntüler, qulaqta çıñlav kibi sesler ve ziyade), 13 modüllü kurs, öz-öziñizge tecribe laboratoriyası; tıbbiy cihaz degil."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "testler",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "IQ, EQ, CQ, RQ, icraiy fonksiyalarıñıznı ve hislerñizni 6 saada 18 test ile ölçiñiz, kompozit indeksler ve 95% ışanç aralıqları ile. Muvaqqat normalar, işaretleyici, tanı degil.",
    "detail": "6 saada 18 sınav (IQ, EQ, CQ, RQ, icraiy fonksiyalar, hisler), ışançlılıq aralıqlı indeksler, JSON ihraç/ithal etüvi; muvaqqat normalar."
@@ -1193,7 +1193,7 @@
     "köçürüv"
    ],
    "line": "Telefonıñızda Open Camera ile çekken suretlerni kompüteriñizdeki paqqağa, oturış başına bir paqqa, avtomatik köçüre ve LegatorOCR'da aça. Hesap yoq, bulut yoq, üçünci taraf crate'ler yoq.",
-   "detail": "Open Camera ile çeken fotolarnı kompüteriñizge ketirgen, üçünci taraf crate'ler olmağan Rust'ta kiçik proğram (Windows, macOS, Linux): Wi-Fi ile (yüklev saifesi yaki WebDAV, QR kod ile), ADB ile (USB yaki Wi-Fi) yaki sinxronlaşqan papkadan (Syncthing ve ilâh.). Fotolarnı er çekiliş seansı içün bir papkağa yerleştire ve er bitken seansnı LegatorOCR'de aça (bölüv, eğriligini tüzetüv, kesüv, OCR ile PDF). Yerli idare paneli ve diagnostika içün “porumbel doctor” komandası; ağıñızdan hiç bir şey çıqmay. 0.x nusqası; MIT lisenziyası."
+   "detail": "Open Camera ile çeken fotolarnı kompüteriñizge ketirgen, üçünci taraf crate'ler olmağan Rust'ta kiçik proğram (Windows, macOS, Linux): Wi-Fi ile (yüklev saifesi yaki WebDAV, QR kod ile), ADB ile (USB yaki Wi-Fi) yaki sinxronlaşqan papkadan (Syncthing ve ilâh.). Fotolarnı er çekiliş seansı içün bir papkağa yerleştire ve er bitken seansnı LegatorOCR'de aça (bölüv, eğriligini tüzetüv, kesüv, OCR ile PDF). Yerli idare paneli ve diagnostika içün “porumbel doctor” komandası; ağıñızdan hiç bir şey çıqmay. 0.x nusqası; Apache-2.0 lisenziyası."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "kitaphane"
    ],
    "line": "Colibrì motorında yerli AI kitaphanesi: saylağan paqqalarıñıznı indekslei, onlarda şimşek tez izley ve yerli modelden özet, malümat çıqarıv yaki sintez yaptıra, daima menba faylnı kösterip. Hiç bir şey kompüteriñizni terk etmey.",
-   "detail": "Rust'ta yazılğan proğram, yerli saife (127.0.0.1) ve komanda satırı ile. Saylağan papkalarıñıznı indeksley (asıl fayllar faqat oqula, hiç vaqıt deñiştirilmey), tam metin izley (sözler, “ibareler”, prefiks*, AND/OR/NOT, tür, ölçü, yer boyunca süzgüçler) ve fayllarnı toplay. Yerli Colibrì modeli qısqartuv yapa, çıqara (cedvel yaki JSON, tahmin yerine “TAPILMADI”), toplay yaki añlaştıra, daima [S1], [S2] alıntılı menbalar ve esas baası ile. Ayrıca kiçik web-grab brauzeri, yalnız oquv MCP serveri, ithallar (yer işaretleri, Obsidian, Zotero, RSS) ve öz metiniñizni kitaphane ile teşkerüv bar. Hesap yoq, telemetriya yoq; interfeys 8 tilde; alpha nusqa 0.2; MIT lisenziyası."
+   "detail": "Rust'ta yazılğan proğram, yerli saife (127.0.0.1) ve komanda satırı ile. Saylağan papkalarıñıznı indeksley (asıl fayllar faqat oqula, hiç vaqıt deñiştirilmey), tam metin izley (sözler, “ibareler”, prefiks*, AND/OR/NOT, tür, ölçü, yer boyunca süzgüçler) ve fayllarnı toplay. Yerli Colibrì modeli qısqartuv yapa, çıqara (cedvel yaki JSON, tahmin yerine “TAPILMADI”), toplay yaki añlaştıra, daima [S1], [S2] alıntılı menbalar ve esas baası ile. Ayrıca kiçik web-grab brauzeri, yalnız oquv MCP serveri, ithallar (yer işaretleri, Obsidian, Zotero, RSS) ve öz metiniñizni kitaphane ile teşkerüv bar. Hesap yoq, telemetriya yoq; interfeys 8 tilde; alpha nusqa 0.2; Apache-2.0 lisenziyası."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "Kompüterge qarşı, terminalde yaki grafik pencerede oynalğan 240 stol oyunı, ve bir klaviaturada yaki şebeke üzerinden eki oyunşılı oyun. Rust'ta yazılğan; motor ve oyunlar haricî bağımlılıqsız.",
-   "detail": "Rust'ta yazılğan clean-room masa oyunları kolleksiyası: kompüterge qarşı, terminalde yaki grafik pencerede oynalğan 240 oyun, ayrıca bir cihazda ve eki oyunçılı ağ oyunı. Abstrakt klassikler, qart ve zar oyunları, öz adlı zemaneviy mexanikalarnıñ original çeşitleri, AI şerikli kooperativ oyunlar, gizli rollü oyunlar, parti ve söz oyunları; katalogta 1200 yazı bar, rol oyunları aletleri (zarlar, varaqlar, zindan yaratıcısı, cenk simulyatorı) ile. AI qarşıdaş (alpha-beta, MCTS), AI-AI arena, yazılar ve qayta oynatuvlar. Interfeys 8 tilde; 0.9 nusqası; MIT yaki Apache-2.0 lisenziyası."
+   "detail": "Rust'ta yazılğan clean-room masa oyunları kolleksiyası: kompüterge qarşı, terminalde yaki grafik pencerede oynalğan 240 oyun, ayrıca bir cihazda ve eki oyunçılı ağ oyunı. Abstrakt klassikler, qart ve zar oyunları, öz adlı zemaneviy mexanikalarnıñ original çeşitleri, AI şerikli kooperativ oyunlar, gizli rollü oyunlar, parti ve söz oyunları; katalogta 1200 yazı bar, rol oyunları aletleri (zarlar, varaqlar, zindan yaratıcısı, cenk simulyatorı) ile. AI qarşıdaş (alpha-beta, MCTS), AI-AI arena, yazılar ve qayta oynatuvlar. Interfeys 8 tilde; 0.9 nusqası; Apache-2.0 lisenziyası."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefon"
    ],
    "line": "Telefonıñıznı oqığan AI agentlerine qarşı qalqan: qaysı ilovalar bildirüvlerñizni, ekranıñıznı, suretleriñizni ve SMS'leriñizni oqıp bilgenini köstere, yañı biri ruhset alğanda ihtar bere ve ruhsetni geri aldığıñız ayarlar ekranına alıp bara. Hesap yoq, INTERNET ruhseti yoq.",
-   "detail": "Android (APK) ve iPhone (imzasız IPA) içün ilova. Android'de bildirimlerge irişimi, ulaşuv hizmetleri, yardımcı rolü ve media ile SMS ruhsatları olğan ilovalarnı tizile, er ilova ve bütün telefon içün tehlike baası ile; devri közetici telefonnı baza çizgisi ile añlaştıra ve er yañı irişim hakqında haber bere. İrişimni keri almaq içün aniq sistema ayarları saifesini aça ve hiç bir şeyni sessizce deñiştirmey. İhtar ile muvaqqat irişim ve 12 maddeli qorçalav qılavuzı. iPhone'da audit yoq (iOS diger ilovalarnıñ ruhsatlarını gizley), faqat qılavuz, qolnen deftere ve ihtarlar. Agentni toqtata almay. INTERNET ruhsatı yoq, yedek kopiya yoq; 8 til; 1.0 nusqası; MIT lisenziyası."
+   "detail": "Android (APK) ve iPhone (imzasız IPA) içün ilova. Android'de bildirimlerge irişimi, ulaşuv hizmetleri, yardımcı rolü ve media ile SMS ruhsatları olğan ilovalarnı tizile, er ilova ve bütün telefon içün tehlike baası ile; devri közetici telefonnı baza çizgisi ile añlaştıra ve er yañı irişim hakqında haber bere. İrişimni keri almaq içün aniq sistema ayarları saifesini aça ve hiç bir şeyni sessizce deñiştirmey. İhtar ile muvaqqat irişim ve 12 maddeli qorçalav qılavuzı. iPhone'da audit yoq (iOS diger ilovalarnıñ ruhsatlarını gizley), faqat qılavuz, qolnen deftere ve ihtarlar. Agentni toqtata almay. INTERNET ruhsatı yoq, yedek kopiya yoq; 8 til; 1.0 nusqası; Apache-2.0 lisenziyası."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefoniya"
    ],
    "line": "İmmersiv teatr içün ortaq hat telefoniyası: adiy Android telefonlar filosı mekânnıñ Wi-Fi'ı üzerinden hususiy telefon stantsiyasına aylana, bulutsız, hesapsız, reklamasız. Onıñ alâmetli imkânı \"cuplaj\": 1980'lerden taqriben 2006'ya qadar sabit telefonlarnıñ ortaq hattı.",
-   "detail": "Android ilovası (APK) ve iPhone/iPad ilovası (imzasız IPA). Tertipçiler ve aktyorlar tamaşacılar ile yerli Wi-Fi üzerinden laflay; bir telefon (idare) santral vazifesini ifa ete. Altı telefon devri (1985 diskli, 1995 tüymeli, 2003 mobil, 2025 smartfon, 2045 kiyilgen aletler, 2080 ortaq aqıl), eki abonent bir sımnı paylaşqan ortaq sım, real çağırıqlar, bas-laf umumiy anons, kulis kanalı, işaretler (tam ekran metin, titreşim, çağırıq sesi, parıltı, sesli aytuv, ruhiy çağırıq) ve GO ve PLAY ile senariy. Altyapı yoq, istege köre AES-128-GCM ağ açarı, toğrudan P2P çağırıqlar. Analitika yoq, server yoq, hesap yoq. 8 til; 1.10 nusqası; MIT lisenziyası."
+   "detail": "Android ilovası (APK) ve iPhone/iPad ilovası (imzasız IPA). Tertipçiler ve aktyorlar tamaşacılar ile yerli Wi-Fi üzerinden laflay; bir telefon (idare) santral vazifesini ifa ete. Altı telefon devri (1985 diskli, 1995 tüymeli, 2003 mobil, 2025 smartfon, 2045 kiyilgen aletler, 2080 ortaq aqıl), eki abonent bir sımnı paylaşqan ortaq sım, real çağırıqlar, bas-laf umumiy anons, kulis kanalı, işaretler (tam ekran metin, titreşim, çağırıq sesi, parıltı, sesli aytuv, ruhiy çağırıq) ve GO ve PLAY ile senariy. Altyapı yoq, istege köre AES-128-GCM ağ açarı, toğrudan P2P çağırıqlar. Analitika yoq, server yoq, hesap yoq. 8 til; 1.10 nusqası; Apache-2.0 lisenziyası."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Telefonıñıznı qaytarıñız: çöpni, kopiyalarnı, beñzer suretlerni ve ilova qalıqlarını tapa ve faqat razılığıñız ile temizley. INTERNET ruhseti yoq, onıñ içün fizikiy olaraq bir yerge bir şey yibermey.",
-   "detail": "Android ilovası (Kotlin). Fayl türüne köre saqlav, iri, eski ve çöp fayllar, aniq dublikatlar (ölçü, tez parmaq izi, soñra SHA-256), beñzer fotolar (perceptual hashing), silingen ilovalarnıñ qalıqları, JPEG sıqışturuv, keşler, bulanıq ve qarañğı fotolar, Swiper (sola = sil, sağa = qaldır), cedvelli temizlev ve keri almaq içün 30 künlük LUSTRUM çöp qutusı. INTERNET ruhsatı yoq: telefondan hiç bir şey çıqmay. Root-seviyeli sihir yoq: Android 11+ er adiy ilovanı diger ilovalarnıñ veri papkalarından uzaq tuta. 8 til (maşina tercimesi); beta 0.8 nusqası; MIT lisenziyası."
+   "detail": "Android ilovası (Kotlin). Fayl türüne köre saqlav, iri, eski ve çöp fayllar, aniq dublikatlar (ölçü, tez parmaq izi, soñra SHA-256), beñzer fotolar (perceptual hashing), silingen ilovalarnıñ qalıqları, JPEG sıqışturuv, keşler, bulanıq ve qarañğı fotolar, Swiper (sola = sil, sağa = qaldır), cedvelli temizlev ve keri almaq içün 30 künlük LUSTRUM çöp qutusı. INTERNET ruhsatı yoq: telefondan hiç bir şey çıqmay. Root-seviyeli sihir yoq: Android 11+ er adiy ilovanı diger ilovalarnıñ veri papkalarından uzaq tuta. 8 til (maşina tercimesi); beta 0.8 nusqası; Apache-2.0 lisenziyası."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "audio"
    ],
    "line": "Brauzerde yerli Whisper ile uzun audio transkriptsiyası: bir HTML fayl, hesapsız, serversiz, damğasız. Audio faylıñız cihazıñıznı hiç terk etmey; faqat Whisper modeli, bir kerte yüklene.",
-   "detail": "MP3 ve WAV'nı parçalar ile oquy (uzunlıq hafıza ile cheklenmey); diger formatlar (M4A, OGG/Opus, MP4, FLAC) bütün olaraq çözüle. Er parça sözler bölünmesin dep pauzada kesile; ilerleyiş saqlana, toqtatıp devam etmek mümkün. Saife içi redaktor (yerni eşitmek içün vaqıtqa basıñız), Whisper'niñ tipik ruh cümlelerini çıqaruv, .txt, .srt, .vtt, .docx yaki panoğa ihraç etüv. Mümkün olsa WebGPU, yoqsa işlemci (WASM) qullana. Quruluvğa yaraşqan PWA; model ilk yüklengenden soñ keşte qala. Kitaphane ilk transkriptsiyada jsDelivr'den yüklene, SHA-384 ile teşkerile. Interfeys 7 tilde; MIT lisenziyası."
+   "detail": "MP3 ve WAV'nı parçalar ile oquy (uzunlıq hafıza ile cheklenmey); diger formatlar (M4A, OGG/Opus, MP4, FLAC) bütün olaraq çözüle. Er parça sözler bölünmesin dep pauzada kesile; ilerleyiş saqlana, toqtatıp devam etmek mümkün. Saife içi redaktor (yerni eşitmek içün vaqıtqa basıñız), Whisper'niñ tipik ruh cümlelerini çıqaruv, .txt, .srt, .vtt, .docx yaki panoğa ihraç etüv. Mümkün olsa WebGPU, yoqsa işlemci (WASM) qullana. Quruluvğa yaraşqan PWA; model ilk yüklengenden soñ keşte qala. Kitaphane ilk transkriptsiyada jsDelivr'den yüklene, SHA-384 ile teşkerile. Interfeys 7 tilde; Apache-2.0 lisenziyası."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Kiçik til modelini sıfırdan, sap Rust'ta, adiy CPU'da öyretiñiz: Python yoq, CUDA yoq, hesap yoq, şebeke erişimi yoq, telemetriya yoq. Bir binar, bir metin fayl, bir komanda.",
-   "detail": "Burn üzerinde Rust proğramı (öz sade-Rust CPU backend ile), baytlar yaki öz metiniñizden öyrenilgen BPE lugatı boyunca GPT tarzı ağnı eğite ve soñra eğitilgen modelden metin yarata. GERMEN Studio: ziyan eğrisi, tezlik ve metin nümuneleri ile yerli pencere (127.0.0.1), 8 tilde. Kompüteriñizniñ tezligini ölçmek ve model fayllarını teşkermek ve tüzetmek içün komandalar. Bu öyrenmek ve tecribe etmek içün atölye, chatbot fabrikası degil: 1–25 million parametrli model metinniñ şeklini öyrene, dünya bilgisini degil. GPU yoq, qarışıq aniqlıq yoq. 0.6 nusqası; MIT lisenziyası."
+   "detail": "Burn üzerinde Rust proğramı (öz sade-Rust CPU backend ile), baytlar yaki öz metiniñizden öyrenilgen BPE lugatı boyunca GPT tarzı ağnı eğite ve soñra eğitilgen modelden metin yarata. GERMEN Studio: ziyan eğrisi, tezlik ve metin nümuneleri ile yerli pencere (127.0.0.1), 8 tilde. Kompüteriñizniñ tezligini ölçmek ve model fayllarını teşkermek ve tüzetmek içün komandalar. Bu öyrenmek ve tecribe etmek içün atölye, chatbot fabrikası degil: 1–25 million parametrli model metinniñ şeklini öyrene, dünya bilgisini degil. GPU yoq, qarışıq aniqlıq yoq. 0.6 nusqası; Apache-2.0 lisenziyası."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "kengeytme"
    ],
    "line": "Imlâ, grammatika, noqtalama ve tipografiyanı toğrudan kompüteriñizde teşkergen brauzer tüzeticisi: hesap yoq, server yoq, telemetriya yoq. Romen tili içün eñ teren.",
-   "detail": "Chromium ve Firefox içün kengeytme (Safari nusqası sınalmağan), LanguageTool'dan yaki diger teşkericiden kod, qaide yaki veri almadan, sıfırdan yazılğan. textarea, input ve contenteditable sahalarında çalışa ve saifeni deñiştirmeden astını çize. Tilni abzac boyunca tanıy, diakritikanı (ro, fr, es, pt) faqat tüzetüv añlaşıqlı olğanda qaytara ve teren Romen qaideleri bar (comma-below ș/ț, “să/sa”, “într-un”, “dar/însă” aldındaki vergül). Şahsiy lugat, öz qaideler, saytqa köre almaştırğıç, Hunspell lugatlarını ithal etüv. İstege köre yerli model vastasınen yañıdan yazuv (faqat localhost, ögünden qapalı). Interfeys 25 tilde. 0.4 nusqası; MIT lisenziyası."
+   "detail": "Chromium ve Firefox içün kengeytme (Safari nusqası sınalmağan), LanguageTool'dan yaki diger teşkericiden kod, qaide yaki veri almadan, sıfırdan yazılğan. textarea, input ve contenteditable sahalarında çalışa ve saifeni deñiştirmeden astını çize. Tilni abzac boyunca tanıy, diakritikanı (ro, fr, es, pt) faqat tüzetüv añlaşıqlı olğanda qaytara ve teren Romen qaideleri bar (comma-below ș/ț, “să/sa”, “într-un”, “dar/însă” aldındaki vergül). Şahsiy lugat, öz qaideler, saytqa köre almaştırğıç, Hunspell lugatlarını ithal etüv. İstege köre yerli model vastasınen yañıdan yazuv (faqat localhost, ögünden qapalı). Interfeys 25 tilde. 0.4 nusqası; Apache-2.0 lisenziyası."
   },
   "TURNIR": {
    "tags": [

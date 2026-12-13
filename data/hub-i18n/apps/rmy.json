@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "eventuri",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Ačh ti konferenca vaj o workshopo ando vakti: jek scenako tajmeri e agendasa thaj jek signalo so ankhavel kana avel o agor. Ando romaniko thaj anglikano.",
    "detail": "Timeri vaš o štagjo e lista e vorbitorenqi (importo text/CSV) thaj jek signalo te del xabor, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "workshop",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Planuin jek workshop kana keres čudovišta andar recikline materialuri: e aplikacija kalkulil e materialuri thaj e seansi thaj del 50 čudovišta e zvukonca, 3D thaj jek edukativno loko.",
    "detail": "Planeri vaš jek atelieri e monštrenqo andar recikluime materiali: korkoro kalkulinel e materiali, programo pe serie, 50 originale monštra e zvukenca, 3D thaj jek sikljovnipnaskero khelipen."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "media",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Muk e VideoNeat trailere te džan sar jek TV-kanalo so ni ačhel. Trebul internet; ando P2P modo, tiro adresa si dikhlo e avre dikhitorenge.",
    "detail": "VideoNeat trejleri sar jek bi-agoreskero TV programo, vi jek Stremio addon. Trebul internet (videoneat.com, videos.trom.tf); ande P2P modo, o tiro IP si dikhlo e aver dikhnenqe."
@@ -685,7 +685,7 @@
     "bi internetosko"
    ],
    "line": "Kalkulin e planetengere pozicie vaš jek data thaj than, pale rodes e natalo harta, e aspekti thaj e kompatibilitate. Simbolika astrologija, bi štiinčifiko bazo. Bi internetosko.",
-   "detail": "Offline personalo efemerida: e planetenqe pozicie kalkulime ando browseri (cini precizia), natalo harta, aspekturi, sinastria. Simbolikani astrologia, bi štiinčifikano validuipe; licenca MIT."
+   "detail": "Offline personalo efemerida: e planetenqe pozicie kalkulime ando browseri (cini precizia), natalo harta, aspekturi, sinastria. Simbolikani astrologia, bi štiinčifikano validuipe; licenca Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "relaksacia"
    ],
    "line": "Šun miškarde tonuri, lokes pulsime zvukuri thaj phir pala jek ghido vaš o phurdipe. Numa vaš relaksacia, na si kurativo. Kerel buči bi internetosko.",
-   "detail": "Zvukosko sveto than: čakrengere tonuri, binauralone ritmura thaj ghid vaš o phurdipen, offline. Numa vaš o lokhipen, na si droba; e frekvence naj le štiinčifikano validuipe. Licenca MIT; nezavisimo projekto."
+   "detail": "Zvukosko sveto than: čakrengere tonuri, binauralone ritmura thaj ghid vaš o phurdipen, offline. Numa vaš o lokhipen, na si droba; e frekvence naj le štiinčifikano validuipe. Licenca Apache-2.0; nezavisimo projekto."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "bi internetosko"
    ],
    "line": "Arakh so phenen e numerologia, e kineziko BaZi astrologia thaj o biorito vaš tiro bijandipnaskero đes, sa e kalkuli eksplikime pas-pale-pas. Simbolikano sistemo, bi štiinčifiko bazo.",
-   "detail": "Pitagorejsko/Kaldejsko numerologia, BaZi thaj biorhythm ande 7 čhiba, kalkuluri pas-pas, portreturi so šaj te eksportines sar JSON; opcionalo AI orakulo tire korkore modelosa. Simbolikano sistemo, bi štiinčifikano validuipe; licenca MIT."
+   "detail": "Pitagorejsko/Kaldejsko numerologia, BaZi thaj biorhythm ande 7 čhiba, kalkuluri pas-pas, portreturi so šaj te eksportines sar JSON; opcionalo AI orakulo tire korkore modelosa. Simbolikano sistemo, bi štiinčifikano validuipe; licenca Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "150 pučhipena so inkljaren o vakarimos maškar e cikne vakarimata, maškar e amala vaj ande familia. Khel len pe ekrano vaj printin len, e opcionalo timeriosa.",
-   "detail": "Khelipen e 150 pučipnenqo vaš e importantne vorbi (RO/EN/FR), online vaj printime, e khelnenca thaj opcionalo timeri; adaptime katar deepcards.org, e originali ačhen e pravenqo e ičharnenqo (MIT numa vaš o kodo thaj e originalo kotor)."
+   "detail": "Khelipen e 150 pučipnenqo vaš e importantne vorbi (RO/EN/FR), online vaj printime, e khelnenca thaj opcionalo timeri; adaptime katar deepcards.org, e originali ačhen e pravenqo e ičharnenqo (Apache-2.0 numa vaš o kodo thaj e originalo kotor)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "link kontrola",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Arakhel e phagle linkuri ko jek sajto vaj ande jek dosar, use e fišuri so ačhile bi skopo. Kerel buči pe Windows, macOS thaj Linux; trebul nesavi kompjuterosko džaniba.",
-   "detail": "Kontrolori e linkurenqo (clean-room) vaš e sajturi thaj lokale direktoria, ramo ando Rust: komanda-rinda, nativo desktop aplikacia (egui) thaj jek HTML verzia ando jek file. Dikhel e HTML thaj CSS linkuri, redirekturi, #fragment angere, bi-phandle file-uri, robots.txt thaj sitemap. Windows, macOS thaj Linux; licenca MIT."
+   "detail": "Kontrolori e linkurenqo (clean-room) vaš e sajturi thaj lokale direktoria, ramo ando Rust: komanda-rinda, nativo desktop aplikacia (egui) thaj jek HTML verzia ando jek file. Dikhel e HTML thaj CSS linkuri, redirekturi, #fragment angere, bi-phandle file-uri, robots.txt thaj sitemap. Windows, macOS thaj Linux; licenca Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "cerkitnipe",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Jek ažutitoro vaš tiri tezi so ramol numa andar tire korkore lila thaj artikole, e verifikabilne citaturenca. Kerel buči pe tiro kompjuteri; tire dokumenturi ni džan avri katar lo. Buči ande bući.",
-   "detail": "Lokalo rodipnaskero ažutitori vaš te ramos jek tezo, ramo ando Rust, e ginavipnaça so si phandle e citaturenca: indeksinel tire lila thaj artikolurja (PDF, EPUB, DOCX, txt), lel e pasaži thaj ramol numa katar lende, e kontrolime [n] citaturenca thaj jek lista e referenciaqi. Kerel buči pe tiro korkoro kompjuteri e lokalone modelosa (Ollama, Jan, LM Studio); tire dokumenturi bilo kana na džan avrijal. Verzia 0.x; licenca MIT."
+   "detail": "Lokalo rodipnaskero ažutitori vaš te ramos jek tezo, ramo ando Rust, e ginavipnaça so si phandle e citaturenca: indeksinel tire lila thaj artikolurja (PDF, EPUB, DOCX, txt), lel e pasaži thaj ramol numa katar lende, e kontrolime [n] citaturenca thaj jek lista e referenciaqi. Kerel buči pe tiro korkoro kompjuteri e lokalone modelosa (Ollama, Jan, LM Studio); tire dokumenturi bilo kana na džan avrijal. Verzia 0.x; licenca Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "scanning",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Skanin jek lil thaj lel jek thudo PDF e ustavde pagine thaj teksto ande savo šaj te rodes. Kerel buči pe Windows, macOS thaj Linux; tire skenuri ačhen tuste.",
-   "detail": "Clean-room post-procesori ramo ando Rust vaš e skenime lila: čhinel e duple pagine, thovel o kriveipe, čhinel, kerel e marginja, kuchavel thaj binarizinel, pala kova eksportinel jek PDF vaj fotografie e rodipnasqo OCR text sloji. Grafikano aplikacia (Windows, macOS, Linux) thaj komanda-rinda, ande 8 čhiba. O pendžaripen e tekstoqo (OCR) trebul o alag Tesseract programo; sa o aver kerel buči bi leste. Verzia 0.x; licenca MIT."
+   "detail": "Clean-room post-procesori ramo ando Rust vaš e skenime lila: čhinel e duple pagine, thovel o kriveipe, čhinel, kerel e marginja, kuchavel thaj binarizinel, pala kova eksportinel jek PDF vaj fotografie e rodipnasqo OCR text sloji. Grafikano aplikacia (Windows, macOS, Linux) thaj komanda-rinda, ande 8 čhiba. O pendžaripen e tekstoqo (OCR) trebul o alag Tesseract programo; sa o aver kerel buči bi leste. Verzia 0.x; licenca Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "percepcia",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Jek atlaso thaj workshop e subjektivne percepcienqero pe sa e simturi, ankhavdo katar o Fosfenismo: jek kursi e 13 moduluri, ghidime eksperimenturi, jek vizualno simulatoro thaj jek laboratorio e randomizime A/B korkoro-eksperimenturi. Edukativo, na si medicinako aparato.",
    "detail": "Atlaso e phenenqo (fosfeni, pale-fotografie, zvuka sar tinitus thaj aver), kursos e 13 modulenqo, laboratorio vaš korkoro eksperimento; na si medicinako aparato."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "teste",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Mer tiro IQ, EQ, CQ, RQ, e egzekutive funkcie thaj e simturi e 18 teste ande 6 domenii, e kompozite indici thaj 95% intervali e pačivipaskere. Provizorie norme, numa indikativo, na si diagnoza.",
    "detail": "18 testura ande 6 domeniuri (IQ, EQ, CQ, RQ, ezekutivne funkcie, simtura), indeksa e pačajipnaske intervalenca, eksporto/importo JSON; provizorne norme."
@@ -1193,7 +1193,7 @@
     "transfero"
    ],
    "line": "Ando korkoro mukhel e fotografie so keres e Open Camera pe tiro telefono ande jek dosar pe tiro kompjuteri, jek dosar vaš sakone sesiune, thaj putrel len ando LegatorOCR. Bi kontosko, bi cloudo, bi crates katar trite.",
-   "detail": "Jek cino programo ramo ando Rust, bi trite crates (Windows, macOS, Linux), so anel e fotografie so kerdan e Open Camera ko tiro kompjuteri: pe Wi-Fi (jek upload pagina vaj WebDAV, e QR kodosa), pe ADB (USB vaj Wi-Fi) vaj katar jek sinkronizime direktorio (Syncthing thaj aver). Thovel e fotografie ande jek direktorio vaš sako sesia e fotografienqi thaj putrel sako gata sesia ando LegatorOCR (čhinipen, thovipe e kriveipasqo, kapi, PDF e OCR). Jek lokalo kontrolako panelo thaj jek komanda “porumbel doctor” vaš o diagnoza; ništo na džal avri katar tiri rjeta. Verzia 0.x; licenca MIT."
+   "detail": "Jek cino programo ramo ando Rust, bi trite crates (Windows, macOS, Linux), so anel e fotografie so kerdan e Open Camera ko tiro kompjuteri: pe Wi-Fi (jek upload pagina vaj WebDAV, e QR kodosa), pe ADB (USB vaj Wi-Fi) vaj katar jek sinkronizime direktorio (Syncthing thaj aver). Thovel e fotografie ande jek direktorio vaš sako sesia e fotografienqi thaj putrel sako gata sesia ando LegatorOCR (čhinipen, thovipe e kriveipasqo, kapi, PDF e OCR). Jek lokalo kontrolako panelo thaj jek komanda “porumbel doctor” vaš o diagnoza; ništo na džal avri katar tiri rjeta. Verzia 0.x; licenca Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "biblioteka"
    ],
    "line": "Jek lokalo AI biblioteka pe Colibrì motoro: indeksuil e dosaruri so alosares, rodel ande lende ande jek ankhipe thaj puči jek lokalo model te kerel rezumato, te ankhavel datele vaj te kerel sinteza, sakovar citil o fišo-sursa. Ništo ni džal avri katar tiro kompjuteri.",
-   "detail": "Jek programo ramo ando Rust, e lokalo pagina (127.0.0.1) thaj komanda-rinda. Indeksinel e direktoria so alosares (e originali si numa genime, bilo kana paruvde), rodel ando sasto teksto (vorbi, “fraze”, angluno*, AND/OR/NOT, filtri pala tipo, baripe, than) thaj khedel e file-uri. Jek lokalo Colibrì model kerel rezumato, ankalel (tabela vaj JSON, “NA ARAKHLO” ando than e garipnenqo), sintetizinel vaj paruvel, sa o drom e vičime sursenca [S1], [S2] thaj jek grounding skoro. Si lei vi o cino web-grab browseri, jek MCP server numa vaš genipen, importura (bookmarkuri, Obsidian, Zotero, RSS) thaj jek kontrolo e tire korkore tekstosqo kontra e biblioteka. Bi konto, bi telemetria; interfejso ande 8 čhiba; alpha verzia 0.2; licenca MIT."
+   "detail": "Jek programo ramo ando Rust, e lokalo pagina (127.0.0.1) thaj komanda-rinda. Indeksinel e direktoria so alosares (e originali si numa genime, bilo kana paruvde), rodel ando sasto teksto (vorbi, “fraze”, angluno*, AND/OR/NOT, filtri pala tipo, baripe, than) thaj khedel e file-uri. Jek lokalo Colibrì model kerel rezumato, ankalel (tabela vaj JSON, “NA ARAKHLO” ando than e garipnenqo), sintetizinel vaj paruvel, sa o drom e vičime sursenca [S1], [S2] thaj jek grounding skoro. Si lei vi o cino web-grab browseri, jek MCP server numa vaš genipen, importura (bookmarkuri, Obsidian, Zotero, RSS) thaj jek kontrolo e tire korkore tekstosqo kontra e biblioteka. Bi konto, bi telemetria; interfejso ande 8 čhiba; alpha verzia 0.2; licenca Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 tabla-loko so khelen pes pale o kompjuteri, ando terminalo vaj ande jek grafikano prozoro, use khelipe vaš duj khelitora pe jek tastatura vaj pe rjeta. Ramimo ande Rust; o motoro thaj e loko naj len avrutne dependenci.",
-   "detail": "Clean-room kolekcia e tablengere khelipnenqi ramo ando Rust: 240 khelipena te khelen kontra o kompjuteri, ando terminali vaj ando grafikano than, vi hot-seat thaj rjetako khelipen vaš duj. Abstraktone klasike, kartengere thaj zarengere khelipena, originale variante e modernone mehanikenqe e peskere navenca, kooperativne khelipena e AI partnerosa, khelipena e garude roliqe, party thaj vorbengere khelipena; o katalogo si le 1200 intrimata, e jek toolkit vaš role-playing (zarura, lila, generatoro e dungeonosqo, simulatori e maškarimasqo). AI kontra-khelno (alpha-beta, MCTS), arena AI kontra AI, transkripturi thaj pale-dikhipena. Interfejso ande 8 čhiba; verzia 0.9; licenca MIT vaj Apache-2.0."
+   "detail": "Clean-room kolekcia e tablengere khelipnenqi ramo ando Rust: 240 khelipena te khelen kontra o kompjuteri, ando terminali vaj ando grafikano than, vi hot-seat thaj rjetako khelipen vaš duj. Abstraktone klasike, kartengere thaj zarengere khelipena, originale variante e modernone mehanikenqe e peskere navenca, kooperativne khelipena e AI partnerosa, khelipena e garude roliqe, party thaj vorbengere khelipena; o katalogo si le 1200 intrimata, e jek toolkit vaš role-playing (zarura, lila, generatoro e dungeonosqo, simulatori e maškarimasqo). AI kontra-khelno (alpha-beta, MCTS), arena AI kontra AI, transkripturi thaj pale-dikhipena. Interfejso ande 8 čhiba; verzia 0.9; licenca Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefono"
    ],
    "line": "Jek scuto kije e AI-agenti so genen o telefono: sikavel save aplikacie šaj te genen tire notifikacie, ekrano, fotografie thaj SMS, ankhavel tut kana jek nevi lel access thaj legarel tut ko ekrano e setingurenqoro kaj o anglal les. Bi kontosko, bi INTERNET permisia.",
-   "detail": "Jek aplikacia vaš Android (APK) thaj iPhone (na ramosardo IPA). Pe Android sikavel e aplikacie e atingipnaske lubnenca vaš e notificacie, e dostupnipnaskere servisi, e rolo e ažutitorosqo thaj e lubne vaš e media thaj SMS, e riskosko skoro vaš sakoi aplikacia thaj vaš o sasto telefono; jek periodikano monitori paruvel o telefono e bazna linijaça thaj sikavel tut pale sako neva atingipe. Putrel e čači pagina e sistemoskere sikavipnaqi vaš te lel pale jek atingipe thaj ni kana na paruvel ništo bi te sikavel. Phanglo atingipe e pale-aračipnaça, thaj jek ghid e 12 mariipnaça vaš e mariipe. Pe iPhone naj audito (o iOS garavel e averengere aplikacie lubne), numa o ghid, jek vastesko registro thaj pale-aračipe. Našti te ačhavel jek agento. Bi INTERNET lubni, bi kopia; 8 čhiba; verzia 1.0; licenca MIT."
+   "detail": "Jek aplikacia vaš Android (APK) thaj iPhone (na ramosardo IPA). Pe Android sikavel e aplikacie e atingipnaske lubnenca vaš e notificacie, e dostupnipnaskere servisi, e rolo e ažutitorosqo thaj e lubne vaš e media thaj SMS, e riskosko skoro vaš sakoi aplikacia thaj vaš o sasto telefono; jek periodikano monitori paruvel o telefono e bazna linijaça thaj sikavel tut pale sako neva atingipe. Putrel e čači pagina e sistemoskere sikavipnaqi vaš te lel pale jek atingipe thaj ni kana na paruvel ništo bi te sikavel. Phanglo atingipe e pale-aračipnaça, thaj jek ghid e 12 mariipnaça vaš e mariipe. Pe iPhone naj audito (o iOS garavel e averengere aplikacie lubne), numa o ghid, jek vastesko registro thaj pale-aračipe. Našti te ačhavel jek agento. Bi INTERNET lubni, bi kopia; 8 čhiba; verzia 1.0; licenca Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefonia"
    ],
    "line": "Party-line telefonia vaš imersivo teatro: jek flota e sima Android telefonurendar kerdol jek privato telefonosko centralo pe e Wi-Fi e thanesko, bi cloud, bi kontura, bi reklame. Lesqiri nišani si o \"cuplaj\": o ekhetano party line e fixe telefonurenqoro katar o 1980 dži ko 2006.",
-   "detail": "Jek Android aplikacia (APK) thaj jek iPhone/iPad aplikacia (na ramosardo IPA). O organizatori thaj e aktora vorbin e dikhnenca pe lokalo Wi-Fi; jek telefono (o kontrolo) si e centrala. Šov telefonoskere epoche (1985 e kružoça, 1995 e tastaturaça, 2003 mobilo, 2025 smartphone, 2045 nosimo, 2080 ekhetano godi), e ekhetani linia kaj duj abonenti ekhetan jek linia, čače vičina, push-to-talk publiko vičipe, jek backstage kanali, kue (teksto pe sasto ekrano, vibracia, zvonipe, blic, vorbimo glaso, fantomsko vičipe) thaj jek skripto e GO thaj PLAY. Bi infrastruktura, opcionalo AES-128-GCM rjetako čavo, direktone P2P vičina. Bi analitika, bi serveri, bi kontura. 8 čhiba; verzia 1.10; licenca MIT."
+   "detail": "Jek Android aplikacia (APK) thaj jek iPhone/iPad aplikacia (na ramosardo IPA). O organizatori thaj e aktora vorbin e dikhnenca pe lokalo Wi-Fi; jek telefono (o kontrolo) si e centrala. Šov telefonoskere epoche (1985 e kružoça, 1995 e tastaturaça, 2003 mobilo, 2025 smartphone, 2045 nosimo, 2080 ekhetano godi), e ekhetani linia kaj duj abonenti ekhetan jek linia, čače vičina, push-to-talk publiko vičipe, jek backstage kanali, kue (teksto pe sasto ekrano, vibracia, zvonipe, blic, vorbimo glaso, fantomsko vičipe) thaj jek skripto e GO thaj PLAY. Bi infrastruktura, opcionalo AES-128-GCM rjetako čavo, direktone P2P vičina. Bi analitika, bi serveri, bi kontura. 8 čhiba; verzia 1.10; licenca Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Lel palpale tiro telefono: arakhel o khuxino, dupli, sima fotografie thaj e aplikacie-ačhipe, thaj čistil len numa tire akordosa. Naj les INTERNET permisia, vašoleske fizikano našti te bičhavel ništo ni kaj.",
-   "detail": "Jek Android aplikacia (Kotlin). Than pala file-eskero tipo, bare, phurane thaj bi-folose file-uri, exactone dubluri (baripe, sigo ćirdimo, pala kova SHA-256), fotografie sar jek averesa (perceptualo hashing), so ačhilo katar e šinde aplikacie, JPEG kompresia, keširi, mlječe thaj kale fotografie, jek Swiper (čhavo = hrabin, čači = ačh), programime kuchavipe thaj jek 30-diveskero LUSTRUM kosi vaš te ristes pale. Bi INTERNET lubni: ništo na džal avri katar o telefono. Bi root-oskero čudo: o Android 11+ na mekhel ni jek aplikacia te džal ando averengere aplikacienqe direktoria. 8 čhiba (mašinake paruvipa); beta verzia 0.8; licenca MIT."
+   "detail": "Jek Android aplikacia (Kotlin). Than pala file-eskero tipo, bare, phurane thaj bi-folose file-uri, exactone dubluri (baripe, sigo ćirdimo, pala kova SHA-256), fotografie sar jek averesa (perceptualo hashing), so ačhilo katar e šinde aplikacie, JPEG kompresia, keširi, mlječe thaj kale fotografie, jek Swiper (čhavo = hrabin, čači = ačh), programime kuchavipe thaj jek 30-diveskero LUSTRUM kosi vaš te ristes pale. Bi INTERNET lubni: ništo na džal avri katar o telefono. Bi root-oskero čudo: o Android 11+ na mekhel ni jek aplikacia te džal ando averengere aplikacienqe direktoria. 8 čhiba (mašinake paruvipa); beta verzia 0.8; licenca Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "audio"
    ],
    "line": "Transkripcia e lungone audiosqiri ando browser, e lokalo Whisper: jek HTML fišo, bi kontosko, bi serveri, bi watermarko. Tiro audiofišo ni džal avri katar o aparato; ladel pes numa o Whisper model, jekvar.",
-   "detail": "Genel MP3 thaj WAV pe kotora (vašoleske o lungipe na si limitime katar e memoria); e aver formati (M4A, OGG/Opus, MP4, FLAC) si dekodime sasto. Sako kotor si čhindo ko jek pauza vašoleske e vorbi te na phagen; o progreso si ačhardo, vašoleske šaj te ačhes thaj te lel pale. Editori ando pagina (kliko pe jek vrama te ašunes o than), hrabipe e Whisper-eskere tipikane bikheleske frazenqo, eksporto ande .txt, .srt, .vtt, .docx vaj o clipboard. Lel o WebGPU kana si, aver o procesori (WASM). Instalibilo PWA; o model ačhel ando keši pala o jekhto tele-anipe. E biblioteka si čhorde katar jSDelivr ko jekhto transkribipe, kontrolime e SHA-384. Interfejso ande 7 čhiba; licenca MIT."
+   "detail": "Genel MP3 thaj WAV pe kotora (vašoleske o lungipe na si limitime katar e memoria); e aver formati (M4A, OGG/Opus, MP4, FLAC) si dekodime sasto. Sako kotor si čhindo ko jek pauza vašoleske e vorbi te na phagen; o progreso si ačhardo, vašoleske šaj te ačhes thaj te lel pale. Editori ando pagina (kliko pe jek vrama te ašunes o than), hrabipe e Whisper-eskere tipikane bikheleske frazenqo, eksporto ande .txt, .srt, .vtt, .docx vaj o clipboard. Lel o WebGPU kana si, aver o procesori (WASM). Instalibilo PWA; o model ačhel ando keši pala o jekhto tele-anipe. E biblioteka si čhorde katar jSDelivr ko jekhto transkribipe, kontrolime e SHA-384. Interfejso ande 7 čhiba; licenca Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Trenuin jek cikno čhibako model katar o zero, ande čisto Rust, pe jek simplo CPU: bi Python, bi CUDA, bi kontosko, bi rjeta, bi telemetria. Jek binaro, jek tekstosko fišo, jek komanda.",
-   "detail": "Jek Rust programo (pe Burn, lesqe čisto Rust CPU backend) so siklol jek GPT-eskero rjeta pe bajtura vaj pe jek BPE vokabularo siklado katar tiro korkoro teksto, pala kova generinel teksto katar o siklado model. GERMEN Studio: jek lokalo than (127.0.0.1) e kurba e loss, e sigipe thaj e tekstoske primerura, ande 8 čhiba. Komande vaš te meres e kompjuteroskiri sigipe thaj te dikhes thaj te pačes e modelenqere file-uri. Si jek atelieri vaš te sikljoves thaj te eksperimentines, na jek fabrika e chatbotenqi: jek model e 1–25 milionenqe parametrenca siklol e forma e tekstosqi, na e lumako džanipe. Bi GPU, bi mikso preciziaqo. Verzia 0.6; licenca MIT."
+   "detail": "Jek Rust programo (pe Burn, lesqe čisto Rust CPU backend) so siklol jek GPT-eskero rjeta pe bajtura vaj pe jek BPE vokabularo siklado katar tiro korkoro teksto, pala kova generinel teksto katar o siklado model. GERMEN Studio: jek lokalo than (127.0.0.1) e kurba e loss, e sigipe thaj e tekstoske primerura, ande 8 čhiba. Komande vaš te meres e kompjuteroskiri sigipe thaj te dikhes thaj te pačes e modelenqere file-uri. Si jek atelieri vaš te sikljoves thaj te eksperimentines, na jek fabrika e chatbotenqi: jek model e 1–25 milionenqe parametrenca siklol e forma e tekstosqi, na e lumako džanipe. Bi GPU, bi mikso preciziaqo. Verzia 0.6; licenca Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "ekstensia"
    ],
    "line": "Koretori ando browseri so dikhel e ramosaripe, gramatika, punktuacia thaj tipografia pe tiro korkoro kompjuteri: bi konto, bi server, bi telemetria. Sa maj dungo vaš o romano.",
-   "detail": "Jek ekstensia vaš Chromium thaj Firefox (o Safari build na si probime), ramo katar o zero bi kodo, regule vaj datura katar LanguageTool vaj aver koretori. Kerel buči ande textarea, input thaj contenteditable thana thaj kheldel e ćirdimata bi te paruvel e pagina. Arakhel e čhib pe sako paragrafo, thovel pale e diakritike (ro, fr, es, pt) numa kana o pačipe si jekhutno, thaj si le dungo romane regule (zarnako-tele ș/ț, “să/sa”, “într-un”, o zarno angle “dar/însă”). Personalo lekšikono, korkore regule, kontrolo vaš sako sajto, importo e Hunspell lekšikonenqo. Opcionalo paruvipe e tekstosqo e jek lokalo modelosa (numa localhost, na si startime pe default). Interfejso ande 25 čhiba. Verzia 0.4; licenca MIT."
+   "detail": "Jek ekstensia vaš Chromium thaj Firefox (o Safari build na si probime), ramo katar o zero bi kodo, regule vaj datura katar LanguageTool vaj aver koretori. Kerel buči ande textarea, input thaj contenteditable thana thaj kheldel e ćirdimata bi te paruvel e pagina. Arakhel e čhib pe sako paragrafo, thovel pale e diakritike (ro, fr, es, pt) numa kana o pačipe si jekhutno, thaj si le dungo romane regule (zarnako-tele ș/ț, “să/sa”, “într-un”, o zarno angle “dar/însă”). Personalo lekšikono, korkore regule, kontrolo vaš sako sajto, importo e Hunspell lekšikonenqo. Opcionalo paruvipe e tekstosqo e jek lokalo modelosa (numa localhost, na si startime pe default). Interfejso ande 25 čhiba. Verzia 0.4; licenca Apache-2.0."
   },
   "TURNIR": {
    "tags": [

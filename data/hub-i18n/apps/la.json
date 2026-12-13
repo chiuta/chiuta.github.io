@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "eventa",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Conventum vel officinam tuam in tempore tene: horologium scaenicum cum ordine diei et signo quod finem appropinquantem monet. Romanice et Anglice.",
    "detail": "Horologium scaenicum cum ordine oratorum (importatio textus/CSV) et signo monitorio, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "officina",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Officinam ad monstra ex materiis recyclatis facienda ordina: applicatio materias et sessiones computat et 50 monstra cum sonis, 3D et ludo educativo offert.",
    "detail": "Ordinator pro officina monstrorum ex materiis recyclatis: materias ipse computat, horarium per series, 50 monstra originalia cum sonis, 3D et ludo educativo."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "media",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Praevisiones VideoNeat sicut canalem televisificum numquam cessantem ludere sine. Interrete eget; in modo P2P, adresa tua ceteris spectatoribus visibilis est.",
    "detail": "Praevisiones VideoNeat ut programma televisificum continuum, et addon Stremio. Interrete requirit (videoneat.com, videos.trom.tf); in modo P2P, IP tuum ceteris spectatoribus visibile est."
@@ -685,7 +685,7 @@
     "sine nexu"
    ],
    "line": "Positiones planetarum pro data et loco computa, deinde chartam natalem, aspectus et compatibilitatem explora. Astrologia symbolica, sine fundamento scientifico. Sine nexu.",
-   "detail": "Ephemeris personalis sine nexu: positiones planetarum in navigatro computatae (praecisio reducta), charta natalis, aspectus, synastria. Astrologia symbolica, sine validatione scientifica; licentia MIT."
+   "detail": "Ephemeris personalis sine nexu: positiones planetarum in navigatro computatae (praecisio reducta), charta natalis, aspectus, synastria. Astrologia symbolica, sine validatione scientifica; licentia Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "relaxatio"
    ],
    "line": "Sonos lenientes, sonos leniter pulsantes audi et ducem respirationis sequere. Ad relaxationem tantum, non curatio. Sine nexu operatur.",
-   "detail": "Sanctuarium sonorum: soni chakrarum, pulsus binaurales et dux respirationis, sine nexu. Ad relaxationem tantum, non medicina; frequentiae validatione scientifica carent. Licentia MIT; inceptum independens."
+   "detail": "Sanctuarium sonorum: soni chakrarum, pulsus binaurales et dux respirationis, sine nexu. Ad relaxationem tantum, non medicina; frequentiae validatione scientifica carent. Licentia Apache-2.0; inceptum independens."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "sine nexu"
    ],
    "line": "Disce quid numerologia, astrologia Sinica BaZi et biorhythmus de die natali tuo dicant, cum omni calculatione gradatim explicata. Systema symbolicum, sine fundamento scientifico.",
-   "detail": "Numerologia Pythagorica/Chaldaica, BaZi et biorhythmus in 7 linguis, calculationes gradatim, imagines in JSON exportabiles; oraculum AI optionale per exemplar tuum. Systema symbolicum, sine validatione scientifica; licentia MIT."
+   "detail": "Numerologia Pythagorica/Chaldaica, BaZi et biorhythmus in 7 linguis, calculationes gradatim, imagines in JSON exportabiles; oraculum AI optionale per exemplar tuum. Systema symbolicum, sine validatione scientifica; licentia Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "sine mercatura"
    ],
    "line": "150 quaestiones quae colloquium ultra sermonem levem ducunt, inter amicos vel in familia. In ecrano lude vel imprime, cum horologio optionali.",
-   "detail": "Ludus 150 quaestionum ad colloquia significantia (RO/EN/FR), interretialis vel impressus, cum lusoribus et horologio optionali; ex deepcards.org adaptatus, originalia dominorum iurium manent (MIT tantum pro codice et parte originali)."
+   "detail": "Ludus 150 quaestionum ad colloquia significantia (RO/EN/FR), interretialis vel impressus, cum lusoribus et horologio optionali; ex deepcards.org adaptatus, originalia dominorum iurium manent (Apache-2.0 tantum pro codice et parte originali)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "inspectio nexuum",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Nexus fractos in situ vel in plica invenit, itemque fasciculos sine proposito relictos. In Windows, macOS et Linux operatur; aliquam peritiam computatralem requirit.",
-   "detail": "Inspector nexuum (clean-room) pro situs interretialibus et plicis localibus, in Rust scriptus: linea mandatorum, applicatio nativa mensae (egui) et versio HTML fasciculi unici. Nexus HTML et CSS, redirectiones, ancoras #fragment, fasciculos orphanos, robots.txt et sitemap inspicit. Windows, macOS et Linux; licentia MIT."
+   "detail": "Inspector nexuum (clean-room) pro situs interretialibus et plicis localibus, in Rust scriptus: linea mandatorum, applicatio nativa mensae (egui) et versio HTML fasciculi unici. Nexus HTML et CSS, redirectiones, ancoras #fragment, fasciculos orphanos, robots.txt et sitemap inspicit. Windows, macOS et Linux; licentia Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "investigatio",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Adiutor pro thesi tua qui ex libris et articulis tuis tantum scribit, cum citationibus verificabilibus. In computatro tuo operatur; documenta tua eum numquam relinquunt. Opus in progressu.",
-   "detail": "Adiutor investigationis localis ad thesim scribendam, in Rust scriptus, cum responsis in citationibus fundatis: libros et articulos tuos (PDF, EPUB, DOCX, txt) indicat, locos recuperat et ex eis tantum scribit, cum citationibus [n] inspectis et indice referentiarum. In computatro tuo cum exemplari locali operatur (Ollama, Jan, LM Studio); documenta tua eum numquam relinquunt. Versio 0.x; licentia MIT."
+   "detail": "Adiutor investigationis localis ad thesim scribendam, in Rust scriptus, cum responsis in citationibus fundatis: libros et articulos tuos (PDF, EPUB, DOCX, txt) indicat, locos recuperat et ex eis tantum scribit, cum citationibus [n] inspectis et indice referentiarum. In computatro tuo cum exemplari locali operatur (Ollama, Jan, LM Studio); documenta tua eum numquam relinquunt. Versio 0.x; licentia Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "scansio",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Librum scande et PDF mundum cum paginis rectificatis et textu quaerendo accipe. In Windows, macOS et Linux operatur; scansiones tuae penes te manent.",
-   "detail": "Postprocessor clean-room in Rust scriptus pro libris scansis: paginas duplices dividit, obliquitatem rectificat, resecat, margines ponit, purgat et binarizat, deinde PDF vel imagines cum strato textus OCR quaerendi exportat. Applicatio graphica (Windows, macOS, Linux) et linea mandatorum, in 8 linguis. Recognitio textus (OCR) programma Tesseract separatum requirit; cetera sine eo operantur. Versio 0.x; licentia MIT."
+   "detail": "Postprocessor clean-room in Rust scriptus pro libris scansis: paginas duplices dividit, obliquitatem rectificat, resecat, margines ponit, purgat et binarizat, deinde PDF vel imagines cum strato textus OCR quaerendi exportat. Applicatio graphica (Windows, macOS, Linux) et linea mandatorum, in 8 linguis. Recognitio textus (OCR) programma Tesseract separatum requirit; cetera sine eo operantur. Versio 0.x; licentia Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "perceptio",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Atlas et officina perceptionum subiectivarum per omnes sensus, a Phosphenismo incipiens: cursus 13 modulorum, experimenta ducta, simulator visualis et laboratorium auto-experimenti A/B fortuiti. Educativum, non instrumentum medicum.",
    "detail": "Atlas phenorum (phosphenae, imagines posteriores, soni tinnito similes et plura), cursus 13 modulorum, laboratorium auto-experimentorum; non instrumentum medicum."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "probationes",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "IQ, EQ, CQ, RQ, functiones exsecutivas et sensus tuos cum 18 probationibus in 6 provinciis metire, cum indicibus compositis et intervallis fiduciae 95%. Normae provisoriae, indicativae tantum, non diagnosis.",
    "detail": "18 probationes in 6 provinciis (IQ, EQ, CQ, RQ, functiones exsecutivae, sensus), indices cum intervallis fiduciae, exportatio/importatio JSON; normae provisoriae."
@@ -1193,7 +1193,7 @@
     "translatio fasciculorum"
    ],
    "line": "Photographias quas cum Open Camera in telephono tuo capis sponte in plicam in computatro tuo transfert, una plica per sessionem, et in LegatorOCR aperit. Sine ratione, sine nube, sine crates tertiorum.",
-   "detail": "Programma parvum in Rust scriptum, sine crates tertiorum (Windows, macOS, Linux), quod photographias cum Open Camera captas in computatrum tuum affert: per Wi-Fi (pagina impositionis vel WebDAV, cum codice QR), per ADB (USB vel Wi-Fi) vel ex plica synchronizata (Syncthing etc.). Photographias in unam plicam per sessionem captionis ordinat et quamque sessionem perfectam in LegatorOCR aperit (divisio, rectificatio, resectio, PDF cum OCR). Tabula moderationis localis et mandatum “porumbel doctor” ad diagnosin; nihil rete tuam relinquit. Versio 0.x; licentia MIT."
+   "detail": "Programma parvum in Rust scriptum, sine crates tertiorum (Windows, macOS, Linux), quod photographias cum Open Camera captas in computatrum tuum affert: per Wi-Fi (pagina impositionis vel WebDAV, cum codice QR), per ADB (USB vel Wi-Fi) vel ex plica synchronizata (Syncthing etc.). Photographias in unam plicam per sessionem captionis ordinat et quamque sessionem perfectam in LegatorOCR aperit (divisio, rectificatio, resectio, PDF cum OCR). Tabula moderationis localis et mandatum “porumbel doctor” ad diagnosin; nihil rete tuam relinquit. Versio 0.x; licentia Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "bibliotheca"
    ],
    "line": "Bibliotheca AI localis in motore Colibrì: plicas quas eligis indicat, eas celeriter quaerit et exemplar locale rogat ut summarium faciat, data extrahat vel synthesin faciat, semper fasciculum fontis citans. Nihil computatrum tuum relinquit.",
-   "detail": "Programma in Rust scriptum, cum pagina locali (127.0.0.1) et linea mandatorum. Plicas quas eligis indicat (originalia tantum leguntur, numquam mutantur), textum plenum quaerit (verba, “locutiones”, praefixum*, AND/OR/NOT, filtra per genus, magnitudinem, locum) et fasciculos in greges ordinat. Exemplar Colibrì locale summarium facit, extrahit (tabula vel JSON, “NON INVENTUM” loco coniecturarum), synthesin facit vel comparat, semper cum fontibus citatis [S1], [S2] et puncto fundationis. Navigatrum parvum web-grab, servatrum MCP lectionis tantum, importationes (signa, Obsidian, Zotero, RSS) et inspectionem textus tui contra bibliothecam etiam habet. Sine ratione, sine telemetria; interfacies in 8 linguis; versio alpha 0.2; licentia MIT."
+   "detail": "Programma in Rust scriptum, cum pagina locali (127.0.0.1) et linea mandatorum. Plicas quas eligis indicat (originalia tantum leguntur, numquam mutantur), textum plenum quaerit (verba, “locutiones”, praefixum*, AND/OR/NOT, filtra per genus, magnitudinem, locum) et fasciculos in greges ordinat. Exemplar Colibrì locale summarium facit, extrahit (tabula vel JSON, “NON INVENTUM” loco coniecturarum), synthesin facit vel comparat, semper cum fontibus citatis [S1], [S2] et puncto fundationis. Navigatrum parvum web-grab, servatrum MCP lectionis tantum, importationes (signa, Obsidian, Zotero, RSS) et inspectionem textus tui contra bibliothecam etiam habet. Sine ratione, sine telemetria; interfacies in 8 linguis; versio alpha 0.2; licentia Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 ludi tabulares quos contra computatrum ludere potes, in terminali vel in fenestra graphica, itemque ludus duorum lusorum ad unam tabulam clavium vel per rete. In Rust scriptum; motor et ludi dependentias externas non habent.",
-   "detail": "Collectio ludorum tabularium clean-room in Rust scripta: 240 ludi ludibiles contra computatrum, in terminali vel in fenestra graphica, itemque ludus vicissim et per rete duorum lusorum. Classica abstracta, ludi chartarum et tesserarum, variantes originales mechanicarum modernarum sub nominibus propriis, ludi cooperativi cum socio AI, ludi rolarum occultarum, ludi convivales et verbales; catalogus 1200 ingressus habet, cum instrumentario ludorum rolarum (tesserae, tabulae, generator carcerum, simulator pugnae). Adversarius AI (alpha-beta, MCTS), arena AI contra AI, transcripta et repetitiones. Interfacies in 8 linguis; versio 0.9; licentia MIT vel Apache-2.0."
+   "detail": "Collectio ludorum tabularium clean-room in Rust scripta: 240 ludi ludibiles contra computatrum, in terminali vel in fenestra graphica, itemque ludus vicissim et per rete duorum lusorum. Classica abstracta, ludi chartarum et tesserarum, variantes originales mechanicarum modernarum sub nominibus propriis, ludi cooperativi cum socio AI, ludi rolarum occultarum, ludi convivales et verbales; catalogus 1200 ingressus habet, cum instrumentario ludorum rolarum (tesserae, tabulae, generator carcerum, simulator pugnae). Adversarius AI (alpha-beta, MCTS), arena AI contra AI, transcripta et repetitiones. Interfacies in 8 linguis; versio 0.9; licentia Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telephonum"
    ],
    "line": "Scutum contra agentes AI qui telephonum tuum legunt: ostendit quae applicationes notificationes, ecranum, photographias et SMS tua legere possint, te monet cum nova aditum accipit et te ad paginam optionum ducit ubi eum revocas. Sine ratione, sine permissione INTERNET.",
-   "detail": "Applicatio pro Android (APK) et iPhone (IPA non subscriptum). In Android applicationes cum aditu ad notificationes, officiis accessibilitatis, rola adiutoris et permissionibus mediorum et SMS enumerat, cum puncto periculi per applicationem et pro toto telephono; monitor periodicus telephonum cum basi comparat et de omni novo aditu te monet. Paginam optionum systematis exactam aperit ad aditum revocandum et nihil tacite mutat. Aditus temporarius cum admonitione, et manuale protectionis 12 punctorum. In iPhone nulla recensio est (iOS permissiones aliarum applicationum celat), tantum manuale, registrum manuale et admonitiones. Agentem sistere non potest. Sine permissione INTERNET, sine subsidio; 8 linguae; versio 1.0; licentia MIT."
+   "detail": "Applicatio pro Android (APK) et iPhone (IPA non subscriptum). In Android applicationes cum aditu ad notificationes, officiis accessibilitatis, rola adiutoris et permissionibus mediorum et SMS enumerat, cum puncto periculi per applicationem et pro toto telephono; monitor periodicus telephonum cum basi comparat et de omni novo aditu te monet. Paginam optionum systematis exactam aperit ad aditum revocandum et nihil tacite mutat. Aditus temporarius cum admonitione, et manuale protectionis 12 punctorum. In iPhone nulla recensio est (iOS permissiones aliarum applicationum celat), tantum manuale, registrum manuale et admonitiones. Agentem sistere non potest. Sine permissione INTERNET, sine subsidio; 8 linguae; versio 1.0; licentia Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telephonia"
    ],
    "line": "Telephonia lineae communis pro theatro immersivo: classis telephonorum Android ordinariorum in centralem telephonicam privatam per Wi-Fi loci vertitur, sine nube, sine rationibus, sine publicitate. Proprium eius est “cuplaj”: linea communis telephonorum fixorum ab annis 1980 ad circiter 2006.",
-   "detail": "Applicatio Android (APK) et applicatio iPhone/iPad (IPA non subscriptum). Ordinatores et actores cum spectatoribus per Wi-Fi locale colloquuntur; unum telephonum (moderator) centralis est. Sex aetates telephonicae (1985 rotarium, 1995 clavium, 2003 mobile, 2025 smartphone, 2045 gestabilia, 2080 mens communis), linea communis ubi duo subscriptores unam lineam communicant, vocationes veras, publica allocutio premendo-ad-loquendum, canalis post scaenam, signa (textus plenus ecrani, vibratio, sonitus, flash, vox dicta, vocatio phantasma) et scriptum cum GO et PLAY. Sine infrastructura, clavis retis AES-128-GCM optionalis, vocationes P2P directae. Sine analytica, sine servatris, sine rationibus. 8 linguae; versio 1.10; licentia MIT."
+   "detail": "Applicatio Android (APK) et applicatio iPhone/iPad (IPA non subscriptum). Ordinatores et actores cum spectatoribus per Wi-Fi locale colloquuntur; unum telephonum (moderator) centralis est. Sex aetates telephonicae (1985 rotarium, 1995 clavium, 2003 mobile, 2025 smartphone, 2045 gestabilia, 2080 mens communis), linea communis ubi duo subscriptores unam lineam communicant, vocationes veras, publica allocutio premendo-ad-loquendum, canalis post scaenam, signa (textus plenus ecrani, vibratio, sonitus, flash, vox dicta, vocatio phantasma) et scriptum cum GO et PLAY. Sine infrastructura, clavis retis AES-128-GCM optionalis, vocationes P2P directae. Sine analytica, sine servatris, sine rationibus. 8 linguae; versio 1.10; licentia Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Telephonum tuum recupera: quisquilias, duplicata, photographias similes et reliquias applicationum invenit, easque tantum cum approbatione tua purgat. Permissionem INTERNET non habet, ergo physice nihil usquam mittere potest.",
-   "detail": "Applicatio Android (Kotlin). Repositio per genus fasciculi, fasciculi magni, vetusti et quisquiliae, duplicata exacta (magnitudo, vestigium celere, deinde SHA-256), photographiae similes (hashing perceptuale), reliquiae applicationum deinstallatarum, compressio JPEG, caches, photographiae obscurae et obscuratae, Swiper (sinistrorsum = dele, dextrorsum = serva), purgatio programmata et cista 30 dierum LUSTRUM ad revocandum. Sine permissione INTERNET: nihil telephonum relinquit. Nulla magia radicis: Android 11+ omnem applicationem ordinariam a plicis datorum aliarum applicationum prohibet. 8 linguae (translationes machinales); versio beta 0.8; licentia MIT."
+   "detail": "Applicatio Android (Kotlin). Repositio per genus fasciculi, fasciculi magni, vetusti et quisquiliae, duplicata exacta (magnitudo, vestigium celere, deinde SHA-256), photographiae similes (hashing perceptuale), reliquiae applicationum deinstallatarum, compressio JPEG, caches, photographiae obscurae et obscuratae, Swiper (sinistrorsum = dele, dextrorsum = serva), purgatio programmata et cista 30 dierum LUSTRUM ad revocandum. Sine permissione INTERNET: nihil telephonum relinquit. Nulla magia radicis: Android 11+ omnem applicationem ordinariam a plicis datorum aliarum applicationum prohibet. 8 linguae (translationes machinales); versio beta 0.8; licentia Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "sonus"
    ],
    "line": "Transcriptio soni longi in ipso navigatro, cum Whisper locali: fasciculus HTML unicus, sine ratione, sine servatro, sine aqua signo. Fasciculus soni tuus instrumentum numquam relinquit; tantum exemplar Whisper semel defertur.",
-   "detail": "MP3 et WAV per partes legit (ergo longitudo a memoria non limitatur); alia formata (M4A, OGG/Opus, MP4, FLAC) tota decodificantur. Quaeque pars in pausa secatur ne verba dividantur; progressus servatur, ergo sistere et resumere potes. Editor in pagina (tempus preme ut locum audias), remotio phrasium phantasmaticarum Whisper typicarum, exportatio in .txt, .srt, .vtt, .docx vel ad clipboard. WebGPU utitur cum praesto est, alioqui processore (WASM). PWA installabilis; exemplar post primam delationem in cache manet. Bibliotheca ex jsDelivr in prima transcriptione oneratur, per SHA-384 inspecta. Interfacies in 7 linguis; licentia MIT."
+   "detail": "MP3 et WAV per partes legit (ergo longitudo a memoria non limitatur); alia formata (M4A, OGG/Opus, MP4, FLAC) tota decodificantur. Quaeque pars in pausa secatur ne verba dividantur; progressus servatur, ergo sistere et resumere potes. Editor in pagina (tempus preme ut locum audias), remotio phrasium phantasmaticarum Whisper typicarum, exportatio in .txt, .srt, .vtt, .docx vel ad clipboard. WebGPU utitur cum praesto est, alioqui processore (WASM). PWA installabilis; exemplar post primam delationem in cache manet. Bibliotheca ex jsDelivr in prima transcriptione oneratur, per SHA-384 inspecta. Interfacies in 7 linguis; licentia Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Exemplar linguae parvum a fundamentis in Rust puro, in CPU ordinario trahe: sine Python, sine CUDA, sine ratione, sine accessu retis, sine telemetria. Unum binarium, unus fasciculus textus, unum mandatum.",
-   "detail": "Programma Rust (in Burn, cum eius backend CPU in Rust puro) quod rete stili GPT trahit super bytes vel super vocabularium BPE ex textu tuo discitum, deinde ex exemplari tracto textum generat. GERMEN Studio: fenestra localis (127.0.0.1) cum curva damni, celeritate et exemplis textus, in 8 linguis. Mandata ad celeritatem computatri tui mensurandam et ad fasciculos exemplaris inspiciendos et reficiendos. Officina est ad discendum et experiendum, non fabrica colloquentium: exemplar 1–25 miliones parametrorum formam textus discit, non scientiam mundi. Sine GPU, sine praecisione mixta. Versio 0.6; licentia MIT."
+   "detail": "Programma Rust (in Burn, cum eius backend CPU in Rust puro) quod rete stili GPT trahit super bytes vel super vocabularium BPE ex textu tuo discitum, deinde ex exemplari tracto textum generat. GERMEN Studio: fenestra localis (127.0.0.1) cum curva damni, celeritate et exemplis textus, in 8 linguis. Mandata ad celeritatem computatri tui mensurandam et ad fasciculos exemplaris inspiciendos et reficiendos. Officina est ad discendum et experiendum, non fabrica colloquentium: exemplar 1–25 miliones parametrorum formam textus discit, non scientiam mundi. Sine GPU, sine praecisione mixta. Versio 0.6; licentia Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "extensio"
    ],
    "line": "Corrector in navigatro qui orthographiam, grammaticam, interpunctionem et typographiam in ipso computatro tuo inspicit: sine conto, sine servatro, sine telemetria. Profundissimus pro lingua Romaniana.",
-   "detail": "Extensio pro Chromium et Firefox (versio Safari non probata), a fundamentis scripta sine ullo codice, regulis vel datis ex LanguageTool vel alio inspectore. In campis textarea, input et contenteditable operatur et subliniationes suas sine pagina mutanda delineat. Linguam per paragraphum detegit, diacritica (ro, fr, es, pt) restituit tantum ubi correctio non ambigua est, et regulas Romanianas profundas habet (virgula inferior ș/ț, “să/sa”, “într-un”, virgula ante “dar/însă”). Dictionarium personale, regulae propriae, commutator per situm, importatio dictionariorum Hunspell. Reformulatio optionalis per exemplar locale (localhost tantum, ex defectu exstincta). Interfacies in 25 linguis. Versio 0.4; licentia MIT."
+   "detail": "Extensio pro Chromium et Firefox (versio Safari non probata), a fundamentis scripta sine ullo codice, regulis vel datis ex LanguageTool vel alio inspectore. In campis textarea, input et contenteditable operatur et subliniationes suas sine pagina mutanda delineat. Linguam per paragraphum detegit, diacritica (ro, fr, es, pt) restituit tantum ubi correctio non ambigua est, et regulas Romanianas profundas habet (virgula inferior ș/ț, “să/sa”, “într-un”, virgula ante “dar/însă”). Dictionarium personale, regulae propriae, commutator per situm, importatio dictionariorum Hunspell. Reformulatio optionalis per exemplar locale (localhost tantum, ex defectu exstincta). Interfacies in 25 linguis. Versio 0.4; licentia Apache-2.0."
   },
   "TURNIR": {
    "tags": [

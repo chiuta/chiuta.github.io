@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "etkinlikler",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Konferansınızı veya atölyenizi zamanında tutun: gündeminizle bir sahne zamanlayıcısı ve bitişin yaklaştığını bildiren bir sinyal. Rumence ve İngilizce.",
    "detail": "Konuşmacı gündemli (metin/CSV içe aktarma) ve uyarı sinyalli sahne zamanlayıcısı, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "atölye",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Geri dönüşüm malzemelerinden canavar yapılan bir atölye planlayın: uygulama malzemeleri ve oturumları hesaplar, sesli, 3B ve eğitici oyunlu 50 canavar sunar.",
    "detail": "Geri dönüştürülmüş malzemelerle canavar atölyesi için planlayıcı: malzemeleri kendisi hesaplar, seri bazında program, seslerle 50 özgün canavar, 3D ve bir eğitici oyun."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "medya",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "VideoNeat fragmanlarını hiç durmayan bir TV kanalı gibi oynatın. İnternet gerekir; P2P kipinde adresiniz diğer izleyicilere görünür.",
    "detail": "VideoNeat fragmanları kesintisiz bir TV programı olarak, ayrıca bir Stremio eklentisi. İnternet gerektirir (videoneat.com, videos.trom.tf); P2P modunda IP adresiniz diğer izleyicilere görünür."
@@ -685,7 +685,7 @@
     "çevrimdışı"
    ],
    "line": "Bir tarih ve yer için gezegen konumlarını hesaplayın, sonra doğum haritasını, açıları ve uyumu keşfedin. Sembolik astroloji, bilimsel temeli yok. Çevrimdışı.",
-   "detail": "Çevrimdışı kişisel efemeris: tarayıcıda hesaplanan gezegen konumları (düşük hassasiyet), doğum haritası, açılar, sinastri. Sembolik astroloji, bilimsel doğrulaması yoktur; MIT lisansı."
+   "detail": "Çevrimdışı kişisel efemeris: tarayıcıda hesaplanan gezegen konumları (düşük hassasiyet), doğum haritası, açılar, sinastri. Sembolik astroloji, bilimsel doğrulaması yoktur; Apache-2.0 lisansı."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "rahatlama"
    ],
    "line": "Yatıştırıcı tonları, hafifçe titreşen sesleri dinleyin ve bir nefes rehberini izleyin. Yalnızca rahatlama içindir, tedavi değildir. Çevrimdışı çalışır.",
-   "detail": "Ses sığınağı: çakra tonları, binaural vuruşlar ve bir nefes rehberi, çevrimdışı. Yalnızca rahatlama içindir, tıp değildir; frekansların bilimsel doğrulaması yoktur. MIT lisansı; bağımsız proje."
+   "detail": "Ses sığınağı: çakra tonları, binaural vuruşlar ve bir nefes rehberi, çevrimdışı. Yalnızca rahatlama içindir, tıp değildir; frekansların bilimsel doğrulaması yoktur. Apache-2.0 lisansı; bağımsız proje."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "çevrimdışı"
    ],
    "line": "Numeroloji, Çin BaZi astrolojisi ve biyoritmin doğum tarihiniz hakkında ne söylediğini, her hesap adım adım açıklanarak öğrenin. Sembolik sistem, bilimsel temeli yok.",
-   "detail": "7 dilde Pisagor/Keldani numerolojisi, BaZi ve biyoritim, adım adım hesaplamalar, JSON olarak dışa aktarılabilen portreler; kendi modelinizle isteğe bağlı yapay zekâ kâhini. Sembolik sistem, bilimsel doğrulaması yoktur; MIT lisansı."
+   "detail": "7 dilde Pisagor/Keldani numerolojisi, BaZi ve biyoritim, adım adım hesaplamalar, JSON olarak dışa aktarılabilen portreler; kendi modelinizle isteğe bağlı yapay zekâ kâhini. Sembolik sistem, bilimsel doğrulaması yoktur; Apache-2.0 lisansı."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "Sohbeti havadan sudan konuşmanın ötesine taşıyan 150 soru, arkadaşlar arasında veya ailede. Ekranda oynayın ya da yazdırın, isteğe bağlı zamanlayıcıyla.",
-   "detail": "Anlamlı sohbetler için 150 soruluk oyun (RO/EN/FR), çevrimiçi veya basılı, oyuncular ve isteğe bağlı zamanlayıcıyla; deepcards.org'dan uyarlanmıştır, orijinaller hak sahiplerinin mülkiyetinde kalır (MIT yalnızca kod ve özgün kısım için)."
+   "detail": "Anlamlı sohbetler için 150 soruluk oyun (RO/EN/FR), çevrimiçi veya basılı, oyuncular ve isteğe bağlı zamanlayıcıyla; deepcards.org'dan uyarlanmıştır, orijinaller hak sahiplerinin mülkiyetinde kalır (Apache-2.0 yalnızca kod ve özgün kısım için)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "bağlantı denetimi",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Bir web sitesinde veya klasörde bozuk bağlantıları ve amaçsız kalmış dosyaları bulur. Windows, macOS ve Linux'ta çalışır; biraz bilgisayar aşinalığı gerektirir.",
-   "detail": "Web siteleri ve yerel klasörler için Rust ile yazılmış bağlantı denetleyicisi (clean-room): komut satırı, yerel masaüstü uygulaması (egui) ve tek dosyalık HTML sürümü. HTML ve CSS bağlantılarını, yönlendirmeleri, #fragment çapalarını, yetim dosyaları, robots.txt ve site haritasını denetler. Windows, macOS ve Linux; MIT lisansı."
+   "detail": "Web siteleri ve yerel klasörler için Rust ile yazılmış bağlantı denetleyicisi (clean-room): komut satırı, yerel masaüstü uygulaması (egui) ve tek dosyalık HTML sürümü. HTML ve CSS bağlantılarını, yönlendirmeleri, #fragment çapalarını, yetim dosyaları, robots.txt ve site haritasını denetler. Windows, macOS ve Linux; Apache-2.0 lisansı."
   },
   "TEZAUR": {
    "tags": [
     "araştırma",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Yalnızca kendi kitaplarınızdan ve makalelerinizden, doğrulanabilir alıntılarla yazan bir tez asistanı. Bilgisayarınızda çalışır; belgeleriniz asla çıkmaz. Geliştirme sürüyor.",
-   "detail": "Rust ile yazılmış, tez yazımı için yerel araştırma asistanı, alıntıya dayalı yanıtlarla: kitaplarınızı ve makalelerinizi (PDF, EPUB, DOCX, txt) dizinler, pasajları getirir ve yalnızca onlardan yazar; denetlenmiş [n] alıntıları ve kaynakça listesiyle. Yerel bir modelle (Ollama, Jan, LM Studio) kendi bilgisayarınızda çalışır; belgeleriniz onu asla terk etmez. Sürüm 0.x; MIT lisansı."
+   "detail": "Rust ile yazılmış, tez yazımı için yerel araştırma asistanı, alıntıya dayalı yanıtlarla: kitaplarınızı ve makalelerinizi (PDF, EPUB, DOCX, txt) dizinler, pasajları getirir ve yalnızca onlardan yazar; denetlenmiş [n] alıntıları ve kaynakça listesiyle. Yerel bir modelle (Ollama, Jan, LM Studio) kendi bilgisayarınızda çalışır; belgeleriniz onu asla terk etmez. Sürüm 0.x; Apache-2.0 lisansı."
   },
   "LegatorOCR": {
    "tags": [
     "tarama",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Bir kitabı tarayın ve düzeltilmiş sayfalara ve aranabilir metne sahip temiz bir PDF alın. Windows, macOS ve Linux'ta çalışır; taramalarınız sizde kalır.",
-   "detail": "Taranmış kitaplar için Rust ile yazılmış clean-room son işlemci: çift sayfa açılımlarını böler, eğikliği düzeltir, kırpar, kenar boşlukları ayarlar, temizler ve ikili hale getirir, ardından aranabilir OCR metin katmanlı bir PDF veya görseller dışa aktarır. Grafik uygulaması (Windows, macOS, Linux) ve komut satırı, 8 dilde. Metin tanıma (OCR) ayrı Tesseract programını gerektirir; geri kalan her şey onsuz çalışır. Sürüm 0.x; MIT lisansı."
+   "detail": "Taranmış kitaplar için Rust ile yazılmış clean-room son işlemci: çift sayfa açılımlarını böler, eğikliği düzeltir, kırpar, kenar boşlukları ayarlar, temizler ve ikili hale getirir, ardından aranabilir OCR metin katmanlı bir PDF veya görseller dışa aktarır. Grafik uygulaması (Windows, macOS, Linux) ve komut satırı, 8 dilde. Metin tanıma (OCR) ayrı Tesseract programını gerektirir; geri kalan her şey onsuz çalışır. Sürüm 0.x; Apache-2.0 lisansı."
   },
   "Fenarium": {
    "tags": [
     "algı",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Fosfenizmden başlayarak tüm duyulardaki öznel algıların atlası ve atölyesi: 13 modüllü kurs, rehberli deneyler, görsel simülatör ve rastgeleleştirilmiş A/B öz-deney laboratuvarı. Eğitici, tıbbi cihaz değildir.",
    "detail": "Fenlerin (fosfenler, ardıl görüntüler, kulak çınlaması benzeri sesler ve daha fazlası) atlası, 13 modüllü bir ders, bir kendi kendine deney laboratuvarı; tıbbi cihaz değildir."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "testler",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "IQ, EQ, CQ, RQ, yürütücü işlevlerinizi ve duyularınızı 6 alanda 18 testle, bileşik indeksler ve %95 güven aralıklarıyla ölçün. Geçici normlar, yalnızca gösterge niteliğinde, tanı değildir.",
    "detail": "6 alanda (IQ, EQ, CQ, RQ, yürütücü işlevler, duyular) 18 test, güven aralıklı indeksler, JSON dışa/içe aktarma; geçici normlar."
@@ -1193,7 +1193,7 @@
     "aktarım"
    ],
    "line": "Telefonunuzda Open Camera ile çektiğiniz fotoğrafları otomatik olarak bilgisayarınızdaki bir klasöre taşır, oturum başına bir klasör, ve LegatorOCR'da açar. Hesap yok, bulut yok, üçüncü taraf crate yok.",
-   "detail": "Rust ile, üçüncü taraf crate kullanmadan yazılmış küçük bir program (Windows, macOS, Linux), Open Camera ile çektiğiniz fotoğrafları bilgisayarınıza getirir: Wi-Fi üzerinden (bir yükleme sayfası veya WebDAV, QR koduyla), ADB üzerinden (USB veya Wi-Fi) ya da eşitlenen bir klasörden (Syncthing vb.). Fotoğrafları çekim oturumu başına bir klasöre yerleştirir ve biten her oturumu LegatorOCR'de açar (böl, eğikliği düzelt, kırp, OCR'li PDF). Yerel bir denetim paneli ve tanı için bir “porumbel doctor” komutu; hiçbir şey ağınızdan çıkmaz. Sürüm 0.x; MIT lisansı."
+   "detail": "Rust ile, üçüncü taraf crate kullanmadan yazılmış küçük bir program (Windows, macOS, Linux), Open Camera ile çektiğiniz fotoğrafları bilgisayarınıza getirir: Wi-Fi üzerinden (bir yükleme sayfası veya WebDAV, QR koduyla), ADB üzerinden (USB veya Wi-Fi) ya da eşitlenen bir klasörden (Syncthing vb.). Fotoğrafları çekim oturumu başına bir klasöre yerleştirir ve biten her oturumu LegatorOCR'de açar (böl, eğikliği düzelt, kırp, OCR'li PDF). Yerel bir denetim paneli ve tanı için bir “porumbel doctor” komutu; hiçbir şey ağınızdan çıkmaz. Sürüm 0.x; Apache-2.0 lisansı."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "kütüphane"
    ],
    "line": "Colibrì motoru üzerinde yerel bir YZ kütüphanesi: seçtiğiniz klasörleri dizinler, anında arar ve yerel bir modelden özetlemesini, veri çıkarmasını ya da sentezlemesini ister, her zaman kaynak dosyayı belirterek. Hiçbir şey bilgisayarınızdan çıkmaz.",
-   "detail": "Yerel bir sayfa (127.0.0.1) ve komut satırı olan, Rust ile yazılmış bir program. Seçtiğiniz klasörleri dizinler (orijinaller yalnızca okunur, asla değiştirilmez), tam metin arar (sözcükler, “ifadeler”, önek*, AND/OR/NOT, tür, boyut, konuma göre filtreler) ve dosyaları gruplar. Yerel bir Colibrì modeli özetler, çıkarır (tablo veya JSON, tahmin yerine “NOT FOUND”), sentezler veya karşılaştırır; her zaman alıntılanan kaynaklarla [S1], [S2] ve bir dayanak puanıyla. Ayrıca küçük web-grab tarayıcısı, salt okunur bir MCP sunucusu, içe aktarmalar (yer imleri, Obsidian, Zotero, RSS) ve kendi metninizin kitaplığa karşı denetimi bulunur. Hesap yok, telemetri yok; arayüz 8 dilde; alfa sürüm 0.2; MIT lisansı."
+   "detail": "Yerel bir sayfa (127.0.0.1) ve komut satırı olan, Rust ile yazılmış bir program. Seçtiğiniz klasörleri dizinler (orijinaller yalnızca okunur, asla değiştirilmez), tam metin arar (sözcükler, “ifadeler”, önek*, AND/OR/NOT, tür, boyut, konuma göre filtreler) ve dosyaları gruplar. Yerel bir Colibrì modeli özetler, çıkarır (tablo veya JSON, tahmin yerine “NOT FOUND”), sentezler veya karşılaştırır; her zaman alıntılanan kaynaklarla [S1], [S2] ve bir dayanak puanıyla. Ayrıca küçük web-grab tarayıcısı, salt okunur bir MCP sunucusu, içe aktarmalar (yer imleri, Obsidian, Zotero, RSS) ve kendi metninizin kitaplığa karşı denetimi bulunur. Hesap yok, telemetri yok; arayüz 8 dilde; alfa sürüm 0.2; Apache-2.0 lisansı."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "Bilgisayara karşı terminalde ya da grafik pencerede oynayabileceğiniz 240 masa oyunu, ayrıca tek klavyede veya ağ üzerinden iki kişilik oyun. Rust ile yazıldı; motor ve oyunların harici bağımlılığı yok.",
-   "detail": "Rust ile yazılmış clean-room bir masa oyunları koleksiyonu: bilgisayara karşı terminalde veya grafik pencerede oynanabilen 240 oyun, ayrıca aynı cihazda sırayla ve iki kişilik ağ oyunu. Soyut klasikler, kart ve zar oyunları, modern mekaniklerin kendi adlarıyla özgün varyantları, yapay zekâ ortaklı kooperatif oyunlar, gizli rol oyunları, parti ve kelime oyunları; katalog 1200 girdidir, bir rol yapma araç takımıyla (zarlar, karakter sayfaları, zindan üreteci, savaş simülatörü). Yapay zekâ rakibi (alfa-beta, MCTS), yapay zekâya karşı yapay zekâ arenası, dökümler ve tekrarlar. Arayüz 8 dilde; sürüm 0.9; MIT veya Apache-2.0 lisansı."
+   "detail": "Rust ile yazılmış clean-room bir masa oyunları koleksiyonu: bilgisayara karşı terminalde veya grafik pencerede oynanabilen 240 oyun, ayrıca aynı cihazda sırayla ve iki kişilik ağ oyunu. Soyut klasikler, kart ve zar oyunları, modern mekaniklerin kendi adlarıyla özgün varyantları, yapay zekâ ortaklı kooperatif oyunlar, gizli rol oyunları, parti ve kelime oyunları; katalog 1200 girdidir, bir rol yapma araç takımıyla (zarlar, karakter sayfaları, zindan üreteci, savaş simülatörü). Yapay zekâ rakibi (alfa-beta, MCTS), yapay zekâya karşı yapay zekâ arenası, dökümler ve tekrarlar. Arayüz 8 dilde; sürüm 0.9; Apache-2.0 lisansı."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefon"
    ],
    "line": "Telefonunuzu okuyan YZ ajanlarına karşı bir kalkan: hangi uygulamaların bildirimlerinizi, ekranınızı, fotoğraflarınızı ve SMS'lerinizi okuyabildiğini gösterir, yenisi erişim aldığında uyarır ve sizi izni geri alacağınız ayar ekranına götürür. Hesap yok, INTERNET izni yok.",
-   "detail": "Android (APK) ve iPhone (imzasız IPA) için bir uygulama. Android'de bildirim erişimi, erişilebilirlik hizmetleri, asistan rolü ile medya ve SMS izinleri olan uygulamaları, uygulama başına ve tüm telefon için bir risk puanıyla listeler; periyodik bir izleyici telefonu bir referansla karşılaştırır ve her yeni erişimden sizi haberdar eder. Bir erişimi iptal etmek için tam sistem ayarları sayfasını açar ve hiçbir şeyi sessizce değiştirmez. Hatırlatmalı geçici erişim ve 12 maddelik bir koruma rehberi. iPhone'da denetim yoktur (iOS diğer uygulamaların izinlerini gizler), yalnızca rehber, elle bir kayıt defteri ve hatırlatmalar bulunur. Bir ajanı durduramaz. INTERNET izni yok, yedekleme yok; 8 dil; sürüm 1.0; MIT lisansı."
+   "detail": "Android (APK) ve iPhone (imzasız IPA) için bir uygulama. Android'de bildirim erişimi, erişilebilirlik hizmetleri, asistan rolü ile medya ve SMS izinleri olan uygulamaları, uygulama başına ve tüm telefon için bir risk puanıyla listeler; periyodik bir izleyici telefonu bir referansla karşılaştırır ve her yeni erişimden sizi haberdar eder. Bir erişimi iptal etmek için tam sistem ayarları sayfasını açar ve hiçbir şeyi sessizce değiştirmez. Hatırlatmalı geçici erişim ve 12 maddelik bir koruma rehberi. iPhone'da denetim yoktur (iOS diğer uygulamaların izinlerini gizler), yalnızca rehber, elle bir kayıt defteri ve hatırlatmalar bulunur. Bir ajanı durduramaz. INTERNET izni yok, yedekleme yok; 8 dil; sürüm 1.0; Apache-2.0 lisansı."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefonculuk"
    ],
    "line": "Sürükleyici tiyatro için ortak hat telefonculuğu: sıradan Android telefonlardan oluşan bir filo, mekânın Wi-Fi'si üzerinden özel bir santrale dönüşür; bulut yok, hesap yok, reklam yok. İmza özelliği «cuplaj»: 1980'lerden 2006 civarına kadar sabit telefonların ortak hattı.",
-   "detail": "Bir Android uygulaması (APK) ve bir iPhone/iPad uygulaması (imzasız IPA). Organizatörler ve oyuncular yerel Wi-Fi üzerinden seyircilerle konuşur; bir telefon (kontrol) santraldir. Altı telefon çağı (1985 çevirmeli, 1995 tuş takımlı, 2003 cep, 2025 akıllı telefon, 2045 giyilebilirler, 2080 ortak zihin), iki abonenin tek hattı paylaştığı ortak hat, gerçek aramalar, bas-konuş genel anons, bir kulis kanalı, işaretler (tam ekran metin, titreşim, zil, flaş, sesli okuma, hayalet arama) ve GO ve PLAY içeren bir senaryo. Altyapı yok, isteğe bağlı AES-128-GCM ağ anahtarı, doğrudan P2P aramalar. Analitik yok, sunucu yok, hesap yok. 8 dil; sürüm 1.10; MIT lisansı."
+   "detail": "Bir Android uygulaması (APK) ve bir iPhone/iPad uygulaması (imzasız IPA). Organizatörler ve oyuncular yerel Wi-Fi üzerinden seyircilerle konuşur; bir telefon (kontrol) santraldir. Altı telefon çağı (1985 çevirmeli, 1995 tuş takımlı, 2003 cep, 2025 akıllı telefon, 2045 giyilebilirler, 2080 ortak zihin), iki abonenin tek hattı paylaştığı ortak hat, gerçek aramalar, bas-konuş genel anons, bir kulis kanalı, işaretler (tam ekran metin, titreşim, zil, flaş, sesli okuma, hayalet arama) ve GO ve PLAY içeren bir senaryo. Altyapı yok, isteğe bağlı AES-128-GCM ağ anahtarı, doğrudan P2P aramalar. Analitik yok, sunucu yok, hesap yok. 8 dil; sürüm 1.10; Apache-2.0 lisansı."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Telefonunuzu geri kazanın: gereksiz dosyaları, kopyaları, benzer fotoğrafları ve uygulama kalıntılarını bulur ve yalnızca onayınızla temizler. INTERNET izni yoktur, bu yüzden fiziksel olarak hiçbir yere bir şey gönderemez.",
-   "detail": "Bir Android uygulaması (Kotlin). Dosya türüne göre depolama, büyük, eski ve gereksiz dosyalar, birebir kopyalar (boyut, hızlı parmak izi, ardından SHA-256), benzer fotoğraflar (algısal karma), kaldırılan uygulamaların kalıntıları, JPEG sıkıştırma, önbellekler, bulanık ve karanlık fotoğraflar, bir Swiper (sol = sil, sağ = tut), zamanlanmış temizlik ve geri alma için 30 günlük bir LUSTRUM çöp kutusu. INTERNET izni yok: hiçbir şey telefondan çıkmaz. Kök düzeyinde sihir yok: Android 11+ her normal uygulamayı diğer uygulamaların veri klasörlerinden uzak tutar. 8 dil (makine çevirileri); beta sürüm 0.8; MIT lisansı."
+   "detail": "Bir Android uygulaması (Kotlin). Dosya türüne göre depolama, büyük, eski ve gereksiz dosyalar, birebir kopyalar (boyut, hızlı parmak izi, ardından SHA-256), benzer fotoğraflar (algısal karma), kaldırılan uygulamaların kalıntıları, JPEG sıkıştırma, önbellekler, bulanık ve karanlık fotoğraflar, bir Swiper (sol = sil, sağ = tut), zamanlanmış temizlik ve geri alma için 30 günlük bir LUSTRUM çöp kutusu. INTERNET izni yok: hiçbir şey telefondan çıkmaz. Kök düzeyinde sihir yok: Android 11+ her normal uygulamayı diğer uygulamaların veri klasörlerinden uzak tutar. 8 dil (makine çevirileri); beta sürüm 0.8; Apache-2.0 lisansı."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "ses"
    ],
    "line": "Yerel Whisper ile doğrudan tarayıcıda uzun ses yazıya dökme: tek bir HTML dosyası, hesap yok, sunucu yok, filigran yok. Ses dosyanız cihazdan asla çıkmaz; yalnızca Whisper modeli, bir kez indirilir.",
-   "detail": "MP3 ve WAV dosyalarını parçalar halinde okur (böylece uzunluk bellekle sınırlı değildir); diğer biçimler (M4A, OGG/Opus, MP4, FLAC) bütün olarak çözülür. Her dilim sözcükler bölünmesin diye bir duraklamada kesilir; ilerleme kaydedilir, böylece durdurup devam edebilirsiniz. Sayfa içi düzenleyici (konumu duymak için bir zamana tıklayın), Whisper'ın tipik hayalet cümlelerinin kaldırılması, .txt, .srt, .vtt, .docx veya panoya dışa aktarma. Varsa WebGPU kullanır, aksi halde işlemciyi (WASM). Yüklenebilir PWA; model ilk indirmeden sonra önbellekte kalır. Kütüphane ilk transkripsiyonda jsDelivr'den yüklenir, SHA-384 ile denetlenir. Arayüz 7 dilde; MIT lisansı."
+   "detail": "MP3 ve WAV dosyalarını parçalar halinde okur (böylece uzunluk bellekle sınırlı değildir); diğer biçimler (M4A, OGG/Opus, MP4, FLAC) bütün olarak çözülür. Her dilim sözcükler bölünmesin diye bir duraklamada kesilir; ilerleme kaydedilir, böylece durdurup devam edebilirsiniz. Sayfa içi düzenleyici (konumu duymak için bir zamana tıklayın), Whisper'ın tipik hayalet cümlelerinin kaldırılması, .txt, .srt, .vtt, .docx veya panoya dışa aktarma. Varsa WebGPU kullanır, aksi halde işlemciyi (WASM). Yüklenebilir PWA; model ilk indirmeden sonra önbellekte kalır. Kütüphane ilk transkripsiyonda jsDelivr'den yüklenir, SHA-384 ile denetlenir. Arayüz 7 dilde; Apache-2.0 lisansı."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Küçük bir dil modelini sıfırdan, saf Rust ile, sıradan bir işlemcide eğitin: Python yok, CUDA yok, hesap yok, ağ erişimi yok, telemetri yok. Bir ikili dosya, bir metin dosyası, bir komut.",
-   "detail": "Baytlar üzerinde veya kendi metninizden öğrenilen bir BPE sözlüğü üzerinde GPT tarzı bir ağı eğiten, ardından eğitilen modelden metin üreten bir Rust programı (Burn üzerinde, saf Rust CPU arka ucuyla). GERMEN Studio: kayıp eğrisi, hız ve metin örnekleriyle yerel bir pencere (127.0.0.1), 8 dilde. Bilgisayarınızın hızını ölçmek ve model dosyalarını denetleyip onarmak için komutlar. Öğrenmek ve denemek için bir atölyedir, sohbet botu fabrikası değildir: 1–25 milyon parametreli bir model bir metnin biçimini öğrenir, dünya bilgisini değil. GPU yok, karma duyarlılık yok. Sürüm 0.6; MIT lisansı."
+   "detail": "Baytlar üzerinde veya kendi metninizden öğrenilen bir BPE sözlüğü üzerinde GPT tarzı bir ağı eğiten, ardından eğitilen modelden metin üreten bir Rust programı (Burn üzerinde, saf Rust CPU arka ucuyla). GERMEN Studio: kayıp eğrisi, hız ve metin örnekleriyle yerel bir pencere (127.0.0.1), 8 dilde. Bilgisayarınızın hızını ölçmek ve model dosyalarını denetleyip onarmak için komutlar. Öğrenmek ve denemek için bir atölyedir, sohbet botu fabrikası değildir: 1–25 milyon parametreli bir model bir metnin biçimini öğrenir, dünya bilgisini değil. GPU yok, karma duyarlılık yok. Sürüm 0.6; Apache-2.0 lisansı."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "uzantı"
    ],
    "line": "Yazımı, dil bilgisini, noktalamayı ve tipografiyi doğrudan bilgisayarınızda denetleyen tarayıcı düzeltmeni: hesap yok, sunucu yok, telemetri yok. En derin destek Romence için.",
-   "detail": "Chromium ve Firefox için (Safari sürümü denenmedi), LanguageTool'dan veya başka bir denetleyiciden hiçbir kod, kural ya da veri almadan sıfırdan yazılmış bir uzantı. textarea, input ve contenteditable alanlarında çalışır ve altı çizgileri sayfayı değiştirmeden çizer. Dili paragraf başına algılar, aksanlı harfleri (ro, fr, es, pt) yalnızca düzeltme belirsiz olmadığında geri yükler ve derin Romence kurallarına sahiptir (virgüllü ș/ț, “să/sa”, “într-un”, “dar/însă” öncesindeki virgül). Kişisel sözlük, özel kurallar, site başına anahtar, Hunspell sözlüklerini içe aktarma. Yerel bir model aracılığıyla isteğe bağlı yeniden yazım (yalnızca localhost, varsayılan olarak kapalı). Arayüz 25 dilde. Sürüm 0.4; MIT lisansı."
+   "detail": "Chromium ve Firefox için (Safari sürümü denenmedi), LanguageTool'dan veya başka bir denetleyiciden hiçbir kod, kural ya da veri almadan sıfırdan yazılmış bir uzantı. textarea, input ve contenteditable alanlarında çalışır ve altı çizgileri sayfayı değiştirmeden çizer. Dili paragraf başına algılar, aksanlı harfleri (ro, fr, es, pt) yalnızca düzeltme belirsiz olmadığında geri yükler ve derin Romence kurallarına sahiptir (virgüllü ș/ț, “să/sa”, “într-un”, “dar/însă” öncesindeki virgül). Kişisel sözlük, özel kurallar, site başına anahtar, Hunspell sözlüklerini içe aktarma. Yerel bir model aracılığıyla isteğe bağlı yeniden yazım (yalnızca localhost, varsayılan olarak kapalı). Arayüz 25 dilde. Sürüm 0.4; Apache-2.0 lisansı."
   },
   "TURNIR": {
    "tags": [

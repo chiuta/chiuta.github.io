@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "ngjarje",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Mbani kohën në një konferencë ose punishte: kohëmatës skene me programin tuaj dhe sinjal kur po afrohet fundi. Në rumanisht dhe anglisht.",
    "detail": "Kohëmatës skene me axhendë folësish (import tekst/CSV) dhe sinjal paralajmërues, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "punishte",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Planifikoni një punishte për krijimin e përbindëshave nga materiale të riciklueshme: aplikacioni llogarit materialet dhe seancat, ofron 50 përbindësha me zë, 3D dhe lojë edukative.",
    "detail": "Planifikues për një punishte përbindëshash nga materiale të riciklura: llogarit vetë materialet, orar sipas serive, 50 përbindësha origjinalë me tinguj, 3D dhe një lojë edukative."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "media",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Luani trailerët e VideoNeat si një kanal televiziv pa ndërprerje. Kërkon internet; në mënyrën P2P adresa juaj është e dukshme për shikuesit e tjerë.",
    "detail": "Pjesët promovuese të VideoNeat si program i vazhdueshëm televiziv, plus një shtesë Stremio. Kërkon internet (videoneat.com, videos.trom.tf); në mënyrën P2P, IP-ja juaj është e dukshme për shikuesit e tjerë."
@@ -685,7 +685,7 @@
     "jashtë linje"
    ],
    "line": "Llogaritni pozicionet e planetëve për një datë dhe vend, pastaj eksploroni hartën natale, aspektet dhe përputhshmërinë. Astrologji simbolike, pa bazë shkencore. Funksionon jashtë linje.",
-   "detail": "Efemeridë personale offline: pozicione planetare të llogaritura në shfletues (saktësi e reduktuar), hartë natale, aspekte, sinastri. Astrologji simbolike, pa vlerësim shkencor; licencë MIT."
+   "detail": "Efemeridë personale offline: pozicione planetare të llogaritura në shfletues (saktësi e reduktuar), hartë natale, aspekte, sinastri. Astrologji simbolike, pa vlerësim shkencor; licencë Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "çlodhje"
    ],
    "line": "Dëgjoni tone qetësuese dhe tinguj që pulsojnë lehtë dhe ndiqni një udhëzues frymëmarrjeje. Vetëm për çlodhje, nuk është trajtim. Funksionon pa internet.",
-   "detail": "Strehë tingujsh: tone çakrash, ritme binaurale dhe udhëzues frymëmarrjeje, offline. Vetëm për relaksim, jo mjekësi; frekuencat nuk kanë vlerësim shkencor. Licencë MIT; projekt i pavarur."
+   "detail": "Strehë tingujsh: tone çakrash, ritme binaurale dhe udhëzues frymëmarrjeje, offline. Vetëm për relaksim, jo mjekësi; frekuencat nuk kanë vlerësim shkencor. Licencë Apache-2.0; projekt i pavarur."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "jashtë linje"
    ],
    "line": "Mësoni çfarë thonë numerologjia, astrologjia kineze BaZi dhe bioritmi për datën tuaj të lindjes, me çdo llogaritje të shpjeguar. Sistem simbolik, pa bazë shkencore.",
-   "detail": "Numerologji pitagoriane/kaldease, BaZi dhe biorritëm në 7 gjuhë, llogaritje hap pas hapi, portrete të eksportueshme si JSON; orakull AI opsional përmes modelit tuaj. Sistem simbolik, pa vlerësim shkencor; licencë MIT."
+   "detail": "Numerologji pitagoriane/kaldease, BaZi dhe biorritëm në 7 gjuhë, llogaritje hap pas hapi, portrete të eksportueshme si JSON; orakull AI opsional përmes modelit tuaj. Sistem simbolik, pa vlerësim shkencor; licencë Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "150 pyetje që e çojnë bisedën përtej llafeve të zakonshme — mes miqve ose në familje. Luani në ekran ose printoni, me kohëmatës opsional.",
-   "detail": "Lojë me 150 pyetje për biseda me kuptim (RO/EN/FR), online ose e printuar, me lojtarë dhe kohëmatës opsional; përshtatur nga deepcards.org, origjinalet mbeten pronë e mbajtësve të të drejtave (MIT vetëm për kodin dhe pjesën origjinale)."
+   "detail": "Lojë me 150 pyetje për biseda me kuptim (RO/EN/FR), online ose e printuar, me lojtarë dhe kohëmatës opsional; përshtatur nga deepcards.org, origjinalet mbeten pronë e mbajtësve të të drejtave (Apache-2.0 vetëm për kodin dhe pjesën origjinale)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "kontroll lidhjesh",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Gjen lidhje të prishura dhe skedarë jetimë në një faqe web ose dosje. Funksionon në Windows, macOS dhe Linux; kërkon pak njohje me kompjuterin.",
-   "detail": "Kontrollues lidhjesh (clean-room) për faqe ueb dhe dosje lokale, i shkruar në Rust: linjë komande, aplikacion desktop vendas (egui) dhe version HTML në një skedar të vetëm. Kontrollon lidhjet HTML dhe CSS, ridrejtimet, spiancat #fragment, skedarët jetimë, robots.txt dhe sitemap. Windows, macOS dhe Linux; licencë MIT."
+   "detail": "Kontrollues lidhjesh (clean-room) për faqe ueb dhe dosje lokale, i shkruar në Rust: linjë komande, aplikacion desktop vendas (egui) dhe version HTML në një skedar të vetëm. Kontrollon lidhjet HTML dhe CSS, ridrejtimet, spiancat #fragment, skedarët jetimë, robots.txt dhe sitemap. Windows, macOS dhe Linux; licencë Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "kërkim",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Asistent teze që shkruan vetëm mbi bazën e librave dhe artikujve tuaj, me citime të verifikueshme. Funksionon në kompjuterin tuaj; dokumentet tuaja nuk e lënë kurrë. Në zhvillim.",
-   "detail": "Asistent kërkimi lokal për shkrimin e një teze, i shkruar në Rust, me përgjigje të bazuara në citime: indekson librat dhe artikujt tuaj (PDF, EPUB, DOCX, txt), nxjerr pasazhe dhe shkruan vetëm prej tyre, me citime [n] të kontrolluara dhe listë referencash. Punon në kompjuterin tuaj me një model lokal (Ollama, Jan, LM Studio); dokumentet tuaja nuk dalin kurrë prej tij. Version 0.x; licencë MIT."
+   "detail": "Asistent kërkimi lokal për shkrimin e një teze, i shkruar në Rust, me përgjigje të bazuara në citime: indekson librat dhe artikujt tuaj (PDF, EPUB, DOCX, txt), nxjerr pasazhe dhe shkruan vetëm prej tyre, me citime [n] të kontrolluara dhe listë referencash. Punon në kompjuterin tuaj me një model lokal (Ollama, Jan, LM Studio); dokumentet tuaja nuk dalin kurrë prej tij. Version 0.x; licencë Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "skanim",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Skanoni një libër dhe merrni një PDF të pastër me faqe të korrigjuara dhe tekst që kërkohet. Funksionon në Windows, macOS dhe Linux; skanimet tuaja mbeten te ju.",
-   "detail": "Pas-përpunues clean-room i shkruar në Rust për libra të skanuar: ndan faqet e dyfishta, drejton pjerrësinë, pret, vendos margjinat, pastron dhe binarizon, pastaj eksporton një PDF ose imazhe me shtresë teksti OCR të kërkueshme. Aplikacion grafik (Windows, macOS, Linux) dhe linjë komande, në 8 gjuhë. Njohja e tekstit (OCR) kërkon programin e veçantë Tesseract; gjithçka tjetër punon pa të. Version 0.x; licencë MIT."
+   "detail": "Pas-përpunues clean-room i shkruar në Rust për libra të skanuar: ndan faqet e dyfishta, drejton pjerrësinë, pret, vendos margjinat, pastron dhe binarizon, pastaj eksporton një PDF ose imazhe me shtresë teksti OCR të kërkueshme. Aplikacion grafik (Windows, macOS, Linux) dhe linjë komande, në 8 gjuhë. Njohja e tekstit (OCR) kërkon programin e veçantë Tesseract; gjithçka tjetër punon pa të. Version 0.x; licencë Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "perceptim",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Atlas dhe punishte e perceptimeve subjektive nëpër të gjitha shqisat, duke filluar nga fosfenizmi: kurs me 13 module, eksperimente të udhëhequra, simulator vizual dhe laborator vetë-eksperimentesh A/B me randomizim. Edukativ, nuk është pajisje mjekësore.",
    "detail": "Atlas i feneve (fosfene, pasimazhe, tinguj të ngjashëm me tinitusin e të tjera), kurs me 13 module, laborator vetë-eksperimentimi; nuk është pajisje mjekësore."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "teste",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Matni IQ, EQ, CQ, RQ, funksionet ekzekutive dhe shqisat në 6 fusha me 18 teste, indekse të përbërë dhe intervale besimi 95%. Norma të përkohshme, vetëm orientuese, nuk është diagnozë.",
    "detail": "18 teste në 6 fusha (IQ, EQ, CQ, RQ, funksione ekzekutive, shqisa), indekse me intervale besimi, eksport/import JSON; norma të përkohshme."
@@ -1193,7 +1193,7 @@
     "transferim"
    ],
    "line": "I zhvendos automatikisht fotot e bëra me Open Camera në telefon në një dosje në kompjuter, një dosje për seancë, dhe i hap në LegatorOCR. Pa llogari, pa cloud, pa crate të palëve të treta.",
-   "detail": "Program i vogël i shkruar në Rust, pa crate të palëve të treta (Windows, macOS, Linux), që sjell në kompjuterin tuaj fotot që bëni me Open Camera: përmes Wi-Fi (faqe ngarkimi ose WebDAV, me kod QR), përmes ADB (USB ose Wi-Fi) ose nga një dosje e sinkronizuar (Syncthing etj.). I rendit fotot në një dosje për çdo seancë xhirimi dhe e hap çdo seancë të përfunduar në LegatorOCR (ndarje, drejtim, prerje, PDF me OCR). Panel kontrolli lokal dhe komandë “porumbel doctor” për diagnostikim; asgjë nuk del nga rrjeti juaj. Version 0.x; licencë MIT."
+   "detail": "Program i vogël i shkruar në Rust, pa crate të palëve të treta (Windows, macOS, Linux), që sjell në kompjuterin tuaj fotot që bëni me Open Camera: përmes Wi-Fi (faqe ngarkimi ose WebDAV, me kod QR), përmes ADB (USB ose Wi-Fi) ose nga një dosje e sinkronizuar (Syncthing etj.). I rendit fotot në një dosje për çdo seancë xhirimi dhe e hap çdo seancë të përfunduar në LegatorOCR (ndarje, drejtim, prerje, PDF me OCR). Panel kontrolli lokal dhe komandë “porumbel doctor” për diagnostikim; asgjë nuk del nga rrjeti juaj. Version 0.x; licencë Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "bibliotekë"
    ],
    "line": "Bibliotekë lokale IA mbi motorin Colibrì: indekson dosjet që zgjidhni, kërkon menjëherë dhe i kërkon një modeli lokal të përmbledhë, nxjerrë të dhëna ose sintetizojë, duke treguar gjithmonë skedarin burimor. Asgjë nuk e lë kompjuterin tuaj.",
-   "detail": "Program i shkruar në Rust, me faqe lokale (127.0.0.1) dhe linjë komande. Indekson dosjet që zgjidhni (origjinalet vetëm lexohen, kurrë nuk ndryshohen), kërkon në tekstin e plotë (fjalë, “fraza”, prefiks*, AND/OR/NOT, filtra sipas llojit, madhësisë, vendndodhjes) dhe grupon skedarët. Një model lokal Colibrì përmbledh, nxjerr (tabelë ose JSON, “NOT FOUND” në vend të hamendjeve), sintetizon ose krahason, gjithmonë me burime të cituara [S1], [S2] dhe rezultat bazimi. Ka edhe shfletuesin e vogël web-grab, një server MCP vetëm për lexim, importe (faqeshënues, Obsidian, Zotero, RSS) dhe kontroll të tekstit tuaj kundrejt bibliotekës. Pa llogari, pa telemetri; ndërfaqe në 8 gjuhë; version alfa 0.2; licencë MIT."
+   "detail": "Program i shkruar në Rust, me faqe lokale (127.0.0.1) dhe linjë komande. Indekson dosjet që zgjidhni (origjinalet vetëm lexohen, kurrë nuk ndryshohen), kërkon në tekstin e plotë (fjalë, “fraza”, prefiks*, AND/OR/NOT, filtra sipas llojit, madhësisë, vendndodhjes) dhe grupon skedarët. Një model lokal Colibrì përmbledh, nxjerr (tabelë ose JSON, “NOT FOUND” në vend të hamendjeve), sintetizon ose krahason, gjithmonë me burime të cituara [S1], [S2] dhe rezultat bazimi. Ka edhe shfletuesin e vogël web-grab, një server MCP vetëm për lexim, importe (faqeshënues, Obsidian, Zotero, RSS) dhe kontroll të tekstit tuaj kundrejt bibliotekës. Pa llogari, pa telemetri; ndërfaqe në 8 gjuhë; version alfa 0.2; licencë Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 lojëra tavoline kundër kompjuterit në terminal ose dritare grafike, plus lojë për dy në të njëjtën tastierë ose përmes rrjetit. Shkruar në Rust; motori dhe lojërat nuk kanë varësi të jashtme.",
-   "detail": "Koleksion clean-room lojërash tavoline i shkruar në Rust: 240 lojëra të luajtshme kundër kompjuterit, në terminal ose në dritare grafike, plus lojë hot-seat dhe lojë në rrjet për dy lojtarë. Klasikë abstraktë, lojëra me letra dhe zare, variante origjinale të mekanikave moderne me emra të vetë, lojëra kooperative me partner AI, lojëra me role të fshehura, lojëra festash dhe fjalësh; katalogu ka 1200 hyrje, me një paketë mjetesh për lojëra me role (zare, fleta, gjenerues birucash, simulator betejash). Kundërshtar AI (alfa-beta, MCTS), arenë AI kundër AI, transkriptime dhe riluajtje. Ndërfaqe në 8 gjuhë; version 0.9; licencë MIT ose Apache-2.0."
+   "detail": "Koleksion clean-room lojërash tavoline i shkruar në Rust: 240 lojëra të luajtshme kundër kompjuterit, në terminal ose në dritare grafike, plus lojë hot-seat dhe lojë në rrjet për dy lojtarë. Klasikë abstraktë, lojëra me letra dhe zare, variante origjinale të mekanikave moderne me emra të vetë, lojëra kooperative me partner AI, lojëra me role të fshehura, lojëra festash dhe fjalësh; katalogu ka 1200 hyrje, me një paketë mjetesh për lojëra me role (zare, fleta, gjenerues birucash, simulator betejash). Kundërshtar AI (alfa-beta, MCTS), arenë AI kundër AI, transkriptime dhe riluajtje. Ndërfaqe në 8 gjuhë; version 0.9; licencë Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefon"
    ],
    "line": "Mburojë kundër agjentëve IA që lexojnë telefonin tuaj: tregon cilat aplikacione mund të lexojnë njoftimet, ekranin, fotot dhe SMS-të tuaja, paralajmëron kur një e re merr akses dhe ju çon te cilësimi ku e revokoni lejen. Pa llogari, pa leje INTERNET.",
-   "detail": "Aplikacion për Android (APK) dhe iPhone (IPA i pa nënshkruar). Në Android liston aplikacionet me akses në njoftime, shërbime aksesueshmërie, rolin e asistentit dhe leje për media e SMS, me rezultat rreziku për çdo aplikacion dhe për të gjithë telefonin; një monitor periodik krahason telefonin me një bazë dhe ju njofton për çdo akses të ri. Hap faqen e saktë të cilësimeve të sistemit për të revokuar një akses dhe nuk ndryshon asgjë në heshtje. Akses i përkohshëm me kujtesë dhe udhëzues mbrojtjeje me 12 pika. Në iPhone nuk ka auditim (iOS fsheh lejet e aplikacioneve të tjera), vetëm udhëzuesi, një regjistër manual dhe kujtesa. Nuk mund ta ndalojë një agjent. Pa leje INTERNET, pa kopje rezervë; 8 gjuhë; version 1.0; licencë MIT."
+   "detail": "Aplikacion për Android (APK) dhe iPhone (IPA i pa nënshkruar). Në Android liston aplikacionet me akses në njoftime, shërbime aksesueshmërie, rolin e asistentit dhe leje për media e SMS, me rezultat rreziku për çdo aplikacion dhe për të gjithë telefonin; një monitor periodik krahason telefonin me një bazë dhe ju njofton për çdo akses të ri. Hap faqen e saktë të cilësimeve të sistemit për të revokuar një akses dhe nuk ndryshon asgjë në heshtje. Akses i përkohshëm me kujtesë dhe udhëzues mbrojtjeje me 12 pika. Në iPhone nuk ka auditim (iOS fsheh lejet e aplikacioneve të tjera), vetëm udhëzuesi, një regjistër manual dhe kujtesa. Nuk mund ta ndalojë një agjent. Pa leje INTERNET, pa kopje rezervë; 8 gjuhë; version 1.0; licencë Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefoni"
    ],
    "line": "Telefoni me linjë të përbashkët për teatër zhytës: një flotë telefonash të zakonshëm Android bëhet central privat përmes Wi-Fi-t të vendit; pa cloud, pa llogari, pa reklama. Tipari dallues është «cuplaj»: linja e përbashkët e telefonave fiks nga vitet 1980 deri rreth 2006.",
-   "detail": "Aplikacion Android (APK) dhe aplikacion iPhone/iPad (IPA i pa nënshkruar). Organizatorët dhe aktorët u flasin shikuesve përmes Wi-Fi lokal; një telefon (kontrolli) është centrali. Gjashtë epoka telefonike (1985 me disk, 1995 me tastierë, 2003 celular, 2025 smartphone, 2045 veshëse, 2080 mendje e përbashkët), linja e përbashkët ku dy abonentë ndajnë një linjë, thirrje reale, sistem njoftimi push-to-talk, kanal prapaskene, sinjale (tekst në ekran të plotë, dridhje, zile, blic, zë i folur, thirrje fantazmë) dhe skenar me GO dhe PLAY. Pa infrastrukturë, çelës rrjeti AES-128-GCM opsional, thirrje P2P të drejtpërdrejta. Pa analitikë, pa serverë, pa llogari. 8 gjuhë; version 1.10; licencë MIT."
+   "detail": "Aplikacion Android (APK) dhe aplikacion iPhone/iPad (IPA i pa nënshkruar). Organizatorët dhe aktorët u flasin shikuesve përmes Wi-Fi lokal; një telefon (kontrolli) është centrali. Gjashtë epoka telefonike (1985 me disk, 1995 me tastierë, 2003 celular, 2025 smartphone, 2045 veshëse, 2080 mendje e përbashkët), linja e përbashkët ku dy abonentë ndajnë një linjë, thirrje reale, sistem njoftimi push-to-talk, kanal prapaskene, sinjale (tekst në ekran të plotë, dridhje, zile, blic, zë i folur, thirrje fantazmë) dhe skenar me GO dhe PLAY. Pa infrastrukturë, çelës rrjeti AES-128-GCM opsional, thirrje P2P të drejtpërdrejta. Pa analitikë, pa serverë, pa llogari. 8 gjuhë; version 1.10; licencë Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Rikthejeni hapësirën në telefon: gjen skedarë të panevojshëm, dublikatë, foto të ngjashme dhe mbetje aplikacionesh dhe i pastron vetëm me pëlqimin tuaj. Nuk ka leje INTERNET, ndaj fizikisht nuk mund të dërgojë asgjë askund.",
-   "detail": "Aplikacion Android (Kotlin). Ruajtje sipas llojit të skedarit, skedarë të mëdhenj, të vjetër dhe mbeturinë, dublikatë të saktë (madhësi, shenjë gishti e shpejtë, pastaj SHA-256), foto të ngjashme (hashing perceptual), mbetje të aplikacioneve të çinstaluara, kompresim JPEG, cache, foto të paqarta dhe të errëta, një Swiper (majtas = fshi, djathtas = mbaj), pastrim i planifikuar dhe një kosh 30-ditor LUSTRUM për zhbërje. Pa leje INTERNET: asgjë nuk del nga telefoni. Pa magji në nivel root: Android 11+ i mban të gjitha aplikacionet normale jashtë dosjeve të të dhënave të aplikacioneve të tjera. 8 gjuhë (përkthime të bëra me makinë); version beta 0.8; licencë MIT."
+   "detail": "Aplikacion Android (Kotlin). Ruajtje sipas llojit të skedarit, skedarë të mëdhenj, të vjetër dhe mbeturinë, dublikatë të saktë (madhësi, shenjë gishti e shpejtë, pastaj SHA-256), foto të ngjashme (hashing perceptual), mbetje të aplikacioneve të çinstaluara, kompresim JPEG, cache, foto të paqarta dhe të errëta, një Swiper (majtas = fshi, djathtas = mbaj), pastrim i planifikuar dhe një kosh 30-ditor LUSTRUM për zhbërje. Pa leje INTERNET: asgjë nuk del nga telefoni. Pa magji në nivel root: Android 11+ i mban të gjitha aplikacionet normale jashtë dosjeve të të dhënave të aplikacioneve të tjera. 8 gjuhë (përkthime të bëra me makinë); version beta 0.8; licencë Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "audio"
    ],
    "line": "Transkriptim i audios së gjatë drejtpërdrejt në shfletues me Whisper lokal: një skedar HTML, pa llogari, pa server, pa filigran. Audioja juaj nuk e lë kurrë pajisjen; shkarkohet vetëm modeli Whisper, një herë.",
-   "detail": "Lexon MP3 dhe WAV në pjesë (kështu gjatësia nuk kufizohet nga kujtesa); formatet e tjera (M4A, OGG/Opus, MP4, FLAC) dekodohen të plota. Çdo fetë pritet në një pauzë që fjalët të mos ndahen; progresi ruhet, kështu mund të ndaloni dhe të vazhdoni. Redaktor brenda faqes (klikoni një kohë për të dëgjuar vendin), heqje e frazave fantazmë tipike të Whisper, eksport në .txt, .srt, .vtt, .docx ose në clipboard. Përdor WebGPU kur disponohet, përndryshe procesorin (WASM). PWA e instalueshme; modeli mbetet në cache pas shkarkimit të parë. Biblioteka ngarkohet nga jsDelivr në transkriptimin e parë, e kontrolluar me SHA-384. Ndërfaqe në 7 gjuhë; licencë MIT."
+   "detail": "Lexon MP3 dhe WAV në pjesë (kështu gjatësia nuk kufizohet nga kujtesa); formatet e tjera (M4A, OGG/Opus, MP4, FLAC) dekodohen të plota. Çdo fetë pritet në një pauzë që fjalët të mos ndahen; progresi ruhet, kështu mund të ndaloni dhe të vazhdoni. Redaktor brenda faqes (klikoni një kohë për të dëgjuar vendin), heqje e frazave fantazmë tipike të Whisper, eksport në .txt, .srt, .vtt, .docx ose në clipboard. Përdor WebGPU kur disponohet, përndryshe procesorin (WASM). PWA e instalueshme; modeli mbetet në cache pas shkarkimit të parë. Biblioteka ngarkohet nga jsDelivr në transkriptimin e parë, e kontrolluar me SHA-384. Ndërfaqe në 7 gjuhë; licencë Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Stërvitni një model të vogël gjuhësor nga e para në Rust të pastër në një procesor të zakonshëm: pa Python, pa CUDA, pa llogari, pa qasje në rrjet, pa telemetri. Një binar, një skedar teksti, një komandë.",
-   "detail": "Program Rust (mbi Burn, me backend-in e tij CPU në Rust të pastër) që stërvit një rrjet të stilit GPT mbi bajte ose mbi një fjalor BPE të mësuar nga teksti juaj, pastaj gjeneron tekst nga modeli i stërvitur. GERMEN Studio: një dritare lokale (127.0.0.1) me kurbën e humbjes, shpejtësinë dhe mostra teksti, në 8 gjuhë. Komanda për të matur shpejtësinë e kompjuterit tuaj dhe për të kontrolluar e riparuar skedarët e modelit. Është një punishte për mësim dhe eksperimentim, jo fabrikë chatbot-esh: një model prej 1–25 milionë parametrash mëson formën e një teksti, jo njohuri për botën. Pa GPU, pa saktësi të përzier. Version 0.6; licencë MIT."
+   "detail": "Program Rust (mbi Burn, me backend-in e tij CPU në Rust të pastër) që stërvit një rrjet të stilit GPT mbi bajte ose mbi një fjalor BPE të mësuar nga teksti juaj, pastaj gjeneron tekst nga modeli i stërvitur. GERMEN Studio: një dritare lokale (127.0.0.1) me kurbën e humbjes, shpejtësinë dhe mostra teksti, në 8 gjuhë. Komanda për të matur shpejtësinë e kompjuterit tuaj dhe për të kontrolluar e riparuar skedarët e modelit. Është një punishte për mësim dhe eksperimentim, jo fabrikë chatbot-esh: një model prej 1–25 milionë parametrash mëson formën e një teksti, jo njohuri për botën. Pa GPU, pa saktësi të përzier. Version 0.6; licencë Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "shtesë"
    ],
    "line": "Korrektues në shfletues që kontrollon drejtshkrimin, gramatikën, pikësimin dhe tipografinë drejt në kompjuterin tuaj: pa llogari, pa server, pa telemetri. Më i thelli për rumanishten.",
-   "detail": "Shtesë për Chromium dhe Firefox (versioni për Safari nuk është testuar), e shkruar nga zero pa kod, rregulla ose të dhëna nga LanguageTool apo ndonjë kontrollues tjetër. Punon në fushat textarea, input dhe contenteditable dhe vizaton nënvizimet pa ndryshuar faqen. Zbulon gjuhën për çdo paragraf, rikthen diakritikët (ro, fr, es, pt) vetëm kur korrigjimi është i qartë, dhe ka rregulla të thella për rumanishten (presje poshtë ș/ț, “să/sa”, “într-un”, presja para “dar/însă”). Fjalor personal, rregulla të personalizuara, çelës për çdo faqe, import fjalorësh Hunspell. Rishkrim opsional përmes një modeli lokal (vetëm localhost, i çaktivizuar si parazgjedhje). Ndërfaqe në 25 gjuhë. Version 0.4; licencë MIT."
+   "detail": "Shtesë për Chromium dhe Firefox (versioni për Safari nuk është testuar), e shkruar nga zero pa kod, rregulla ose të dhëna nga LanguageTool apo ndonjë kontrollues tjetër. Punon në fushat textarea, input dhe contenteditable dhe vizaton nënvizimet pa ndryshuar faqen. Zbulon gjuhën për çdo paragraf, rikthen diakritikët (ro, fr, es, pt) vetëm kur korrigjimi është i qartë, dhe ka rregulla të thella për rumanishten (presje poshtë ș/ț, “să/sa”, “într-un”, presja para “dar/însă”). Fjalor personal, rregulla të personalizuara, çelës për çdo faqe, import fjalorësh Hunspell. Rishkrim opsional përmes një modeli lokal (vetëm localhost, i çaktivizuar si parazgjedhje). Ndërfaqe në 25 gjuhë. Version 0.4; licencë Apache-2.0."
   },
   "TURNIR": {
    "tags": [

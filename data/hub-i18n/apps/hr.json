@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "događaji",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Držite se vremena na konferenciji ili radionici: scenski mjerač vremena s vašim programom i signal kad se kraj približava. Na rumunjskom i engleskom.",
    "detail": "Mjerač vremena za pozornicu s popisom govornika (uvoz teksta/CSV-a) i upozorenjem, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "radionica",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Planirajte radionicu izrade čudovišta od recikliranog materijala: aplikacija izračunava materijal i sesije, nudi 50 čudovišta sa zvukom, 3D-om i edukativnom igrom.",
    "detail": "Planer radionice čudovišta od recikliranih materijala: sam izračunava materijale, raspored po serijama, 50 izvornih čudovišta sa zvukovima, 3D i obrazovna igra."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "mediji",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Puštajte VideoNeat trailere kao neprekidni televizijski kanal. Potreban je internet; u P2P načinu vaša je adresa vidljiva drugim gledateljima.",
    "detail": "VideoNeat trailere kao neprekidan TV program, plus Stremio dodatak. Zahtijeva internet (videoneat.com, videos.trom.tf); u P2P načinu vaša je IP adresa vidljiva drugim gledateljima."
@@ -685,7 +685,7 @@
     "izvan mreže"
    ],
    "line": "Izračunajte položaje planeta za datum i mjesto, zatim istražite natalnu kartu, aspekte i kompatibilnost. Simbolička astrologija, bez znanstvene osnove. Radi izvan mreže.",
-   "detail": "Izvanmrežna osobna efemerida: položaji planeta izračunati u pregledniku (smanjena preciznost), natalna karta, aspekti, sinastrija. Simbolička astrologija, bez znanstvene validacije; licenca MIT."
+   "detail": "Izvanmrežna osobna efemerida: položaji planeta izračunati u pregledniku (smanjena preciznost), natalna karta, aspekti, sinastrija. Simbolička astrologija, bez znanstvene validacije; licenca Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "opuštanje"
    ],
    "line": "Slušajte umirujuće tonove i lagano pulsirajuće zvukove i pratite vodič za disanje. Samo za opuštanje, nije liječenje. Radi bez interneta.",
-   "detail": "Zvučno utočište: tonovi čakri, binauralni otkucaji i vodič za disanje, izvanmrežno. Samo za opuštanje, nije medicina; frekvencije nemaju znanstvenu validaciju. Licenca MIT; neovisni projekt."
+   "detail": "Zvučno utočište: tonovi čakri, binauralni otkucaji i vodič za disanje, izvanmrežno. Samo za opuštanje, nije medicina; frekvencije nemaju znanstvenu validaciju. Licenca Apache-2.0; neovisni projekt."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "izvan mreže"
    ],
    "line": "Saznajte što numerologija, kineska BaZi astrologija i bioritam kažu o vašem datumu rođenja, uz objašnjen svaki izračun. Simbolički sustav, bez znanstvene osnove.",
-   "detail": "Pitagorejska/kaldejska numerologija, BaZi i bioritam na 7 jezika, izračuni korak po korak, portreti izvozivi kao JSON; neobavezno AI proročište putem vašeg vlastitog modela. Simbolički sustav, bez znanstvene validacije; licenca MIT."
+   "detail": "Pitagorejska/kaldejska numerologija, BaZi i bioritam na 7 jezika, izračuni korak po korak, portreti izvozivi kao JSON; neobavezno AI proročište putem vašeg vlastitog modela. Simbolički sustav, bez znanstvene validacije; licenca Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "150 pitanja koja razgovor vode dalje od ćaskanja — među prijateljima ili u obitelji. Igrajte na zaslonu ili ispišite, uz neobvezni mjerač vremena.",
-   "detail": "Igra od 150 pitanja za smislene razgovore (RO/EN/FR), online ili tiskana, s igračima i neobaveznim mjeračem vremena; prilagođeno s deepcards.org, izvornici ostaju vlasništvo nositelja prava (MIT samo za kod i izvorni dio)."
+   "detail": "Igra od 150 pitanja za smislene razgovore (RO/EN/FR), online ili tiskana, s igračima i neobaveznim mjeračem vremena; prilagođeno s deepcards.org, izvornici ostaju vlasništvo nositelja prava (Apache-2.0 samo za kod i izvorni dio)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "provjera veza",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Pronalazi pokvarene veze i osirotjele datoteke na web-stranici ili u mapi. Radi na Windowsima, macOS-u i Linuxu; potrebno je malo poznavanja računala.",
-   "detail": "Provjera poveznica (clean-room) za web-mjesta i lokalne mape, napisana u Rustu: naredbeni redak, nativna desktop aplikacija (egui) i inačica u jednoj HTML datoteci. Provjerava HTML i CSS poveznice, preusmjeravanja, #fragment sidra, osiroćene datoteke, robots.txt i sitemap. Windows, macOS i Linux; licenca MIT."
+   "detail": "Provjera poveznica (clean-room) za web-mjesta i lokalne mape, napisana u Rustu: naredbeni redak, nativna desktop aplikacija (egui) i inačica u jednoj HTML datoteci. Provjerava HTML i CSS poveznice, preusmjeravanja, #fragment sidra, osiroćene datoteke, robots.txt i sitemap. Windows, macOS i Linux; licenca Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "istraživanje",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Asistent za diplomski rad koji piše samo na temelju vaših vlastitih knjiga i članaka, s provjerljivim citatima. Radi na vašem računalu; vaši dokumenti ga nikad ne napuštaju. U razvoju.",
-   "detail": "Lokalni istraživački asistent za pisanje diplomskog/doktorskog rada, napisan u Rustu, s odgovorima utemeljenima na citatima: indeksira vaše knjige i članke (PDF, EPUB, DOCX, txt), dohvaća odlomke i piše samo iz njih, s provjerenim citatima [n] i popisom literature. Radi na vašem računalu s lokalnim modelom (Ollama, Jan, LM Studio); vaši dokumenti ga nikad ne napuštaju. Inačica 0.x; licenca MIT."
+   "detail": "Lokalni istraživački asistent za pisanje diplomskog/doktorskog rada, napisan u Rustu, s odgovorima utemeljenima na citatima: indeksira vaše knjige i članke (PDF, EPUB, DOCX, txt), dohvaća odlomke i piše samo iz njih, s provjerenim citatima [n] i popisom literature. Radi na vašem računalu s lokalnim modelom (Ollama, Jan, LM Studio); vaši dokumenti ga nikad ne napuštaju. Inačica 0.x; licenca Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "skeniranje",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Skenirajte knjigu i dobijte čist PDF s ispravljenim stranicama i tekstom koji se može pretraživati. Radi na Windowsima, macOS-u i Linuxu; vaši skenovi ostaju kod vas.",
-   "detail": "Clean-room naknadna obrada skeniranih knjiga napisana u Rustu: razdvaja dvostruke stranice, ispravlja nagib, obrezuje, postavlja margine, čisti i binarizira, zatim izvozi PDF ili slike sa slojem teksta OCR-a koji se može pretraživati. Grafička aplikacija (Windows, macOS, Linux) i naredbeni redak, na 8 jezika. Prepoznavanje teksta (OCR) treba zaseban program Tesseract; sve ostalo radi bez njega. Inačica 0.x; licenca MIT."
+   "detail": "Clean-room naknadna obrada skeniranih knjiga napisana u Rustu: razdvaja dvostruke stranice, ispravlja nagib, obrezuje, postavlja margine, čisti i binarizira, zatim izvozi PDF ili slike sa slojem teksta OCR-a koji se može pretraživati. Grafička aplikacija (Windows, macOS, Linux) i naredbeni redak, na 8 jezika. Prepoznavanje teksta (OCR) treba zaseban program Tesseract; sve ostalo radi bez njega. Inačica 0.x; licenca Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "percepcija",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Atlas i radionica subjektivnih percepcija kroz sva osjetila, počevši od fosfenizma: tečaj s 13 modula, vođeni eksperimenti, vizualni simulator i laboratorij A/B samoeksperimenata s randomizacijom. Edukativno, nije medicinski proizvod.",
    "detail": "Atlas fena (fosfeni, naknadne slike, zvukovi nalik tinitusu i drugo), tečaj od 13 modula, laboratorij za samoeksperimentiranje; nije medicinski uređaj."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "testovi",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Izmjerite IQ, EQ, CQ, RQ, izvršne funkcije i osjetila u 6 područja pomoću 18 testova, složenih indeksa i 95 % intervala pouzdanosti. Privremene norme, samo okvirno, nije dijagnoza.",
    "detail": "18 testova u 6 područja (IQ, EQ, CQ, RQ, izvršne funkcije, osjetila), indeksi s intervalima pouzdanosti, izvoz/uvoz JSON-a; privremene norme."
@@ -1193,7 +1193,7 @@
     "prijenos"
    ],
    "line": "Automatski prenosi fotografije snimljene u Open Camera na telefonu u mapu na računalu, jedna mapa po sesiji, i otvara ih u LegatorOCR-u. Bez računa, bez oblaka, bez cratea trećih strana.",
-   "detail": "Mali program napisan u Rustu, bez paketa trećih strana (Windows, macOS, Linux), koji fotografije snimljene aplikacijom Open Camera prenosi na vaše računalo: preko Wi-Fija (stranica za slanje ili WebDAV, s QR kodom), preko ADB-a (USB ili Wi-Fi) ili iz sinkronizirane mape (Syncthing itd.). Razvrstava fotografije u jednu mapu po sesiji snimanja i svaku dovršenu sesiju otvara u LegatorOCR-u (razdvajanje, ispravljanje nagiba, obrezivanje, PDF s OCR-om). Lokalna upravljačka ploča i naredba „porumbel doctor“ za dijagnozu; ništa ne napušta vašu mrežu. Inačica 0.x; licenca MIT."
+   "detail": "Mali program napisan u Rustu, bez paketa trećih strana (Windows, macOS, Linux), koji fotografije snimljene aplikacijom Open Camera prenosi na vaše računalo: preko Wi-Fija (stranica za slanje ili WebDAV, s QR kodom), preko ADB-a (USB ili Wi-Fi) ili iz sinkronizirane mape (Syncthing itd.). Razvrstava fotografije u jednu mapu po sesiji snimanja i svaku dovršenu sesiju otvara u LegatorOCR-u (razdvajanje, ispravljanje nagiba, obrezivanje, PDF s OCR-om). Lokalna upravljačka ploča i naredba „porumbel doctor“ za dijagnozu; ništa ne napušta vašu mrežu. Inačica 0.x; licenca Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "knjižnica"
    ],
    "line": "Lokalna UI knjižnica na mehanizmu Colibrì: indeksira mape koje odaberete, trenutno pretražuje i traži od lokalnog modela da sažme, izvuče podatke ili sintetizira, uvijek navodeći izvornu datoteku. Ništa ne napušta vaše računalo.",
-   "detail": "Program napisan u Rustu, s lokalnom stranicom (127.0.0.1) i naredbenim retkom. Indeksira mape koje odaberete (izvornici se samo čitaju, nikad ne mijenjaju), pretražuje cijeli tekst (riječi, „fraze“, prefiks*, AND/OR/NOT, filtri po vrsti, veličini, lokaciji) i grupira datoteke. Lokalni model Colibrì sažima, izvlači (tablica ili JSON, „NIJE PRONAĐENO“ umjesto nagađanja), sintetizira ili uspoređuje, uvijek s citiranim izvorima [S1], [S2] i ocjenom utemeljenosti. Ima i mali preglednik za web-grab, MCP poslužitelj samo za čitanje, uvoze (oznake, Obsidian, Zotero, RSS) i provjeru vašeg vlastitog teksta u odnosu na knjižnicu. Bez računa, bez telemetrije; sučelje na 8 jezika; alpha inačica 0.2; licenca MIT."
+   "detail": "Program napisan u Rustu, s lokalnom stranicom (127.0.0.1) i naredbenim retkom. Indeksira mape koje odaberete (izvornici se samo čitaju, nikad ne mijenjaju), pretražuje cijeli tekst (riječi, „fraze“, prefiks*, AND/OR/NOT, filtri po vrsti, veličini, lokaciji) i grupira datoteke. Lokalni model Colibrì sažima, izvlači (tablica ili JSON, „NIJE PRONAĐENO“ umjesto nagađanja), sintetizira ili uspoređuje, uvijek s citiranim izvorima [S1], [S2] i ocjenom utemeljenosti. Ima i mali preglednik za web-grab, MCP poslužitelj samo za čitanje, uvoze (oznake, Obsidian, Zotero, RSS) i provjeru vašeg vlastitog teksta u odnosu na knjižnicu. Bez računa, bez telemetrije; sučelje na 8 jezika; alpha inačica 0.2; licenca Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 društvenih igara protiv računala u terminalu ili grafičkom prozoru, plus igra za dvoje na jednoj tipkovnici ili preko mreže. Napisano u Rustu; mehanizam i igre nemaju vanjskih ovisnosti.",
-   "detail": "Clean-room zbirka stolnih igara napisana u Rustu: 240 igrivih igara protiv računala, u terminalu ili grafičkom prozoru, plus hot-seat i mrežna igra za dvoje. Apstraktni klasici, kartaške igre i igre s kockama, izvorne varijante modernih mehanika pod vlastitim nazivima, kooperativne igre s AI partnerom, igre skrivenih uloga, društvene igre i igre riječima; katalog ima 1200 unosa, s kompletom za igranje uloga (kocke, listovi, generator tamnica, simulator bitaka). AI protivnik (alpha-beta, MCTS), arena AI protiv AI-ja, transkripti i reprize. Sučelje na 8 jezika; inačica 0.9; licenca MIT ili Apache-2.0."
+   "detail": "Clean-room zbirka stolnih igara napisana u Rustu: 240 igrivih igara protiv računala, u terminalu ili grafičkom prozoru, plus hot-seat i mrežna igra za dvoje. Apstraktni klasici, kartaške igre i igre s kockama, izvorne varijante modernih mehanika pod vlastitim nazivima, kooperativne igre s AI partnerom, igre skrivenih uloga, društvene igre i igre riječima; katalog ima 1200 unosa, s kompletom za igranje uloga (kocke, listovi, generator tamnica, simulator bitaka). AI protivnik (alpha-beta, MCTS), arena AI protiv AI-ja, transkripti i reprize. Sučelje na 8 jezika; inačica 0.9; licenca Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefon"
    ],
    "line": "Štit protiv UI agenata koji čitaju vaš telefon: pokazuje koje aplikacije mogu čitati vaše obavijesti, zaslon, fotografije i SMS-ove, upozorava kad nova dobije pristup i vodi vas do postavke gdje opozivate dopuštenje. Bez računa, bez dopuštenja INTERNET.",
-   "detail": "Aplikacija za Android (APK) i iPhone (nepotpisani IPA). Na Androidu navodi aplikacije s pristupom obavijestima, uslugama pristupačnosti, ulogom asistenta te dozvolama za medije i SMS, s ocjenom rizika po aplikaciji i za cijeli telefon; periodični nadzor uspoređuje telefon s osnovnim stanjem i obavještava vas o svakom novom pristupu. Otvara točnu stranicu sistemskih postavki za opoziv pristupa i nikad ništa ne mijenja neprimjetno. Privremeni pristup s podsjetnikom i vodič zaštite od 12 stavki. Na iPhoneu nema revizije (iOS skriva dozvole drugih aplikacija), samo vodič, ručni registar i podsjetnici. Ne može zaustaviti agenta. Bez dozvole INTERNET, bez sigurnosne kopije; 8 jezika; inačica 1.0; licenca MIT."
+   "detail": "Aplikacija za Android (APK) i iPhone (nepotpisani IPA). Na Androidu navodi aplikacije s pristupom obavijestima, uslugama pristupačnosti, ulogom asistenta te dozvolama za medije i SMS, s ocjenom rizika po aplikaciji i za cijeli telefon; periodični nadzor uspoređuje telefon s osnovnim stanjem i obavještava vas o svakom novom pristupu. Otvara točnu stranicu sistemskih postavki za opoziv pristupa i nikad ništa ne mijenja neprimjetno. Privremeni pristup s podsjetnikom i vodič zaštite od 12 stavki. Na iPhoneu nema revizije (iOS skriva dozvole drugih aplikacija), samo vodič, ručni registar i podsjetnici. Ne može zaustaviti agenta. Bez dozvole INTERNET, bez sigurnosne kopije; 8 jezika; inačica 1.0; licenca Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefonija"
    ],
    "line": "Telefonija sa zajedničkom linijom za imerzivno kazalište: flota običnih Android telefona postaje privatna centrala preko Wi-Fi-ja prostora; bez oblaka, bez računa, bez oglasa. Prepoznatljiva značajka je «cuplaj»: zajednička linija fiksnih telefona od 1980-ih do oko 2006.",
-   "detail": "Android aplikacija (APK) i aplikacija za iPhone/iPad (nepotpisani IPA). Organizatori i glumci razgovaraju s gledateljima preko lokalnog Wi-Fija; jedan telefon (upravljački) je centrala. Šest telefonskih era (1985. okretni biranik, 1995. tipkovnica, 2003. mobitel, 2025. pametni telefon, 2045. nosiva tehnologija, 2080. zajednički um), zajednička linija na kojoj dva pretplatnika dijele jednu liniju, stvarni pozivi, javni razglas pritiskom na tipku, backstage kanal, znakovi (tekst preko cijelog zaslona, vibracija, zvonjenje, bljesak, izgovoreni glas, fantomski poziv) i scenarij s GO i PLAY. Bez infrastrukture, neobavezni AES-128-GCM mrežni ključ, izravni P2P pozivi. Bez analitike, bez poslužitelja, bez računa. 8 jezika; inačica 1.10; licenca MIT."
+   "detail": "Android aplikacija (APK) i aplikacija za iPhone/iPad (nepotpisani IPA). Organizatori i glumci razgovaraju s gledateljima preko lokalnog Wi-Fija; jedan telefon (upravljački) je centrala. Šest telefonskih era (1985. okretni biranik, 1995. tipkovnica, 2003. mobitel, 2025. pametni telefon, 2045. nosiva tehnologija, 2080. zajednički um), zajednička linija na kojoj dva pretplatnika dijele jednu liniju, stvarni pozivi, javni razglas pritiskom na tipku, backstage kanal, znakovi (tekst preko cijelog zaslona, vibracija, zvonjenje, bljesak, izgovoreni glas, fantomski poziv) i scenarij s GO i PLAY. Bez infrastrukture, neobavezni AES-128-GCM mrežni ključ, izravni P2P pozivi. Bez analitike, bez poslužitelja, bez računa. 8 jezika; inačica 1.10; licenca Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Vratite prostor na telefonu: pronalazi nepotrebne datoteke, duplikate, slične fotografije i ostatke aplikacija i čisti ih samo uz vaš pristanak. Nema dopuštenje INTERNET, pa fizički ne može ništa nikamo poslati.",
-   "detail": "Android aplikacija (Kotlin). Pohrana po vrsti datoteke, velike, stare i smeće datoteke, točni duplikati (veličina, brzi otisak, zatim SHA-256), slične fotografije (perceptivno hashiranje), ostaci deinstaliranih aplikacija, JPEG kompresija, predmemorije, mutne i tamne fotografije, Swiper (lijevo = obriši, desno = zadrži), zakazano čišćenje i LUSTRUM koš od 30 dana za poništavanje. Bez dozvole INTERNET: ništa ne napušta telefon. Bez čarolija na razini roota: Android 11+ sve obične aplikacije drži podalje od mapa podataka drugih aplikacija. 8 jezika (strojni prijevodi); beta inačica 0.8; licenca MIT."
+   "detail": "Android aplikacija (Kotlin). Pohrana po vrsti datoteke, velike, stare i smeće datoteke, točni duplikati (veličina, brzi otisak, zatim SHA-256), slične fotografije (perceptivno hashiranje), ostaci deinstaliranih aplikacija, JPEG kompresija, predmemorije, mutne i tamne fotografije, Swiper (lijevo = obriši, desno = zadrži), zakazano čišćenje i LUSTRUM koš od 30 dana za poništavanje. Bez dozvole INTERNET: ništa ne napušta telefon. Bez čarolija na razini roota: Android 11+ sve obične aplikacije drži podalje od mapa podataka drugih aplikacija. 8 jezika (strojni prijevodi); beta inačica 0.8; licenca Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "audio"
    ],
    "line": "Transkripcija dugog audija izravno u pregledniku s lokalnim Whisperom: jedna HTML datoteka, bez računa, bez poslužitelja, bez vodenog žiga. Vaš audio nikad ne napušta uređaj; preuzima se samo Whisper model, jednom.",
-   "detail": "Čita MP3 i WAV u dijelovima (pa duljina nije ograničena memorijom); ostali formati (M4A, OGG/Opus, MP4, FLAC) dekodiraju se u cijelosti. Svaki odsječak reže se na stanci kako se riječi ne bi dijelile; napredak se sprema, pa možete stati i nastaviti. Uređivač na stranici (kliknite vrijeme da čujete mjesto), uklanjanje tipičnih Whisperovih fantomskih fraza, izvoz u .txt, .srt, .vtt, .docx ili međuspremnik. Koristi WebGPU kad je dostupan, inače procesor (WASM). PWA koji se može instalirati; model ostaje u predmemoriji nakon prvog preuzimanja. Biblioteka se učitava s jsDelivra pri prvoj transkripciji, provjerena SHA-384. Sučelje na 7 jezika; licenca MIT."
+   "detail": "Čita MP3 i WAV u dijelovima (pa duljina nije ograničena memorijom); ostali formati (M4A, OGG/Opus, MP4, FLAC) dekodiraju se u cijelosti. Svaki odsječak reže se na stanci kako se riječi ne bi dijelile; napredak se sprema, pa možete stati i nastaviti. Uređivač na stranici (kliknite vrijeme da čujete mjesto), uklanjanje tipičnih Whisperovih fantomskih fraza, izvoz u .txt, .srt, .vtt, .docx ili međuspremnik. Koristi WebGPU kad je dostupan, inače procesor (WASM). PWA koji se može instalirati; model ostaje u predmemoriji nakon prvog preuzimanja. Biblioteka se učitava s jsDelivra pri prvoj transkripciji, provjerena SHA-384. Sučelje na 7 jezika; licenca Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Trenirajte mali jezični model od nule u čistom Rustu na običnom procesoru: bez Pythona, bez CUDA-e, bez računa, bez pristupa mreži, bez telemetrije. Jedna binarna datoteka, jedna tekstualna datoteka, jedna naredba.",
-   "detail": "Program u Rustu (na Burnu, s njegovim čisto Rust CPU backendom) koji trenira mrežu u stilu GPT-a nad bajtovima ili nad BPE rječnikom naučenim iz vašeg vlastitog teksta, zatim generira tekst iz treniranog modela. GERMEN Studio: lokalni prozor (127.0.0.1) s krivuljom gubitka, brzinom i uzorcima teksta, na 8 jezika. Naredbe za mjerenje brzine vašeg računala te za provjeru i popravak datoteka modela. To je radionica za učenje i eksperimentiranje, ne tvornica chatbotova: model od 1–25 milijuna parametara uči oblik teksta, ne znanje o svijetu. Bez GPU-a, bez mješovite preciznosti. Inačica 0.6; licenca MIT."
+   "detail": "Program u Rustu (na Burnu, s njegovim čisto Rust CPU backendom) koji trenira mrežu u stilu GPT-a nad bajtovima ili nad BPE rječnikom naučenim iz vašeg vlastitog teksta, zatim generira tekst iz treniranog modela. GERMEN Studio: lokalni prozor (127.0.0.1) s krivuljom gubitka, brzinom i uzorcima teksta, na 8 jezika. Naredbe za mjerenje brzine vašeg računala te za provjeru i popravak datoteka modela. To je radionica za učenje i eksperimentiranje, ne tvornica chatbotova: model od 1–25 milijuna parametara uči oblik teksta, ne znanje o svijetu. Bez GPU-a, bez mješovite preciznosti. Inačica 0.6; licenca Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "proširenje"
    ],
    "line": "Preglednički lektor koji provjerava pravopis, gramatiku, interpunkciju i tipografiju izravno na vašem računalu: bez računa, bez poslužitelja, bez telemetrije. Najdublji za rumunjski.",
-   "detail": "Proširenje za Chromium i Firefox (inačica za Safari nije testirana), napisano od nule bez koda, pravila ili podataka iz LanguageTool ili bilo kojeg drugog provjerivača. Radi u poljima textarea, input i contenteditable i crta podvlake bez mijenjanja stranice. Prepoznaje jezik po odlomku, vraća dijakritike (ro, fr, es, pt) samo ondje gdje je ispravak nedvosmislen i ima duboka pravila za rumunjski (zarez ispod ș/ț, „să/sa“, „într-un“, zarez ispred „dar/însă“). Osobni rječnik, vlastita pravila, prekidač po web-mjestu, uvoz Hunspell rječnika. Neobavezno prepisivanje putem lokalnog modela (samo localhost, zadano isključeno). Sučelje na 25 jezika. Inačica 0.4; licenca MIT."
+   "detail": "Proširenje za Chromium i Firefox (inačica za Safari nije testirana), napisano od nule bez koda, pravila ili podataka iz LanguageTool ili bilo kojeg drugog provjerivača. Radi u poljima textarea, input i contenteditable i crta podvlake bez mijenjanja stranice. Prepoznaje jezik po odlomku, vraća dijakritike (ro, fr, es, pt) samo ondje gdje je ispravak nedvosmislen i ima duboka pravila za rumunjski (zarez ispod ș/ț, „să/sa“, „într-un“, zarez ispred „dar/însă“). Osobni rječnik, vlastita pravila, prekidač po web-mjestu, uvoz Hunspell rječnika. Neobavezno prepisivanje putem lokalnog modela (samo localhost, zadano isključeno). Sučelje na 25 jezika. Inačica 0.4; licenca Apache-2.0."
   },
   "TURNIR": {
    "tags": [

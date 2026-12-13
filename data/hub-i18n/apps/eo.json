@@ -125,7 +125,7 @@
   "Clopotel": {
    "tags": [
     "eventoj",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Tenu vian konferencon aŭ laborrenkontiĝon ĝustatempe: scenejan tempomezurilon kun via tagordo kaj signalo, kiu avertas kiam la fino proksimiĝas. Rumane kaj angle.",
    "detail": "Scenejo-tempomezurilo kun tagordo de parolantoj (importo teksto/CSV) kaj averta signalo, RO/EN."
@@ -133,7 +133,7 @@
   "Monstrarium": {
    "tags": [
     "laborrenkontiĝo",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Planu laborrenkontiĝon pri farado de monstroj el recikligitaj materialoj: la aplikaĵo kalkulas materialojn kaj sesiojn kaj proponas 50 monstrojn kun sonoj, 3D kaj eduka ludo.",
    "detail": "Planilo por laborrenkontiĝo de monstroj el recikligitaj materialoj: mem kalkulas la materialojn, horaro laŭ serioj, 50 originalaj monstroj kun sonoj, 3D kaj eduka ludo."
@@ -470,7 +470,7 @@
   "VNTV": {
    "tags": [
     "amaskomunikiloj",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Lasu antaŭfilmojn de VideoNeat ludiĝi kiel televida kanalo, kiu neniam ĉesas. Bezonas interreton; en P2P-reĝimo via adreso estas videbla al aliaj spektantoj.",
    "detail": "Antaŭfilmoj de VideoNeat kiel daŭra televida programo, plus Stremio-kromaĵo. Postulas interreton (videoneat.com, videos.trom.tf); en P2P-reĝimo via IP estas videbla al aliaj spektantoj."
@@ -685,7 +685,7 @@
     "senrete"
    ],
    "line": "Kalkulu planedajn poziciojn por dato kaj loko, poste esploru la naskan karton, aspektojn kaj kongruon. Simbola astrologio, sen scienca bazo. Senrete.",
-   "detail": "Senreta persona efemerido: planedaj pozicioj kalkulitaj en la retumilo (reduktita precizeco), naska karto, aspektoj, sinastrio. Simbola astrologio, sen scienca validigo; permesilo MIT."
+   "detail": "Senreta persona efemerido: planedaj pozicioj kalkulitaj en la retumilo (reduktita precizeco), naska karto, aspektoj, sinastrio. Simbola astrologio, sen scienca validigo; permesilo Apache-2.0."
   },
   "Aurora": {
    "tags": [
@@ -694,7 +694,7 @@
     "malstreĉiĝo"
    ],
    "line": "Aŭskultu trankviligajn tonojn, milde pulsantajn sonojn kaj sekvu spiran gvidilon. Nur por malstreĉiĝo, ne kuracado. Funkcias senrete.",
-   "detail": "Sona sanktejo: ĉakraj tonoj, duaŭdaj pulsoj kaj spira gvidilo, senrete. Nur malstreĉiĝo, ne medicino; la frekvencoj ne havas sciencan validigon. Permesilo MIT; sendependa projekto."
+   "detail": "Sona sanktejo: ĉakraj tonoj, duaŭdaj pulsoj kaj spira gvidilo, senrete. Nur malstreĉiĝo, ne medicino; la frekvencoj ne havas sciencan validigon. Permesilo Apache-2.0; sendependa projekto."
   },
   "NumeroLogIA": {
    "tags": [
@@ -703,7 +703,7 @@
     "senrete"
    ],
    "line": "Eksciu kion numerologio, ĉina astrologio BaZi kaj biorito diras pri via naskiĝdato, kun ĉiu kalkulo klarigita paŝo post paŝo. Simbola sistemo, sen scienca bazo.",
-   "detail": "Pitagora/kaldea numerologio, BaZi kaj biorito en 7 lingvoj, paŝo-post-paŝaj kalkuloj, portretoj eksporteblaj kiel JSON; laŭvola AI-orakolo per via propra modelo. Simbola sistemo, sen scienca validigo; permesilo MIT."
+   "detail": "Pitagora/kaldea numerologio, BaZi kaj biorito en 7 lingvoj, paŝo-post-paŝaj kalkuloj, portretoj eksporteblaj kiel JSON; laŭvola AI-orakolo per via propra modelo. Simbola sistemo, sen scienca validigo; permesilo Apache-2.0."
   },
   "FrequencyLaboratory": {
    "tags": [
@@ -739,7 +739,7 @@
     "trade-free"
    ],
    "line": "150 demandoj, kiuj kondukas la konversacion preter etparolado, inter amikoj aŭ en la familio. Ludu ilin sur ekrano aŭ presu ilin, kun laŭvola tempomezurilo.",
-   "detail": "Ludo de 150 demandoj por signifohavaj konversacioj (RO/EN/FR), rete aŭ presite, kun ludantoj kaj laŭvola tempomezurilo; adaptita el deepcards.org, la originaloj restas posedaĵo de siaj rajtuloj (MIT nur por la kodo kaj la originala parto)."
+   "detail": "Ludo de 150 demandoj por signifohavaj konversacioj (RO/EN/FR), rete aŭ presite, kun ludantoj kaj laŭvola tempomezurilo; adaptita el deepcards.org, la originaloj restas posedaĵo de siaj rajtuloj (Apache-2.0 nur por la kodo kaj la originala parto)."
   },
   "Universul-Observabil": {
    "tags": [
@@ -884,31 +884,31 @@
   "VERIGA": {
    "tags": [
     "kontrolo de ligiloj",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Trovas rompitajn ligilojn en retejo aŭ dosierujo, plus dosierojn restintajn sen celo. Funkcias en Windows, macOS kaj Linux; postulas iom da komputila sperto.",
-   "detail": "Kontrolilo de ligiloj (clean-room) por retejoj kaj lokaj dosierujoj, skribita en Rust: komandlinio, denaska labortabla aplikaĵo (egui) kaj unudosiera HTML-versio. Kontrolas ligilojn de HTML kaj CSS, alidirektojn, ankrojn #fragment, orfajn dosierojn, robots.txt kaj sitemap. Windows, macOS kaj Linux; permesilo MIT."
+   "detail": "Kontrolilo de ligiloj (clean-room) por retejoj kaj lokaj dosierujoj, skribita en Rust: komandlinio, denaska labortabla aplikaĵo (egui) kaj unudosiera HTML-versio. Kontrolas ligilojn de HTML kaj CSS, alidirektojn, ankrojn #fragment, orfajn dosierojn, robots.txt kaj sitemap. Windows, macOS kaj Linux; permesilo Apache-2.0."
   },
   "TEZAUR": {
    "tags": [
     "esplorado",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Helpanto por via tezo, kiu skribas nur el viaj propraj libroj kaj artikoloj, kun kontroleblaj citaĵoj. Funkcias en via komputilo; viaj dokumentoj neniam forlasas ĝin. Laboro en progreso.",
-   "detail": "Loka esplora helpanto por skribi tezon, skribita en Rust, kun citaĵ-fundamentitaj respondoj: ĝi indeksas viajn librojn kaj artikolojn (PDF, EPUB, DOCX, txt), reakiras pasaĝojn kaj skribas nur el ili, kun kontrolitaj citaĵoj [n] kaj listo de referencoj. Funkcias en via propra komputilo per loka modelo (Ollama, Jan, LM Studio); viaj dokumentoj neniam forlasas ĝin. Versio 0.x; permesilo MIT."
+   "detail": "Loka esplora helpanto por skribi tezon, skribita en Rust, kun citaĵ-fundamentitaj respondoj: ĝi indeksas viajn librojn kaj artikolojn (PDF, EPUB, DOCX, txt), reakiras pasaĝojn kaj skribas nur el ili, kun kontrolitaj citaĵoj [n] kaj listo de referencoj. Funkcias en via propra komputilo per loka modelo (Ollama, Jan, LM Studio); viaj dokumentoj neniam forlasas ĝin. Versio 0.x; permesilo Apache-2.0."
   },
   "LegatorOCR": {
    "tags": [
     "skanado",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Skanu libron kaj ricevu puran PDF kun rektigitaj paĝoj kaj serĉebla teksto. Funkcias en Windows, macOS kaj Linux; viaj skanaĵoj restas ĉe vi.",
-   "detail": "Clean-room postprilaborilo skribita en Rust por skanitaj libroj: disigas duoblajn paĝojn, rektigas klinon, tondas, starigas marĝenojn, purigas kaj binarigas, poste eksportas PDF aŭ bildojn kun serĉebla OCR-teksta tavolo. Grafika aplikaĵo (Windows, macOS, Linux) kaj komandlinio, en 8 lingvoj. Teksta rekono (OCR) bezonas la apartan programon Tesseract; ĉio alia funkcias sen ĝi. Versio 0.x; permesilo MIT."
+   "detail": "Clean-room postprilaborilo skribita en Rust por skanitaj libroj: disigas duoblajn paĝojn, rektigas klinon, tondas, starigas marĝenojn, purigas kaj binarigas, poste eksportas PDF aŭ bildojn kun serĉebla OCR-teksta tavolo. Grafika aplikaĵo (Windows, macOS, Linux) kaj komandlinio, en 8 lingvoj. Teksta rekono (OCR) bezonas la apartan programon Tesseract; ĉio alia funkcias sen ĝi. Versio 0.x; permesilo Apache-2.0."
   },
   "Fenarium": {
    "tags": [
     "percepto",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Atlaso kaj laborrenkontiĝo pri subjektivaj perceptoj tra ĉiuj sensoj, ekde Fosfenismo: kurso de 13 moduloj, gviditaj eksperimentoj, vida simulilo kaj hazardigita A/B-laboratorio de memeksperimentoj. Eduka, ne kuracista aparato.",
    "detail": "Atlaso de fenoj (fosfenoj, postbildoj, tinituso-similaj sonoj kaj pli), kurso de 13 moduloj, laboratorio de memeksperimentoj; ne kuracista aparato."
@@ -916,7 +916,7 @@
   "MENSURA": {
    "tags": [
     "testoj",
-    "MIT"
+    "Apache-2.0"
    ],
    "line": "Mezuru vian IQ, EQ, CQ, RQ, ekzekutivajn funkciojn kaj sensojn per 18 testoj en 6 fakoj, kun kunmetitaj indeksoj kaj 95% konfidencaj intervaloj. Provizoraj normoj, nur indike, ne diagnozo.",
    "detail": "18 testoj en 6 fakoj (IQ, EQ, CQ, RQ, ekzekutivaj funkcioj, sensoj), indeksoj kun konfidencaj intervaloj, eksporto/importo JSON; provizoraj normoj."
@@ -1193,7 +1193,7 @@
     "transdono"
    ],
    "line": "Aŭtomate movas la fotojn, kiujn vi faras per Open Camera en via telefono, en dosierujon en via komputilo, unu dosierujo por seanco, kaj malfermas ilin en LegatorOCR. Sen konto, sen nubo, sen triaj kestoj.",
-   "detail": "Malgranda programo skribita en Rust, sen triapartiaj kestoj (Windows, macOS, Linux), kiu alportas la fotojn, kiujn vi faras per Open Camera, en vian komputilon: per Wi-Fi (alŝuta paĝo aŭ WebDAV, kun QR-kodo), per ADB (USB aŭ Wi-Fi) aŭ el sinkronigita dosierujo (Syncthing ktp.). Ĝi metas la fotojn en unu dosierujon por fotseanco kaj malfermas ĉiun finitan seancon en LegatorOCR (disigo, rektigo, tondo, PDF kun OCR). Loka kontrolpanelo kaj komando “porumbel doctor” por diagnozo; nenio forlasas vian reton. Versio 0.x; permesilo MIT."
+   "detail": "Malgranda programo skribita en Rust, sen triapartiaj kestoj (Windows, macOS, Linux), kiu alportas la fotojn, kiujn vi faras per Open Camera, en vian komputilon: per Wi-Fi (alŝuta paĝo aŭ WebDAV, kun QR-kodo), per ADB (USB aŭ Wi-Fi) aŭ el sinkronigita dosierujo (Syncthing ktp.). Ĝi metas la fotojn en unu dosierujon por fotseanco kaj malfermas ĉiun finitan seancon en LegatorOCR (disigo, rektigo, tondo, PDF kun OCR). Loka kontrolpanelo kaj komando “porumbel doctor” por diagnozo; nenio forlasas vian reton. Versio 0.x; permesilo Apache-2.0."
   },
   "colibri-companion": {
    "tags": [
@@ -1209,7 +1209,7 @@
     "biblioteko"
    ],
    "line": "Loka AI-biblioteko sur la motoro Colibrì: ĝi indeksas la dosierujojn, kiujn vi elektas, serĉas en ili tuj kaj petas lokan modelon resumi, ĉerpi datumojn aŭ sintezi, ĉiam citante la fontan dosieron. Nenio forlasas vian komputilon.",
-   "detail": "Programo skribita en Rust, kun loka paĝo (127.0.0.1) kaj komandlinio. Ĝi indeksas la dosierujojn, kiujn vi elektas (originaloj estas nur legataj, neniam ŝanĝataj), serĉas plentekste (vortoj, “frazoj”, prefikso*, AND/OR/NOT, filtriloj laŭ tipo, grandeco, loko) kaj grupigas dosierojn. Loka modelo Colibrì resumas, ĉerpas (tabelo aŭ JSON, “NE TROVITA” anstataŭ divenoj), sintezas aŭ komparas, ĉiam kun citataj fontoj [S1], [S2] kaj poentaro de fundamento. Ĝi havas ankaŭ la malgrandan retumilon web-grab, nurlegan MCP-servilon, importojn (legosignoj, Obsidian, Zotero, RSS) kaj kontrolon de via propra teksto kontraŭ la biblioteko. Sen konto, sen telemetrio; interfaco en 8 lingvoj; alfa-versio 0.2; permesilo MIT."
+   "detail": "Programo skribita en Rust, kun loka paĝo (127.0.0.1) kaj komandlinio. Ĝi indeksas la dosierujojn, kiujn vi elektas (originaloj estas nur legataj, neniam ŝanĝataj), serĉas plentekste (vortoj, “frazoj”, prefikso*, AND/OR/NOT, filtriloj laŭ tipo, grandeco, loko) kaj grupigas dosierojn. Loka modelo Colibrì resumas, ĉerpas (tabelo aŭ JSON, “NE TROVITA” anstataŭ divenoj), sintezas aŭ komparas, ĉiam kun citataj fontoj [S1], [S2] kaj poentaro de fundamento. Ĝi havas ankaŭ la malgrandan retumilon web-grab, nurlegan MCP-servilon, importojn (legosignoj, Obsidian, Zotero, RSS) kaj kontrolon de via propra teksto kontraŭ la biblioteko. Sen konto, sen telemetrio; interfaco en 8 lingvoj; alfa-versio 0.2; permesilo Apache-2.0."
   },
   "PolyTabletop": {
    "tags": [
@@ -1217,7 +1217,7 @@
     "Rust"
    ],
    "line": "240 tabulaj ludoj, kiujn vi povas ludi kontraŭ la komputilo, en la terminalo aŭ en grafika fenestro, plus dupersona ludo ĉe unu klavaro aŭ tra la reto. Skribita en Rust; la motoro kaj la ludoj ne havas eksterajn dependecojn.",
-   "detail": "Clean-room kolekto de tabulaj ludoj skribita en Rust: 240 ludeblaj ludoj kontraŭ la komputilo, en la terminalo aŭ en grafika fenestro, plus hot-seat kaj reta dupersona ludo. Abstraktaj klasikaĵoj, kartaj kaj ludkubaj ludoj, originalaj variantoj de modernaj mekanikoj sub propraj nomoj, kunlaboraj ludoj kun AI-kunludanto, ludoj kun kaŝitaj roloj, festaj kaj vortaj ludoj; la katalogo havas 1200 enskribojn, kun ilaro por rolludoj (ludkuboj, folioj, generilo de karceroj, batala simulilo). AI-kontraŭulo (alfa-beta, MCTS), arenao AI-kontraŭ-AI, transskriboj kaj reludoj. Interfaco en 8 lingvoj; versio 0.9; permesilo MIT aŭ Apache-2.0."
+   "detail": "Clean-room kolekto de tabulaj ludoj skribita en Rust: 240 ludeblaj ludoj kontraŭ la komputilo, en la terminalo aŭ en grafika fenestro, plus hot-seat kaj reta dupersona ludo. Abstraktaj klasikaĵoj, kartaj kaj ludkubaj ludoj, originalaj variantoj de modernaj mekanikoj sub propraj nomoj, kunlaboraj ludoj kun AI-kunludanto, ludoj kun kaŝitaj roloj, festaj kaj vortaj ludoj; la katalogo havas 1200 enskribojn, kun ilaro por rolludoj (ludkuboj, folioj, generilo de karceroj, batala simulilo). AI-kontraŭulo (alfa-beta, MCTS), arenao AI-kontraŭ-AI, transskriboj kaj reludoj. Interfaco en 8 lingvoj; versio 0.9; permesilo Apache-2.0."
   },
   "PolyArcade": {
    "tags": [
@@ -1241,7 +1241,7 @@
     "telefono"
    ],
    "line": "Ŝildo kontraŭ AI-agentoj, kiuj legas vian telefonon: ĝi montras kiuj aplikaĵoj povas legi viajn sciigojn, ekranon, fotojn kaj SMS, avertas vin kiam nova ricevas aliron kaj kondukas vin al la agorda ekrano, kie vi revokas ĝin. Sen konto, sen permeso INTERNET.",
-   "detail": "Aplikaĵo por Android (APK) kaj iPhone (nesubskribita IPA). En Android ĝi listigas la aplikaĵojn kun aliro al sciigoj, alireblecaj servoj, la rolo de asistanto kaj permesoj de amaskomunikiloj kaj SMS, kun risk-poentaro por aplikaĵo kaj por la tuta telefono; perioda monitoro komparas la telefonon kun bazlinio kaj sciigas vin pri ĉiu nova aliro. Ĝi malfermas la precizan sistemagordan paĝon por revoki aliron kaj neniam ŝanĝas ion silente. Provizora aliro kun memorigilo, kaj gvidilo de 12 protektaj punktoj. En iPhone ne ekzistas kontrolo (iOS kaŝas permesojn de aliaj aplikaĵoj), nur la gvidilo, mana registro kaj memorigiloj. Ĝi ne povas haltigi agenton. Sen permeso INTERNET, sen sekurkopio; 8 lingvoj; versio 1.0; permesilo MIT."
+   "detail": "Aplikaĵo por Android (APK) kaj iPhone (nesubskribita IPA). En Android ĝi listigas la aplikaĵojn kun aliro al sciigoj, alireblecaj servoj, la rolo de asistanto kaj permesoj de amaskomunikiloj kaj SMS, kun risk-poentaro por aplikaĵo kaj por la tuta telefono; perioda monitoro komparas la telefonon kun bazlinio kaj sciigas vin pri ĉiu nova aliro. Ĝi malfermas la precizan sistemagordan paĝon por revoki aliron kaj neniam ŝanĝas ion silente. Provizora aliro kun memorigilo, kaj gvidilo de 12 protektaj punktoj. En iPhone ne ekzistas kontrolo (iOS kaŝas permesojn de aliaj aplikaĵoj), nur la gvidilo, mana registro kaj memorigiloj. Ĝi ne povas haltigi agenton. Sen permeso INTERNET, sen sekurkopio; 8 lingvoj; versio 1.0; permesilo Apache-2.0."
   },
   "CUPLAJ": {
    "tags": [
@@ -1249,7 +1249,7 @@
     "telefonio"
    ],
    "line": "Telefonio kun komuna linio por mergebla teatro: aro de ordinaraj Android-telefonoj fariĝas privata telefona centralo super la Wi-Fi de la loko, sen nubo, sen kontoj, sen reklamoj. Ĝia signa funkcio estas la “cuplaj”: la komuna linio de fiksaj telefonoj de la 1980-aj jaroj ĝis ĉirkaŭ 2006.",
-   "detail": "Android-aplikaĵo (APK) kaj aplikaĵo por iPhone/iPad (nesubskribita IPA). Organizantoj kaj aktoroj parolas kun spektantoj super la loka Wi-Fi; unu telefono (la kontrolo) estas la centralo. Ses telefonaj epokoj (1985 ciferdiska, 1995 klavara, 2003 poŝtelefono, 2025 saĝtelefono, 2045 portebla, 2080 komuna menso), la komuna linio, kie du abonantoj dividas unu linion, realaj vokoj, premparola anonco, scenejo-malantaŭa kanalo, signaloj (plenekrana teksto, vibro, sonorilo, fulmo, parolata voĉo, fantoma voko) kaj skripto kun GO kaj PLAY. Sen infrastrukturo, laŭvola reta ŝlosilo AES-128-GCM, rektaj P2P-vokoj. Sen analizo, sen serviloj, sen kontoj. 8 lingvoj; versio 1.10; permesilo MIT."
+   "detail": "Android-aplikaĵo (APK) kaj aplikaĵo por iPhone/iPad (nesubskribita IPA). Organizantoj kaj aktoroj parolas kun spektantoj super la loka Wi-Fi; unu telefono (la kontrolo) estas la centralo. Ses telefonaj epokoj (1985 ciferdiska, 1995 klavara, 2003 poŝtelefono, 2025 saĝtelefono, 2045 portebla, 2080 komuna menso), la komuna linio, kie du abonantoj dividas unu linion, realaj vokoj, premparola anonco, scenejo-malantaŭa kanalo, signaloj (plenekrana teksto, vibro, sonorilo, fulmo, parolata voĉo, fantoma voko) kaj skripto kun GO kaj PLAY. Sen infrastrukturo, laŭvola reta ŝlosilo AES-128-GCM, rektaj P2P-vokoj. Sen analizo, sen serviloj, sen kontoj. 8 lingvoj; versio 1.10; permesilo Apache-2.0."
   },
   "LUSTRUM": {
    "tags": [
@@ -1257,7 +1257,7 @@
     "Android"
    ],
    "line": "Rehavu vian telefonon: ĝi trovas rubaĵon, duoblaĵojn, similajn fotojn kaj restaĵojn de aplikaĵoj, kaj forigas ilin nur kun via aprobo. Ĝi ne havas permeson INTERNET, do ĝi fizike ne povas sendi ion ien.",
-   "detail": "Android-aplikaĵo (Kotlin). Stokado laŭ dosiertipo, grandaj, malnovaj kaj rubaj dosieroj, precizaj duoblaĵoj (grandeco, rapida fingrospuro, poste SHA-256), similaj fotoj (perceptaj haŝoj), restaĵoj de malinstalitaj aplikaĵoj, JPEG-kunpremo, kaŝmemoroj, malklaraj kaj malhelaj fotoj, Swiper (maldekstre = forigi, dekstre = teni), planita purigado kaj 30-taga rubujo de LUSTRUM por malfari. Sen permeso INTERNET: nenio forlasas la telefonon. Sen magio je radika nivelo: Android 11+ tenas ĉiun ordinaran aplikaĵon ekster datumdosierujoj de aliaj aplikaĵoj. 8 lingvoj (maŝinaj tradukoj); beta-versio 0.8; permesilo MIT."
+   "detail": "Android-aplikaĵo (Kotlin). Stokado laŭ dosiertipo, grandaj, malnovaj kaj rubaj dosieroj, precizaj duoblaĵoj (grandeco, rapida fingrospuro, poste SHA-256), similaj fotoj (perceptaj haŝoj), restaĵoj de malinstalitaj aplikaĵoj, JPEG-kunpremo, kaŝmemoroj, malklaraj kaj malhelaj fotoj, Swiper (maldekstre = forigi, dekstre = teni), planita purigado kaj 30-taga rubujo de LUSTRUM por malfari. Sen permeso INTERNET: nenio forlasas la telefonon. Sen magio je radika nivelo: Android 11+ tenas ĉiun ordinaran aplikaĵon ekster datumdosierujoj de aliaj aplikaĵoj. 8 lingvoj (maŝinaj tradukoj); beta-versio 0.8; permesilo Apache-2.0."
   },
   "STENOGRAMA": {
    "tags": [
@@ -1265,7 +1265,7 @@
     "sono"
    ],
    "line": "Transskribo de longa sono rekte en la retumilo, per loka Whisper: unu HTML-dosiero, sen konto, sen servilo, sen akvomarko. Via sona dosiero neniam forlasas la aparaton; nur la modelo Whisper estas elŝutata, unufoje.",
-   "detail": "Legas MP3 kaj WAV pecon post peco (do longo ne estas limigita de memoro); aliaj formatoj (M4A, OGG/Opus, MP4, FLAC) estas malkodataj tute. Ĉiu tranĉaĵo estas tranĉita ĉe paŭzo por ke vortoj ne estu dividitaj; progreso estas konservata, do vi povas halti kaj daŭrigi. Redaktilo en la paĝo (klaku tempon por aŭdi la lokon), forigo de tipaj fantomaj frazoj de Whisper, eksporto al .txt, .srt, .vtt, .docx aŭ la tondujo. Uzas WebGPU kiam disponebla, alie la procesoron (WASM). Instalebla PWA; la modelo restas en kaŝmemoro post la unua elŝuto. La biblioteko estas ŝargata de jsDelivr ĉe la unua transskribo, kontrolita per SHA-384. Interfaco en 7 lingvoj; permesilo MIT."
+   "detail": "Legas MP3 kaj WAV pecon post peco (do longo ne estas limigita de memoro); aliaj formatoj (M4A, OGG/Opus, MP4, FLAC) estas malkodataj tute. Ĉiu tranĉaĵo estas tranĉita ĉe paŭzo por ke vortoj ne estu dividitaj; progreso estas konservata, do vi povas halti kaj daŭrigi. Redaktilo en la paĝo (klaku tempon por aŭdi la lokon), forigo de tipaj fantomaj frazoj de Whisper, eksporto al .txt, .srt, .vtt, .docx aŭ la tondujo. Uzas WebGPU kiam disponebla, alie la procesoron (WASM). Instalebla PWA; la modelo restas en kaŝmemoro post la unua elŝuto. La biblioteko estas ŝargata de jsDelivr ĉe la unua transskribo, kontrolita per SHA-384. Interfaco en 7 lingvoj; permesilo Apache-2.0."
   },
   "GERMEN": {
    "tags": [
@@ -1273,7 +1273,7 @@
     "Rust"
    ],
    "line": "Trejnu malgrandan lingvan modelon de nulo, en pura Rust, per ordinara CPU: sen Python, sen CUDA, sen konto, sen reta aliro, sen telemetrio. Unu binaro, unu teksta dosiero, unu komando.",
-   "detail": "Rust-programo (sur Burn, kun ĝia pura-Rust CPU-fonaĵo), kiu trejnas GPT-stilan reton super bajtoj aŭ super BPE-vortprovizo lernita el via propra teksto, poste generas tekston el la trejnita modelo. GERMEN Studio: loka fenestro (127.0.0.1) kun la perda kurbo, la rapido kaj tekstaj specimenoj, en 8 lingvoj. Komandoj por mezuri la rapidon de via komputilo kaj por kontroli kaj ripari modeldosierojn. Ĝi estas laborejo por lerni kaj eksperimenti, ne fabriko de babilrobotoj: modelo de 1–25 milionoj da parametroj lernas la formon de teksto, ne mondscion. Sen GPU, sen miksita precizeco. Versio 0.6; permesilo MIT."
+   "detail": "Rust-programo (sur Burn, kun ĝia pura-Rust CPU-fonaĵo), kiu trejnas GPT-stilan reton super bajtoj aŭ super BPE-vortprovizo lernita el via propra teksto, poste generas tekston el la trejnita modelo. GERMEN Studio: loka fenestro (127.0.0.1) kun la perda kurbo, la rapido kaj tekstaj specimenoj, en 8 lingvoj. Komandoj por mezuri la rapidon de via komputilo kaj por kontroli kaj ripari modeldosierojn. Ĝi estas laborejo por lerni kaj eksperimenti, ne fabriko de babilrobotoj: modelo de 1–25 milionoj da parametroj lernas la formon de teksto, ne mondscion. Sen GPU, sen miksita precizeco. Versio 0.6; permesilo Apache-2.0."
   },
   "CUANTOR": {
    "tags": [
@@ -1289,7 +1289,7 @@
     "etendaĵo"
    ],
    "line": "Retumila korektilo, kiu kontrolas literumon, gramatikon, interpunkcion kaj tipografion rekte en via komputilo: sen konto, sen servilo, sen telemetrio. Plej profunda por la rumana.",
-   "detail": "Etendaĵo por Chromium kaj Firefox (Safari-versio netestita), skribita de nulo sen kodo, reguloj aŭ datumoj de LanguageTool aŭ alia kontrolilo. Ĝi funkcias en kampoj textarea, input kaj contenteditable kaj desegnas siajn substrekojn sen ŝanĝi la paĝon. Ĝi detektas la lingvon laŭ alineo, restarigas diakritajn signojn (ro, fr, es, pt) nur kie la korekto estas senduba, kaj havas profundajn rumanajn regulojn (komo-malsupre ș/ț, “să/sa”, “într-un”, la komo antaŭ “dar/însă”). Persona vortaro, propraj reguloj, ŝaltilo laŭ retejo, importo de vortaroj Hunspell. Laŭvola reverkado per loka modelo (nur localhost, implicite malŝaltita). Interfaco en 25 lingvoj. Versio 0.4; permesilo MIT."
+   "detail": "Etendaĵo por Chromium kaj Firefox (Safari-versio netestita), skribita de nulo sen kodo, reguloj aŭ datumoj de LanguageTool aŭ alia kontrolilo. Ĝi funkcias en kampoj textarea, input kaj contenteditable kaj desegnas siajn substrekojn sen ŝanĝi la paĝon. Ĝi detektas la lingvon laŭ alineo, restarigas diakritajn signojn (ro, fr, es, pt) nur kie la korekto estas senduba, kaj havas profundajn rumanajn regulojn (komo-malsupre ș/ț, “să/sa”, “într-un”, la komo antaŭ “dar/însă”). Persona vortaro, propraj reguloj, ŝaltilo laŭ retejo, importo de vortaroj Hunspell. Laŭvola reverkado per loka modelo (nur localhost, implicite malŝaltita). Interfaco en 25 lingvoj. Versio 0.4; permesilo Apache-2.0."
   },
   "TURNIR": {
    "tags": [
