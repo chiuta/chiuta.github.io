@@ -84,7 +84,7 @@
     s.rounds.push({ a: p.a, b: p.b, w: w }); return s;
   }
   function undo(state) { var s = cleanState(state); s.rounds.pop(); return s; }
-  function csvCell(x) { x = String(x); return /[",\n\r;]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x; }
+  function csvCell(x) { var num = typeof x === 'number'; x = String(x); if (!num && /^[=+\-@\t\r]/.test(x)) x = "'" + x; return /[",\n\r;]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x; }
   /** Tabelul clasamentului, ca CSV (îl deschide DataWeave fără altă logică). */
   function toCsv(state) {
     var rows = [['rank', 'variant', 'elo', 'wins', 'losses', 'ties', 'games']];
