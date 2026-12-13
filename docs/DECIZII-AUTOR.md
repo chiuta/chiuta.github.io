@@ -4,6 +4,10 @@ Fiecare punct de mai jos nu poate fi „reparat” tehnic fără o hotărâre a 
 
 > Nu sunt avocat. Pentru licențe și drepturi, rândurile de mai jos sunt o lectură practică a licențelor publicate de proiecte, nu un aviz juridic. Acolo unde miza e mare (GPL, drepturi de imagine), o confirmare de la un jurist sau de la titularul drepturilor merită obținută în scris.
 
+## Licență: Apache-2.0 pentru toate proiectele chiuta.ro
+
+**2026-12-02, decizia autorului:** toate proiectele chiuta.ro trec de la MIT la Apache-2.0. **2026-12-13:** depozitul hubului a fost migrat (`LICENSE`, `NOTICE`, README, ROADMAP, `licente.html`). Depozitele aplicațiilor migrează individual; fișele lor din hub continuă să descrie licența curentă a fiecărei aplicații până la migrare. Versiunile publicate înainte de 2026-12-13 rămân sub MIT; schimbarea pentru contribuții ale altor persoane cere acordul lor.
+
 ## Tabel de decizie
 
 | # | Decizie | Urgență | Efort | Recomandare pe scurt |
