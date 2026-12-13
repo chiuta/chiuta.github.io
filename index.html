@@ -729,7 +729,7 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-VNtJJcQxygHD+TtGjkWMGSHfO6P7ZeQuC4acOPGGymc=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-qKm+AyeHVXela3OZOlS9a6U6aOtEOF5dfv3F85i0VKQ=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-ayjYXvEYTo+ZvCnpzbmVnAvUFLLsrqAPcFefOPNLTMA=' 'sha256-jUVpgbTywkwljgWdrdim8r8VdnKVp0SGMJP4fqtxUiY=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-MjGIa3bEURR4wC9kpkFYF8g5kOUPwOIzgiPW9nF/o9Y=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
@@ -952,7 +952,7 @@ nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 82%
 .sec-demo{display:inline-block;margin-top:.5rem;font-family:var(--mono);font-size:.62rem;color:var(--accent);text-decoration:none;border:1px solid var(--border);border-radius:4px;padding:.14rem .5rem;background:var(--bg3)}
 .sec-demo:hover{border-color:var(--accent)}
 @media (max-width:720px){.demo-hero{grid-template-columns:minmax(0,1fr)}}
-@media print{.demo-hero,.sec-demo{display:none!important}}
+@media print{.demo-hero,.sec-demo,#start-here{display:none!important}}
 .card-link{font-family:var(--mono);font-size:.57rem;color:var(--muted);text-decoration:none;padding:.14rem .42rem;border:1px solid var(--border);border-radius:4px;background:var(--bg3);transition:border-color .2s,color .2s,background .3s;display:flex;align-items:center;gap:.2rem;white-space:nowrap;cursor:pointer;font-weight:inherit;line-height:1}
 button.card-link{appearance:none;-webkit-appearance:none}
 .card-link svg{width:9px;height:9px;flex-shrink:0}
@@ -986,6 +986,7 @@ main{padding:.6rem 0 1.5rem}
 #start-here .start-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
 #start-here .start-list a{display:flex;align-items:center;gap:.6rem;min-width:0;min-height:44px;padding:.4rem .6rem;border:1px solid var(--border);border-radius:var(--r);background:var(--bg3);color:var(--text);text-decoration:none}
 #start-here .start-list a:hover,#start-here .start-list a:focus-visible{border-color:var(--accent)}
+#start-here .start-list a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #start-here .start-ico{width:40px;height:40px;flex-shrink:0;position:relative;overflow:hidden;border-radius:6px}
 #start-here .start-ico canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #start-here .start-txt{display:flex;flex-direction:column;min-width:0}
@@ -1577,7 +1578,7 @@ html body .sec-head span,html body .sec-title span{white-space:normal;height:aut
 <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
 <header class="site-hd">
-<nav aria-label="Navigare principală" lang="ro">
+<nav aria-label="Navigare principală">
   <div class="wrap nav-inner">
     <a href="#" class="nav-logo" id="nav-top">chiuta.ro</a>
     <div class="nav-links">
@@ -2429,6 +2430,7 @@ function drawIconList(list){
   list.forEach((c,i)=>drawIcon(c,c.dataset.name,sizes[i]));
 }
 function drawAllIconsBatch(){
+  document.querySelectorAll('#start-list canvas[data-name]').forEach(c=>{ try{ drawIcon(c,c.dataset.name,[40,40]); }catch(_){} });
   const list=[...document.querySelectorAll('.card-icon canvas[data-name]')];
   if(!('IntersectionObserver' in window)){ drawIconList(list); return; }
   if(!iconIO) iconIO=new IntersectionObserver(en=>{ const vis=en.filter(e=>e.isIntersecting).map(e=>e.target); if(vis.length) drawIconList(vis); },{rootMargin:'900px 0px'});
