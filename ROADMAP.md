@@ -1,18 +1,18 @@
 # Roadmap chiuta.ro · fff-kit și cele 121 de aplicații (117 pagini și 4 programe native) „fără frontiere”
 
-Stare la 2 noiembrie 2026 · autor: Alexandru-Ionuț Chiuță (Alexio) · licență MIT · fără cont, fără telemetrie, fără reclame, offline.
+Stare la 2 noiembrie 2026 · autor: Alexandru-Ionuț Chiuță (Alexio) · licență Apache-2.0 · fără cont, fără telemetrie, fără reclame, offline.
 
 Acest roadmap pornește din trei surse: comparația cu concurența (109 fișe, 374 de produse, vezi pagina de comparație), straturile deja construite (fff-kit 1.2, FFF.bridge, FFF.p2p) și ideile noi de mai jos. Fiecare punct spune ce lipsește, față de cine, ce se livrează și cum se verifică.
 
 ## 1. Principii (nu se negociază)
 
 1. **Offline și fără cont.** Orice funcție nouă merge fără rețea; ce are nevoie de rețea e opțională, explicită și marcată.
-2. **Clean-room.** Cod scris de la zero după specificații publice; formatele standard se citesc și se scriu, dar codul concurenților nu se copiază. Motoarele cu licență incompatibilă cu MIT nu se încorporează: se oferă „adu-ți propriul motor” (modelul Lexicon: datele aduse de utilizator).
+2. **Clean-room.** Cod scris de la zero după specificații publice; formatele standard se citesc și se scriu, dar codul concurenților nu se copiază. Motoarele cu licență incompatibilă cu Apache-2.0 nu se încorporează: se oferă „adu-ți propriul motor” (modelul Lexicon: datele aduse de utilizator).
 3. **Datele rămân ale utilizatorului.** Fișiere deschise, formate standard (Markdown, ICS, GPX, CSV, GEDCOM, ADIF, CSL), export complet oricând.
 4. **Confirmare înainte de orice import** din altă aplicație (regula FFF.bridge).
 5. **Onestitate față de utilizator.** Fiecare aplicație își spune limitele (nu e validată clinic, nu e motor de top, datele îmbătrânesc).
 6. **Opt limbi la același nivel** (ro, en, fr, it, es, pt, de, hu), cu revizuire nativă pentru cele 6 traduse automat.
-7. **MIT peste tot; doar Buy Me a Coffee.**
+7. **Apache-2.0 peste tot; doar Buy Me a Coffee.**
 
 ## 2. Unde stăm față de concurență (rezumat)
 
@@ -135,7 +135,7 @@ Notația efort: S = până la o zi, M = câteva zile, L = câteva săptămâni, 
 - **Aplicații medicale și de supraviețuire (PULS, VATRA, SEVA):** rămân ghiduri informative, nevalidate clinic; fiecare conține trimitere la ghidurile oficiale (AHA/ERC/Crucea Roșie).
 - **Cursuri esoterice:** rămân conținut educațional/cultural; se arată nivelul de dovezi științifice, fără afirmații medicale.
 - **Servicii terțe care dispar** (Nitter, Jamboard, aplicații retrase): monitorizate prin comparatorul viu și scoase din interfață.
-- **Licențe:** nu încorporăm cod GPL/AGPL în aplicațiile MIT; motoare externe doar aduse de utilizator.
+- **Licențe:** nu încorporăm cod GPL/AGPL în aplicațiile Apache-2.0; motoare externe doar aduse de utilizator.
 - **Traduceri automate:** marcate ca atare până la revizuire nativă.
 - **Dependența de browser:** WebGPU, File System Access și Web Bluetooth diferă între browsere; fiecare funcție documentează platformele.
 

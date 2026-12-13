@@ -4,7 +4,7 @@ Pentru cine scrie o aplicație nouă „fără frontiere” sau o leagă de port
 
 ## 0. Regulile care nu se negociază
 
-1. **Un singur fișier HTML**, funcțional offline (service worker + manifest), licență MIT.
+1. **Un singur fișier HTML**, funcțional offline (service worker + manifest), licență Apache-2.0.
 2. **CSP strict** în `<meta http-equiv="Content-Security-Policy">`: `default-src 'none'`, `connect-src 'none'`, scripturi inline doar cu `'sha256-…'` (fără `unsafe-inline`). Excepțiile (cele trei aplicații AI, LocalMind, AcademiSearch ș.a.) se declară în `fff.config.json` → `cspExceptions`, cu motiv, și apar în `app.json` → `egress`.
 3. **Opt limbi la același nivel**: ro, en, fr, it, es, pt, de, hu. Cele șase traduse automat se marchează ca atare în README și se revizuiesc nativ.
 4. **axe-core: 0 violări** la 360 și 1366 px, temă luminoasă și întunecată, pe pagină și pe dialogul „Transparență”.
