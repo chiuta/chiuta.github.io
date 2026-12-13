@@ -24,6 +24,20 @@ const p = B.parse('{"fff":1,"type":"text/plain","data":{"__proto__":{"x":1},"con
 eq(Object.keys(p.data), ['a'], 'chei periculoase eliminate'); ok(({}).x === undefined, 'fără poluare de prototip');
 let bad = 'ok'; try { await B.fromHash('#fff=z.AAAA'); } catch (e) { bad = 'respins'; } eq(bad, 'respins', 'hash corupt respins');
 
+// 1.8.3: primirea are aceleași limite ca trimiterea; decomprimarea se oprește la 8 MiB (un link mic nu se mai poate umfla la sute de MiB înainte de validare)
+{
+  const zlib = await import('node:zlib');
+  const bomb = (mib) => '#fff=z.' + zlib.deflateRawSync(Buffer.from('{"fff":1,"type":"text/plain","data":"' + 'A'.repeat(mib * 1048576) + '"}'), {level: 9}).toString('base64url');
+  const big = bomb(64), m0 = process.memoryUsage().rss;
+  let r1 = 'acceptat'; try { await B.fromHash(big); } catch (e) { r1 = e.message; }
+  ok(big.length > 24000 && /prea mare/.test(r1) && process.memoryUsage().rss - m0 < 32 * 1048576, 'pachet peste limita de link: respins înainte de decomprimare');
+  const small = bomb(17); let r2 = 'acceptat'; try { await B.fromHash(small); } catch (e) { r2 = e.message; }
+  ok(small.length <= 24000 && /prea mare/.test(r2), 'pachet mic care se umflă peste 8 MiB: oprit la plafon');
+  let r3 = 'ok'; try { await B.fromHash('#fff=z.%%%'); } catch (e) { r3 = 'respins'; } eq(r3, 'respins', 'base64 stricat: promisiune respinsă');
+  const okLink = await B.toLink(B.make({type: 'text/plain', data: 'é'.repeat(200000)}), 'http://x/');
+  eq((await B.fromHash(okLink.slice(okLink.indexOf('#')))).data.length, 200000, 'plic obișnuit comprimat: trece');
+}
+
 // ținte
 const reg = [{slug: 'a', name: 'A', accepts: [], produces: ['citation/csl']}, {slug: 'b', name: 'B', accepts: ['citation/csl']}, {slug: 'c', name: 'C', accepts: ['quiz/undava']}];
 eq(B.targetsFor(env, reg, 'a').map(x => x.slug), ['b'], 'ținte: doar compatibile, fără sine');

@@ -38,6 +38,8 @@ Exemplu:
 
 Nimic nu se importă fără apăsarea explicită a lui „Importă” în banda de confirmare, care arată aplicația emițătoare, titlul, sursa, nivelul de dovezi și dacă plicul e semnat. Un tip pe care aplicația nu-l acceptă primește doar un mesaj („plic invalid sau neacceptat”), fără bandă. Validarea (`FFF.envelope.validate`) rulează înainte de orice afișare.
 
+Din 13 decembrie 2026: la primire, un pachet (`#fff=…`, QR) mai lung de 24 000 de caractere e respins înainte de decomprimare, iar decomprimarea se oprește la 8 MiB (altfel un link mic se putea umfla la sute de MiB înainte de validare); focusul benzii pornește pe «Nu», nu pe «Importă»; câmpurile din plic se afișează scurtate; un plic cu câmp `sig` e descris ca „poartă semnătură (neverificată aici)”, fiindcă banda nu are parola și nu poate verifica nimic (verificarea rămâne `verify()`); importul unui plic `keys/vault` într-un seif încuiat e refuzat până la deblocare (înainte înlocuia seiful existent).
+
 ## 3. Compatibilitate cu `FFF.bridge` (kit)
 
 Aplicațiile cu `FFF.bridge` din registrul kitului (`fff-kit/bridge-adapters/registry.js`) folosesc deja un plic `{fff:1, type, src, title, lang, theme, ts, data}` și prefixul `#fff=`. Ca să nu existe două formate incompatibile, **forma de transport implicită** („compat”) este `fff:1` cu `data` = `payload`, `src` = `app`, `ts` = `created`, la care se adaugă `app`, `created`, `source`, `evidence`, `sig`. Vechiul `FFF.bridge` o citește (verificat în test, într-un `vm`, cu `bridge.js` real); `FFF.envelope.normalize()` primește ambele forme și întoarce forma canonică `fff:2`. Fișierele `.fff.json` salvate de `download()` sunt în forma de transport, deci se pot deschide și în aplicațiile cu bridge vechi.

@@ -396,6 +396,18 @@ console.log('D7: anti-clickjacking cu mesaj tradus');
   const T = await newPage(browser);
   await T.page.goto(app.url); await T.page.waitForTimeout(300);
   check('pagina deschisă direct: fără mesaj, aplicația vizibilă', await T.page.evaluate(() => !document.querySelector('[data-fff-frameguard]') && getComputedStyle(document.documentElement).display !== 'none' && document.getElementById('inc').getBoundingClientRect().width > 0));
+  // 1.8.3: cadru străin ÎNTRE două pagini de aceeași origine (top app.test → mid.test → app.test). `top` e de aceeași origine, deci verificarea veche (doar `top`) nu vedea nimic.
+  {
+    const a = makeApp(FIXTURE), appHtml = fs.readFileSync(a.file, 'utf8');
+    const N = await newPage(browser);
+    await N.ctx.route('http://app.test/**', (r) => r.fulfill({contentType: 'text/html; charset=utf-8', body: /top\.html/.test(r.request().url()) ? '<!doctype html><meta charset=utf-8><title>top</title><body><iframe src="http://mid.test/" style="width:800px;height:560px"></iframe></body>' : appHtml}));
+    await N.ctx.route('http://mid.test/**', (r) => r.fulfill({contentType: 'text/html; charset=utf-8', body: '<!doctype html><meta charset=utf-8><body><iframe src="http://app.test/index.html" style="width:700px;height:500px"></iframe></body>'}));
+    await N.page.goto('http://app.test/top.html'); await N.page.waitForTimeout(1200);
+    const inner = N.page.frames().find((f) => /app\.test\/index\.html/.test(f.url()) && f !== N.page.mainFrame());
+    const st = inner ? await inner.evaluate(() => ({guard: !!document.querySelector('[data-fff-frameguard]'), app: ['h1', '#inc', 'main'].filter((q) => { const e = document.querySelector(q); if (!e) return false; const b = e.getBoundingClientRect(); return getComputedStyle(e).display !== 'none' && b.width > 0 && b.height > 0; })})) : {escaped: /app\.test\/index\.html/.test(N.page.url())};
+    check('cadru străin între două pagini de aceeași origine: aplicația nu rămâne vizibilă în ramă (iese din ramă sau arată mesajul)', st.escaped === true || (st.guard && st.app.length === 0), st);
+    await N.ctx.close();
+  }
 }
 
 console.log('F2: candidate ICE și plafonul lockstep');

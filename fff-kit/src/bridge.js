@@ -31,12 +31,29 @@
     if (typeof CompressionStream === 'undefined') return Promise.resolve('p.' + b64u(raw));
     return pipe(raw, CompressionStream, 'deflate-raw').then(function (z) { return z.length < raw.length ? 'z.' + b64u(z) : 'p.' + b64u(raw); });
   }
+  /* Decomprimare cu plafon (1.8.3): fluxul se citește bucată cu bucată și se oprește la `max` octeți; un pachet de câțiva kB se poate umfla de ~1000 de ori. */
+  function inflate(bytes, max) {
+    var rd = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), parts = [], n = 0;
+    function next() {
+      return rd.read().then(function (r) {
+        if (r.done) { var out = new Uint8Array(n), at = 0; for (var i = 0; i < parts.length; i++) { out.set(parts[i], at); at += parts[i].length; } return out; }
+        n += r.value.length;
+        if (n > max) { try { var c = rd.cancel(); if (c && c.catch) c.catch(function () { /* deja închis */ }); } catch (e) { /* deja închis */ } throw new Error('fff: prea mare'); }
+        parts.push(r.value); return next();
+      });
+    }
+    return next();
+  }
+  /* Primirea aplică aceeași limită ca trimiterea (MAX_LINK caractere), iar textul decomprimat nu poate depăși MAX_FILE. */
   function unpack(s) {
-    var k = s.slice(0, 2), body = unb64u(s.slice(2));
+    s = String(s);
+    if (s.length > MAX_LINK) return Promise.reject(new Error('fff: prea mare'));
+    var k = s.slice(0, 2), body;
+    try { body = unb64u(s.slice(2)); } catch (e) { return Promise.reject(new Error('fff: format')); }
     if (k === 'p.') return Promise.resolve(new TextDecoder().decode(body));
     if (k === 'z.') {
       if (typeof DecompressionStream === 'undefined') return Promise.reject(new Error('fff: no-decompress'));
-      return pipe(body, DecompressionStream, 'deflate-raw').then(function (u) { return new TextDecoder().decode(u); });
+      return inflate(body, MAX_FILE).then(function (u) { return new TextDecoder().decode(u); });
     }
     return Promise.reject(new Error('fff: format'));
   }
@@ -109,14 +126,17 @@
     var b = document.createElement('button'); b.type = 'button'; b.textContent = txt; b.onclick = fn;
     b.style.cssText = 'min-height:44px;min-width:44px;padding:6px 14px;border-radius:6px;border:1px solid #fff8;background:#fff2;color:#fff;font:inherit;cursor:pointer;' + (css || ''); return b;
   }
+  /* text venit din plic, pentru banda de confirmare: doar text, pe un rând, scurtat (un plic ostil nu poate umple ecranul) */
+  function brief(v, n) { v = typeof v === 'string' ? v.replace(/\s+/g, ' ').trim() : ''; return v.length > n ? v.slice(0, n - 1) + '\u2026' : v; }
   function banner(env, onAccept) {
     var d = document.createElement('div'); d.setAttribute('role', 'alertdialog'); d.setAttribute('aria-live', 'assertive');
     d.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:2147483000;background:#1b2a3a;color:#fff;padding:12px 14px;border-radius:10px;font:15px system-ui;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 4px 20px #0008';
     var m = document.createElement('span'); m.style.flex = '1 1 220px';
-    m.textContent = tr('inc', { src: env.src || '?', title: String(env.title || env.type).slice(0, 80) }); d.appendChild(m);
+    m.textContent = tr('inc', { src: brief(env.src, 60) || '?', title: brief(env.title, 80) || brief(env.type, 60) }); d.appendChild(m);
     var ok = btn(tr('ok'), function () { d.remove(); try { var r = onAccept(env); toast(typeof r === 'string' && r ? r : tr('done')); } catch (e) { toast(tr('bad')); } });
-    d.appendChild(ok); d.appendChild(btn(tr('no'), function () { d.remove(); }));
-    document.body.appendChild(d); try { ok.focus(); } catch (e) {} return d;
+    var no = btn(tr('no'), function () { d.remove(); });
+    d.appendChild(ok); d.appendChild(no);
+    document.body.appendChild(d); try { no.focus(); } catch (e) {} return d;   // focusul pornește pe refuz: o tastă apăsată din greșeală nu importă nimic
   }
   function sendMenu(o) {   // {env, registry, selfSlug, anchor}
     var box = document.createElement('div'); box.setAttribute('role', 'menu');

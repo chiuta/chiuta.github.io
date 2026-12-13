@@ -41,7 +41,7 @@
   "noev": "nevaluat",
   "sigOk": "semnătură verificată",
   "sigBad": "semnătură NEvalidă",
-  "sigYes": "semnat",
+  "sigYes": "poartă semnătură (neverificată aici)",
   "sigNone": "nesemnat",
   "source": "Sursa",
   "ask": "Parola semnăturii",
@@ -77,7 +77,7 @@
   "noev": "not rated",
   "sigOk": "signature verified",
   "sigBad": "signature INVALID",
-  "sigYes": "signed",
+  "sigYes": "carries a signature (not verified here)",
   "sigNone": "unsigned",
   "source": "Source",
   "ask": "Signature password",
@@ -113,7 +113,7 @@
   "noev": "non évalué",
   "sigOk": "signature vérifiée",
   "sigBad": "signature INVALIDE",
-  "sigYes": "signé",
+  "sigYes": "porte une signature (non vérifiée ici)",
   "sigNone": "non signé",
   "source": "Source",
   "ask": "Mot de passe de la signature",
@@ -149,7 +149,7 @@
   "noev": "non valutato",
   "sigOk": "firma verificata",
   "sigBad": "firma NON valida",
-  "sigYes": "firmato",
+  "sigYes": "contiene una firma (non verificata qui)",
   "sigNone": "non firmato",
   "source": "Fonte",
   "ask": "Password della firma",
@@ -185,7 +185,7 @@
   "noev": "sin valorar",
   "sigOk": "firma verificada",
   "sigBad": "firma NO válida",
-  "sigYes": "firmado",
+  "sigYes": "lleva firma (no verificada aquí)",
   "sigNone": "sin firmar",
   "source": "Fuente",
   "ask": "Contraseña de la firma",
@@ -221,7 +221,7 @@
   "noev": "não avaliado",
   "sigOk": "assinatura verificada",
   "sigBad": "assinatura INVÁLIDA",
-  "sigYes": "assinado",
+  "sigYes": "tem assinatura (não verificada aqui)",
   "sigNone": "não assinado",
   "source": "Fonte",
   "ask": "Palavra-passe da assinatura",
@@ -257,7 +257,7 @@
   "noev": "nicht bewertet",
   "sigOk": "Signatur geprüft",
   "sigBad": "Signatur UNGÜLTIG",
-  "sigYes": "signiert",
+  "sigYes": "trägt eine Signatur (hier nicht geprüft)",
   "sigNone": "unsigniert",
   "source": "Quelle",
   "ask": "Passwort der Signatur",
@@ -293,7 +293,7 @@
   "noev": "nincs értékelve",
   "sigOk": "aláírás ellenőrizve",
   "sigBad": "az aláírás ÉRVÉNYTELEN",
-  "sigYes": "aláírt",
+  "sigYes": "aláírást tartalmaz (itt nincs ellenőrizve)",
   "sigNone": "aláíratlan",
   "source": "Forrás",
   "ask": "Az aláírás jelszava",
@@ -435,10 +435,27 @@
     if (typeof CompressionStream === 'undefined') return Promise.resolve('p.' + b64u(raw));
     return pipe(raw, CompressionStream, 'deflate-raw').then(function (z) { return z.length < raw.length ? 'z.' + b64u(z) : 'p.' + b64u(raw); });
   }
+  /* Decomprimare cu plafon: fluxul se citește bucată cu bucată și se oprește la `max` octeți (un pachet de câțiva kB se poate umfla de ~1000 de ori). */
+  function inflate(bytes, max) {
+    var rd = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), parts = [], n = 0;
+    function next() {
+      return rd.read().then(function (r) {
+        if (r.done) { var out = new Uint8Array(n), at = 0; for (var i = 0; i < parts.length; i++) { out.set(parts[i], at); at += parts[i].length; } return out; }
+        n += r.value.length;
+        if (n > max) { try { var c = rd.cancel(); if (c && c.catch) c.catch(function () { /* deja închis */ }); } catch (e) { /* deja închis */ } throw err('big', 'pachet prea mare după decomprimare'); }
+        parts.push(r.value); return next();
+      });
+    }
+    return next();
+  }
+  /* Primirea aplică aceeași limită ca trimiterea (MAX_LINK caractere), iar textul decomprimat nu poate depăși MAX_BYTES. */
   function unpack(s) {
-    var k = s.slice(0, 2), body = unb64u(s.slice(2));
+    s = String(s);
+    if (s.length > MAX_LINK) return Promise.reject(err('TOO_BIG', 'pachet prea mare'));
+    var k = s.slice(0, 2), body;
+    try { body = unb64u(s.slice(2)); } catch (e) { return Promise.reject(err('format', 'format necunoscut')); }
     if (k === 'p.') return Promise.resolve(dec.decode(body));
-    if (k === 'z.') { if (typeof DecompressionStream === 'undefined') return Promise.reject(err('nodecomp', 'fără DecompressionStream')); return pipe(body, DecompressionStream, 'deflate-raw').then(function (u) { return dec.decode(u); }); }
+    if (k === 'z.') { if (typeof DecompressionStream === 'undefined') return Promise.reject(err('nodecomp', 'fără DecompressionStream')); return inflate(body, MAX_BYTES).then(function (u) { return dec.decode(u); }); }
     return Promise.reject(err('format', 'format necunoscut'));
   }
   function toLink(env, targetUrl) {
@@ -493,10 +510,12 @@
     d.setAttribute('role', 'status'); doc().body.appendChild(d); setTimeout(function () { d.remove(); }, 3500); return d;
   }
   function btn(txt, fn, css) { var b = node('button', 'min-height:44px;min-width:44px;padding:6px 14px;border-radius:6px;border:1px solid #fff8;background:#fff2;color:#fff;font:inherit;cursor:pointer;' + (css || ''), txt); b.type = 'button'; b.addEventListener('click', fn); return b; }
+  /* Text venit din plic, pentru banda de confirmare: doar text, pe un rând, scurtat (un plic ostil nu poate umple ecranul). */
+  function brief(v, n) { v = typeof v === 'string' ? v.replace(/\s+/g, ' ').trim() : ''; return v.length > n ? v.slice(0, n - 1) + '…' : v; }
   function describe(env) {
     var parts = [], e = env.evidence;
-    parts.push(tr('ev') + ': ' + (e ? e.level + '/4 · ' + tr('ev' + e.level) + (e.note ? ' (' + e.note + ')' : '') : tr('noev')));
-    if (env.source) parts.push(tr('source') + ': ' + (typeof env.source === 'string' ? env.source : (env.source.label || env.source.url || env.source.id || env.source.doi || '')));
+    parts.push(tr('ev') + ': ' + (e ? e.level + '/4 · ' + tr('ev' + e.level) + (e.note ? ' (' + brief(e.note, 120) + ')' : '') : tr('noev')));
+    if (env.source) parts.push(tr('source') + ': ' + brief(typeof env.source === 'string' ? env.source : (env.source.label || env.source.url || env.source.id || env.source.doi || ''), 120));
     parts.push(env.sig ? tr('sigYes') : tr('sigNone'));
     return parts;
   }
@@ -504,11 +523,12 @@
   function banner(env, onAccept) {
     var d = node('div', 'position:fixed;left:8px;right:8px;bottom:8px;z-index:2147483000;background:#1b2a3a;color:#fff;padding:12px 14px;border-radius:10px;font:15px system-ui;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 4px 20px #0007');
     d.setAttribute('role', 'alertdialog'); d.setAttribute('aria-live', 'assertive');
-    var m = node('div', 'flex:1 1 240px'); m.appendChild(node('div', 'font-weight:600', tr('incoming', { src: env.app || '?', title: String(env.title || env.type).slice(0, 80) })));
+    var m = node('div', 'flex:1 1 240px'); m.appendChild(node('div', 'font-weight:600', tr('incoming', { src: brief(env.app, 60) || '?', title: brief(env.title, 80) || brief(env.type, 60) })));
     var meta = node('div', 'font-size:13px;opacity:.85;margin-top:4px', describe(env).join(' · ')); m.appendChild(meta); d.appendChild(m);
     var ok = btn(tr('imp'), function () { d.remove(); Promise.resolve().then(function () { return onAccept(env); }).then(function (r) { toast(typeof r === 'string' && r ? r : tr('done')); }, function () { toast(tr('bad')); }); });
-    d.appendChild(ok); d.appendChild(btn(tr('no'), function () { d.remove(); }));
-    doc().body.appendChild(d); try { ok.focus(); } catch (e) { /* fără focus */ } return d;
+    var no = btn(tr('no'), function () { d.remove(); });
+    d.appendChild(ok); d.appendChild(no);
+    doc().body.appendChild(d); try { no.focus(); } catch (e) { /* fără focus */ } return d;   // focusul pornește pe refuz: o tastă apăsată din greșeală nu importă nimic
   }
   function menu(anchor, items) {
     var box = node('div', 'position:absolute;z-index:2147483000;background:Canvas;color:CanvasText;border:1px solid GrayText;border-radius:8px;padding:6px;min-width:220px;max-width:92vw;box-shadow:0 4px 16px #0004;font:14px system-ui');

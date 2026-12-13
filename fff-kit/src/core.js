@@ -43,8 +43,10 @@
   }
   try {
     if (window.top !== window.self) {
-      var __cross = false;
-      try { void window.top.location.href; } catch (e) { __cross = true; }
+      /* 1.8.3: se verifică FIECARE strămoș, nu doar `top`: un cadru străin aflat între două pagini de aceeași origine
+         (top de aceeași origine → cadru străin → aplicație) rămânea nevăzut. */
+      var __cross = false, __w = window, __n = 0;
+      try { while (__w !== __w.parent && __n++ < 64) { __w = __w.parent; void __w.location.href; } } catch (e) { __cross = true; }
       if (__cross) {
         document.documentElement.style.display = 'none';   // ascuns până când mesajul e gata (nimic din aplicație nu rămâne vizibil)
         try { window.top.location = window.self.location.href; } catch (e2) {}
@@ -96,7 +98,7 @@
       try { if (window.console && console.warn) console.warn('[fff] ' + name + ' indisponibil în acest browser: modificările se păstrează doar până la închiderea paginii'); } catch (e5) { /* ignorat */ }
     });
   })();
-  var KIT_VERSION = '1.8.2';
+  var KIT_VERSION = '1.8.3';
   var F = (window.FFF = window.FFF || {});
   if (F.core && F.core.version) return; // idempotent la dublă încărcare
   var SUP = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'hu', 'de'];

@@ -484,6 +484,9 @@
     }
     function onImport(env) {
       var b = fromEnvelope(env);
+      /* Seif existent, dar încuiat: importul l-ar ÎNLOCUI cu seiful din plic (cheile utilizatorului s-ar pierde, iar în loc ar rămâne chei străine sub o parolă străină).
+         Se cere întâi deblocarea; abia apoi cheile din plic se unesc cu cele existente. */
+      if (blob() && !state.map) return Promise.resolve(tr('stLocked'));
       return new Promise(function (res, rej) {
         var f = node('form', 'fffs-f fffs-ask'), p = field(tr('pwOf'), 'password', 'fffs-pwi', 'current-password'); f.appendChild(p.l);
         var ok = node('button', 'fffs-b', tr('unlock')); ok.type = 'submit'; f.appendChild(ok);

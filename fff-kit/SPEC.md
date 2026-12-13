@@ -1,4 +1,4 @@
-# fff-kit — specificație (kit 1.8.2, 30 noiembrie 2026; secțiunile poartă versiunea în care au apărut)
+# fff-kit — specificație (kit 1.8.3, 13 decembrie 2026; secțiunile poartă versiunea în care au apărut)
 
 Scop: module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build (aplicația rămâne funcțională ca fișier descărcat, offline, fără server). Regula „un singur fișier” NU mai e strictă: sunt permise fișiere auxiliare opționale (manifest, sw.js, icoane, `app.json`, teste, README, capturi), dar `index.html` singur trebuie să rămână complet funcțional offline.
 

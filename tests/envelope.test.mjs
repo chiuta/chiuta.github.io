@@ -72,6 +72,25 @@ console.log('pachet link / BroadcastChannel');
   const err = await E.toLink(big, 'https://x/').then(() => null, (e) => e);
   ok(err && err.code === 'TOO_BIG', 'link prea mare → TOO_BIG (se trece pe fișier)');
   const packed = await E.pack(E.serialize(env)); ok(await E.unpack(packed) === E.serialize(env), 'pack/unpack dus-întors (Unicode)');
+  // audit 2026-12: primirea are aceleași limite ca trimiterea (un link mic nu se poate umfla la sute de MiB înainte de validare)
+  const zlib = await import('node:zlib');
+  const bomb = (mib) => 'z.' + zlib.deflateRawSync(Buffer.from('{"fff":1,"type":"text/plain","data":"' + 'A'.repeat(mib * 1048576) + '"}'), {level: 9}).toString('base64url');
+  const b1 = bomb(64), m0 = process.memoryUsage().rss;
+  const e1 = await E.fromHash('#fff=' + b1).then(() => null, (e) => e);
+  ok(b1.length > E.MAX_LINK && e1 && e1.code === 'TOO_BIG' && process.memoryUsage().rss - m0 < 32 * 1048576, 'pachet peste MAX_LINK respins înainte de decomprimare', e1 && e1.code);
+  const b2 = bomb(17), e2 = await E.unpack(b2).then(() => null, (e) => e);
+  ok(b2.length <= E.MAX_LINK && e2 && e2.code === 'big', 'pachet mic care se decomprimă peste MAX_BYTES: oprit la plafon', e2 && e2.code);
+  ok(await E.unpack('z.!!!').then(() => false, (e) => e.code === 'format'), 'base64 stricat → eroare de format (promisiune respinsă, nu excepție sincronă)');
+  {
+    const vm = await import('node:vm');
+    const ctx = vm.createContext({window: null, document: {}, navigator: {}, console, TextEncoder, TextDecoder, Blob, File, URL, CompressionStream, DecompressionStream, Response, btoa, atob, setTimeout});
+    ctx.window = ctx; ctx.FFF = {t: (m, k) => k, registerI18n() {}, lang: () => 'ro', download() {}};
+    vm.runInContext(fs.readFileSync(path.join(HUB, 'fff-kit', 'src', 'bridge.js'), 'utf8'), ctx);
+    const B = ctx.FFF.bridge;
+    ok(await B.fromHash('#fff=' + b1).then(() => false, () => true) && await B.fromHash('#fff=' + b2).then(() => false, () => true), 'FFF.bridge.fromHash: aceleași două limite');
+    const okLink = await B.toLink(B.make({type: 'text/plain', src: 'x', title: 'T', data: 'é'.repeat(50000)}), 'https://y.example/');
+    ok((await B.fromHash(new URL(okLink).hash)).data.length === 50000, 'FFF.bridge: un plic obișnuit comprimat trece în continuare');
+  }
   const a = E.broadcast('test-fff'), b = E.broadcast('test-fff');
   const got = new Promise((res) => b.onReceive(res));
   a.send(env); const r = await Promise.race([got, new Promise((res) => setTimeout(() => res(null), 3000))]);

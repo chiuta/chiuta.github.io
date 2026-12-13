@@ -1,6 +1,6 @@
 # fff-kit
 
-**Versiune:** 1.8.2 · **Ultima actualizare:** 30 noiembrie 2026
+**Versiune:** 1.8.3 · **Ultima actualizare:** 13 decembrie 2026
 
 Module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build. Aplicația rămâne un fișier care funcționează descărcat, offline, fără server. Nimic din kit nu face cereri de rețea.
 
@@ -106,6 +106,16 @@ LC_ALL=C sed -E 's/data-fff-hash="[0-9a-f]*"/data-fff-hash=""/g; s/"sha256":"[0-
 ```
 
 `sizeBytes` este dimensiunea fișierului final; build-ul găsește prin iterație punctul fix (cifrele lui apar în fișier).
+
+## Novități în 1.8.3 (13 decembrie 2026)
+
+**Corecții de securitate din auditul adversarial din 13 decembrie 2026**. Niciun API nou; modulele afectate: `core`, `bridge`.
+
+* **`FFF.bridge`: primirea are aceleași limite ca trimiterea.** Un link `#fff=z.…` se decomprima integral înainte de orice verificare: un pachet de ~270 000 de caractere se umfla la 200 MiB de text (peste 1 GiB de memorie și zeci de secunde de blocaj, la simpla deschidere a linkului, înaintea benzii de confirmare). Acum pachetul primit e respins dacă depășește limita de trimitere (24 000 de caractere), iar decomprimarea se face pe flux și se oprește la 8 MiB. Test: `test/bridge.test.mjs`.
+* **Banda de confirmare a unui plic primit: focusul inițial e pe refuz.** Banda apare singură la deschiderea unui link, iar focusul era pus pe «Importă»: o apăsare de Enter sau Spațiu făcută din reflex importa conținutul fără niciun clic. Acum focusul pornește pe «Nu»; sursa și titlul din plic se afișează pe un rând, scurtate (60 și 80 de caractere). Test: `tests/envelope-ui.test.mjs` din hub.
+* **Paznicul de încadrare (`core`) verifică fiecare strămoș, nu doar `top`.** Un cadru străin aflat între două pagini de aceeași origine (top de aceeași origine → cadru străin → aplicație) nu era văzut, iar aplicația rămânea vizibilă și folosibilă în ramă. Test: `test/hardening.test.mjs` (D7).
+* Aceleași corecții în `tools/fff-envelope.js` (plus eticheta «semnat» → «poartă semnătură (neverificată aici)»: banda nu poate verifica semnătura fără parolă) și în `tools/fff-seif.js` (importul unui plic `keys/vault` într-un seif încuiat nu mai înlocuiește seiful existent).
+* **După publicare**: paginile aplicațiilor poartă încă 1.8.2 până la reinjectare (`node fff-kit/build.mjs release <dir> --bump patch`, respectiv `node tools/inject-shared.mjs <dir> <slug> --release "…"`); până atunci fluxul `fff-check` raportează «Derivă de kit».
 
 ## Novități în 1.8.2 (30 noiembrie 2026)
 
