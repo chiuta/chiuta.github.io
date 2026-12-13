@@ -299,6 +299,35 @@ await T('catalog: localStorage indisponibil (mod privat / cookie-uri blocate) nu
   await ctx.close();
 });
 
+await T('catalog: banda „Începe de aici” (8 linkuri în ordine, limbă, ascunsă la filtrare, fără carduri noi)', async () => {
+  const KEYS = ['CartaColibri', 'BRAZDA', 'CUANTOR', 'Claritas', 'STRAJA', 'LegatorOCR', 'ETER', 'PULS'];
+  const {ctx, page} = await open('ro');
+  await page.waitForSelector('#start-list a');
+  const info = () => page.evaluate((KEYS) => ({
+    links: [...document.querySelectorAll('#start-list a')].map((a) => ({href: a.getAttribute('href'), name: a.querySelector('.start-name').textContent})),
+    cards: KEYS.map((k) => { const c = document.querySelector('[data-c="apps|' + k + '|title"]').closest('.app-card'); return c.querySelector('.live-link').getAttribute('href'); }),
+    nCards: document.querySelectorAll('#apps-grid .app-card').length, statApps: +document.getElementById('stat-repos').textContent,
+    first: document.getElementById('apps-grid').firstElementChild.id, shown: document.getElementById('start-here').offsetParent !== null,
+  }), KEYS);
+  const a = await info();
+  ok(a.first === 'start-here', 'banda nu e primul copil al #apps-grid');
+  ok(a.links.length === 8, 'linkuri în bandă: ' + a.links.length);
+  ok(JSON.stringify(a.links.map((l) => l.href)) === JSON.stringify(a.cards), 'href-urile benzii nu coincid cu linkurile „Deschide” ale cardurilor, în ordine');
+  ok(a.shown, 'banda trebuie vizibilă fără filtru');
+  const roFirst = a.links[0].name;
+  await page.evaluate(() => { document.querySelector('[data-lang="en"].lang-opt').click(); });
+  await page.waitForFunction((x) => document.querySelector('#start-here .start-title').textContent === 'Start here' && document.querySelector('#start-list a .start-line').textContent.length > 3 && x, roFirst);
+  ok((await page.evaluate(() => document.getElementById('start-here').getAttribute('aria-labelledby'))) === 'start-here-h', 'aria-labelledby lipsește');
+  await page.fill('#q', 'calendar');
+  await page.waitForFunction(() => document.getElementById('start-here').offsetParent === null);
+  await page.fill('#q', '');
+  await page.waitForFunction(() => document.getElementById('start-here').offsetParent !== null);
+  const b = await info();
+  ok(b.nCards === a.nCards && b.statApps === a.statApps, 'numărul de carduri sau contorul de aplicații s-a schimbat');
+  ok(b.links.length === 8, 'după schimbarea limbii nu mai sunt 8 linkuri');
+  await ctx.close();
+});
+
 await T('transparenta.html: 27 de limbi, fără chei/substituenți neinterpolați, fără rețea externă, fără depășire la 360px, idișul de la dreapta la stânga', async () => {
   for (const l of ALL_LANGS) {
     const {ctx, page, errors, external} = await open(l, 'transparenta.html', {viewport: {width: 360, height: 740}});

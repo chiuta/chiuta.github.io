@@ -222,7 +222,9 @@
   "github": "GitHub",
   "live": "Rete",
   "open": "Malfermi",
-  "nativeDemo": "Terminala demonstro"
+  "nativeDemo": "Terminala demonstro",
+  "startHere": "Komencu ĉi tie",
+  "startHereSub": "Ok aplikaĵoj per kiuj vi povas komenci: sen konto, sen telemetrio, ĉiam senpagaj."
  },
  "dateFmt": "{d}-a de {m} {y}",
  "months": [
