@@ -21,7 +21,7 @@
 .fff-dlg p.fff-mut{color:var(--_mut)}
 .fff-dlg .fff-sm{font-size:.85rem}
 .fff-dlg .fff-lead{font-size:1.05rem}
-.fff-dlg .fff-sec{border-top:1px solid var(--_line);padding-top:12px;margin-top:12px}
+.fff-dlg .fff-sec{display:block;border-top:1px solid var(--_line);padding-top:12px;margin-top:12px}
 .fff-dlg .fff-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem;overflow-wrap:break-word;overflow-wrap:anywhere}
 .fff-dlg .fff-break{word-break:break-all}
 .fff-dlg code{background:none;border:0;padding:0;color:inherit}
