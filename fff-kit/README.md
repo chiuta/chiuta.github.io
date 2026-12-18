@@ -1,6 +1,6 @@
 # fff-kit
 
-**Versiune:** 1.8.3 · **Ultima actualizare:** 13 decembrie 2026
+**Versiune:** 1.8.3 (+ modul quality) · **Ultima actualizare:** 13 decembrie 2026
 
 Module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build. Aplicația rămâne un fișier care funcționează descărcat, offline, fără server. Nimic din kit nu face cereri de rețea.
 

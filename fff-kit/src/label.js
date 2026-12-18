@@ -196,6 +196,8 @@
     } else fl.appendChild(h('p', {class: 'fff-mut', text: T('file_nohash')}));
     inner.appendChild(fl);
 
+    if (F.quality && !DISABLED) { var qb = btn(F.t('quality', 'title'), 'fff-btn', function () { api.close(); F.quality.open(); }); inner.appendChild(h('div', {class: 'fff-row'}, qb)); }
+
     /* Copie de siguranță */
     if (F.bundle && !DISABLED) inner.appendChild(backup());
 
