@@ -204,9 +204,9 @@
   // #calitate / #/calitate: aplicațiile cu router propriu pe hash nu trebuie să vadă adresa (ar da „pagină negăsită”).
   // Ascultăm hashchange în faza de captură, înaintea routerului (kitul rulează în <head>, înaintea aplicației): deschidem dialogul,
   // oprim evenimentul pentru ceilalți ascultători și readucem hash-ul precedent prin replaceState (fără hashchange nou). Ruta aplicației rămâne neatinsă.
-  var HASH_RX = /^#\/?calitate$/i, QRY_RX = /(^|[?&])calitate(=1)?(&|$)/;
+  var HASH_RX = /^#\/?calitate$/i, QRY_RX = /(^|[?&])calitate(=[^&]*)?(&|$)/;
   function isQ() { return HASH_RX.test(location.hash || ''); }
-  var prevHash = isQ() ? '' : (location.hash || ''), wantOpen = false;
+  var prevHash = isQ() ? '' : (location.hash || ''), wantOpen = QRY_RX.test(location.search || '');   // ?calitate se reține la încărcare: aplicația își poate rescrie singură query-ul
   function restore(h) { try { history.replaceState(history.state, '', location.pathname + location.search + (h === undefined ? prevHash : h)); } catch (e) { /* ignorat */ } }
   if (!DISABLED) {
     if (isQ()) { wantOpen = true; restore(); }   // încărcare directă pe #calitate: routerul vede adresa curată
@@ -214,7 +214,7 @@
       if (isQ()) { var o = String(ev.oldURL || ''), i = o.indexOf('#'), oh = i < 0 ? '' : o.slice(i); ev.stopImmediatePropagation(); restore(HASH_RX.test(oh) ? prevHash : oh); api.open(); } else prevHash = location.hash || '';
     }, true);
   }
-  function onHash() { if (wantOpen || QRY_RX.test(location.search || '')) { wantOpen = false; api.open(); } }
+  function onHash() { if (wantOpen) { wantOpen = false; api.open(); } }
   F.ready(function () {
     if (DISABLED) return;
     observe();

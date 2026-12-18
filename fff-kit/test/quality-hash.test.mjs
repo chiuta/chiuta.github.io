@@ -29,6 +29,13 @@ const st = (p) => p.evaluate(() => { const d = document.querySelector('dialog.ff
   check('încărcare directă: routerul nu a văzut #calitate', !(await p.evaluate(() => window.__routes)).some((x) => /calitate/i.test(x)), await p.evaluate(() => window.__routes));
   await p.close();
 }
+{
+  const p = await browser.newPage();   // ?calitate rămâne valid chiar dacă aplicația își rescrie query-ul înainte de ready
+  await p.addInitScript(() => { document.addEventListener('DOMContentLoaded', () => history.replaceState(null, '', location.pathname + '?calitate=&v=x')); });
+  await p.goto(app.url + '?calitate'); await p.waitForTimeout(1000);
+  check('?calitate deschide dialogul și după rescrierea query-ului', (await st(p)) > 0);
+  await p.close();
+}
 await browser.close();
 console.log(`quality-hash: ${ok} ok, ${bad} eșuate`);
 process.exit(bad ? 1 : 0);
