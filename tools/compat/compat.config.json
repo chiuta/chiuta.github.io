@@ -33,6 +33,10 @@
     "PELICULA": {
       "syntax": true,
       "because": "pagina de prezentare nu are stratul fff-compat; singurul API fără strat este navigator.clipboard, apelat doar la clic pe butonul „copiază” și învelit în try/catch (site/build.py, linia 197), deci pe browsere vechi se pierde doar copierea, nu pagina"
+    },
+    "CADENTA": {
+      "syntax": true,
+      "because": "pagina nu are stratul fff-compat; ResizeObserver și navigator.share se verifică înainte de folosire, iar navigator.clipboard, StereoPanner și citirea fișierelor JSON au rezervă sau try/catch; Array.flat, String.padStart și Blob.text au fost înlocuite cu cod care merge și pe motoare vechi (verificat în motorul vechi simulat de hub); sunetul live merge și cu webkitAudioContext, dar exportul WAV folosește OfflineAudioContext cu promisiuni, deci aplicația cere oricum un browser modern cu Web Audio"
     }
   },
   "$exceptions": "Excepții per aplicație: «syntax»: true ignoră erorile de sintaxă ale auditului (fals pozitive verificate); «manual»: [tipuri] recunoaște ca rezolvate manual notele codemodului de acest tip; «because» este obligatoriu.",

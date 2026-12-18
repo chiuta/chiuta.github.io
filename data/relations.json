@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "note": "Generat de tools/sync-catalog.mjs din data/catalog-meta.json, data/flows.json și registrul de plicuri; nu se editează de mână. Fiecare relație are cel puțin un motiv verificabil (vezi relationEvidence în tools/catalog-meta-lib.mjs).",
- "count": 817,
+ "count": 827,
  "relations": [
   {
    "a": "AcademiSearch",
@@ -973,6 +973,15 @@
   },
   {
    "a": "ASMR",
+   "b": "CADENTA",
+   "reasons": [
+    "topic:calm",
+    "pair"
+   ],
+   "why": "ambele generează pe loc, în browser, sunete de relaxare și bătăi izocronice sau binaurale, cu fișă de limite; ASMR e un mixer de straturi la alegere, CADENȚA le leagă într-o piesă poliritmică cu ciclu și scene"
+  },
+  {
+   "a": "ASMR",
    "b": "CalmWaves",
    "reasons": [
     "related",
@@ -1217,6 +1226,13 @@
    "b": "BorderlessMelodies",
    "reasons": [
     "related",
+    "topic:calm"
+   ]
+  },
+  {
+   "a": "Aurora",
+   "b": "CADENTA",
+   "reasons": [
     "topic:calm"
    ]
   },
@@ -1506,6 +1522,13 @@
   },
   {
    "a": "BorderlessMelodies",
+   "b": "CADENTA",
+   "reasons": [
+    "topic:calm"
+   ]
+  },
+  {
+   "a": "BorderlessMelodies",
    "b": "CalmWaves",
    "reasons": [
     "related",
@@ -1589,6 +1612,57 @@
     "pair"
    ],
    "why": "aceleași sonde Voyager: discul de aur pe care îl poartă și traiectoria pe care o parcurg"
+  },
+  {
+   "a": "CADENTA",
+   "b": "CalmWaves",
+   "reasons": [
+    "topic:calm"
+   ]
+  },
+  {
+   "a": "CADENTA",
+   "b": "Decibel",
+   "reasons": [
+    "topic:audiolab"
+   ]
+  },
+  {
+   "a": "CADENTA",
+   "b": "ECOGRAMA",
+   "reasons": [
+    "topic:audiolab"
+   ]
+  },
+  {
+   "a": "CADENTA",
+   "b": "ecou-spectral-rs",
+   "reasons": [
+    "topic:audiolab"
+   ]
+  },
+  {
+   "a": "CADENTA",
+   "b": "EcoulSpectral",
+   "reasons": [
+    "topic:audiolab"
+   ]
+  },
+  {
+   "a": "CADENTA",
+   "b": "FrequencyLaboratory",
+   "reasons": [
+    "topic:audiolab"
+   ]
+  },
+  {
+   "a": "CADENTA",
+   "b": "generator-frecvente",
+   "reasons": [
+    "topic:audiolab",
+    "pair"
+   ],
+   "why": "ambele lucrează cu tonuri pure și pulsații pe frecvențe cunoscute: generatorul le dă pe rând, ca instrument de laborator, iar CADENȚA le așază într-o melodie și într-un spectacol cu scene"
   },
   {
    "a": "Cadraj",

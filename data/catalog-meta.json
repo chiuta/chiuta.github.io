@@ -408,7 +408,8 @@
         "ASMR",
         "CalmWaves",
         "Aurora",
-        "BorderlessMelodies"
+        "BorderlessMelodies",
+        "CADENTA"
       ],
       "kw": "relaxare relaxation relax calm somn sleep meditatie meditation ambient muzica music musica sunete sounds respiratie asmr stress"
     },
@@ -430,7 +431,8 @@
         "FrequencyLaboratory",
         "generator-frecvente",
         "ECOGRAMA",
-        "ecou-spectral-rs"
+        "ecou-spectral-rs",
+        "CADENTA"
       ],
       "kw": "audio frecventa frequency frequenza ton tone spectru spectrum zgomot noise decibeli decibel masurare measure hearing auz test sunet sound"
     },
@@ -1527,6 +1529,16 @@
       "LAURI",
       "proiector-fara-frontiere",
       "unealta „Clasă” din LAURI adună de mână măsurătorile unui grup, lucru pe care proiectorul îl face direct de pe telefoane"
+    ],
+    [
+      "CADENTA",
+      "ASMR",
+      "ambele generează pe loc, în browser, sunete de relaxare și bătăi izocronice sau binaurale, cu fișă de limite; ASMR e un mixer de straturi la alegere, CADENȚA le leagă într-o piesă poliritmică cu ciclu și scene"
+    ],
+    [
+      "CADENTA",
+      "generator-frecvente",
+      "ambele lucrează cu tonuri pure și pulsații pe frecvențe cunoscute: generatorul le dă pe rând, ca instrument de laborator, iar CADENȚA le așază într-o melodie și într-un spectacol cu scene"
     ]
   ],
   "apps": {
@@ -7088,6 +7100,46 @@
           "limite": "Az eszközök egyszerűsített oktatási modellek, amelyeket az egyes munkák témája vagy műfaja ihletett. Nem adják vissza a munkákat, amelyeket nem olvastunk el. A 70 eszközből csak 3-at vetettünk össze forrással (konvergenciakritériumok, eljárási határidők, román Braille-írás); egyiket sem ellenőrizte a munka szerzője. Minden eszköz megmutatja a megbízhatósági szintjét. A navigáció, az eszközök nevei és tartalma, a játék és a bemutató 27 nyelven érhető el; csak a használat közben számolt szövegek románok."
         }
       }
+    },
+    "CADENTA": {
+      "coverage": {
+        "langs": [
+          "ro",
+          "en"
+        ],
+        "platform": "web"
+      },
+      "fisa": {
+        "ro": {
+          "limite": "Interfața este disponibilă doar în română și engleză. Frecvențele Solfeggio, 432 Hz, 136,1 Hz (OM) și pulsațiile Schumann, theta, alpha și gamma țin de tradiția de bunăstare și relaxare; efectele terapeutice nu sunt dovedite științific, iar aplicația nu înlocuiește îngrijirea medicală. Pulsațiile ritmice pot să nu se potrivească tuturor (patul de pulsații se poate opri); dacă ai epilepsie, cere sfatul medicului. Sunetul a fost verificat prin măsurători (niveluri, saturație, tăcere) și teste automate în Chrome, nu pe o flotă mare de telefoane reale, iar sincronizarea între telefoane depinde de ceasurile lor, care nu sunt niciodată perfect aliniate. Pagina găzduită nu are service worker: offline funcționează doar fișierul salvat."
+        },
+        "en": {
+          "limite": "The interface is available only in Romanian and English. The Solfeggio frequencies, 432 Hz, 136.1 Hz (OM) and the Schumann, theta, alpha and gamma pulsations belong to the wellness and relaxation tradition; therapeutic effects are not scientifically proven, and the app does not replace medical care. Rhythmic pulsations may not suit everyone (the pulsation bed can be switched off); if you have epilepsy, ask your doctor. The sound was checked by measurements (levels, clipping, silence) and automated tests in Chrome, not on a large fleet of real phones, and synchronisation between phones depends on their clocks, which are never perfectly aligned. The hosted page has no service worker: offline use works only with the saved file."
+        },
+        "fr": {
+          "limite": "L’interface n’existe qu’en roumain et en anglais. Les fréquences Solfeggio, 432 Hz, 136,1 Hz (OM) et les pulsations Schumann, thêta, alpha et gamma relèvent de la tradition du bien-être et de la relaxation ; les effets thérapeutiques ne sont pas prouvés scientifiquement, et l’application ne remplace pas les soins médicaux. Les pulsations rythmiques ne conviennent pas forcément à tout le monde (la couche de pulsations peut être désactivée) ; en cas d’épilepsie, demandez conseil à votre médecin. Le son a été vérifié par des mesures (niveaux, saturation, silence) et des tests automatisés dans Chrome, pas sur une grande flotte de vrais téléphones, et la synchronisation entre téléphones dépend de leurs horloges, qui ne sont jamais parfaitement alignées. La page hébergée n’a pas de service worker : hors ligne, seul le fichier enregistré fonctionne."
+        },
+        "it": {
+          "limite": "L’interfaccia è disponibile solo in rumeno e in inglese. Le frequenze Solfeggio, 432 Hz, 136,1 Hz (OM) e le pulsazioni Schumann, theta, alfa e gamma appartengono alla tradizione del benessere e del rilassamento; gli effetti terapeutici non sono dimostrati scientificamente e l’app non sostituisce le cure mediche. Le pulsazioni ritmiche possono non essere adatte a tutti (lo strato di pulsazioni si può disattivare); in caso di epilessia, chiedi consiglio al medico. Il suono è stato verificato con misurazioni (livelli, saturazione, silenzio) e test automatici in Chrome, non su una grande flotta di telefoni reali, e la sincronizzazione tra telefoni dipende dai loro orologi, che non sono mai perfettamente allineati. La pagina ospitata non ha un service worker: offline funziona solo il file salvato."
+        },
+        "es": {
+          "limite": "La interfaz solo está disponible en rumano e inglés. Las frecuencias Solfeggio, 432 Hz, 136,1 Hz (OM) y las pulsaciones Schumann, theta, alfa y gamma pertenecen a la tradición del bienestar y la relajación; los efectos terapéuticos no están demostrados científicamente y la aplicación no sustituye la atención médica. Las pulsaciones rítmicas pueden no convenir a todas las personas (la capa de pulsaciones se puede desactivar); si tienes epilepsia, consulta con tu médico. El sonido se ha comprobado con mediciones (niveles, saturación, silencio) y pruebas automáticas en Chrome, no en una gran flota de teléfonos reales, y la sincronización entre teléfonos depende de sus relojes, que nunca están perfectamente alineados. La página alojada no tiene service worker: sin conexión solo funciona el archivo guardado."
+        },
+        "pt": {
+          "limite": "A interface está disponível apenas em romeno e inglês. As frequências Solfeggio, 432 Hz, 136,1 Hz (OM) e as pulsações Schumann, teta, alfa e gama pertencem à tradição do bem-estar e do relaxamento; os efeitos terapêuticos não estão cientificamente provados e a aplicação não substitui os cuidados médicos. As pulsações rítmicas podem não convir a todas as pessoas (a camada de pulsações pode ser desligada); se tem epilepsia, peça conselho ao seu médico. O som foi verificado com medições (níveis, saturação, silêncio) e testes automáticos no Chrome, não numa grande frota de telefones reais, e a sincronização entre telefones depende dos seus relógios, que nunca estão perfeitamente alinhados. A página alojada não tem service worker: offline só funciona o ficheiro guardado."
+        },
+        "de": {
+          "limite": "Die Oberfläche gibt es nur auf Rumänisch und Englisch. Die Solfeggio-Frequenzen, 432 Hz, 136,1 Hz (OM) und die Schumann-, Theta-, Alpha- und Gamma-Pulsationen gehören zur Wellness- und Entspannungstradition; therapeutische Wirkungen sind wissenschaftlich nicht belegt, und die App ersetzt keine ärztliche Behandlung. Rhythmische Pulsationen sind nicht für jeden geeignet (die Pulsationsschicht lässt sich abschalten); bei Epilepsie bitte ärztlichen Rat einholen. Der Klang wurde mit Messungen (Pegel, Übersteuerung, Stille) und automatisierten Tests in Chrome geprüft, nicht auf einer großen Flotte echter Telefone, und die Synchronisierung zwischen Telefonen hängt von deren Uhren ab, die nie perfekt abgeglichen sind. Die gehostete Seite hat keinen Service Worker: Offline funktioniert nur die gespeicherte Datei."
+        },
+        "hu": {
+          "limite": "A felület csak románul és angolul érhető el. A Solfeggio-frekvenciák, a 432 Hz, a 136,1 Hz (OM) és a Schumann-, théta-, alfa- és gamma-pulzálások a jóllét és az ellazulás hagyományához tartoznak; a terápiás hatások tudományosan nem bizonyítottak, az alkalmazás nem helyettesíti az orvosi ellátást. A ritmikus pulzálás nem mindenkinek megfelelő (a pulzálási réteg kikapcsolható); epilepszia esetén kérd ki orvosod tanácsát. A hang ellenőrzése mérésekkel (szintek, túlvezérlés, csend) és automatikus Chrome-tesztekkel történt, nem valódi telefonok nagy flottáján, a telefonok közötti szinkronizálás pedig az órájuktól függ, amelyek sosem teljesen pontosak. A tárolt oldalnak nincs service workerje: offline csak a mentett fájl működik."
+        }
+      },
+      "status": "experimental",
+      "evidence": {
+        "level": 0
+      },
+      "health": true
     }
   },
   "dataSources": {

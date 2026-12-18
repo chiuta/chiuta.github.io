@@ -10,12 +10,12 @@
  },
  "kitMinVersion": "1.8.0",
  "summary": {
-  "apps": 198,
+  "apps": 199,
   "ok": 4,
-  "warn": 194,
+  "warn": 195,
   "fail": 0,
   "smoke": {
-   "ok": 187,
+   "ok": 188,
    "warn": 11,
    "fail": 0,
    "missing": 0
@@ -1299,6 +1299,51 @@
     "newErrors": 0,
     "nativeErrors": 0,
     "legacyErrors": 0
+   }
+  },
+  "CADENTA": {
+   "file": "index.html",
+   "status": "warn",
+   "kit": null,
+   "compatLayer": false,
+   "syntaxErrors": [
+    {
+     "line": 0,
+     "msg": "folosește API-uri acoperite doar de fff-compat (ResizeObserver, navigator.clipboard) dar pagina nu are stratul (tools/compat/lower.mjs --write îl adaugă)"
+    }
+   ],
+   "postFloor": {},
+   "apiBeyondFloor": [
+    {
+     "name": "ResizeObserver",
+     "covered": true
+    },
+    {
+     "name": "navigator.clipboard",
+     "covered": true
+    },
+    {
+     "name": "navigator.share",
+     "covered": false
+    }
+   ],
+   "cssBeyondFloor": [
+    ":focus-visible",
+    "aspect-ratio",
+    "gap (flex)",
+    "clamp()/min()/max()",
+    "accent-color",
+    "position: sticky"
+   ],
+   "smoke": {
+    "status": "ok",
+    "newErrors": 0,
+    "nativeErrors": 0,
+    "legacyErrors": 0
+   },
+   "exception": {
+    "syntax": true,
+    "because": "pagina nu are stratul fff-compat; ResizeObserver și navigator.share se verifică înainte de folosire, iar navigator.clipboard, StereoPanner și citirea fișierelor JSON au rezervă sau try/catch; Array.flat, String.padStart și Blob.text au fost înlocuite cu cod care merge și pe motoare vechi (verificat în motorul vechi simulat de hub); sunetul live merge și cu webkitAudioContext, dar exportul WAV folosește OfflineAudioContext cu promisiuni, deci aplicația cere oricum un browser modern cu Web Audio"
    }
   },
   "CLEPSIDRA": {

@@ -412,6 +412,17 @@
    "ext": true
   },
   {
+   "key": "CADENTA",
+   "ver": "2.0.1",
+   "off": "no",
+   "langs": 2,
+   "hosts": 0,
+   "score": null,
+   "hm": null,
+   "l": null,
+   "ext": true
+  },
+  {
    "key": "Cadraj",
    "ver": "2.3.4",
    "off": "part",
@@ -2273,10 +2284,10 @@
   ]
  },
  "health": {
-  "date": "2026-12-12",
-  "apps": 172,
+  "date": "2026-12-19",
+  "apps": 173,
   "relations": {
-   "withRelation": 146,
+   "withRelation": 147,
    "orphans": [
     "ACORDAJ",
     "API-fara-frontiere",
@@ -2305,16 +2316,16 @@
     "VERTIJ",
     "VNTV"
    ],
-   "pairs": 156,
+   "pairs": 158,
    "flows": 4,
    "flowApps": 16
   },
   "coverage": {
    "full8": 169,
-   "partial": 1,
+   "partial": 2,
    "single": 2,
    "native": 28,
-   "avg": 3.96
+   "avg": 3.95
   },
   "score": {
    "measured": 139,
@@ -2337,12 +2348,12 @@
    ]
   },
   "age": {
-   "ref": "2026-12-12",
-   "fresh7": 8,
-   "fresh30": 171,
+   "ref": "2026-12-19",
+   "fresh7": 4,
+   "fresh30": 172,
    "stale30": 1,
    "stale90": 0,
-   "oldest": "OSATURA (32)"
+   "oldest": "OSATURA (39)"
   },
   "sources": {
    "total": 30,
@@ -2357,7 +2368,7 @@
    "healthFile": "2026-12-14"
   },
   "versions": {
-   "cards": 172,
+   "cards": 173,
    "measured": 139,
    "behind": [
     "ACORDAJ",
@@ -2504,6 +2515,7 @@
     "ANTENA",
     "ARBITRU",
     "ASTROLABIU",
+    "CADENTA",
     "COMANDOR",
     "CUANTOR",
     "CUPLAJ",
