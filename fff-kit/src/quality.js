@@ -1,6 +1,6 @@
 /* fff-kit · quality — „Calitate și securitate”: scoruri Lighthouse (declarate la build) + verificări făcute chiar acum, în browserul tău.
  * Model: pagina #/calitate de pe edart.fediverse.ro. Nimic nu pleacă din browser; nu face cereri de rețea.
- * Deschidere: FFF.quality.open() · adresa #calitate sau ?calitate / ?calitate=1 (pentru aplicații cu router propriu pe hash) · butonul din dialogul „Transparență”.
+ * Deschidere: FFF.quality.open() · adresa #calitate (și #/calitate, interceptată înaintea routerului aplicației) sau ?calitate / ?calitate=1 (pentru aplicații cu router propriu pe hash) · butonul din dialogul „Transparență”.
  * Scorurile Lighthouse vin din fff.config.json → "quality": {"scores":{"perf":100,"a11y":100,"bp":100,"seo":100},"date":"AAAA-LL-ZZ","tool":"Lighthouse 12","note":"…"} (ajunge în fff-info). */
 (function () {
   'use strict';
@@ -201,11 +201,23 @@
     rows: function (cb) { cb({perf: perfRows()}); secRows(function (s) { cb({sec: s}); }); }
   };
 
-  function onHash() { if (/^#\/?calitate$/i.test(location.hash || '') || /(^|[?&])calitate(=1)?(&|$)/.test(location.search || '')) api.open(); }
+  // #calitate / #/calitate: aplicațiile cu router propriu pe hash nu trebuie să vadă adresa (ar da „pagină negăsită”).
+  // Ascultăm hashchange în faza de captură, înaintea routerului (kitul rulează în <head>, înaintea aplicației): deschidem dialogul,
+  // oprim evenimentul pentru ceilalți ascultători și readucem hash-ul precedent prin replaceState (fără hashchange nou). Ruta aplicației rămâne neatinsă.
+  var HASH_RX = /^#\/?calitate$/i, QRY_RX = /(^|[?&])calitate(=1)?(&|$)/;
+  function isQ() { return HASH_RX.test(location.hash || ''); }
+  var prevHash = isQ() ? '' : (location.hash || ''), wantOpen = false;
+  function restore(h) { try { history.replaceState(history.state, '', location.pathname + location.search + (h === undefined ? prevHash : h)); } catch (e) { /* ignorat */ } }
+  if (!DISABLED) {
+    if (isQ()) { wantOpen = true; restore(); }   // încărcare directă pe #calitate: routerul vede adresa curată
+    window.addEventListener('hashchange', function (ev) {
+      if (isQ()) { var o = String(ev.oldURL || ''), i = o.indexOf('#'), oh = i < 0 ? '' : o.slice(i); ev.stopImmediatePropagation(); restore(HASH_RX.test(oh) ? prevHash : oh); api.open(); } else prevHash = location.hash || '';
+    }, true);
+  }
+  function onHash() { if (wantOpen || QRY_RX.test(location.search || '')) { wantOpen = false; api.open(); } }
   F.ready(function () {
     if (DISABLED) return;
     observe();
-    window.addEventListener('hashchange', onHash);
     setTimeout(onHash, 0);
   });
   observe();
