@@ -1,0 +1,11 @@
+.calitate-root .qscores{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.8rem;margin:1rem 0}
+.calitate-root .qs{position:relative;text-align:center;padding:.6rem;border:1px solid var(--line,#8886);border-radius:14px;background:var(--card,transparent)}
+.calitate-root .qs svg{width:84px;height:84px;display:block;margin:0 auto}
+.calitate-root .qs b{position:absolute;left:0;right:0;top:calc(.6rem + 30px);font-size:1.5rem;line-height:1.2}
+.calitate-root .qs span{display:block;margin-top:.3rem;font-size:.9rem}
+.calitate-root .qlist{list-style:none;padding:0;display:grid;gap:.5rem}
+.calitate-root .qlist li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem .9rem;border:1px solid var(--line,#8886);border-left:4px solid #8888;border-radius:.6rem}
+.calitate-root .qlist li.ok{border-left-color:#16a34a}.calitate-root .qlist li.no{border-left-color:#dc2626}.calitate-root .qlist li.in{border-left-color:#2563eb}
+.calitate-root .qlist li b{text-align:right;font-weight:600}
+.calitate-root .mut{opacity:.8;font-size:.9rem}
+@media (max-width:600px){.calitate-root .qlist li{flex-direction:column;gap:.2rem}.calitate-root .qlist li b{text-align:left}}
