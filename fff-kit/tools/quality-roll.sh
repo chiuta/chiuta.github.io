@@ -5,7 +5,8 @@ D="$1"; S="$2"; KIT="${KIT:-/home/claude/hub/fff-kit}"; LH="${LH:-/home/claude/l
 M=$(node -e "const m=require('fs').readFileSync('$D/index.html','utf8').match(/fff:kit:start v=1 modules=([^ -]*)/);console.log(m?m[1]:'core,label,bundle')")
 case ",$M," in *,quality,*) ;; *) M="$M,quality";; esac
 node $KIT/build.mjs apply "$D" --slug "$S" --modules "$M" >/dev/null
-P=$((20000+RANDOM%20000)); (cd "$D" && python3 -m http.server $P >/dev/null 2>&1 & echo $! >/tmp/srv$P.pid); sleep 1
+P=$((20000+RANDOM%20000)); (cd "$D" && exec python3 -m http.server $P </dev/null >/dev/null 2>&1 9>&- & echo $! >/tmp/srv$P.pid); sleep 1
+trap 'kill $(cat /tmp/srv$P.pid) 2>/dev/null' EXIT
 CHROME_PATH=/usr/bin/google-chrome node $LH http://localhost:$P/ --chrome-flags="--headless=new --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=/tmp/lh-$S.json --quiet >/dev/null 2>&1 || true
 kill $(cat /tmp/srv$P.pid) 2>/dev/null || true
 node -e "
