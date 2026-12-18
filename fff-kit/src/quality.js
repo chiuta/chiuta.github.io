@@ -1,6 +1,6 @@
 /* fff-kit · quality — „Calitate și securitate”: scoruri Lighthouse (declarate la build) + verificări făcute chiar acum, în browserul tău.
  * Model: pagina #/calitate de pe edart.fediverse.ro. Nimic nu pleacă din browser; nu face cereri de rețea.
- * Deschidere: FFF.quality.open() · adresa #calitate · butonul din dialogul „Transparență”.
+ * Deschidere: FFF.quality.open() · adresa #calitate sau ?calitate / ?calitate=1 (pentru aplicații cu router propriu pe hash) · butonul din dialogul „Transparență”.
  * Scorurile Lighthouse vin din fff.config.json → "quality": {"scores":{"perf":100,"a11y":100,"bp":100,"seo":100},"date":"AAAA-LL-ZZ","tool":"Lighthouse 12","note":"…"} (ajunge în fff-info). */
 (function () {
   'use strict';
@@ -201,7 +201,7 @@
     rows: function (cb) { cb({perf: perfRows()}); secRows(function (s) { cb({sec: s}); }); }
   };
 
-  function onHash() { if (/^#\/?calitate$/i.test(location.hash || '')) api.open(); }
+  function onHash() { if (/^#\/?calitate$/i.test(location.hash || '') || /(^|[?&])calitate(=1)?(&|$)/.test(location.search || '')) api.open(); }
   F.ready(function () {
     if (DISABLED) return;
     observe();
