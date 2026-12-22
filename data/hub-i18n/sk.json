@@ -122,7 +122,7 @@
   "covOnly": "iba {l}",
   "covPart": "{n} z 8 jazykov",
   "covScore": "skóre {n}/4",
-  "statAppsTip": "Aplikácie v jednom súbore: {n} ({l} kariet v zozname + {v} variantov v karte uzla Pozorovateľný vesmír). OSATURA, VERIGA, TEZAUR a LegatorOCR, ktoré nie sú v jednom súbore, sú uvedené osobitne.",
+  "statAppsTip": "Aplikácie v jednom súbore: {n} ({l} kariet v zozname + {v} variantov v karte uzla Pozorovateľný vesmír).",
   "statSecTip": "Sekcií katalógu: {n}, vrátane osobitnej sekcie Rust."
  },
  "CTRL": {

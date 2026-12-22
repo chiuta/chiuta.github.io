@@ -122,7 +122,7 @@
   "covOnly": "yalnızca {l}",
   "covPart": "8 dilden {n}",
   "covScore": "puan {n}/4",
-  "statAppsTip": "Tek dosyalı uygulamalar: {n} (listede {l} kart + Gözlemlenebilir Evren kümesi kartı içinde {v} varyant). Tek dosyalı olmayan OSATURA, VERIGA, TEZAUR ve LegatorOCR ayrı listelenir.",
+  "statAppsTip": "Tek dosyalı uygulamalar: {n} (listede {l} kart + Gözlemlenebilir Evren kümesi kartı içinde {v} varyant).",
   "statSecTip": "{n} katalog bölümü, ayrı Rust bölümü dahil."
  },
  "CTRL": {

@@ -122,7 +122,7 @@
   "covOnly": "samo {l}",
   "covPart": "{n} od 8 jezika",
   "covScore": "ocjena {n}/4",
-  "statAppsTip": "Aplikacije u jednoj datoteci: {n} ({l} kartica na popisu + {v} varijanti unutar kartice čvora „Vidljivi svemir”). OSATURA, VERIGA, TEZAUR i LegatorOCR, koji nisu u jednoj datoteci, navedeni su zasebno.",
+  "statAppsTip": "Aplikacije u jednoj datoteci: {n} ({l} kartica na popisu + {v} varijanti unutar kartice čvora „Vidljivi svemir”).",
   "statSecTip": "Odjeljaka kataloga: {n}, uključujući zaseban odjeljak Rust."
  },
  "CTRL": {

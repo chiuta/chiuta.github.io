@@ -122,7 +122,7 @@
   "covOnly": "vetëm {l}",
   "covPart": "{n} nga 8 gjuhë",
   "covScore": "pikët {n}/4",
-  "statAppsTip": "Aplikacione me një skedar: {n} ({l} karta në listë + {v} variante brenda kartës së nyjës Universi i Vëzhgueshëm). OSATURA, VERIGA, TEZAUR dhe LegatorOCR, që nuk janë me një skedar, rendisen veçmas.",
+  "statAppsTip": "Aplikacione me një skedar: {n} ({l} karta në listë + {v} variante brenda kartës së nyjës Universi i Vëzhgueshëm).",
   "statSecTip": "{n} seksione të katalogut, përfshirë seksionin e veçantë Rust."
  },
  "CTRL": {

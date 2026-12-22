@@ -1,6 +1,6 @@
 {
-  "version": "3.2.4",
-  "updated": "2026-11-30",
+  "version": "3.2.6",
+  "updated": "2026-12-13",
   "egress": [],
   "features": {
     "i18n": [
@@ -14,7 +14,7 @@
       "de"
     ],
     "pwa": {
-      "serviceWorker": false
+      "serviceWorker": true
     }
   }
 }

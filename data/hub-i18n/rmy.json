@@ -122,7 +122,7 @@
   "covOnly": "numa {l}",
   "covPart": "{n} anda 8 čhiba",
   "covScore": "nota {n}/4",
-  "statAppsTip": "Aplikaciji ande jekh fajlo: {n} ({l} kartiji ande lista + {v} variantura andi karta e nodoski O Observabilo Univerzo). OSATURA, VERIGA, TEZAUR thaj LegatorOCR, save na si ande jekh fajlo, si pisime avrijal.",
+  "statAppsTip": "Aplikaciji ande jekh fajlo: {n} ({l} kartiji ande lista + {v} variantura andi karta e nodoski O Observabilo Univerzo).",
   "statSecTip": "{n} kotora e katalogoske, so ande lende si o avrijal kotor Rust."
  },
  "CTRL": {

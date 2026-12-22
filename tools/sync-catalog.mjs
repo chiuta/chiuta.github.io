@@ -195,7 +195,8 @@ if (latest) {
 }
 const nCards = keys.length;
 const nSections = (html.match(/<div class="sec-head/g) || []).length;
-const cnt = counts(meta, keys, nSections);
+const nativeKeys = new Set(html.split('<div class="app-card"').slice(1).filter((p) => / data-plat="native"/.test(p.slice(0, p.indexOf('>')))).map((p) => (p.match(/data-c="apps\|([^|"]+)\|title"/) || [])[1]));
+const cnt = counts(meta, keys, nSections, nativeKeys);
 problems.push(...validateMeta(meta, keys, bySection));
 const FLOWS = loadFlows(HUB);
 problems.push(...validateFlows(FLOWS, keys));
@@ -226,7 +227,21 @@ html = html.replace(/(id="stat-sections">)\d+(<)/, (m, a, b) => { if (m !== `${a
   if (!re.test(html)) problems.push('index.html nu are blocul #catalog-meta');
   else html = html.replace(re, (m) => { if (m !== block) changes.push('catalog-meta încorporat actualizat'); return block; });
 }
-for (const m of html.matchAll(/(\d+) free, open, single-file HTML tools/g)) if (+m[1] !== nCards) warn(`meta description spune ${m[1]} unelte, catalogul are ${nCards}`);
+// Cifrele scrise în <meta name="description"> și în manifest vin din același contor; og:updated_time urmează cea mai nouă dată din carduri.
+const setCounts = (t) => t.replace(/\d+( free, open,? single-file)/g, `${cnt.singleFile}$1`).replace(/plus \d+ installable programs/g, `plus ${cnt.installable} installable programs`);
+{ const h2 = setCounts(html).replace(/(<meta property="og:updated_time" content=")[^"]*(")/, (m, a, b) => latest ? `${a}${latest}${b}` : m); if (h2 !== html) changes.push('cifre din descriere / og:updated_time'); html = h2; }
+{ const mp = path.join(HUB, 'manifest.webmanifest'); if (fs.existsSync(mp)) { const cur = read(mp), next = setCounts(cur); if (cur !== next) { changes.push('manifest: cifra aplicațiilor'); if (!opt.check) fs.writeFileSync(mp, next); } } }
+// Filmulețele demo existente pe disc: pagina nu cere fișiere care lipsesc.
+{
+  const has = (k, ...p) => fs.existsSync(path.join(HUB, 'demo', k, ...p));
+  const obj = (list) => `{${list.map((k) => `'${k}':1`).join(',')}}`;
+  const want = `var NODEMO=${obj(keys.filter((k) => !has(k)))}, NOLOC=${obj(keys.filter((k) => has(k) && !has(k, 'loc')))};`;
+  const still = `STILL=${obj(keys.filter((k) => has(k) && !has(k, 'video.mp4')))}`;   // doar imagine: fără redare, fără fereastră video
+  html = html.replace(/STILL=\{[^}]*\}/, (m) => { if (m !== still) changes.push('lista demo-urilor doar cu imagine'); return still; });
+  const re = /var NODEMO=\{[^}]*\}, NOLOC=\{[^}]*\};/;
+  if (!re.test(html)) problems.push('index.html nu are lista NODEMO/NOLOC');
+  else html = html.replace(re, (m) => { if (m !== want) changes.push('lista filmulețelor demo'); return want; });
+}
 
 /* ---- CSP + sw.js ---- */
 html = recomputeCspHashes(html).html;

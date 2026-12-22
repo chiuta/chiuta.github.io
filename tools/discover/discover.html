@@ -1,31 +1,31 @@
 <section class="disc" id="discover" aria-labelledby="disc-h">
       <h2 class="apps-title" id="disc-h" data-d="title">Find your way</h2>
-      <p class="disc-lead" data-d="lead"></p>
+      <p class="disc-lead" data-d="lead">Not sure which app you need? Describe your task, explore how the apps connect, or check a file. Everything runs on this page, offline.</p>
       <form class="ask" id="ask-form" role="search" aria-labelledby="ask-lbl" autocomplete="off">
-        <label for="ask-q" id="ask-lbl" data-d="askLbl"></label>
-        <div class="ask-row"><input id="ask-q" type="text" enterkeyhint="go" spellcheck="false" data-dp="askPh" aria-describedby="ask-hint"><button type="submit" class="disc-btn pri" id="ask-go" data-d="askGo"></button></div>
-        <p class="disc-small" id="ask-hint" data-d="askHint"></p>
-        <div class="ask-ex" role="group" aria-labelledby="ask-try"><span id="ask-try" data-d="askTry"></span><button type="button" class="rel-chip" data-ex="ex1"></button><button type="button" class="rel-chip" data-ex="ex2"></button><button type="button" class="rel-chip" data-ex="ex3"></button></div>
+        <label for="ask-q" id="ask-lbl" data-d="askLbl">What do you need to do?</label>
+        <div class="ask-row"><input id="ask-q" type="text" enterkeyhint="go" spellcheck="false" data-dp="askPh" placeholder="e.g. check if a photo is authentic and remove its metadata" aria-describedby="ask-hint"><button type="submit" class="disc-btn pri" id="ask-go" data-d="askGo">Suggest apps</button></div>
+        <p class="disc-small" id="ask-hint" data-d="askHint">Local keyword rules only: your words never leave this page.</p>
+        <div class="ask-ex" role="group" aria-labelledby="ask-try"><span id="ask-try" data-d="askTry">Try:</span><button type="button" class="rel-chip" data-ex="ex1">translate a text and listen to it</button><button type="button" class="rel-chip" data-ex="ex2">prepare for the amateur radio exam</button><button type="button" class="rel-chip" data-ex="ex3">find broken links on my website</button></div>
       </form>
       <div class="ask-out" id="ask-out" role="region" aria-live="polite" aria-labelledby="ask-lbl"></div>
       <div class="disc-actions">
-        <button type="button" class="disc-btn" id="cs-open" aria-haspopup="dialog" data-d="csOpen"></button>
+        <button type="button" class="disc-btn" id="cs-open" aria-haspopup="dialog" data-d="csOpen">Constellation of apps</button>
       </div>
-      <details class="disc-panel" id="au-panel"><summary data-d="auTitle"></summary>
+      <details class="disc-panel" id="au-panel"><summary data-d="auTitle">Auditor: can I trust this file?</summary>
         <div class="disc-body">
-          <p data-d="auLead"></p>
-          <div class="au-drop" id="au-drop"><input type="file" id="au-file" class="vh"><label for="au-file" class="disc-btn pri" data-d="auPick"></label> <span class="disc-small" data-d="auDrop"></span></div>
+          <p data-d="auLead">Choose or drop a file. It is read in this browser tab only; nothing is uploaded or stored. A quick triage looks for what Proveniență (content credentials), Curățitor (hidden metadata) and Surveyor (links) examine in depth.</p>
+          <div class="au-drop" id="au-drop"><input type="file" id="au-file" class="vh"><label for="au-file" class="disc-btn pri" data-d="auPick">Choose a file</label> <span class="disc-small" data-d="auDrop">or drop it here</span></div>
           <div id="au-out" class="au-out" role="region" aria-live="polite" tabindex="-1"></div>
         </div>
       </details>
-      <details class="disc-panel" id="ld-panel"><summary data-d="ldTitle"></summary>
+      <details class="disc-panel" id="ld-panel"><summary data-d="ldTitle">Search inside my own files</summary>
         <div class="disc-body">
-          <p data-d="ldLead"></p>
-          <p class="disc-small" data-d="ldLimit"></p>
-          <div class="ld-row"><label class="ld-consent"><input type="checkbox" id="ld-ok"> <span data-d="ldConsent"></span></label></div>
-          <div class="ld-row"><input type="file" id="ld-file" class="vh" multiple accept=".json,.csv,.tsv,.txt,.md,.gpx,.ics,.fff,.geojson"><label for="ld-file" class="disc-btn pri" data-d="ldPick"></label> <button type="button" class="disc-btn" id="ld-clear" data-d="ldClear"></button></div>
+          <p data-d="ldLead">Pick files exported from the apps (.fff.json, CSV, text, Markdown, GPX, ICS). They are indexed in memory only and disappear when you close or clear.</p>
+          <p class="disc-small" data-d="ldLimit">Limit: each app keeps its data in its own browser storage on a different site, which this page cannot read. Export from the app and pick the file here.</p>
+          <div class="ld-row"><label class="ld-consent"><input type="checkbox" id="ld-ok"> <span data-d="ldConsent">I choose these files myself; they may be read in memory, never stored or sent.</span></label></div>
+          <div class="ld-row"><input type="file" id="ld-file" class="vh" multiple accept=".json,.csv,.tsv,.txt,.md,.gpx,.ics,.fff,.geojson"><label for="ld-file" class="disc-btn pri" data-d="ldPick">Choose files</label> <button type="button" class="disc-btn" id="ld-clear" data-d="ldClear">Forget files</button></div>
           <p class="disc-small" id="ld-status" role="status"></p>
-          <label for="ld-q" data-d="ldQ" class="disc-small"></label>
+          <label for="ld-q" data-d="ldQ" class="disc-small">Search in the chosen files</label>
           <input type="search" id="ld-q" class="ld-q" spellcheck="false" autocomplete="off">
           <ul class="ld-res" id="ld-res"></ul>
         </div>

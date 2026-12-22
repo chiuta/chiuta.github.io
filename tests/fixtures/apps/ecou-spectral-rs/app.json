@@ -3,7 +3,16 @@
   "updated": "2026-11-22",
   "egress": [],
   "features": {
-    "i18n": [],
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
     "pwa": {
       "serviceWorker": false
     }

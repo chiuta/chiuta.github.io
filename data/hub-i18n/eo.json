@@ -122,7 +122,7 @@
   "covOnly": "nur {l}",
   "covPart": "{n} el 8 lingvoj",
   "covScore": "poentaro {n}/4",
-  "statAppsTip": "Unudosieraj aplikaĵoj: {n} ({l} kartoj en la listo + {v} variantoj en la karto de la nodo Observebla Universo). OSATURA, VERIGA, TEZAUR kaj LegatorOCR, kiuj ne estas unudosieraj, estas listigitaj aparte.",
+  "statAppsTip": "Unudosieraj aplikaĵoj: {n} ({l} kartoj en la listo + {v} variantoj en la karto de la nodo Observebla Universo).",
   "statSecTip": "{n} katalogaj sekcioj, inkluzive de la aparta sekcio Rust."
  },
  "CTRL": {

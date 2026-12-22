@@ -122,7 +122,7 @@
   "covOnly": "tylko {l}",
   "covPart": "{n} z 8 języków",
   "covScore": "ocena {n}/4",
-  "statAppsTip": "Aplikacje jednoplikowe: {n} ({l} kart na liście + {v} wariantów wewnątrz karty węzła Obserwowalny Wszechświat). OSATURA, VERIGA, TEZAUR i LegatorOCR, które nie są jednoplikowe, wymienione są osobno.",
+  "statAppsTip": "Aplikacje jednoplikowe: {n} ({l} kart na liście + {v} wariantów wewnątrz karty węzła Obserwowalny Wszechświat).",
   "statSecTip": "Sekcji katalogu: {n}, w tym osobna sekcja Rust."
  },
  "CTRL": {

@@ -84,12 +84,12 @@ export function variantOf(meta) {
 /** Scor de acoperire 0–4 din numărul de limbi (din cele 8). */
 export function coverageScore(n) { return n >= 8 ? 4 : n >= 4 ? 3 : n >= 2 ? 2 : n >= 1 ? 1 : 0; }
 
-/** Contoare derivate din lista reală de carduri (chei). */
-export function counts(meta, keys, sections) {
+/** Contoare derivate din lista reală de carduri (chei). „single-file” = carduri web (un singur fișier HTML); „installable” = data-plat="native" (Rust, Android, extensii). */
+export function counts(meta, keys, sections, nativeKeys) {
   const vo = variantOf(meta);
-  const engines = keys.filter((k) => meta.kinds[k] === 'engine').length;
-  const variants = keys.filter((k) => vo[k]).length;
-  return {singleFile: keys.length - engines, listed: keys.length - variants - engines, variants, engines, sections};
+  const web = keys.filter((k) => !nativeKeys.has(k));
+  const variants = web.filter((k) => vo[k]).length;
+  return {singleFile: web.length, listed: web.length - variants, variants, installable: keys.length - web.length, sections};
 }
 
 /** Verificări de coerență ale metadatelor față de lista de carduri. Returnează mesaje de problemă. */

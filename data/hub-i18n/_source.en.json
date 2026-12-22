@@ -122,7 +122,7 @@
   "covOnly": "{l} only",
   "covPart": "{n} of 8 languages",
   "covScore": "score {n}/4",
-  "statAppsTip": "Single-file apps: {n} ({l} cards in the list + {v} variants inside the Observable Universe hub card). OSATURA, VERIGA, TEZAUR and LegatorOCR, which are not single-file, are listed separately.",
+  "statAppsTip": "Single-file apps: {n} ({l} cards in the list + {v} variants inside the Observable Universe hub card).",
   "statSecTip": "{n} catalog sections, including the separate Rust section."
  },
  "CTRL": {

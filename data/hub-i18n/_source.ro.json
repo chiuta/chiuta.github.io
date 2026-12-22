@@ -122,7 +122,7 @@
   "covOnly": "doar {l}",
   "covPart": "{n} din 8 limbi",
   "covScore": "scor {n}/4",
-  "statAppsTip": "Aplicații single-file: {n} ({l} fișe în listă + {v} variante în fișa hub-ului Universul Observabil). OSATURA, VERIGA, TEZAUR și LegatorOCR, care nu sunt single-file, sunt listate separat.",
+  "statAppsTip": "Aplicații single-file: {n} ({l} fișe în listă + {v} variante în fișa hub-ului Universul Observabil).",
   "statSecTip": "{n} secțiuni de catalog, inclusiv secțiunea separată Rust."
  },
  "CTRL": {

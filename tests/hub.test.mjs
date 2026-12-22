@@ -140,7 +140,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
     let prev = os.previousElementSibling; while (prev && !prev.classList.contains('sec-head')) prev = prev.previousElementSibling;
     const uo = all.find((c) => key(c) === 'Universul-Observabil');
     return {
-      nAll: all.length, nLive: live.length, nEngines: Object.values(meta.kinds).filter((k) => k === 'engine').length,
+      nAll: all.length, nLive: live.length, nNative: all.filter((c) => c.dataset.plat === 'native').length,
       statApps: +document.getElementById('stat-repos').textContent, statSec: +document.getElementById('stat-sections').textContent,
       nSec: document.querySelectorAll('#apps-grid .sec-head').length,
       variantsVisible: all.filter((c) => c.hasAttribute('data-variant-of') && c.offsetParent !== null).length,
@@ -158,7 +158,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
       verText: live.map((c) => c.querySelector('.card-ver').textContent).filter((x) => /2026-10-26/.test(x)).length,
     };
   });
-  ok(info.nAll - info.nEngines === info.statApps, `contor aplicații ${info.statApps} ≠ carduri single-file ${info.nAll - info.nEngines}`);
+  ok(info.nAll - info.nNative === info.statApps, `contor aplicații ${info.statApps} ≠ carduri single-file ${info.nAll - info.nNative}`);
   ok(info.statSec === info.nSec, `contor secțiuni ${info.statSec} ≠ ${info.nSec}`);
   // cifrele din README (ro + en) și din <meta name="description"> sunt scrise de mână: trebuie să rămână egale cu contorul din pagină (a derivat de la 151 la 152 fără să observe nimeni)
   {
@@ -167,7 +167,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
     const num = (re, s) => +((s.match(re) || [])[1]);
     const got = {ro: num(/\*\*(\d+) de aplicații single-file\*\*/, readme), en: num(/a hub for (\d+) single-file/, readme), meta: num(/: (\d+) free, open single-file/, desc)};
     ok(got.ro === info.statApps && got.en === info.statApps && got.meta === info.statApps, `cifra aplicațiilor single-file din README (ro ${got.ro}, en ${got.en}) sau din meta description (${got.meta}) ≠ contorul din pagină (${info.statApps})`);
-    ok(readme.includes(`și ${info.nEngines} programe native`) && readme.includes(`plus ${info.nEngines} native programs`) && desc.includes(`plus ${info.nEngines} native programs`), `numărul de programe native (${info.nEngines}) nu e scris la fel în README și în meta description`);
+    ok(readme.includes(`și ${info.nNative} de programe instalabile`) && readme.includes(`plus ${info.nNative} installable programs`) && desc.includes(`plus ${info.nNative} installable programs`), `numărul de programe instalabile (${info.nNative}) nu e scris la fel în README și în meta description`);
   }
   ok(info.variantsVisible === 0 && info.nAll - info.nLive === 3, 'variantele Universului Observabil trebuie ascunse (3)');
   ok(info.noBadges.length === 0, 'fără insigne/fișă: ' + info.noBadges.join(', '));

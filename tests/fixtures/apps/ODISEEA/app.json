@@ -1,9 +1,27 @@
 {
   "version": "1.1",
   "updated": "2026-11-22",
-  "egress": [],
+  "egress": [
+    {
+      "host": "https:(orice gazdă)",
+      "via": [
+        "csp:connect-src",
+        "csp:img-src",
+        "csp:media-src"
+      ]
+    }
+  ],
   "features": {
-    "i18n": [],
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
     "pwa": {
       "serviceWorker": false
     }

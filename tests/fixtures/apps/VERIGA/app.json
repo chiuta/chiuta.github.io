@@ -1,0 +1,18 @@
+{
+  "version": "",
+  "updated": "2026-11-22",
+  "egress": [],
+  "features": {
+    "i18n": [
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
+    "pwa": {
+      "serviceWorker": false
+    }
+  }
+}

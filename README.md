@@ -1,8 +1,8 @@
 # chiuta.ro: hubul aplicațiilor „fără frontiere”
 
-Hubul adună **169 de aplicații single-file** (pagini HTML unice, în mare parte offline) și 4 programe native (OSATURA, VERIGA, TEZAUR, LegatorOCR), kitul lor comun `fff-kit`, plicul `.fff.json` prin care își dau rezultate fără server, și uneltele care țin totul onest: catalogul, auditul, sănătatea surselor. Fără cont, fără telemetrie, fără reclame; licență Apache-2.0; interfață în 8 limbi (ro, en, fr, it, es, pt, de, hu).
+Hubul adună **145 de aplicații single-file** (pagini HTML unice, în mare parte offline) și 28 de programe instalabile (Rust, Android, extensii de browser), kitul lor comun `fff-kit`, plicul `.fff.json` prin care își dau rezultate fără server, și uneltele care țin totul onest: catalogul, auditul, sănătatea surselor. Fără cont, fără telemetrie, fără reclame; licență Apache-2.0; interfață în 8 limbi (ro, en, fr, it, es, pt, de, hu).
 
-*English in short:* a hub for 169 single-file, trade-free apps (one HTML file each, mostly offline) plus 4 native programs, their shared kit (`fff-kit`), the `.fff.json` envelope that lets them pass results to each other without a server, and the tooling that keeps the portfolio honest (catalog sync, a reproducible measured audit, source-health monitoring). Everything is in Romanian-first documentation; the UI of each app is in 8 languages.
+*English in short:* a hub for 145 single-file, trade-free apps (one HTML file each, mostly offline) plus 28 installable programs, their shared kit (`fff-kit`), the `.fff.json` envelope that lets them pass results to each other without a server, and the tooling that keeps the portfolio honest (catalog sync, a reproducible measured audit, source-health monitoring). Everything is in Romanian-first documentation; the UI of each app is in 8 languages.
 
 ## Ce găsești aici
 

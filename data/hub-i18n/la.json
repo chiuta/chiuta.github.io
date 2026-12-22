@@ -122,7 +122,7 @@
   "covOnly": "solum {l}",
   "covPart": "{n} ex 8 linguis",
   "covScore": "puncta {n}/4",
-  "statAppsTip": "Applicationes fasciculi unici: {n} ({l} chartae in indice + {v} variantes intra chartam centri Universi Observabilis). OSATURA, VERIGA, TEZAUR et LegatorOCR, quae fasciculi unici non sunt, separatim recensentur.",
+  "statAppsTip": "Applicationes fasciculi unici: {n} ({l} chartae in indice + {v} variantes intra chartam centri Universi Observabilis).",
   "statSecTip": "{n} sectiones catalogi, sectione Rust separata inclusa."
  },
  "CTRL": {
