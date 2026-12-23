@@ -237,5 +237,12 @@ console.log('versionFiles (fff.config.json): ștampile de versiune în alte fiș
   check('ștampile care nu mai conțin versiunea veche: avertisment, nu eroare', miss.ok && miss.warnings.some((x) => /versionFiles/.test(x)), miss.warnings);
 }
 
+{ // --slug care diferă doar prin majuscule (ex. numele depozitului) nu mută prefixul cheilor din stocare
+  const d = synth(tmp(), 'cazslug');
+  applyKit(d, {slug: 'CazSlug'}); runInfo(d, {slug: 'CazSlug'});
+  const r = releaseApp(d, {slug: 'CazSlug', bump: 'none', lax: true, tests: false});
+  check('slugul existent își păstrează literele', r.slug === 'cazslug' && meta(rf(d, 'index.html'), 'fff-app') === 'cazslug', [r.slug, r.errors]);
+}
+
 console.log(`release: ${pass} ok, ${fail} eșuate`);
 process.exit(fail ? 1 : 0);

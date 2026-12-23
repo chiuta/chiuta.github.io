@@ -179,11 +179,17 @@ function readConfig(dir) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { throw new Error(`fff.config.json invalid: ${e.message}`); }
 }
 
+/* Slugul dă prefixul cheilor din stocare: un --slug care diferă doar prin majuscule de cel din pagină (ex. numele depozitului) nu îl schimbă. */
+export function keepSlug(given, current) {
+  const g = String(given || '').trim(), c = String(current || '').trim();
+  return c && (!g || g.toLowerCase() === c.toLowerCase()) ? c : g;
+}
+
 function applyKit(dirArg, opt) {
   const {file, dir} = resolveTarget(dirArg);
   let html = readHtml(file);
   const cfg = readConfig(dir);
-  const slug = (opt.slug || metaContent(html, 'fff-app') || cfg.slug || '').trim();
+  const slug = (keepSlug(opt.slug, metaContent(html, 'fff-app')) || cfg.slug || '').trim();
   if (!slug) throw new Error('lipsește --slug');
   if (!/^[a-z0-9][a-z0-9._-]*$/i.test(slug)) throw new Error(`slug invalid: ${slug}`);
   const modules = (opt.modules || currentModules(html).join(',') || 'core,label,bundle').split(',').map((s) => s.trim()).filter(Boolean);
@@ -572,7 +578,7 @@ function computeInfo(html, dir, slug, extra) {
 function runInfo(dirArg, opt = {}, extra = {}) {
   const {file, dir} = resolveTarget(dirArg);
   let html = readHtml(file).replace(INFO_RE, '');
-  const slug = (opt.slug || metaContent(html, 'fff-app') || readConfig(dir).slug || path.basename(dir).toLowerCase()).trim();
+  const slug = (keepSlug(opt.slug, metaContent(html, 'fff-app')) || readConfig(dir).slug || path.basename(dir).toLowerCase()).trim();
   const info = computeInfo(html, dir, slug, extra);
   // atributul data-fff-hash pe <html>
   const hm = html.match(/<html\b([^>]*)>/i);

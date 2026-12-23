@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
-import {applyKit, checkKit, runInfo, kitVersion, ORDER} from '../build.mjs';
+import {applyKit, keepSlug, checkKit, runInfo, kitVersion, ORDER} from '../build.mjs';
 import {recomputeCspHashes} from './csp.mjs';
 
 const BLOCK_RE = /\n<!--fff:kit:start[^>]*-->[\s\S]*?<!--fff:kit:end-->/;
@@ -215,7 +215,7 @@ export function releaseApp(dirArg, opt = {}) {
 
     /* --- identitate: slug, module, disable (se păstrează) --- */
     const hadKit = BLOCK_RE.test(html);
-    const slug = (opt.slug || meta(html, 'fff-app') || '').trim();
+    const slug = keepSlug(opt.slug, meta(html, 'fff-app')).trim();
     const curMods = ((html.match(/<!--fff:kit:start[^>]*\bmodules=([a-z0-9,]+(?:-[a-z0-9,]+)*)/) || [])[1] || '').split(',').filter(Boolean);
     if (!hadKit && !slug) throw new Error('aplicația nu are kit și lipsește --slug');
     let mods = opt.modules ? String(opt.modules).split(',').map((s) => s.trim()).filter(Boolean) : (curMods.length ? curMods : ['core', 'label', 'bundle']);
