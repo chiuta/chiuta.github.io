@@ -19,12 +19,69 @@
       try {
         var rq = indexedDB.open(dbName, 1);
         rq.onupgradeneeded = function () { rq.result.createObjectStore('s', {keyPath: 'id', autoIncrement: true}); };
-        rq.onsuccess = function () { res(rq.result); };
+        rq.onsuccess = function () { var d = rq.result; copyLegacy(d).then(function () { res(d); }, function () { res(d); }); };
         rq.onerror = function () { res(null); };
         rq.onblocked = function () { res(null); };
       } catch (e) { res(null); }
     });
     return dbP;
+  }
+  /* Slugul cu majuscule (18–23 decembrie 2026) a ținut istoricul în „fffhist.Slug”. Instantaneele se COPIAZĂ în baza curentă, cu cheile aduse la
+   * slugul curent; baza veche nu se șterge și nimic existent nu se suprascrie. Deschiderea unei baze inexistente e anulată, deci nu se creează. */
+  function legacyName() {
+    var c = F.bundle && F.bundle.legacySlug && F.app && F.bundle.legacySlug(F.app.slug);
+    return c ? {slug: c, db: 'fffhist.' + c} : null;
+  }
+  function openLegacy(name) {
+    return new Promise(function (res) {
+      try {
+        var rq = indexedDB.open(name);
+        rq.onupgradeneeded = function () { rq.transaction.abort(); };
+        rq.onsuccess = function () { var d = rq.result; if (d.objectStoreNames.contains('s')) res(d); else { d.close(); res(null); } };
+        rq.onerror = function (e) { if (e && e.preventDefault) e.preventDefault(); res(null); };
+        rq.onblocked = function () { res(null); };
+      } catch (e) { res(null); }
+    });
+  }
+  function readAll(d) {
+    return new Promise(function (res, rej) {
+      var r = d.transaction('s', 'readonly').objectStore('s').getAll();
+      r.onsuccess = function () { res(r.result || []); };
+      r.onerror = function () { rej(r.error); };
+    });
+  }
+  function copyLegacy(d) {
+    var old = legacyName(), mark = old && 'slugfix.hist.' + F.app.slug;
+    if (!old || F.store.raw.get(mark)) return Promise.resolve();
+    return openLegacy(old.db).then(function (od) {
+      if (!od) return;
+      return Promise.all([readAll(od), readAll(d)]).then(function (r) {
+        od.close();
+        var have = Object.create(null);
+        r[1].forEach(function (x) { have[x.ts + '|' + x.label] = 1; });
+        var add = r[0].filter(function (x) { return x && x.data && !have[x.ts + '|' + x.label]; });
+        return Promise.all(add.map(function (x) {
+          var data = F.bundle.remapKeys(x.data, old.slug, F.app.slug);
+          return sig(data).then(function (h) { return {ts: x.ts, label: x.label, h: h, keys: Object.keys(data).length, size: size(data), data: data}; });
+        })).then(function (recs) {
+          return new Promise(function (res, rej) {
+            var t = d.transaction('s', 'readwrite'), st = t.objectStore('s');
+            recs.forEach(function (x) { st.add(x); });
+            t.oncomplete = function () { try { F.store.raw.set(mark, '1'); } catch (e) { /* ignorat */ } res(); };
+            t.onerror = t.onabort = function () { rej(t.error); };
+          });
+        });
+      });
+    });
+  }
+  /* «Șterge datele aplicației» trebuie să golească și istoricul vechi, altfel datele șterse ar rămâne în el. */
+  function clearLegacy() {
+    var old = legacyName();
+    if (!old) return Promise.resolve();
+    return openLegacy(old.db).then(function (od) {
+      if (!od) return;
+      return new Promise(function (res) { var t = od.transaction('s', 'readwrite'); t.objectStore('s').clear(); t.oncomplete = t.onerror = t.onabort = function () { od.close(); res(); }; });
+    });
   }
   function tx(mode, fn) {
     return db().then(function (d) {
@@ -177,7 +234,7 @@
     return db().then(function (d) {
       mem = [];
       if (!d) return;
-      return new Promise(function (res) { var t = d.transaction('s', 'readwrite'); t.objectStore('s').clear(); t.oncomplete = res; t.onerror = t.onabort = res; });
+      return new Promise(function (res) { var t = d.transaction('s', 'readwrite'); t.objectStore('s').clear(); t.oncomplete = res; t.onerror = t.onabort = res; }).then(clearLegacy);
     });
   }
   if (F.bus && F.bus.on) F.bus.on('bundle:wiped', function () { autoOn = false; clear(); });

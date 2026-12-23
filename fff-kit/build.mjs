@@ -571,7 +571,7 @@ function computeInfo(html, dir, slug, extra) {
     selfSerializing: /documentElement\.outerHTML/.test(src),
   };
   const reserved = new Set(['sizeBytes', 'sha256', 'schema']);
-  for (const [k, v] of Object.entries(cfg)) if (!reserved.has(k) && k !== 'disable' && k !== 'kitDisabled' && k !== 'versionFiles') info[k] = v;   // versionFiles = instrucțiune pentru `release`, nu informație despre aplicație
+  for (const [k, v] of Object.entries(cfg)) if (!reserved.has(k) && k !== 'disable' && k !== 'kitDisabled' && k !== 'versionFiles' && k !== 'sourceFiles') info[k] = v;   // versionFiles = instrucțiune pentru `release`, nu informație despre aplicație
   return info;
 }
 

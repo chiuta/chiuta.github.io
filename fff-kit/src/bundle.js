@@ -201,6 +201,29 @@
     if (typeof o.app !== 'string' || !o.app) throw BErr('format');
     return o;
   }
+  /* Aplicațiile care, între 18 și 23 decembrie 2026, au avut slugul cu majuscule (datele lor: „Slug.*”, „fff.Slug.*”, IndexedDB „fffhist.Slug”).
+   * Slugurile diferite doar prin majuscule sunt aceeași aplicație: copiile lor se acceptă, cu cheile aduse la slugul curent. */
+  var CAPS = ['FrequencyLaboratory', 'IncredibleCosmos', 'LECTOR', 'Nota-Zero', 'Poteca', 'Trade-Free-Link-Guardian', 'TranslateHub', 'VNTV', 'ODISEEA', 'voiajor', 'BorderlessMelodies', 'PrintreInteligente', 'Eclipsa-2027'];
+  function legacySlug(slug) { return CAPS.filter(function (c) { return c !== slug && c.toLowerCase() === slug; })[0] || null; }
+  function sameApp(a, slug) { return typeof a === 'string' && a.toLowerCase() === String(slug).toLowerCase(); }
+  /** Mută cheile de la slugul `from` la `to`, fără să suprascrie o cheie care există deja sub numele nou. */
+  function remapKeys(data, from, to) {
+    var out = Object.create(null), pairs = [[from + '.', to + '.'], ['fff.' + from + '.', 'fff.' + to + '.']], moved = [];
+    Object.keys(data).forEach(function (k) {
+      var nk = k === 'fff.ab.' + from ? 'fff.ab.' + to : k;
+      pairs.forEach(function (p) { if (k.indexOf(p[0]) === 0) nk = p[1] + k.slice(p[0].length); });
+      if (nk === k) out[k] = data[k];
+      else if (k !== 'fff.' + from + '.__mt' && k !== 'fff.' + from + '.__keys') moved.push([nk, data[k]]);
+    });
+    moved.forEach(function (m) { if (!(m[0] in out)) out[m[0]] = m[1]; });
+    return out;
+  }
+  function toSlug(o, slug) {
+    if (!o || o.app === slug || !sameApp(o.app, slug) || !o.data || typeof o.data !== 'object' || Array.isArray(o.data)) return o;
+    var n = {}; Object.keys(o).forEach(function (k) { n[k] = o[k]; });
+    n.app = slug; n.data = remapKeys(o.data, o.app, slug);
+    return n;
+  }
   function validatePlain(o, slug) {
     if (!o || o.format !== 'fff-bundle' || o.schema !== SCHEMA) throw BErr('format');
     if (o.app !== slug) throw BErr('app', {got: String(o.app), want: slug});
@@ -258,6 +281,8 @@
   /* ---------- API ---------- */
   var bundle = F.bundle = {
     schema: SCHEMA,
+    legacySlug: legacySlug,
+    remapKeys: remapKeys,
     iterations: ITER,
     minPassword: PW_MIN,
     passwordStrength: strength,
@@ -335,7 +360,7 @@
       var fname = (file && file.name) || '.fff.json';
       return readText(file).then(function (t) {
         var o = parseEnvelope(t);
-        if (o.app !== slug) throw BErr('app', {got: o.app, want: slug});
+        if (!sameApp(o.app, slug)) throw BErr('app', {got: o.app, want: slug});
         if (o.format === 'fff-bundle-enc') {
           if (opt.password == null || opt.password === '') throw BErr('password_required', {file: fname});
           return decrypt(o, opt.password).then(function (p) {
@@ -345,6 +370,7 @@
         }
         return o;
       }).then(function (o) {
+        o = toSlug(o, slug);
         var keys = validatePlain(o, slug);
         var unknown = unknownKeys(keys);
         var msg = T('confirm_import', {n: keys.length, app: slug, ver: o.version || '?', date: (o.exported || '').slice(0, 10) || '?'}) +

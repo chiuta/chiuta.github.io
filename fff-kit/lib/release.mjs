@@ -157,10 +157,10 @@ function walkTests(dir) {
  *  (de ex. pachete de limbă încărcate la cerere și ștampilate cu versiunea construcției — NomiaPack("fr","1.1.3",[…]) — pe care pagina le respinge
  *  dacă ștampila nu coincide cu versiunea paginii). La un bump, versiunea veche între ghilimele devine cea nouă în aceste fișiere.
  *  Doar căi relative sub directorul aplicației (fără «..»); «*» doar în numele fișierului, nu în director. Întoarce căi relative, sortate. */
-export function versionFilesOf(dir) {
+export function versionFilesOf(dir, field = 'versionFiles') {
   let cfg = {};
   try { cfg = JSON.parse(rdIf(path.join(dir, 'fff.config.json')) || '{}'); } catch { return []; }
-  const pats = Array.isArray(cfg.versionFiles) ? cfg.versionFiles : [];
+  const pats = Array.isArray(cfg[field]) ? cfg[field] : [];
   const out = new Set();
   for (const pat of pats) {
     if (typeof pat !== 'string' || !pat.trim() || path.isAbsolute(pat) || pat.split(/[\\/]/).includes('..')) continue;
@@ -174,8 +174,43 @@ export function versionFilesOf(dir) {
   }
   return [...out].sort();
 }
+/** fff.config.json → "sourceFiles": ["src/template.html", "engine.js", "package.json"]: sursele din care scriptul de build al aplicației
+ *  REGENEREAZĂ index.html. release scrie în index.html; fără sincronizare, următorul build ar reveni la versiunea, kitul și fff-info vechi.
+ *  - *.html (șablon): blocul de kit și blocul fff-info se iau din pagina publicată, la fel data-fff-hash; versiunea/data se ridică doar unde
+ *    șablonul are exact valoarea veche (un substituent ca {{VERSION}} rămâne). Șablonul trebuie să aibă deja blocul de kit.
+ *  - *.json: cheile "version" și "updated" (cele de la primul nivel).
+ *  - restul: constantele de versiune/dată din cod. */
+function syncSource(src, name, page, oldV, newV, oldDate, newDate) {
+  const bumped = !!oldV && (oldV !== newV || oldDate !== newDate);
+  if (/\.json$/i.test(name)) {
+    if (!bumped) return src;
+    const obj = JSON.parse(src);
+    let out = src;
+    for (const [k, a, b] of [['version', oldV, newV], ['updated', oldDate, newDate]]) {
+      if (obj[k] === a && a !== b) out = out.replace(new RegExp(`^( {0,2}|\\t?|\\{\\s*)("${k}"\\s*:\\s*)"${esc(a)}"`, 'm'), (m0, ind, key) => `${ind}${key}"${b}"`);
+    }
+    return out;
+  }
+  if (!/\.html?$/i.test(name)) return bumped ? bumpCodeConstants(src, oldV, newV, oldDate, newDate).text : src;
+  let t = src;
+  const kit = page.match(BLOCK_RE);
+  if (kit && !BLOCK_RE.test(t)) throw new Error(`sourceFiles: ${name} nu are blocul fff:kit`);
+  if (bumped) {
+    if (meta(t, 'application-version') === oldV) t = setMeta(t, 'application-version', newV).html;
+    if (meta(t, 'last-updated') === oldDate) t = setMeta(t, 'last-updated', newDate).html;
+    t = bumpAppVersionEl(t, oldV, newV, oldDate, newDate).html;
+    t = bumpCodeConstants(t, oldV, newV, oldDate, newDate).text;
+  }
+  if (kit) t = t.replace(BLOCK_RE, () => kit[0]);
+  const info = page.match(INFO_RE);
+  if (info) t = INFO_RE.test(t) ? t.replace(INFO_RE, () => info[0]) : t.replace(BLOCK_RE, (m) => m + info[0]);
+  const hash = (page.match(/<html\b[^>]*\sdata-fff-hash="([0-9a-f]{64})"/) || [])[1];
+  if (hash) t = /<html\b[^>]*\sdata-fff-hash="/.test(t) ? t.replace(/(<html\b[^>]*\sdata-fff-hash=")[0-9a-f]*"/, (m0, a) => `${a}${hash}"`) : t.replace(/<html\b([^>]*)>/, (m0, at) => `<html${at} data-fff-hash="${hash}">`);
+  return t;
+}
+
 function snapshot(dir) {
-  const files = ['index.html', 'sw.js', 'app.json', 'fff.config.json', ...fs.readdirSync(dir).filter((f) => /^README(?:\.[a-z]{2})?\.md$/.test(f)), ...walkTests(dir).map((f) => path.relative(dir, f)), ...versionFilesOf(dir)];
+  const files = ['index.html', 'sw.js', 'app.json', 'fff.config.json', ...fs.readdirSync(dir).filter((f) => /^README(?:\.[a-z]{2})?\.md$/.test(f)), ...walkTests(dir).map((f) => path.relative(dir, f)), ...versionFilesOf(dir), ...versionFilesOf(dir, 'sourceFiles')];
   const o = {};
   for (const f of files) { const t = rdIf(path.join(dir, f)); if (t != null) o[f] = sha(t); }
   return o;
@@ -244,6 +279,8 @@ export function releaseApp(dirArg, opt = {}) {
       if (!lu.done) rep.warnings.push('lipsește <meta name="last-updated"> (nu l-am creat)');
       const av = bumpAppVersionEl(html, oldV, newV, oldDate, newDate); html = av.html;
       if (!av.found) rep.warnings.push('lipsește elementul #app-version');
+      /* antetul unor build-uri („<!-- App 1.2.3 · built 2026-01-01 · …”): build-ul îl rescrie, deci pagina publicată trebuie să îl aibă deja */
+      html = html.replace(new RegExp(`^(<!-- [^\\n]{0,60}? )${esc(oldV)}( · built )${esc(oldDate || newDate)}`, 'm'), (m0, a, b) => `${a}${newV}${b}${newDate}`);
       const cc = bumpCodeConstants(html, oldV, newV, oldDate, newDate); html = cc.text;
       fs.writeFileSync(file, html);
       rep.steps.bump = {from: oldV, to: newV, date: newDate, appVersionEl: av.found ? (av.changed ? 'actualizat' : 'neschimbat (fără versiune/dată în text)') : 'lipsă', codeLines: cc.lines};
@@ -318,6 +355,19 @@ export function releaseApp(dirArg, opt = {}) {
     rep.steps.check = {ok: ck.ok, errors: ck.errors, warns: ck.warns};
     if (!ck.ok) rep.errors.push(...ck.errors.map((e) => 'check: ' + e));
     rep.warnings.push(...ck.warns.map((w) => 'check: ' + w));
+
+    /* --- sursele din care se regenerează pagina (fff.config.json → sourceFiles) --- */
+    const sources = versionFilesOf(work, 'sourceFiles');
+    if (sources.length) {
+      const page = fs.readFileSync(file, 'utf8');
+      let n = 0;
+      for (const f of sources) {
+        const fp = path.join(work, f), t = fs.readFileSync(fp, 'utf8');
+        const t2 = syncSource(t, f, page, oldV, newV, oldDate, newDate);
+        if (t2 !== t) { fs.writeFileSync(fp, t2); n++; }
+      }
+      rep.steps.sourceFiles = `${n}/${sources.length} actualizate; rulați scriptul de build al aplicației și verificați că pagina nu se schimbă`;
+    }
 
     /* --- fișiere modificate --- */
     const after = snapshot(work);

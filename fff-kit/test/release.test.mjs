@@ -244,5 +244,22 @@ console.log('versionFiles (fff.config.json): ștampile de versiune în alte fiș
   check('slugul existent își păstrează literele', r.slug === 'cazslug' && meta(rf(d, 'index.html'), 'fff-app') === 'cazslug', [r.slug, r.errors]);
 }
 
+{ // sourceFiles: după release, build-ul aplicației (din șablon) dă exact pagina publicată
+  const d = synth(tmp(), 'sursa', {version: '1.0.0'});
+  applyKit(d, {slug: 'sursa'}); runInfo(d, {slug: 'sursa'});
+  fs.mkdirSync(path.join(d, 'src'));
+  const tpl = rf(d, 'index.html').replace(/\n<!--fff:info:start-->[\s\S]*?<!--fff:info:end-->/, '').replace(/ data-fff-hash="[0-9a-f]*"/, '').replace(/(<!--fff:kit:start[^>]*-->)[\s\S]*?(<!--fff:kit:end-->)/, '$1\n<!-- kit vechi -->\n$2');
+  fs.writeFileSync(path.join(d, 'src', 'template.html'), tpl);
+  fs.writeFileSync(path.join(d, 'package.json'), '{\n  "name": "s",\n  "version": "1.0.0",\n  "updated": "2026-10-22",\n  "devDependencies": {"x": {"version": "1.0.0"}}\n}\n');
+  fs.writeFileSync(path.join(d, 'engine.js'), "var VERSION = '1.0.0';\n");
+  fs.writeFileSync(path.join(d, 'fff.config.json'), JSON.stringify({sourceFiles: ['src/template.html', 'package.json', 'engine.js']}));
+  const r = releaseApp(d, {date: '2026-11-05', lax: true});
+  check('sourceFiles: release reușit, șablonul = pagina publicată', r.ok && rf(d, 'src', 'template.html') === rf(d, 'index.html'), [r.errors, r.steps.sourceFiles]);
+  const pk = JSON.parse(rf(d, 'package.json'));
+  check('sourceFiles: package.json (doar cheile de sus) și engine.js ridicate', pk.version === '1.0.1' && pk.updated === '2026-11-05' && pk.devDependencies.x.version === '1.0.0' && rf(d, 'engine.js').includes("'1.0.1'"), [pk, rf(d, 'engine.js')]);
+  check('sourceFiles: nu ajunge în app.json', !('sourceFiles' in JSON.parse(rf(d, 'app.json'))));
+  check('sourceFiles: fișierele apar în changed', ['src/template.html', 'package.json', 'engine.js'].every((f) => r.changed.includes(f)), r.changed);
+}
+
 console.log(`release: ${pass} ok, ${fail} eșuate`);
 process.exit(fail ? 1 : 0);
