@@ -2,10 +2,10 @@
    Atinge DOAR pagina principală a hub-ului și paginile statice (index, transparenta, confidentialitate, licente, manifest, icoane). Orice alt URL (/apps/…, depozitele, linkurile externe)
    trece neatins către rețea / către service worker-ul propriu al aplicației. */
 'use strict';
-var VERSION = "hfcf0175e";
+var VERSION = "h4e02c740";
 var PREFIX = 'fff-chiuta-hub-', CACHE = PREFIX + VERSION;
 var SCOPE = new URL(self.registration.scope);
-var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'].concat(["./fonts/364e35749cb6.woff2","./fonts/4df48909a11f.woff2","./fonts/5f904ab66112.woff2","./fonts/a1a88d4def5b.woff2","./fonts/ab4f1b2298f5.woff2","./fonts/c692485ed72b.woff2","./fonts/ca5d4ca6ed0f.woff2","./fonts/f350845aec7e.woff2"]);
 var OWN = SHELL.map(function (u) { return new URL(u, SCOPE).pathname; });
 OWN.push(new URL('./index.html', SCOPE).pathname);
 
