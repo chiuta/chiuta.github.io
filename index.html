@@ -729,7 +729,7 @@
 </script>
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-zCHEISADWnrV0+l4TaIKSweQ8dRPyLZcm/1kh4vBf2c=' 'sha256-4qSlCkd8JKsmoldY6tYCWwB0M73ljCZ242/hAso9mwQ=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-fVSwG8RW/6hf7Cxw75Qb8lsUe1reGrxaozP1EW1AWb0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-wNUthXowekYWAGTKprN77olOJVKmx5+Zd8yX5VmUYvY=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-CLz9ky8c+CI8yax80HOx/XKzzI+0llJZxdBKUKIqejE=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-zCHEISADWnrV0+l4TaIKSweQ8dRPyLZcm/1kh4vBf2c=' 'sha256-4qSlCkd8JKsmoldY6tYCWwB0M73ljCZ242/hAso9mwQ=' 'sha256-0YcVCnFDpHw5mpoo0grf9x/1d3uskaBPcIY1o2yuQ90=' 'sha256-r0MN7gDWmSqx8dOjbwYxh8d+ajkeDUl5tv5AAfrHZqY=' 'sha256-e0nC3KSV3uUqYFHNu26/cjZFV0v5Apk7Gwf6ptIYCDo=' 'sha256-H25gcEIq7OWDo4a/tBxrOZ7uJCh6/+Pn+PzOPH7diCM='; connect-src 'none'; manifest-src 'self'; style-src 'self' 'sha256-G03WMeeMRcCV5o57zw+Xe6d2Zj79RM1mKROmoPpb3fk=' 'sha256-PlBx9CX7Sk9da/4sLS50iWs9MWTCczOaz+wM/MFqjw0=' 'sha256-Vqb914Pijacu58uykgQ/FniOPfWLAFhGHaZaWSgS7S0=' 'sha256-fVSwG8RW/6hf7Cxw75Qb8lsUe1reGrxaozP1EW1AWb0=' 'sha256-u0XBm/bPaS5CvmJK2Fd41XeXLonXbOqZGWF4Przfk+M=' 'sha256-ycBSCwOPrOCfbdD9b6Ez4T7/j4v3Y53id7aQEprl9qM='; style-src-attr 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" id="theme-color-meta" content="#07060f">
@@ -1355,17 +1355,19 @@ details.fisa:not([open])>:not(summary){display:none!important}
 .fx-pg.on,.fx-pg:hover{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 90%,#fff),color-mix(in srgb,var(--c) 35%,transparent));filter:drop-shadow(0 0 10px var(--c));translate:0 0 24px}
 @keyframes fx-in{from{opacity:0;transform:rotateY(calc(var(--i) * var(--a) + 200deg)) translateY(calc(var(--n) * var(--dy) * -.9)) translateZ(0) scale(.25)}}
 [data-fx="off"] .fx-helix,.fx-stage.fx-idle .fx-helix{animation-play-state:paused}
-.app-card{position:relative}
+.app-card{position:relative;content-visibility:auto;contain-intrinsic-size:auto 320px}
 .app-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--accent) 17%,transparent),transparent 72%)}
 .app-card:hover::after{opacity:1}
 .app-card.fx-ping{border-color:var(--accent)!important;box-shadow:0 0 0 3px var(--accent-lo),0 0 44px color-mix(in srgb,var(--accent) 42%,transparent)!important}
 @media(max-width:960px){
   .hero-inner{grid-template-columns:1fr;grid-template-areas:"s" "l" "st";min-height:0;padding:.6rem 0 1rem}
-  .fx-stage{grid-row:auto;min-height:250px;--R:104px;--w:29px;--h:38px;--dy:2.1px;margin-bottom:-.6rem}
+  .fx-stage{grid-row:auto;min-height:250px;--R:104px;--w:29px;--h:38px;--dy:2.1px;overflow:hidden}
   .hero-left{align-self:start}
 }
 @media(max-width:520px){.fx-stage{min-height:210px;--R:88px;--w:25px;--h:33px;--dy:1.75px}}
 @media print,(forced-colors:active){.fx-stage,.hero-strip::before{display:none}}
+#hub-upd-bar{position:fixed;left:8px;right:8px;bottom:8px;margin:0 auto;max-width:30em;z-index:2147483647;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:10px 12px;background:#111;color:#fff;border:2px solid #fff;border-radius:8px;font:16px/1.4 system-ui,sans-serif}
+#hub-upd-bar button{font:inherit;min-height:44px;min-width:44px;padding:6px 14px;background:#fff;color:#000;border:2px solid #fff;border-radius:6px;cursor:pointer}
 
 /* ═══ Legendă vie: numele aplicației aprinse, reflector automat, insignă „nou” ═══ */
 .fx-cap{position:absolute;left:50%;bottom:3%;z-index:3;display:flex;align-items:center;gap:.55rem;width:max-content;max-width:98%;padding:.45rem .9rem;border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);border-radius:999px;background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 0 26px color-mix(in srgb,var(--accent) 35%,transparent);opacity:0;transform:translate(-50%,10px) scale(.96);transition:opacity .4s,transform .4s;cursor:pointer;white-space:nowrap;user-select:none;pointer-events:auto}
@@ -1625,7 +1627,7 @@ html body .sec-head span,html body .sec-title span{white-space:normal;height:aut
       <div class="stats-row">
         <div class="stat" title="Single-file apps, counted from the catalog (see the footnote in the tooltip once the page has loaded)."><div class="stat-value" id="stat-repos">145</div><div class="stat-label" data-i18n="statRepos">Apps</div></div>
         <div class="stat" title="Catalog sections."><div class="stat-value" id="stat-sections">19</div><div class="stat-label" data-i18n="statModules">Sections</div></div>
-        <div class="stat" title="Languages of this page's interface. The apps themselves ship in 8 languages."><div class="stat-value">27<span class="u">lang</span></div><div class="stat-label" data-i18n="statLangs">Languages</div></div>
+        <div class="stat" title="Languages of this page's interface. The apps themselves ship in 8 languages."><div class="stat-value">27<span class="u">hub</span> 8<span class="u">app</span></div><div class="stat-label" data-i18n="statLangs">Languages</div></div>
         <div class="stat" title="This page makes no network requests."><div class="stat-value">0<span class="u">b↑</span></div><div class="stat-label" data-i18n="statSent">Sent</div></div>
       </div>
     </div>
@@ -4602,5 +4604,15 @@ if(D.readyState==='loading') D.addEventListener('DOMContentLoaded',waitReady); e
 ;(function(){var T=window.FFF&&window.FFF.texturi;if(T&&T.configure)T.configure({"m":"steel","p":"granite","a":0.85,"seed":5,"hero":{"m":"julia","mode":"overlay","A":0.6,"sel":".hero-strip","over":{"pal":["#04252d","#0a6f82","#6fc7cf","#eefafb"],"hi":"#ffffff","lo":"#021c22","chroma":0.9,"c":[-0.7269,0.1889],"scale":2.6}}});})();
 </script>
 <!--TX:JS:END-->
+<script id="hub-upd">(function(){var s=navigator.serviceWorker;if(!s||!window.isSecureContext||!/^https?:$/.test(location.protocol))return;
+var M={ro:['Este disponibilă o versiune nouă.','Actualizează','Mai târziu'],en:['A new version is available.','Update','Later'],fr:['Une nouvelle version est disponible.','Mettre à jour','Plus tard'],it:['È disponibile una nuova versione.','Aggiorna','Più tardi'],es:['Hay una versión nueva disponible.','Actualizar','Más tarde'],pt:['Está disponível uma nova versão.','Atualizar','Mais tarde'],de:['Eine neue Version ist verfügbar.','Aktualisieren','Später'],hu:['Új verzió érhető el.','Frissítés','Később']};
+var reg=null,asked=false,done=false,bar=null,last=0;
+function go(){if(!done){done=true;location.reload()}}
+function show(){if(bar||!document.body)return;var l=(document.documentElement.lang||'en').slice(0,2),t=M[l]||M.en;bar=document.createElement('div');bar.id='hub-upd-bar';bar.setAttribute('role','region');bar.setAttribute('aria-label',t[1]);bar.lang=M[l]?l:'en';var m=document.createElement('span');m.setAttribute('role','status');m.textContent=t[0];bar.appendChild(m);[[t[1],function(){asked=true;if(reg&&reg.waiting)reg.waiting.postMessage({type:'SKIP_WAITING'});else go()}],[t[2],function(){bar.remove();bar=null}]].forEach(function(d){var b=document.createElement('button');b.type='button';b.textContent=d[0];b.addEventListener('click',d[1]);bar.appendChild(b)});document.body.appendChild(bar)}
+function watch(w){if(!w||!s.controller)return;function c(){if(w.state==='installed')show()}w.addEventListener('statechange',c);c()}
+function check(){if(!reg||document.hidden||Date.now()-last<60000)return;last=Date.now();reg.update().catch(function(){})}
+s.addEventListener('controllerchange',function(){if(asked)go()});
+s.ready.then(function(r){reg=r;r.addEventListener('updatefound',function(){watch(r.installing)});if(r.waiting&&s.controller)show();else watch(r.installing);check()}).catch(function(){});
+document.addEventListener('visibilitychange',check);setInterval(check,3600000)})();</script>
 </body>
 </html>

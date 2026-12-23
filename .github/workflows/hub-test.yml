@@ -33,6 +33,7 @@ jobs:
           node tools/transparenta.mjs --check
           node tools/style-csp.mjs --check
           node tools/sitemap-lastmod.mjs --check
+          node tools/buget.mjs
           node tests/envelope.test.mjs
           node tests/relations.test.mjs
           node tests/retro.test.mjs

@@ -267,9 +267,11 @@ self.addEventListener('install', function (e) {
     await c.put('./index.html', r.clone());
     await c.put('./', r);
     await Promise.all(SHELL.slice(2).map(function (u) { return c.add(new Request(u, {cache: 'reload'})).catch(function () {}); }));
-    await self.skipWaiting();
+    // fără skipWaiting aici: o versiune nouă așteaptă până apasă utilizatorul „Actualizează” (sau se închid filele)
   })());
 });
+
+self.addEventListener('message', function (e) { if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting(); });
 
 self.addEventListener('activate', function (e) {
   e.waitUntil((async function () {
