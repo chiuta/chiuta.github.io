@@ -295,7 +295,16 @@ self.addEventListener('fetch', function (e) {
     return fetch(nav ? pageUrl : r, {cache: 'no-cache'}).then(function (res) {
       if (res && res.status === 200 && res.type === 'basic' && !res.redirected) {
         var cp = res.clone();
-        return caches.open(CACHE).then(function (c) { return c.put(key, cp); }).then(function () { return res; });
+        return caches.open(CACHE).then(async function (c) {
+          // o pagină schimbată nu intră în cache-ul versiunii vechi: întâi se cere service worker-ul nou, care își face cache-ul lui
+          var old = nav && pg === './index.html' ? await c.match(key) : null;
+          if (old && (await old.text()) !== (await cp.clone().text())) {
+            await self.registration.update().catch(function () {});
+            if (self.registration.installing || self.registration.waiting) return res;
+          }
+          await c.put(key, cp);
+          return res;
+        });
       }
       return res;
     });

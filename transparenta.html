@@ -697,7 +697,7 @@
 <script type="module" id="fff-imp">window.__fffImp=function(u){return import(u)};</script>
 <!--fff:compat:end-->
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-gXbygr/at4J5u+1gL2kToBSpeQayQ9rCnSVNH3e2N4g=' 'sha256-17zy08eKK1zXEaghkdiKYBKaXafgqQ6EmjOM8o5w7U0='; style-src 'sha256-duLgjPIIP/oeidETYnvIt6WBeDtIRAVYA1mPxT4vT6Y='; img-src 'self' data:; connect-src 'none'; font-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JQ/7Yhn7O+sKmuZN2xshEXzwwMvqVlo2OANl/JrM2lY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-uRQxi8YBatSYPCosp5lCOCQweb6M4FyAw5jZL6KeVAk=' 'sha256-17zy08eKK1zXEaghkdiKYBKaXafgqQ6EmjOM8o5w7U0='; style-src 'sha256-duLgjPIIP/oeidETYnvIt6WBeDtIRAVYA1mPxT4vT6Y='; img-src 'self' data:; connect-src 'none'; font-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="index,follow">
 <title>Transparency · chiuta.ro</title>
@@ -756,20 +756,20 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 <li>Honesty of the technical label (fff-info): service worker, hosts, languages, size; catalog versions compared with the apps.</li>
 <li>Storage: localStorage keys without the app prefix, collisions on a shared origin, secrets kept in clear text.</li>
 </ul><p class="note">Not evaluated: correctness of content (game rules, astronomical data, quality of translations), Safari and iOS, real devices. 3D apps ran with software rendering, so their timings are pessimistic. The per-app sheets of audit 1 contained simulated user reviews; they are not reproduced here.</p></section>
-<section aria-labelledby="s-res"><h2 id="s-res">Results of the two audits</h2><div class="tw"><table><thead><tr><th scope="col">Measure</th><th scope="col">Audit 1</th><th scope="col">Audit 2</th><th scope="col">At snapshot</th></tr></thead><tbody>
+<section aria-labelledby="s-res"><h2 id="s-res">Results of the two audits</h2><div tabindex="0" class="tw"><table><thead><tr><th scope="col">Measure</th><th scope="col">Audit 1</th><th scope="col">Audit 2</th><th scope="col">At snapshot</th></tr></thead><tbody>
 <tr><th scope="row">Apps measured</th><td>110</td><td>109</td><td>133</td></tr>
 <tr><th scope="row">Mean score (0–10)</th><td>7.3 (scale A)</td><td>8.70 (scale B)</td><td>—</td></tr>
 <tr><th scope="row">XSS with real execution under CSP</th><td>0 apps</td><td>0 apps</td><td>—</td></tr>
 <tr><th scope="row">Prototype pollution</th><td>0 apps</td><td>0 apps</td><td>—</td></tr>
 <tr><th scope="row">Reopens offline after the first visit</th><td>92 of 110</td><td>107 of 109</td><td>12 of 133</td></tr>
 </tbody></table></div><p class="note">The two scoring formulas differ (audit 1: base 8.0 with penalties and a manual adjustment; audit 2: 10 minus automatic deductions), so the two means must not be compared with each other.</p>
-<h3>Score distribution</h3><div class="tw narrow"><table><thead><tr><th scope="col">Score</th><th scope="col" class="n">Apps</th></tr></thead><tbody>
+<h3>Score distribution</h3><div tabindex="0" class="tw narrow"><table><thead><tr><th scope="col">Score</th><th scope="col" class="n">Apps</th></tr></thead><tbody>
 <tr><th scope="row">9 and above</th><td class="n">56</td></tr>
 <tr><th scope="row">8 to 8.9</th><td class="n">37</td></tr>
 <tr><th scope="row">7 to 7.9</th><td class="n">8</td></tr>
 <tr><th scope="row">below 7</th><td class="n">8</td></tr>
 </tbody></table></div></section>
-<section aria-labelledby="s-fixed"><h2 id="s-fixed">What has been fixed</h2><div class="tw"><table><thead><tr><th scope="col">Item</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">How it is checked</th></tr></thead><tbody>
+<section aria-labelledby="s-fixed"><h2 id="s-fixed">What has been fixed</h2><div tabindex="0" class="tw"><table><thead><tr><th scope="col">Item</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">How it is checked</th></tr></thead><tbody>
 <tr><th scope="row">Catalog versions out of sync with the apps</th><td>101 of 109</td><td>? of 133</td><td>tools/sync-catalog.mjs --check</td></tr>
 <tr><th scope="row">Apps with no service worker (cannot reopen offline)</th><td>18 of 110</td><td>121 of 133</td><td>fff-kit build.mjs check / info</td></tr>
 <tr><th scope="row">Technical label declares a service worker that does not exist</th><td>5 apps</td><td>0 apps</td><td>fff-kit build.mjs check / info</td></tr>
@@ -788,7 +788,7 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 <li>Safari, iOS and real devices were not tested; content correctness was not audited. <span class="kind">Platform limit</span></li>
 <li>Malformed-looking host names in the technical label: audit 2 counted 1, the stricter live check flags 0. Different detectors, so the numbers are not comparable; the entries still need inspection. <span class="kind">Technical, feasible</span></li>
 <li>Details and exact steps: <a href="https://github.com/chiuta/chiuta.github.io/blob/main/docs/DOMENII.md">docs/DOMENII.md</a> and <a href="https://github.com/chiuta/chiuta.github.io/blob/main/docs/DECIZII-AUTOR.md">docs/DECIZII-AUTOR.md</a>.</li></ul>
-<div class="tw"><table><thead><tr><th scope="col">Finding</th><th scope="col" class="n">Apps</th><th scope="col">Kind</th></tr></thead><tbody>
+<div tabindex="0" class="tw"><table><thead><tr><th scope="col">Finding</th><th scope="col" class="n">Apps</th><th scope="col">Kind</th></tr></thead><tbody>
 <tr><th scope="row">style-src allows 'unsafe-inline' (inline styles)</th><td class="n">108</td><td>Technical, feasible</td></tr>
 <tr><th scope="row">Touch targets under 24 px</th><td class="n">35</td><td>Technical, feasible</td></tr>
 <tr><th scope="row">localStorage keys without the app prefix</th><td class="n">49</td><td>Technical, feasible</td></tr>
@@ -815,7 +815,7 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 <tr><th scope="row">Exceptions under random clicking</th><td class="n">1</td><td>Technical, feasible</td></tr>
 </tbody></table></div></section>
 <section aria-labelledby="s-src"><h2 id="s-src">Health of external sources</h2><p class="note">Some apps depend on data from outside (catalogues, statistics, documentation, public APIs). A scheduled job re-checks them without touching the apps: a change that looks wrong is not applied and opens an issue instead.</p><p class="note">30 sources in the inventory: 15 checked automatically, 15 listed only (not probed or still to be confirmed).</p>
-<div class="tw wide"><table class="apps"><thead><tr><th scope="col">Source</th><th scope="col">Cadence</th><th scope="col">Status</th><th scope="col">Last success</th><th scope="col">Last failure</th><th scope="col">Error type</th><th scope="col" class="n">Records</th></tr></thead><tbody>
+<div tabindex="0" class="tw wide"><table class="apps"><thead><tr><th scope="col">Source</th><th scope="col">Cadence</th><th scope="col">Status</th><th scope="col">Last success</th><th scope="col">Last failure</th><th scope="col">Error type</th><th scope="col" class="n">Records</th></tr></thead><tbody>
 <tr><th scope="row">ACORDAJ<br><span class="note">ACORDAJ</span></th><td>slow (monthly)</td><td>changed, awaiting review</td><td>2026-12-04</td><td>2026-11-03</td><td>—</td><td class="n">1133</td></tr>
 <tr><th scope="row">VNTV<br><span class="note">VNTV</span></th><td>live (weekly)</td><td>OK</td><td>2026-12-21</td><td>—</td><td>—</td><td class="n">1369</td></tr>
 <tr><th scope="row">AGORA-populatii<br><span class="note">AGORA</span></th><td>slow (monthly)</td><td>OK</td><td>2026-12-04</td><td>—</td><td>—</td><td class="n">21</td></tr>
@@ -848,7 +848,7 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 <tr><th scope="row">Proxy-uri-proprii<br><span class="note">PrintreInteligente</span></th><td>slow (monthly)</td><td>inventory only</td><td>—</td><td>—</td><td>—</td><td class="n">—</td></tr>
 </tbody></table></div><p class="note">A source is marked outdated when its last success is older than twice its cadence. Frozen sources never expire. “Inventory only” sources are never downloaded.</p></section>
 <section aria-labelledby="s-health"><h2 id="s-health">Portfolio health</h2><p class="note">Six indicators computed from the hub files alone (cards, catalog, flows, source health, measured audit); recomputed and compared in CI, so the table cannot drift from the facts.</p>
-<div class="tw wide"><table><thead><tr><th scope="col">Indicator</th><th scope="col">Value</th><th scope="col">Detail</th></tr></thead><tbody>
+<div tabindex="0" class="tw wide"><table><thead><tr><th scope="col">Indicator</th><th scope="col">Value</th><th scope="col">Detail</th></tr></thead><tbody>
 <tr><th scope="row">Relations</th><td>147 of 173 apps have at least one relation · 158 pairs · 4 flows touching 16 apps</td><td>No relation: ACORDAJ, API-fara-frontiere, Afrodisiace-fara-frontiere, Akasha, Arhiva-LinkedIn, Carti-de-joc-fara-frontiere (+20)</td></tr>
 <tr><th scope="row">Coverage</th><td>169 with all 8 languages · 2 partial · 2 single-language · 28 native · mean coverage score 3.95/4</td><td>Native programs have a command-line or local-server interface in English only; their web interfaces are localized where stated on the card.</td></tr>
 <tr><th scope="row">Measured score</th><td>mean 9.34, median 9.5 over 139 measured apps · 0 without tests · 0 incomplete</td><td>Lowest: SEOptimum 7.8, ANTROPOS 8.0, ScutSonor 8.0, OmniHost 8.1, PrintreInteligente 8.2</td></tr>
@@ -858,7 +858,7 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 </tbody></table></div></section>
 <section aria-labelledby="s-a7"><h2 id="s-a7">Measured audit</h2><p class="note">Every number below comes from a command that was run on the files in this repository on 2026-12-11: build check, axe-core, the app’s own tests, and static facts read from the page. Nothing is estimated; a component that could not be run is marked and the score is flagged incomplete.</p><p class="note">Score 0–10 = build check 2 + axe-core 2 (0 violations in 8 scenarios: page and dialog, 360 and 1366 px, light and dark) + own tests 2 (share of test files that pass; no tests = 0) + CSP 1.5 (connect-src none and hash-only scripts = 1.5; declared allow-list = 1; policy present = 0.5) + offline 1 (service worker, manifest and no declared egress = 1; with egress = 0.5) + languages 1 (n/8) + size 0.5 (≤1 MB = 0.5, ≤2 MB = 0.35, ≤4 MB = 0.2, larger = 0.1).</p>
 <p class="note">Mean 9.34, median 9.5 over 139 apps · 139 builds pass · 139 pass axe · 131 apps pass all their tests · 0 have no tests</p>
-<div class="tw wide"><table class="apps"><thead><tr><th scope="col">App</th><th scope="col">Version at snapshot</th><th scope="col" class="n">Score</th><th scope="col">Build</th><th scope="col" class="n">axe</th><th scope="col" class="n">Tests</th><th scope="col" class="n">CSP</th><th scope="col" class="n">Offline</th><th scope="col" class="n">Langs</th><th scope="col" class="n">KB</th></tr></thead><tbody>
+<div tabindex="0" class="tw wide"><table class="apps"><thead><tr><th scope="col">App</th><th scope="col">Version at snapshot</th><th scope="col" class="n">Score</th><th scope="col">Build</th><th scope="col" class="n">axe</th><th scope="col" class="n">Tests</th><th scope="col" class="n">CSP</th><th scope="col" class="n">Offline</th><th scope="col" class="n">Langs</th><th scope="col" class="n">KB</th></tr></thead><tbody>
 <tr><th scope="row">AcademiSearch</th><td>5.2.12</td><td class="n">8.8</td><td>yes</td><td class="n">0</td><td class="n">5/5</td><td class="n">1</td><td class="n">0.5</td><td class="n">8</td><td class="n">1253</td></tr>
 <tr><th scope="row">ACORDAJ</th><td>3.0.8</td><td class="n">9.2</td><td>yes</td><td class="n">0</td><td class="n">5/5</td><td class="n">1.5</td><td class="n">0.5</td><td class="n">8</td><td class="n">2089</td></tr>
 <tr><th scope="row">Afrodisiace-fara-frontiere</th><td>2.0.8</td><td class="n">9.5</td><td>yes</td><td class="n">0</td><td class="n">3/3</td><td class="n">1</td><td class="n">1</td><td class="n">8</td><td class="n">499</td></tr>
@@ -1000,13 +1000,13 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 <tr><th scope="row">Zicala</th><td>2.2.6</td><td class="n">9.1</td><td>yes</td><td class="n">0</td><td class="n">2/2</td><td class="n">1</td><td class="n">1</td><td class="n">8</td><td class="n">5318</td></tr>
 </tbody></table></div><p class="note">A dash means not measured. “!” marks an incomplete measurement (for example axe timed out on a very heavy page). Rerun: node tools/audit-run.mjs, then node tools/transparenta.mjs audit.</p></section>
 <section aria-labelledby="s-a7n"><h2 id="s-a7n">Measured audit — native programs</h2><p class="note">The four programs written in Rust are not web pages, so the web formula (axe, CSP, service worker) does not apply. Their score 0–10 uses the same total weight with a native grid, every item run on 2026-11-07 with Rust 1.97 on the repository files: build <code>cargo build --release --locked</code> 2 + clippy 2 (no warnings = 2, warnings only = 1, errors = 0) + tests <code>cargo test --workspace</code> 2 + <code>cargo fmt --check</code> 1.5 + dependencies 1 (up to 150 = 1, up to 400 = 0.5) + interface languages 1 (languages/8) + binary size 0.5 (up to 10 MB = 0.5, up to 30 MB = 0.35).</p>
-<div class="tw wide"><table class="apps"><thead><tr><th scope="col">App</th><th scope="col">Version at snapshot</th><th scope="col" class="n">Score</th><th scope="col">Build</th><th scope="col" class="n">Clippy</th><th scope="col" class="n">Tests</th><th scope="col">Format</th><th scope="col" class="n">Deps</th><th scope="col" class="n">Langs</th><th scope="col" class="n">Binary MB</th></tr></thead><tbody>
+<div tabindex="0" class="tw wide"><table class="apps"><thead><tr><th scope="col">App</th><th scope="col">Version at snapshot</th><th scope="col" class="n">Score</th><th scope="col">Build</th><th scope="col" class="n">Clippy</th><th scope="col" class="n">Tests</th><th scope="col">Format</th><th scope="col" class="n">Deps</th><th scope="col" class="n">Langs</th><th scope="col" class="n">Binary MB</th></tr></thead><tbody>
 <tr><th scope="row">LegatorOCR</th><td>0.2.0</td><td class="n">9.3</td><td>yes</td><td class="n">0</td><td class="n">656</td><td>yes</td><td class="n">242</td><td class="n">8</td><td class="n">26.7</td></tr>
 <tr><th scope="row">OSATURA</th><td>0.1.0-alpha</td><td class="n">7.5</td><td>yes</td><td class="n">0</td><td class="n">1413</td><td>no</td><td class="n">141</td><td class="n">1</td><td class="n">19.4</td></tr>
 <tr><th scope="row">TEZAUR</th><td>0.4.0</td><td class="n">6.1</td><td>yes</td><td class="n">1</td><td class="n">75</td><td>no</td><td class="n">163</td><td class="n">1</td><td class="n">6.5</td></tr>
 <tr><th scope="row">VERIGA</th><td>1.1.0</td><td class="n">6.8</td><td>yes</td><td class="n">1</td><td class="n">95</td><td>no</td><td class="n">380</td><td class="n">8</td><td class="n">20.4</td></tr>
 </tbody></table></div></section>
-<section aria-labelledby="s-apps"><h2 id="s-apps">Apps, state at the snapshot</h2><div class="tw wide"><table class="apps"><thead><tr><th scope="col">App</th><th scope="col">Version at snapshot</th><th scope="col">Offline</th><th scope="col" class="n">Languages</th><th scope="col" class="n">External hosts</th><th scope="col" class="n">Score (audit 2)</th><th scope="col" class="n">Findings C/H/M</th><th scope="col" class="n">Findings L</th></tr></thead><tbody>
+<section aria-labelledby="s-apps"><h2 id="s-apps">Apps, state at the snapshot</h2><div tabindex="0" class="tw wide"><table class="apps"><thead><tr><th scope="col">App</th><th scope="col">Version at snapshot</th><th scope="col">Offline</th><th scope="col" class="n">Languages</th><th scope="col" class="n">External hosts</th><th scope="col" class="n">Score (audit 2)</th><th scope="col" class="n">Findings C/H/M</th><th scope="col" class="n">Findings L</th></tr></thead><tbody>
 <tr><th scope="row">AcademiSearch</th><td>5.3.4</td><td>partly</td><td class="n">8/8</td><td class="n">0</td><td class="n">7.6</td><td class="n">2</td><td class="n">4</td></tr>
 <tr><th scope="row">ACORDAJ</th><td>3.1.4</td><td>fully</td><td class="n">8/8</td><td class="n">0</td><td class="n">9.4</td><td class="n">0</td><td class="n">3</td></tr>
 <tr><th scope="row">Afrodisiace-fara-frontiere</th><td>2.1.4</td><td>fully</td><td class="n">8/8</td><td class="n">0</td><td class="n">9.2</td><td class="n">0</td><td class="n">3</td></tr>
@@ -1181,7 +1181,7 @@ table.apps{min-width:46rem}pre{overflow-x:auto;background:var(--bg2);border:1px 
 <tr><th scope="row">Zaruri-fara-frontiere</th><td>2.3.4</td><td>fully</td><td class="n">8/8</td><td class="n">0</td><td class="n">8.9</td><td class="n">0</td><td class="n">4</td></tr>
 <tr><th scope="row">Zicala</th><td>2.3.4</td><td>fully</td><td class="n">8/8</td><td class="n">0</td><td class="n">9.0</td><td class="n">0</td><td class="n">4</td></tr>
 </tbody></table></div><p class="note">Offline: “fully” = service worker and no external host; “partly” = service worker, but some features need the internet. Findings: C critical, H high, M medium, L low (audit 2, 22 Oct).</p><p class="note">OSATURA, VERIGA, TEZAUR and LegatorOCR are not HTML apps of this collection: they were not part of the audits and are not counted in the figures above; their rows show only what the catalog cards state.</p></section>
-<section aria-labelledby="s-repro"><h2 id="s-repro">Reproduce</h2><pre>node tools/transparenta.mjs collect   (reads the audit files and the repositories)
+<section aria-labelledby="s-repro"><h2 id="s-repro">Reproduce</h2><pre tabindex="0">node tools/transparenta.mjs collect   (reads the audit files and the repositories)
 node tools/transparenta.mjs build     (writes transparenta.html)
 node tools/transparenta.mjs --check   (fails if the page is out of date)</pre></section>
 <p class="foot">Generated 2026-12-11 by tools/transparenta.mjs. No personal data. Simulated user reviews from audit 1 are not reproduced.</p>
@@ -1228,7 +1228,7 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
     ['c_a11y', 'c_off', 'c_label', 'c_store'].forEach(function (k) { h.push('<li>' + E(t(k)) + '</li>'); });
     h.push('</ul><p class="note">' + E(t('c_limits')) + '</p></section>');
     // rezultate
-    h.push('<section aria-labelledby="s-res"><h2 id="s-res">' + E(t('h_results')) + '</h2><div class="tw"><table><thead><tr>' + th('th_metric') + th('th_a1') + th('th_a2') + th('th_now') + '</tr></thead><tbody>');
+    h.push('<section aria-labelledby="s-res"><h2 id="s-res">' + E(t('h_results')) + '</h2><div tabindex="0" class="tw"><table><thead><tr>' + th('th_metric') + th('th_a1') + th('th_a2') + th('th_now') + '</tr></thead><tbody>');
     var row = function (m, x, y, z) { h.push('<tr><th scope="row">' + E(t(m)) + '</th><td>' + x + '</td><td>' + y + '</td><td>' + z + '</td></tr>'); };
     var of = function (n, m) { return F('v_of', {n: n, m: m}); };
     row('m_apps', a1.apps, a2.apps, lv.apps);
@@ -1237,11 +1237,11 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
     row('m_proto', E(t('v_zero')), E(t('v_zero')), '—');
     row('m_off', of(a1.offline, a1.apps), of(a2.apps - a2.offlineGap, a2.apps), of(lv.sw, lv.apps));
     h.push('</tbody></table></div><p class="note">' + E(t('meannote')) + '</p>');
-    h.push('<h3>' + E(t('h_bands')) + '</h3><div class="tw narrow"><table><thead><tr>' + th('th_band') + th('th_apps', 'n') + '</tr></thead><tbody>');
+    h.push('<h3>' + E(t('h_bands')) + '</h3><div tabindex="0" class="tw narrow"><table><thead><tr>' + th('th_band') + th('th_apps', 'n') + '</tr></thead><tbody>');
     ['b9', 'b8', 'b7', 'b6'].forEach(function (k) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td class="n">' + a2.bands[k] + '</td></tr>'); });
     h.push('</tbody></table></div></section>');
     // reparat
-    h.push('<section aria-labelledby="s-fixed"><h2 id="s-fixed">' + E(t('h_fixed')) + '</h2><div class="tw"><table><thead><tr>' + th('th_item') + th('th_before') + th('th_after') + th('th_how') + '</tr></thead><tbody>');
+    h.push('<section aria-labelledby="s-fixed"><h2 id="s-fixed">' + E(t('h_fixed')) + '</h2><div tabindex="0" class="tw"><table><thead><tr>' + th('th_item') + th('th_before') + th('th_after') + th('th_how') + '</tr></thead><tbody>');
     var fx = function (k, b, a, how) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td>' + b + '</td><td>' + a + '</td><td>' + E(t(how)) + '</td></tr>'); };
     var ap = function (n) { return F(n === 1 ? 'x_app1' : 'x_apps', {n: n}); };
     fx('f_sync', F('x_before_n', {n: a1.verDesync, m: a1.verTotal}), F('x_now_n', {n: lv.syncOk ? 0 : '?', m: lv.apps}), 'how_sync');
@@ -1264,7 +1264,7 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
     h.push('<li>' + E(t('o_devices')) + kind('k_limit') + '</li>');
     h.push('<li>' + F('o_host', {n: lv.badHost, m: a2.badHost}) + kind('k_tech') + '</li>');
     h.push('<li>' + F('o_docs', {d1: '<a href="' + DOCS + 'DOMENII.md">docs/DOMENII.md</a>', d2: '<a href="' + DOCS + 'DECIZII-AUTOR.md">docs/DECIZII-AUTOR.md</a>'}) + '</li></ul>');
-    h.push('<div class="tw"><table><thead><tr>' + th('th_code') + th('th_apps', 'n') + th('th_kind') + '</tr></thead><tbody>');
+    h.push('<div tabindex="0" class="tw"><table><thead><tr>' + th('th_code') + th('th_apps', 'n') + th('th_kind') + '</tr></thead><tbody>');
     codes.forEach(function (c) {
       var lab = (CODES[c.c] && (CODES[c.c][L] || CODES[c.c].en)) || c.c;
       h.push('<tr><th scope="row">' + E(lab) + '</th><td class="n">' + c.n + '</td><td>' + E(t(CODE_KIND[c.c] || 'k_tech')) + '</td></tr>');
@@ -1276,7 +1276,7 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
       var STK = {ok: 'st_ok', schimbat: 'st_schimbat', 'alertă': 'st_alerta', eroare: 'st_eroare', inventar: 'st_inventar', 'de-confirmat': 'st_deconfirmat', oprit: 'st_oprit', neexecutat: 'st_neexecutat'};
       var nAct = A8.sources.filter(function (x) { return x.active; }).length;
       h.push('<section aria-labelledby="s-src"><h2 id="s-src">' + E(t('h_src')) + '</h2><p class="note">' + E(t('src_lead')) + '</p><p class="note">' + F('src_sum', {n: A8.sources.length, a: nAct, b: A8.sources.length - nAct}) + '</p>');
-      h.push('<div class="tw wide"><table class="apps"><thead><tr>' + th('th_src') + th('th_cad') + th('th_state') + th('th_lastok') + th('th_lastfail') + th('th_err') + th('th_recs', 'n') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_src') + th('th_cad') + th('th_state') + th('th_lastok') + th('th_lastfail') + th('th_err') + th('th_recs', 'n') + '</tr></thead><tbody>');
       A8.sources.forEach(function (x) {
         h.push('<tr><th scope="row">' + E(x.id) + '<br><span class="note">' + E(x.app) + '</span></th><td>' + E(t(CADK[x.cad] || 'cad_lent')) + '</td><td>' + E(t(STK[x.st] || 'st_neexecutat')) + (x.stale ? ' <span class="kind">' + E(t('src_stale')) + '</span>' : '') +
           '</td><td>' + E(x.lastOk || '—') + '</td><td>' + E(x.lastFail || '—') + '</td><td>' + (x.err ? E(t('err_' + x.err)) : '—') + '</td><td class="n">' + (x.recs != null ? x.recs : '—') + '</td></tr>');
@@ -1287,7 +1287,7 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
     if (D.health) {
       var HE = D.health, ls = function (a) { return a && a.length ? (a.length > 6 ? a.slice(0, 6).join(', ') + ' (+' + (a.length - 6) + ')' : a.join(', ')) : t('hd_none'); };
       h.push('<section aria-labelledby="s-health"><h2 id="s-health">' + E(t('h_health')) + '</h2><p class="note">' + E(t('health_lead')) + '</p>');
-      h.push('<div class="tw wide"><table><thead><tr>' + th('th_ind') + th('th_val') + th('th_det') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table><thead><tr>' + th('th_ind') + th('th_val') + th('th_det') + '</tr></thead><tbody>');
       var hrow = function (k, v, d) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td>' + v + '</td><td>' + d + '</td></tr>'); };
       var r_ = HE.relations, c_ = HE.coverage, a_ = HE.age, s_ = HE.sources, v_ = HE.versions, sc_ = HE.score;
       hrow('hk_rel', F('hv_rel', {n: r_.withRelation, m: HE.apps, p: r_.pairs, f: r_.flows, fa: r_.flowApps}), r_.orphans.length ? F('hd_orph', {list: E(ls(r_.orphans))}) : '—');
@@ -1302,7 +1302,7 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
       var A7_ = D.a7, mk = function (x) { return x == null ? '—' : x; };
       h.push('<section aria-labelledby="s-a7"><h2 id="s-a7">' + E(t('h_a7')) + '</h2><p class="note">' + F('a7_lead', {date: A7_.date}) + '</p><p class="note">' + E(t('a7_method')) + '</p>');
       h.push('<p class="note">' + F('a7_sum', {mean: N(A7_.mean), med: N(A7_.median), n: A7_.apps.length, b: A7_.builds, x: A7_.axe, t: A7_.allTests, nt: A7_.noTests}) + '</p>');
-      h.push('<div class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_axe', 'n') + th('th_tests', 'n') + th('th_csp', 'n') + th('th_off7', 'n') + th('th_lang7', 'n') + th('th_kb', 'n') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_axe', 'n') + th('th_tests', 'n') + th('th_csp', 'n') + th('th_off7', 'n') + th('th_lang7', 'n') + th('th_kb', 'n') + '</tr></thead><tbody>');
       A7_.apps.forEach(function (x) {
         h.push('<tr><th scope="row">' + E(x.key) + '</th><td>' + E(x.ver) + '</td><td class="n">' + (x.score == null ? '—' + (x.incomplete ? ' !' : '') : N(x.score.toFixed(1))) + '</td><td>' + (x.build == null ? '—' : E(t(x.build ? 'yes' : 'no'))) +
           '</td><td class="n">' + mk(x.axe) + '</td><td class="n">' + (x.tests ? x.testsOk + '/' + x.tests : '0') + '</td><td class="n">' + N(x.csp) + '</td><td class="n">' + N(x.off) + '</td><td class="n">' + x.langs + '</td><td class="n">' + x.kb + '</td></tr>');
@@ -1312,19 +1312,19 @@ var render=(function renderSrc(D, UI, CODES, CODE_KIND) {
     // programe native (Rust): grilă proprie, măsurată cu cargo (data/transparenta.json → a7n)
     if (D.a7n && D.a7n.apps && D.a7n.apps.length) {
       h.push('<section aria-labelledby="s-a7n"><h2 id="s-a7n">' + E(t('h_a7n')) + '</h2><p class="note">' + F('a7n_method', {date: D.a7n.date}).replace(/`([^`]+)`/g, '<code>$1</code>') + '</p>');
-      h.push('<div class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_lint', 'n') + th('th_tests', 'n') + th('th_fmt') + th('th_dep', 'n') + th('th_lang7', 'n') + th('th_bin', 'n') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_lint', 'n') + th('th_tests', 'n') + th('th_fmt') + th('th_dep', 'n') + th('th_lang7', 'n') + th('th_bin', 'n') + '</tr></thead><tbody>');
       D.a7n.apps.forEach(function (x) {
         h.push('<tr><th scope="row">' + E(x.key) + '</th><td>' + E(x.ver) + '</td><td class="n">' + N(x.score.toFixed(1)) + '</td><td>' + E(t(x.build ? 'yes' : 'no')) + '</td><td class="n">' + x.warns + '</td><td class="n">' + x.npass + '</td><td>' + E(t(x.fmt ? 'yes' : 'no')) + '</td><td class="n">' + x.deps + '</td><td class="n">' + x.langs + '</td><td class="n">' + N(x.mb) + '</td></tr>');
       });
       h.push('</tbody></table></div></section>');
     }
     // per aplicație
-    h.push('<section aria-labelledby="s-apps"><h2 id="s-apps">' + E(t('h_apps')) + '</h2><div class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_offline') + th('th_langs', 'n') + th('th_hosts', 'n') + th('th_score', 'n') + th('th_hm', 'n') + th('th_l', 'n') + '</tr></thead><tbody>');
+    h.push('<section aria-labelledby="s-apps"><h2 id="s-apps">' + E(t('h_apps')) + '</h2><div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_offline') + th('th_langs', 'n') + th('th_hosts', 'n') + th('th_score', 'n') + th('th_hm', 'n') + th('th_l', 'n') + '</tr></thead><tbody>');
     D.apps.forEach(function (a) {
       h.push('<tr><th scope="row">' + E(a.key) + '</th><td>' + E(a.ver) + '</td><td>' + E(t('off_' + a.off)) + '</td><td class="n">' + a.langs + '/8</td><td class="n">' + a.hosts + '</td><td class="n">' + (a.score == null ? '—' : N(a.score.toFixed(1))) + '</td><td class="n">' + (a.hm == null ? '—' : a.hm) + '</td><td class="n">' + (a.l == null ? '—' : a.l) + '</td></tr>');
     });
     h.push('</tbody></table></div><p class="note">' + E(t('tbl_note')) + '</p>' + (D.apps.some(function (a) { return a.ext; }) ? '<p class="note">' + E(t('tbl_ext')) + '</p>' : '') + '</section>');
-    h.push('<section aria-labelledby="s-repro"><h2 id="s-repro">' + E(t('h_repro')) + '</h2><pre>' + E(t('repro')) + '</pre></section>');
+    h.push('<section aria-labelledby="s-repro"><h2 id="s-repro">' + E(t('h_repro')) + '</h2><pre tabindex="0">' + E(t('repro')) + '</pre></section>');
     h.push('<p class="foot">' + F('foot', {date: D.snapshot}) + '</p>');
     return h.join('\n');
   };

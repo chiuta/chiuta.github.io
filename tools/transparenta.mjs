@@ -228,7 +228,7 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
     ['c_a11y', 'c_off', 'c_label', 'c_store'].forEach(function (k) { h.push('<li>' + E(t(k)) + '</li>'); });
     h.push('</ul><p class="note">' + E(t('c_limits')) + '</p></section>');
     // rezultate
-    h.push('<section aria-labelledby="s-res"><h2 id="s-res">' + E(t('h_results')) + '</h2><div class="tw"><table><thead><tr>' + th('th_metric') + th('th_a1') + th('th_a2') + th('th_now') + '</tr></thead><tbody>');
+    h.push('<section aria-labelledby="s-res"><h2 id="s-res">' + E(t('h_results')) + '</h2><div tabindex="0" class="tw"><table><thead><tr>' + th('th_metric') + th('th_a1') + th('th_a2') + th('th_now') + '</tr></thead><tbody>');
     var row = function (m, x, y, z) { h.push('<tr><th scope="row">' + E(t(m)) + '</th><td>' + x + '</td><td>' + y + '</td><td>' + z + '</td></tr>'); };
     var of = function (n, m) { return F('v_of', {n: n, m: m}); };
     row('m_apps', a1.apps, a2.apps, lv.apps);
@@ -237,11 +237,11 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
     row('m_proto', E(t('v_zero')), E(t('v_zero')), '—');
     row('m_off', of(a1.offline, a1.apps), of(a2.apps - a2.offlineGap, a2.apps), of(lv.sw, lv.apps));
     h.push('</tbody></table></div><p class="note">' + E(t('meannote')) + '</p>');
-    h.push('<h3>' + E(t('h_bands')) + '</h3><div class="tw narrow"><table><thead><tr>' + th('th_band') + th('th_apps', 'n') + '</tr></thead><tbody>');
+    h.push('<h3>' + E(t('h_bands')) + '</h3><div tabindex="0" class="tw narrow"><table><thead><tr>' + th('th_band') + th('th_apps', 'n') + '</tr></thead><tbody>');
     ['b9', 'b8', 'b7', 'b6'].forEach(function (k) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td class="n">' + a2.bands[k] + '</td></tr>'); });
     h.push('</tbody></table></div></section>');
     // reparat
-    h.push('<section aria-labelledby="s-fixed"><h2 id="s-fixed">' + E(t('h_fixed')) + '</h2><div class="tw"><table><thead><tr>' + th('th_item') + th('th_before') + th('th_after') + th('th_how') + '</tr></thead><tbody>');
+    h.push('<section aria-labelledby="s-fixed"><h2 id="s-fixed">' + E(t('h_fixed')) + '</h2><div tabindex="0" class="tw"><table><thead><tr>' + th('th_item') + th('th_before') + th('th_after') + th('th_how') + '</tr></thead><tbody>');
     var fx = function (k, b, a, how) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td>' + b + '</td><td>' + a + '</td><td>' + E(t(how)) + '</td></tr>'); };
     var ap = function (n) { return F(n === 1 ? 'x_app1' : 'x_apps', {n: n}); };
     fx('f_sync', F('x_before_n', {n: a1.verDesync, m: a1.verTotal}), F('x_now_n', {n: lv.syncOk ? 0 : '?', m: lv.apps}), 'how_sync');
@@ -264,7 +264,7 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
     h.push('<li>' + E(t('o_devices')) + kind('k_limit') + '</li>');
     h.push('<li>' + F('o_host', {n: lv.badHost, m: a2.badHost}) + kind('k_tech') + '</li>');
     h.push('<li>' + F('o_docs', {d1: '<a href="' + DOCS + 'DOMENII.md">docs/DOMENII.md</a>', d2: '<a href="' + DOCS + 'DECIZII-AUTOR.md">docs/DECIZII-AUTOR.md</a>'}) + '</li></ul>');
-    h.push('<div class="tw"><table><thead><tr>' + th('th_code') + th('th_apps', 'n') + th('th_kind') + '</tr></thead><tbody>');
+    h.push('<div tabindex="0" class="tw"><table><thead><tr>' + th('th_code') + th('th_apps', 'n') + th('th_kind') + '</tr></thead><tbody>');
     codes.forEach(function (c) {
       var lab = (CODES[c.c] && (CODES[c.c][L] || CODES[c.c].en)) || c.c;
       h.push('<tr><th scope="row">' + E(lab) + '</th><td class="n">' + c.n + '</td><td>' + E(t(CODE_KIND[c.c] || 'k_tech')) + '</td></tr>');
@@ -276,7 +276,7 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
       var STK = {ok: 'st_ok', schimbat: 'st_schimbat', 'alertă': 'st_alerta', eroare: 'st_eroare', inventar: 'st_inventar', 'de-confirmat': 'st_deconfirmat', oprit: 'st_oprit', neexecutat: 'st_neexecutat'};
       var nAct = A8.sources.filter(function (x) { return x.active; }).length;
       h.push('<section aria-labelledby="s-src"><h2 id="s-src">' + E(t('h_src')) + '</h2><p class="note">' + E(t('src_lead')) + '</p><p class="note">' + F('src_sum', {n: A8.sources.length, a: nAct, b: A8.sources.length - nAct}) + '</p>');
-      h.push('<div class="tw wide"><table class="apps"><thead><tr>' + th('th_src') + th('th_cad') + th('th_state') + th('th_lastok') + th('th_lastfail') + th('th_err') + th('th_recs', 'n') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_src') + th('th_cad') + th('th_state') + th('th_lastok') + th('th_lastfail') + th('th_err') + th('th_recs', 'n') + '</tr></thead><tbody>');
       A8.sources.forEach(function (x) {
         h.push('<tr><th scope="row">' + E(x.id) + '<br><span class="note">' + E(x.app) + '</span></th><td>' + E(t(CADK[x.cad] || 'cad_lent')) + '</td><td>' + E(t(STK[x.st] || 'st_neexecutat')) + (x.stale ? ' <span class="kind">' + E(t('src_stale')) + '</span>' : '') +
           '</td><td>' + E(x.lastOk || '—') + '</td><td>' + E(x.lastFail || '—') + '</td><td>' + (x.err ? E(t('err_' + x.err)) : '—') + '</td><td class="n">' + (x.recs != null ? x.recs : '—') + '</td></tr>');
@@ -287,7 +287,7 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
     if (D.health) {
       var HE = D.health, ls = function (a) { return a && a.length ? (a.length > 6 ? a.slice(0, 6).join(', ') + ' (+' + (a.length - 6) + ')' : a.join(', ')) : t('hd_none'); };
       h.push('<section aria-labelledby="s-health"><h2 id="s-health">' + E(t('h_health')) + '</h2><p class="note">' + E(t('health_lead')) + '</p>');
-      h.push('<div class="tw wide"><table><thead><tr>' + th('th_ind') + th('th_val') + th('th_det') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table><thead><tr>' + th('th_ind') + th('th_val') + th('th_det') + '</tr></thead><tbody>');
       var hrow = function (k, v, d) { h.push('<tr><th scope="row">' + E(t(k)) + '</th><td>' + v + '</td><td>' + d + '</td></tr>'); };
       var r_ = HE.relations, c_ = HE.coverage, a_ = HE.age, s_ = HE.sources, v_ = HE.versions, sc_ = HE.score;
       hrow('hk_rel', F('hv_rel', {n: r_.withRelation, m: HE.apps, p: r_.pairs, f: r_.flows, fa: r_.flowApps}), r_.orphans.length ? F('hd_orph', {list: E(ls(r_.orphans))}) : '—');
@@ -302,7 +302,7 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
       var A7_ = D.a7, mk = function (x) { return x == null ? '—' : x; };
       h.push('<section aria-labelledby="s-a7"><h2 id="s-a7">' + E(t('h_a7')) + '</h2><p class="note">' + F('a7_lead', {date: A7_.date}) + '</p><p class="note">' + E(t('a7_method')) + '</p>');
       h.push('<p class="note">' + F('a7_sum', {mean: N(A7_.mean), med: N(A7_.median), n: A7_.apps.length, b: A7_.builds, x: A7_.axe, t: A7_.allTests, nt: A7_.noTests}) + '</p>');
-      h.push('<div class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_axe', 'n') + th('th_tests', 'n') + th('th_csp', 'n') + th('th_off7', 'n') + th('th_lang7', 'n') + th('th_kb', 'n') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_axe', 'n') + th('th_tests', 'n') + th('th_csp', 'n') + th('th_off7', 'n') + th('th_lang7', 'n') + th('th_kb', 'n') + '</tr></thead><tbody>');
       A7_.apps.forEach(function (x) {
         h.push('<tr><th scope="row">' + E(x.key) + '</th><td>' + E(x.ver) + '</td><td class="n">' + (x.score == null ? '—' + (x.incomplete ? ' !' : '') : N(x.score.toFixed(1))) + '</td><td>' + (x.build == null ? '—' : E(t(x.build ? 'yes' : 'no'))) +
           '</td><td class="n">' + mk(x.axe) + '</td><td class="n">' + (x.tests ? x.testsOk + '/' + x.tests : '0') + '</td><td class="n">' + N(x.csp) + '</td><td class="n">' + N(x.off) + '</td><td class="n">' + x.langs + '</td><td class="n">' + x.kb + '</td></tr>');
@@ -312,19 +312,19 @@ function renderSrc(D, UI, CODES, CODE_KIND) {
     // programe native (Rust): grilă proprie, măsurată cu cargo (data/transparenta.json → a7n)
     if (D.a7n && D.a7n.apps && D.a7n.apps.length) {
       h.push('<section aria-labelledby="s-a7n"><h2 id="s-a7n">' + E(t('h_a7n')) + '</h2><p class="note">' + F('a7n_method', {date: D.a7n.date}).replace(/`([^`]+)`/g, '<code>$1</code>') + '</p>');
-      h.push('<div class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_lint', 'n') + th('th_tests', 'n') + th('th_fmt') + th('th_dep', 'n') + th('th_lang7', 'n') + th('th_bin', 'n') + '</tr></thead><tbody>');
+      h.push('<div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_m7', 'n') + th('th_build') + th('th_lint', 'n') + th('th_tests', 'n') + th('th_fmt') + th('th_dep', 'n') + th('th_lang7', 'n') + th('th_bin', 'n') + '</tr></thead><tbody>');
       D.a7n.apps.forEach(function (x) {
         h.push('<tr><th scope="row">' + E(x.key) + '</th><td>' + E(x.ver) + '</td><td class="n">' + N(x.score.toFixed(1)) + '</td><td>' + E(t(x.build ? 'yes' : 'no')) + '</td><td class="n">' + x.warns + '</td><td class="n">' + x.npass + '</td><td>' + E(t(x.fmt ? 'yes' : 'no')) + '</td><td class="n">' + x.deps + '</td><td class="n">' + x.langs + '</td><td class="n">' + N(x.mb) + '</td></tr>');
       });
       h.push('</tbody></table></div></section>');
     }
     // per aplicație
-    h.push('<section aria-labelledby="s-apps"><h2 id="s-apps">' + E(t('h_apps')) + '</h2><div class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_offline') + th('th_langs', 'n') + th('th_hosts', 'n') + th('th_score', 'n') + th('th_hm', 'n') + th('th_l', 'n') + '</tr></thead><tbody>');
+    h.push('<section aria-labelledby="s-apps"><h2 id="s-apps">' + E(t('h_apps')) + '</h2><div tabindex="0" class="tw wide"><table class="apps"><thead><tr>' + th('th_app') + th('th_ver') + th('th_offline') + th('th_langs', 'n') + th('th_hosts', 'n') + th('th_score', 'n') + th('th_hm', 'n') + th('th_l', 'n') + '</tr></thead><tbody>');
     D.apps.forEach(function (a) {
       h.push('<tr><th scope="row">' + E(a.key) + '</th><td>' + E(a.ver) + '</td><td>' + E(t('off_' + a.off)) + '</td><td class="n">' + a.langs + '/8</td><td class="n">' + a.hosts + '</td><td class="n">' + (a.score == null ? '—' : N(a.score.toFixed(1))) + '</td><td class="n">' + (a.hm == null ? '—' : a.hm) + '</td><td class="n">' + (a.l == null ? '—' : a.l) + '</td></tr>');
     });
     h.push('</tbody></table></div><p class="note">' + E(t('tbl_note')) + '</p>' + (D.apps.some(function (a) { return a.ext; }) ? '<p class="note">' + E(t('tbl_ext')) + '</p>' : '') + '</section>');
-    h.push('<section aria-labelledby="s-repro"><h2 id="s-repro">' + E(t('h_repro')) + '</h2><pre>' + E(t('repro')) + '</pre></section>');
+    h.push('<section aria-labelledby="s-repro"><h2 id="s-repro">' + E(t('h_repro')) + '</h2><pre tabindex="0">' + E(t('repro')) + '</pre></section>');
     h.push('<p class="foot">' + F('foot', {date: D.snapshot}) + '</p>');
     return h.join('\n');
   };
