@@ -50,8 +50,10 @@ try {
   const shown = await page.evaluate(() => (document.querySelector('#app-version') || {}).textContent || '');
   out.steps.version = meta; out.steps.shown = shown.trim().slice(0, 40);
   if (shown && !shown.includes(meta)) out.errors.push(`#app-version „${shown.trim().slice(0, 40)}” nu conține ${meta}`);
-  await page.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.getRegistration().then((r) => !!(r && (r.active || r.installing || r.waiting))), null, {timeout: T, polling: 300});
-  await page.waitForFunction(() => navigator.serviceWorker.getRegistration().then((r) => !!(r && r.active && r.active.state === 'activated')), null, {timeout: T, polling: 300});
+  // waitForFunction nu așteaptă un predicat async (promisiunea e deja „adevărată”): interogăm cu evaluate, în buclă
+  const until = async (fn, what) => { const end = Date.now() + T; while (!(await page.evaluate(fn).catch(() => false))) { if (Date.now() > end) throw new Error('timeout: ' + what); await page.waitForTimeout(300); } };
+  await until(() => navigator.serviceWorker && navigator.serviceWorker.getRegistration().then((r) => !!(r && (r.active || r.installing || r.waiting))), 'service worker înregistrat');
+  await until(() => navigator.serviceWorker.getRegistration().then((r) => !!(r && r.active && r.active.state === 'activated')), 'service worker activat');
   await page.waitForTimeout(500);
   out.steps.sw = 'înregistrat';
   if (await page.$('#fff-upd-bar')) out.errors.push('bara apare la prima pornire (fals pozitiv)');
@@ -60,6 +62,7 @@ try {
   if (!await page.evaluate(() => !!navigator.serviceWorker.controller)) { await page.waitForTimeout(1500); await page.reload({waitUntil: 'load', timeout: T}); out.steps.secondReload = true; }
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, {timeout: T, polling: 300});
   out.steps.controlled = true;
+  await page.waitForTimeout(800); // verificarea de actualizare de la deschidere e asincronă
   if (await page.$('#fff-upd-bar')) out.errors.push('bara apare la a doua pornire, fără versiune nouă');
   out.csp.push(...await page.evaluate(() => window.__csp));
   cur = 'după republicare';

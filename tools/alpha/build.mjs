@@ -452,10 +452,14 @@ export async function build(root, opts = {}) {
       const r = spawnSync(process.execPath, [path.join(kit, 'build.mjs'), 'fixcsp', root], {encoding: 'utf8'});
       if (r.status !== 0) throw new Error('fixcsp a eșuat: ' + (r.stderr || r.stdout));
       res.kit = kit;
+      const upd = path.join(kit, '..', 'tools', 'upgrade-upd.mjs');   // actualizarea automată v2 (din hub)
       if (pwa && fs.existsSync(path.join(kit, 'pwa', 'pwa.mjs'))) {
         // pictogramele existente se păstrează (fără Playwright); la prima rulare se generează
         const icons = ['icon-192.png', 'icon-512.png', 'icon-maskable-512.png'].every((f) => fs.existsSync(path.join(root, f)));
-        const p = spawnSync(process.execPath, [path.join(kit, 'pwa', 'pwa.mjs'), 'apply', root, ...pwa, ...(icons ? ['--no-icons'] : [])], {encoding: 'utf8'});
+        // bara de actualizare (fff-upd) conține „serviceWorker”, deci pwa apply ar ocoli aplicația și sw.js ar rămâne cu versiunea veche: îl rescriem cu --force, apoi upgrade-upd pune bara la loc
+        const swf = path.join(root, 'sw.js');
+        const force = fs.existsSync(upd) && fs.existsSync(swf) && fs.readFileSync(swf, 'utf8').startsWith('/* fff-pwa');
+        const p = spawnSync(process.execPath, [path.join(kit, 'pwa', 'pwa.mjs'), 'apply', root, ...pwa, ...(force ? ['--force'] : []), ...(icons ? ['--no-icons'] : [])], {encoding: 'utf8'});
         if (p.status !== 0) throw new Error('pwa apply a eșuat: ' + (p.stderr || p.stdout).trim().slice(0, 600));
         let j = null; try { j = JSON.parse(p.stdout); } catch { /* ieșire neașteptată */ }
         res.pwa = j ? {changed: !!j.changed} : {changed: null};
@@ -464,6 +468,11 @@ export async function build(root, opts = {}) {
       // kitul poate readuce un style-src din marcajul PWA (hash-urile de la prima aplicare); ultimul cuvânt la hash-urile de stil îl are constructorul
       const fin = fs.readFileSync(file, 'utf8');
       if (missingStyleHashes(fin).length) { fs.writeFileSync(file, recomputeStyleHashes(fin)); res.changed = true; }
+      // ultimul pas, după toate schimbările din index.html: ascultătorul SKIP_WAITING din sw.js și cheia de cache legată de hash-ul paginii
+      if (pwa && fs.existsSync(upd) && fs.existsSync(path.join(root, 'sw.js'))) {
+        const u = spawnSync(process.execPath, [upd, root], {encoding: 'utf8'});
+        if (u.status !== 0) throw new Error('upgrade-upd a eșuat: ' + (u.stderr || u.stdout).trim().slice(0, 600));
+      }
     }
   }
   return res;
