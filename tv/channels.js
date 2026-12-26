@@ -148,5 +148,12 @@ window.TVCH={v:1,items:[
 ["PolyTabletop",55.8,"",""],
 ["PORUMBEL",122.8,"",""],
 ["TurboCursa",36,"",""],
-["CartaColibri",69,"",""]
+["CartaColibri",69,"",""],
+["LAURI",31.8,"",""],
+["CADENTA",28.9,"",""],
+["COMANDOR",26.1,"",""],
+["VERTIJ",22.8,"",""],
+["STENOGRAMA",23.7,"",""],
+["ODISEEA",28.3,"",""],
+["GENEZA",31.6,"",""]
 ]};

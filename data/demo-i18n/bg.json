@@ -238,5 +238,12 @@
  "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Този запис е истинският двигател на играта, управляван от бот: всеки кадър е нарисуван от кода на играта.",
  "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Пътища, дървета, небе и банери на контролните пунктове се генерират от семето на етапа, така че всеки етап е нов.",
  "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Пейзажът се променя с напредването по пътя: играта има деветнадесет генерирани пейзажа.",
- "Everything you see and hear is generated: there are no image or sound files.": "Всичко, което виждате и чувате, е генерирано: няма файлове с изображения или звуци."
+ "Everything you see and hear is generated: there are no image or sound files.": "Всичко, което виждате и чувате, е генерирано: няма файлове с изображения или звуци.",
+ "What can you do today with the research awarded by the Romanian Academy?": "Какво можете да направите днес с изследванията, отличени от Румънската академия?",
+ "Melodies in a 1:1 · 1:6 · 1:12 ratio, with optional “beneficial” frequencies.": "Мелодии в съотношение 1:1 · 1:6 · 1:12, с незадължителни „благотворни“ честоти.",
+ "A role-playing night for a whole hall, in one HTML file that runs offline.": "Ролева нощ за цяла зала, в един HTML файл, който работи офлайн.",
+ "A 13-kilometre lap through a space drawn entirely by mathematics, right in your browser.": "Обиколка от 13 километра през пространство, нарисувано изцяло от математиката, направо в браузъра ти.",
+ "Long audio transcription right in the browser, with local Whisper: a single HTML file, no account, no server, no watermark.": "Транскрипция на дълго аудио направо в браузъра с локален Whisper: един HTML файл, без акаунт, без сървър, без воден знак.",
+ "A documentary of about 4.5 minutes on Voyager 1 and 2, in a single HTML file: scenes generated on the graphics card, 2D and 3D export for VR glasses, in 8 languages.": "Документален филм от около 4,5 минути за Вояджър 1 и 2 в един HTML файл: сцени, генерирани на видеокартата, експорт в 2D и 3D за VR очила, на 8 езика.",
+ "A solar system grown from a Game of Life: a 3D cellular automaton in which a cloud of cells lights a sun and gives birth to its planets.": "Слънчева система, израсла от „Игра на живот“: 3D клетъчен автомат, в който облак от клетки запалва слънце и ражда планетите си."
 }

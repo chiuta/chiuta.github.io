@@ -29,6 +29,6 @@
 "ai":"Interfejsy, które pozwalają użytkownikowi zdecydować, co wychodzi i dokąd trafia. Klucze API zostają w przeglądarce, tylko „zaciemnione”, nie zaszyfrowane: przeczytaj README przed użyciem.",
 "utilitare":"Małe narzędzia, zbudowane na lata: jeden plik, bez konta.",
 "cultura":"Te aplikacje opisują praktyki bez naukowych dowodów skuteczności (astrologia, tarot, numerologia, reiki, różdżkarstwo itd.) jako przedmiot badań kulturowych, nie jako rekomendację. Nie zastępują porady medycznej, prawnej ani finansowej.",
-"rust":"Projekty napisane w Rust, które nie są aplikacjami HTML w jednym pliku: OSATURA (silnik animacji, alfa), VERIGA (sprawdzacz linków), TEZAUR (asystent badawczy do pracy dyplomowej, wersja 0.x) i LegatorOCR (skany → przeszukiwalny PDF, wersja 0.x)."
+"rust":"Projekty napisane w Rust, które nie są aplikacjami HTML w jednym pliku."
 }
 }

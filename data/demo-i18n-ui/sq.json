@@ -29,6 +29,6 @@
   "ai": "Ndërfaqe që e lënë përdoruesin të vendosë çfarë del dhe ku shkon. Çelësat API mbeten në shfletues, vetëm “të errësuar”, jo të enkriptuar: lexoni README para se t’i përdorni.",
   "utilitare": "Mjete të vogla, ndërtuar të zgjasin: një skedar, pa llogari.",
   "cultura": "Këto aplikacione përshkruajnë praktika pa dëshmi shkencore efikasiteti (astrologji, tarot, numerologji, reiki, radiestezi etj.) si objekt studimi kulturor, jo si rekomandim. Nuk zëvendësojnë këshillën mjekësore, juridike ose financiare.",
-  "rust": "Projekte të shkruara në Rust që nuk janë aplikacione HTML me një skedar: OSATURA (motor animacioni, alfa), VERIGA (kontrollues lidhjesh), TEZAUR (asistent kërkimi për teza, version 0.x) dhe LegatorOCR (skanime → PDF i kërkueshëm, version 0.x)."
+  "rust": "Projekte të shkruara në Rust që nuk janë aplikacione HTML me një skedar."
  }
 }

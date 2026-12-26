@@ -29,6 +29,6 @@
   "ai": "Interfacoj, kiuj lasas la uzanton decidi, kio foriras kaj kien ĝi iras. API-ŝlosiloj restas en la retumilo, nur “kaŝitaj”, ne ĉifritaj: legu la README antaŭ uzo.",
   "utilitare": "Malgrandaj iloj, faritaj por daŭri: unu dosiero, sen konto.",
   "cultura": "Ĉi tiuj aplikaĵoj priskribas praktikojn sen scienca pruvo de efikeco (astrologio, taroto, numerologio, reiki, bastonsorĉado ktp.) kiel objekton de kultura studo, ne kiel rekomendon. Ili ne anstataŭas kuracistan, juran aŭ financan konsilon.",
-  "rust": "Projektoj skribitaj en Rust, kiuj ne estas unudosieraj HTML-aplikaĵoj: OSATURA (animada motoro, alfa), VERIGA (kontrolilo de ligiloj), TEZAUR (helpanto por tezaj esploroj, versio 0.x) kaj LegatorOCR (skanaĵoj → serĉebla PDF, versio 0.x)."
+  "rust": "Projektoj skribitaj en Rust, kiuj ne estas unudosieraj HTML-aplikaĵoj."
  }
 }

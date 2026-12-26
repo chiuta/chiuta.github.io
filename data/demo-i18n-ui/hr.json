@@ -29,6 +29,6 @@
   "ai": "Sučelja koja korisniku daju odluku o tome što izlazi i kamo ide. API ključevi ostaju u pregledniku, samo „zamućeni“, ne šifrirani: pročitajte README prije upotrebe.",
   "utilitare": "Mali alati, izrađeni da traju: jedna datoteka, bez računa.",
   "cultura": "Ove aplikacije opisuju prakse bez znanstvenih dokaza o djelotvornosti (astrologija, tarot, numerologija, reiki, radiestezija itd.) kao predmet kulturne studije, a ne kao preporuku. Ne zamjenjuju medicinski, pravni ni financijski savjet.",
-  "rust": "Projekti napisani u Rustu koji nisu HTML aplikacije u jednoj datoteci: OSATURA (pogon za animaciju, alpha), VERIGA (provjera poveznica), TEZAUR (istraživački asistent za radove, inačica 0.x) i LegatorOCR (skenovi → PDF za pretraživanje, inačica 0.x)."
+  "rust": "Projekti napisani u Rustu koji nisu HTML aplikacije u jednoj datoteci."
  }
 }

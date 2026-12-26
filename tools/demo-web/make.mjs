@@ -14,7 +14,9 @@ const LANGS = ['en', 'ro', 'fr', 'it', 'es', 'pt', 'de', 'hu']; const langs = op
 const APPS = {FARFURIA: {dir: 'FARFURIA', loc: true}, VITALIS: {dir: 'VITALIS', loc: true}, DECUPAJ: {dir: 'DECUPAJ', loc: true}, LECTOR: {dir: 'LECTOR', loc: true}, Cronosala: {dir: 'Cronosala', loc: true}, REZONANTA: {dir: 'REZONANTA', loc: true}, ScutSonor: {dir: '../scut-sonor', loc: true}, MIRAJ: {dir: '../miraj', loc: true}, ANTROPOS: {dir: '../antropos', loc: true}, 'Index-fara-frontiere': {dir: '../index-fara-frontiere', loc: true},
   DESCANTAR: {dir: 'DESCANTAR', loc: true}, PatruZeci: {dir: 'PatruZeci', loc: true}, 'atelier-verificare': {dir: 'atelier-verificare', loc: true}, balanta: {dir: 'balanta', loc: true}, calendarium: {dir: 'calendarium', loc: true},
   glosar: {dir: 'glosar', loc: true}, graiul: {dir: 'graiul', loc: true}, 'indicativ-international': {dir: 'indicativ-international', loc: true}, 'proiector-fara-frontiere': {dir: 'proiector-fara-frontiere', loc: true},
-  regula: {dir: 'regula', loc: true}, 'vietar-packs': {dir: 'vietar-packs', loc: true}};
+  regula: {dir: 'regula', loc: true}, 'vietar-packs': {dir: 'vietar-packs', loc: true},
+  LAURI: {dir: 'LAURI'}, CADENTA: {dir: 'CADENTA'}, COMANDOR: {dir: 'COMANDOR'}, VERTIJ: {dir: 'VERTIJ'}, STENOGRAMA: {dir: 'STENOGRAMA'}, ODISEEA: {dir: 'ODISEEA'},
+  GENEZA: {dir: 'GENEZA', file: 'site/app/viata3d.html'}};
 
 const SAMPLE = '/tmp/demo-sample.wav'; if (!fs.existsSync(SAMPLE)) spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=f=180:d=45', '-f', 'lavfi', '-i', 'sine=f=330:d=45', '-filter_complex', '[0][1]amix=inputs=2,tremolo=f=3:d=0.7,volume=2', '-ar', '16000', '-ac', '1', SAMPLE]);
 const T = (m) => (l) => m[l] || m.en;
@@ -52,6 +54,28 @@ const SCENES = {
   'Index-fara-frontiere': {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
     explore: [['type', '#search', 'AI'], ['wait', 2500], ['fill', '#search', ''], ['wait', 1000]],
     try: [['click', '#theme-btn'], ['wait', 1600], ['click', '#theme-btn'], ['wait', 1200]], offline: [['scroll', 600], ['wait', 1500], ['scroll', -600]]},
+  // --- aplicații adăugate (decembrie 2026)
+  LAURI: {intro: [['wait', 2400]],
+    explore: [['goto', 'app/index.html'], ['wait', 900], ['sel', '#lang', 0], ['wait', 1500], ['nth', 'button:has-text("Braille")', 0], ['wait', 2600], ['key', 'Escape'], ['scroll', 500], ['wait', 1500]],
+    try: [['goto', 'univers/index.html'], ['wait', 900], ['sel', '#glang', 0], ['wait', 900], ['click', '#go'], ['wait', 1500], ['key', 'ArrowRight'], ['key', 'ArrowUp'], ['wait', 4500]], offline: [['goto', 'index.html'], ['wait', 1200], ['scroll', 700], ['wait', 1800]]},
+  CADENTA: {intro: [['wait', 2000]],
+    explore: [['nth', 'button:has-text("The Heart")', 0], ['wait', 1600], ['nth', 'button:has-text("Cosmos")', 0], ['wait', 1600], ['nth', 'button:has-text("Breath")', 0], ['wait', 900]],
+    try: [['click', '#bPlay'], ['wait', 4500], ['nth', '#lvl button', 1], ['wait', 2600], ['nth', '#lvl button', 2], ['wait', 2600]], offline: [['scroll', 500], ['wait', 1600], ['scroll', -500], ['click', '#bFade'], ['wait', 1200]]},
+  COMANDOR: {intro: [['wait', 2400]],
+    explore: [['click', '#gand'], ['wait', 1600], ['click', '#gand'], ['wait', 1600], ['click', '#gand'], ['wait', 2600]],
+    try: [['nth', 'a.btn', 1], ['wait', 2200], ['scroll', 600], ['wait', 1500], ['scroll', 800], ['wait', 1500]], offline: [['scroll', 900], ['wait', 1800], ['scroll', -5000], ['wait', 1200]]},
+  VERTIJ: {intro: [['wait', 2600]],
+    explore: [['scroll', 650], ['wait', 1800], ['scroll', 650], ['wait', 1800]],
+    try: [['scroll', 800], ['wait', 1800], ['scroll', 800], ['wait', 1800]], offline: [['scroll', -5000], ['wait', 2200]]},
+  STENOGRAMA: {intro: [['wait', 2000]],
+    explore: [['sel', '#model', 0], ['wait', 1400], ['sel', '#model', 1], ['wait', 1200], ['sel', '#lang', 1], ['wait', 1400]],
+    try: [['file', '#file', SAMPLE], ['wait', 2500], ['click', '#withts'], ['wait', 900], ['scroll', 400], ['wait', 1600], ['scroll', 400], ['wait', 1400]], offline: [['scroll', -900], ['wait', 1800]]},
+  ODISEEA: {intro: [['wait', 1200], ['click', '#bPlay'], ['wait', 2200]],
+    explore: [['wait', 6000]],
+    try: [['sel', '#mode', 1], ['wait', 4500], ['sel', '#mode', 0], ['wait', 1500]], offline: [['scroll', 450], ['wait', 1800], ['scroll', -450], ['wait', 2000]]},
+  GENEZA: {intro: [['sel', '#lang', 1], ['wait', 2600]],
+    explore: [['click', 'button[data-s="E"]'], ['wait', 2600], ['click', 'button[data-s="R"]'], ['wait', 2600], ['click', 'button[data-s="G"]'], ['wait', 2600]],
+    try: [['click', 'button[data-s="N"]'], ['wait', 1500], ['click', '#newseed'], ['wait', 2600], ['click', '#probe'], ['wait', 2600]], offline: [['scroll', 450], ['wait', 1600], ['scroll', -450], ['wait', 1200]]},
   // --- aplicații noi (noiembrie 2026): acțiuni reale ale paginilor; selectorii independenți de limbă (id-uri/structură), fără text tradus
   DESCANTAR: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
     explore: [['nth', 'nav button', 1], ['wait', 2200], ['scroll', 400], ['wait', 1200], ['scroll', -400], ['nth', 'nav button', 2], ['wait', 1800], ['nth', 'nav button', 0], ['wait', 1200]],
@@ -94,15 +118,17 @@ const man = JSON.parse(fs.readFileSync(path.join(HUB, 'demo/manifest.json'), 'ut
 const DESTR = /șterg|sterg|reset|delete|wipe|clear|remove|elimin|import|export|print|tipăr|imprim|golește|supprim|eliminar|löschen|törl|apag|cancel/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const first = (s) => (s.match(/^.*?[.!?](?=\s|$)/) || [s])[0];
+// „Works offline” apare doar unde cardul spune data-off="full"
+const offFull = (slug) => { const i = html.indexOf(`data-c="apps|${slug}|title"`); const c = html.lastIndexOf('<div class="app-card', i); return / data-off="full"/.test(html.slice(c, html.indexOf('>', c))); };
 function cuesFor(slug, lang, loc) {
   const L = CONTENT[lang].apps[slug].line, G = generic[lang];
-  const lines = [first(L), G[1], G[2]]; if (loc) lines.push(G[3]); lines.push(G[4], G[5]); return lines;
+  const lines = [first(L), G[1], G[2]]; if (loc) lines.push(G[3]); if (offFull(slug)) lines.push(G[4]); lines.push(G[5]); return lines;
 }
 const ts = (t) => { const h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s = t % 60; return String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') + ':' + s.toFixed(3).padStart(6, '0'); };
 function vtt(lines, marks) { let o = 'WEBVTT\n\n'; lines.forEach((t, i) => { o += `${i + 1}\n${ts(marks[i] + 0.3)} --> ${ts(marks[i + 1] - 0.2)}\n${t}\n\n`; }); return o; }
 async function safeClick(page, loc) { try { await loc.click({timeout: 2500, trial: false}); return true; } catch { return false; } }
 async function record(slug, lang, loc, outDir) {
-  const dir = path.join(ROOT, APPS[slug].dir); const file = 'file://' + path.join(dir, 'index.html');
+  const dir = path.join(ROOT, APPS[slug].dir); const file = 'file://' + path.join(dir, APPS[slug].file || 'index.html');
   const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox']});
   const tmp = fs.mkdtempSync('/tmp/demo-' + slug + '-');
   const ctx = await b.newContext({viewport: {width: 1280, height: 720}, serviceWorkers: 'block', locale: lang === 'en' ? 'en-US' : lang});
@@ -119,7 +145,7 @@ async function record(slug, lang, loc, outDir) {
     if (k === 'click') await page.locator(x).first().click({timeout: 2500}); else if (k === 'nth') await page.locator(x).nth(y).click({timeout: 2500});
     else if (k === 'fill') await page.locator(x).first().fill(typeof y === 'function' ? y(lang) : y, {timeout: 2500}); else if (k === 'type') { await page.locator(x).first().click({timeout: 2500}); await page.keyboard.type(typeof y === 'function' ? y(lang) : y, {delay: 70}); }
     else if (k === 'file') await page.locator(x).first().setInputFiles(y, {timeout: 4000}); else if (k === 'sel') await page.locator(x).first().selectOption({index: y}, {timeout: 2500});
-    else if (k === 'key') await page.keyboard.press(x); else if (k === 'scroll') await page.mouse.wheel(0, x); else if (k === 'wait') await sleep(x); } catch (e) { console.log('  pas omis', slug, lang, JSON.stringify(st).slice(0, 60), String(e.message).split('\n')[0].slice(0, 80)); } await sleep(350); } };
+    else if (k === 'key') await page.keyboard.press(x); else if (k === 'goto') await page.goto('file://' + path.join(dir, x)); else if (k === 'scroll') await page.mouse.wheel(0, x); else if (k === 'wait') await sleep(x); } catch (e) { console.log('  pas omis', slug, lang, JSON.stringify(st).slice(0, 60), String(e.message).split('\n')[0].slice(0, 80)); } await sleep(350); } };
   await sleep(1500); await run(SC.intro); mark();       // 1 — prezentare
   await run(SC.explore); mark();                          // 2 — secțiunile
   await run(SC.try); await sleep(1200); mark();           // 3 — încearcă
@@ -163,7 +189,7 @@ for (const slug of Object.keys(APPS)) {
   const sec = at('cat');
   const old = man.items.findIndex((x) => x.slug === slug);
   const it = {slug, title: slug, section: sec, tags: Object.fromEntries(LANGS.map((l) => [l, CONTENT[l].apps[slug].tags])), line: Object.fromEntries(LANGS.map((l) => [l, CONTENT[l].apps[slug].line])),
-    url: (html.match(new RegExp('href="(https://chiuta\\.github\\.io/' + slug + '/)"')) || [])[1], readme: `https://github.com/chiuta/${slug}#readme`, off: at('off'), status: at('status') || 'stable',
+    url: (html.slice(cs, html.indexOf('<div class="app-card', ti)).match(/href="(https:\/\/(?!github\.com)[^"]+)"/) || [])[1], readme: `https://github.com/chiuta/${slug}#readme`, off: at('off'), status: at('status') || 'stable',
     video: `${slug}/video.mp4`, poster: `${slug}/poster.jpg`, duration: +res.en.dur.toFixed(1), size: res.en.size, vtt: vt, transcript: `${slug}/transcript.json`,
     videos: A.loc ? Object.fromEntries(LANGS.filter((l) => l !== 'en').map((l) => [l, {video: `${slug}/loc/${l}/video.mp4`, vtt: `${slug}/loc/${l}/${l}.vtt`, duration: +res[l].dur.toFixed(1), size: res[l].size}])) : {}};
   if (old >= 0) man.items[old] = it; else man.items.push(it);

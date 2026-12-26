@@ -29,6 +29,6 @@
   "ai": "Rozhraní, která nechávají uživatele rozhodnout, co odchází a kam. Klíče API zůstávají v prohlížeči, jen „zakryté“, nikoli šifrované: před použitím si přečtěte README.",
   "utilitare": "Malé nástroje stavěné na dlouho: jeden soubor, bez účtu.",
   "cultura": "Tyto aplikace popisují praktiky bez vědeckých důkazů účinnosti (astrologie, tarot, numerologie, reiki, proutkaření atd.) jako předmět kulturní studie, nikoli jako doporučení. Nenahrazují lékařskou, právní ani finanční radu.",
-  "rust": "Projekty napsané v Rustu, které nejsou aplikacemi v jediném souboru HTML: OSATURA (engine animace, alfa), VERIGA (kontrola odkazů), TEZAUR (výzkumný asistent pro závěrečné práce, verze 0.x) a LegatorOCR (skeny → prohledávatelné PDF, verze 0.x)."
+  "rust": "Projekty napsané v Rustu, které nejsou aplikacemi v jediném souboru HTML."
  }
 }

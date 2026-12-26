@@ -238,5 +238,12 @@
  "This footage is the real game engine, driven by a bot: every frame is drawn by the game code.": "Bu görüntü, bir botun sürdüğü gerçek oyun motorudur: her kare oyun koduyla çizilir.",
  "Roads, trees, skies and checkpoint banners are generated from the stage seed, so each stage is new.": "Yollar, ağaçlar, gökyüzü ve kontrol noktası pankartları etap tohumundan üretilir, böylece her etap yenidir.",
  "The landscape changes as the road goes on: the game has nineteen generated landscapes.": "Yol ilerledikçe manzara değişir: oyunda on dokuz üretilmiş manzara var.",
- "Everything you see and hear is generated: there are no image or sound files.": "Gördüğünüz ve duyduğunuz her şey üretilir: görsel veya ses dosyası yoktur."
+ "Everything you see and hear is generated: there are no image or sound files.": "Gördüğünüz ve duyduğunuz her şey üretilir: görsel veya ses dosyası yoktur.",
+ "What can you do today with the research awarded by the Romanian Academy?": "Romanya Akademisi'nin ödüllendirdiği araştırmalarla bugün neler yapabilirsiniz?",
+ "Melodies in a 1:1 · 1:6 · 1:12 ratio, with optional “beneficial” frequencies.": "1:1 · 1:6 · 1:12 oranında melodiler, isteğe bağlı “faydalı” frekanslarla.",
+ "A role-playing night for a whole hall, in one HTML file that runs offline.": "Tüm bir salon için bir rol yapma gecesi; çevrimdışı çalışan tek bir HTML dosyasında.",
+ "A 13-kilometre lap through a space drawn entirely by mathematics, right in your browser.": "Tamamen matematikle çizilmiş bir uzayda, doğrudan tarayıcında, turu 13 kilometrelik bir yarış.",
+ "Long audio transcription right in the browser, with local Whisper: a single HTML file, no account, no server, no watermark.": "Yerel Whisper ile doğrudan tarayıcıda uzun ses yazıya dökme: tek bir HTML dosyası, hesap yok, sunucu yok, filigran yok.",
+ "A documentary of about 4.5 minutes on Voyager 1 and 2, in a single HTML file: scenes generated on the graphics card, 2D and 3D export for VR glasses, in 8 languages.": "Voyager 1 ve 2 üzerine tek bir HTML dosyasında yaklaşık 4,5 dakikalık bir belgesel: ekran kartında üretilen sahneler, VR gözlükleri için 2B ve 3B dışa aktarma, 8 dilde.",
+ "A solar system grown from a Game of Life: a 3D cellular automaton in which a cloud of cells lights a sun and gives birth to its planets.": "Bir Hayat Oyunu'ndan büyüyen güneş sistemi: bir hücre bulutunun bir güneş yaktığı ve gezegenlerini doğurduğu 3D bir hücresel otomat."
 }

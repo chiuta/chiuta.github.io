@@ -19376,6 +19376,627 @@
    },
    "transcript": "CartaColibri/transcript.json",
    "videos": {}
+  },
+  {
+   "slug": "LAURI",
+   "title": "LAURI",
+   "section": "stiinta",
+   "tags": {
+    "en": [
+     "academic prizes",
+     "tools"
+    ],
+    "ro": [
+     "premii academice",
+     "unelte"
+    ],
+    "fr": [
+     "prix académiques",
+     "outils"
+    ],
+    "it": [
+     "premi accademici",
+     "strumenti"
+    ],
+    "es": [
+     "premios académicos",
+     "herramientas"
+    ],
+    "pt": [
+     "prémios académicos",
+     "ferramentas"
+    ],
+    "de": [
+     "akademische Preise",
+     "Werkzeuge"
+    ],
+    "hu": [
+     "akadémiai díjak",
+     "eszközök"
+    ]
+   },
+   "line": {
+    "en": "What can you do today with the research awarded by the Romanian Academy? 70 tools, from a unit conversion to a crane that teaches itself, and a game in which every work adds a layer to the universe. Simplified teaching models.",
+    "ro": "Ce poți face azi cu cercetările premiate de Academia Română? 70 de unelte, de la o conversie la o macara care învață singură, și un joc în care fiecare lucrare adaugă un strat universului. Modele didactice simplificate.",
+    "fr": "Que peut-on faire aujourd'hui avec les recherches primées par l'Académie roumaine ? 70 outils, d'une conversion à une grue qui apprend toute seule, et un jeu où chaque travail ajoute une couche à l'univers. Modèles pédagogiques simplifiés.",
+    "it": "Che cosa si può fare oggi con le ricerche premiate dall'Accademia Romena? 70 strumenti, da una conversione a una gru che impara da sola, e un gioco in cui ogni lavoro aggiunge uno strato all'universo. Modelli didattici semplificati.",
+    "es": "¿Qué se puede hacer hoy con las investigaciones premiadas por la Academia Rumana? 70 herramientas, desde una conversión hasta una grúa que aprende sola, y un juego en el que cada trabajo añade una capa al universo. Modelos didácticos simplificados.",
+    "pt": "O que se pode fazer hoje com as investigações premiadas pela Academia Romena? 70 ferramentas, desde uma conversão até um guindaste que aprende sozinho, e um jogo em que cada trabalho acrescenta uma camada ao universo. Modelos didáticos simplificados.",
+    "de": "Was kann man heute mit den von der Rumänischen Akademie ausgezeichneten Forschungsarbeiten anfangen? 70 Werkzeuge, von einer Umrechnung bis zu einem Kran, der selbst lernt, und ein Spiel, in dem jede Arbeit dem Universum eine Schicht hinzufügt. Vereinfachte Lehrmodelle.",
+    "hu": "Mit lehet ma kezdeni a Román Akadémia által díjazott kutatásokkal? 70 eszköz, az egyszerű átváltástól az önállóan tanuló darúig, és egy játék, amelyben minden munka egy újabb réteggel gazdagítja az univerzumot. Egyszerűsített oktatási modellek."
+   },
+   "url": "https://chiuta.github.io/LAURI/",
+   "readme": "https://github.com/chiuta/LAURI#readme",
+   "off": "full",
+   "status": "stable",
+   "video": "LAURI/video.mp4",
+   "poster": "LAURI/poster.jpg",
+   "duration": 31.8,
+   "size": 413604,
+   "vtt": {
+    "en": "LAURI/en.vtt",
+    "ro": "LAURI/ro.vtt",
+    "fr": "LAURI/fr.vtt",
+    "it": "LAURI/it.vtt",
+    "es": "LAURI/es.vtt",
+    "pt": "LAURI/pt.vtt",
+    "de": "LAURI/de.vtt",
+    "hu": "LAURI/hu.vtt",
+    "bg": "LAURI/bg.vtt",
+    "crh": "LAURI/crh.vtt",
+    "cs": "LAURI/cs.vtt",
+    "el": "LAURI/el.vtt",
+    "eo": "LAURI/eo.vtt",
+    "hr": "LAURI/hr.vtt",
+    "hy": "LAURI/hy.vtt",
+    "ja": "LAURI/ja.vtt",
+    "ko": "LAURI/ko.vtt",
+    "la": "LAURI/la.vtt",
+    "mk": "LAURI/mk.vtt",
+    "pl": "LAURI/pl.vtt",
+    "rmy": "LAURI/rmy.vtt",
+    "ru": "LAURI/ru.vtt",
+    "rue": "LAURI/rue.vtt",
+    "sk": "LAURI/sk.vtt",
+    "sq": "LAURI/sq.vtt",
+    "sr": "LAURI/sr.vtt",
+    "tr": "LAURI/tr.vtt",
+    "uk": "LAURI/uk.vtt",
+    "yi": "LAURI/yi.vtt",
+    "zh": "LAURI/zh.vtt"
+   },
+   "transcript": "LAURI/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "CADENTA",
+   "title": "CADENTA",
+   "section": "sunet",
+   "tags": {
+    "en": [
+     "audio"
+    ],
+    "ro": [
+     "audio"
+    ],
+    "fr": [
+     "audio"
+    ],
+    "it": [
+     "audio"
+    ],
+    "es": [
+     "audio"
+    ],
+    "pt": [
+     "áudio"
+    ],
+    "de": [
+     "Audio"
+    ],
+    "hu": [
+     "audio"
+    ]
+   },
+   "line": {
+    "en": "Melodies in a 1:1 · 1:6 · 1:12 ratio, with optional “beneficial” frequencies. Three interface levels, synchronisation between phones, WAV and MIDI export. One file, no accounts, no ads.",
+    "ro": "Melodii în raportul 1:1 · 1:6 · 1:12, cu frecvențe „benefice” opționale. Trei niveluri de interfață, sincronizare între telefoane, export WAV și MIDI. Un singur fișier, fără conturi, fără reclame.",
+    "fr": "Mélodies dans le rapport 1:1 · 1:6 · 1:12, avec des fréquences « bénéfiques » facultatives. Trois niveaux d’interface, synchronisation entre téléphones, export WAV et MIDI. Un seul fichier, sans compte, sans publicité.",
+    "it": "Melodie nel rapporto 1:1 · 1:6 · 1:12, con frequenze «benefiche» facoltative. Tre livelli di interfaccia, sincronizzazione tra telefoni, esportazione WAV e MIDI. Un solo file, senza account, senza pubblicità.",
+    "es": "Melodías en la proporción 1:1 · 1:6 · 1:12, con frecuencias «benéficas» opcionales. Tres niveles de interfaz, sincronización entre teléfonos, exportación WAV y MIDI. Un solo archivo, sin cuentas, sin anuncios.",
+    "pt": "Melodias na proporção 1:1 · 1:6 · 1:12, com frequências «benéficas» opcionais. Três níveis de interface, sincronização entre telefones, exportação WAV e MIDI. Um único ficheiro, sem contas, sem anúncios.",
+    "de": "Melodien im Verhältnis 1:1 · 1:6 · 1:12, mit optionalen „wohltuenden“ Frequenzen. Drei Oberflächenstufen, Synchronisierung zwischen Telefonen, WAV- und MIDI-Export. Eine einzige Datei, ohne Konto, ohne Werbung.",
+    "hu": "Dallamok 1:1 · 1:6 · 1:12 arányban, opcionális „jótékony” frekvenciákkal. Három felületi szint, szinkronizálás telefonok között, WAV- és MIDI-export. Egyetlen fájl, fiók és reklám nélkül."
+   },
+   "readme": "https://github.com/chiuta/CADENTA#readme",
+   "off": "no",
+   "status": "experimental",
+   "video": "CADENTA/video.mp4",
+   "poster": "CADENTA/poster.jpg",
+   "duration": 28.9,
+   "size": 363761,
+   "vtt": {
+    "en": "CADENTA/en.vtt",
+    "ro": "CADENTA/ro.vtt",
+    "fr": "CADENTA/fr.vtt",
+    "it": "CADENTA/it.vtt",
+    "es": "CADENTA/es.vtt",
+    "pt": "CADENTA/pt.vtt",
+    "de": "CADENTA/de.vtt",
+    "hu": "CADENTA/hu.vtt",
+    "bg": "CADENTA/bg.vtt",
+    "crh": "CADENTA/crh.vtt",
+    "cs": "CADENTA/cs.vtt",
+    "el": "CADENTA/el.vtt",
+    "eo": "CADENTA/eo.vtt",
+    "hr": "CADENTA/hr.vtt",
+    "hy": "CADENTA/hy.vtt",
+    "ja": "CADENTA/ja.vtt",
+    "ko": "CADENTA/ko.vtt",
+    "la": "CADENTA/la.vtt",
+    "mk": "CADENTA/mk.vtt",
+    "pl": "CADENTA/pl.vtt",
+    "rmy": "CADENTA/rmy.vtt",
+    "ru": "CADENTA/ru.vtt",
+    "rue": "CADENTA/rue.vtt",
+    "sk": "CADENTA/sk.vtt",
+    "sq": "CADENTA/sq.vtt",
+    "sr": "CADENTA/sr.vtt",
+    "tr": "CADENTA/tr.vtt",
+    "uk": "CADENTA/uk.vtt",
+    "yi": "CADENTA/yi.vtt",
+    "zh": "CADENTA/zh.vtt"
+   },
+   "transcript": "CADENTA/transcript.json",
+   "videos": {},
+   "url": "https://cadenta.chiuta.ro/"
+  },
+  {
+   "slug": "COMANDOR",
+   "title": "COMANDOR",
+   "section": "jocuri",
+   "tags": {
+    "en": [
+     "role-playing",
+     "Apache-2.0"
+    ],
+    "ro": [
+     "joc de rol",
+     "Apache-2.0"
+    ],
+    "fr": [
+     "jeu de rôle",
+     "Apache-2.0"
+    ],
+    "it": [
+     "gioco di ruolo",
+     "Apache-2.0"
+    ],
+    "es": [
+     "juego de rol",
+     "Apache-2.0"
+    ],
+    "pt": [
+     "jogo de interpretação",
+     "Apache-2.0"
+    ],
+    "de": [
+     "Rollenspiel",
+     "Apache-2.0"
+    ],
+    "hu": [
+     "szerepjáték",
+     "Apache-2.0"
+    ]
+   },
+   "line": {
+    "en": "A role-playing night for a whole hall, in one HTML file that runs offline. It begins in a dark cell and opens step by step. Alpha: balance comes from automated play, not real tables.",
+    "ro": "Seară de joc de rol pentru o sală întreagă, într-un singur fișier HTML, offline. Începe într-o celulă întunecată și se deschide pas cu pas. Alpha: echilibrul vine din joc automat, nu de la mese reale.",
+    "fr": "Une soirée de jeu de rôle pour toute une salle, dans un seul fichier HTML, hors ligne. Elle commence dans une cellule obscure et s'ouvre pas à pas. Alpha : l'équilibrage vient de parties automatiques, pas de vraies tables.",
+    "it": "Una serata di gioco di ruolo per un'intera sala, in un solo file HTML, offline. Comincia in una cella buia e si apre passo dopo passo. Alpha: il bilanciamento viene da partite automatiche, non da tavoli reali.",
+    "es": "Una velada de rol para toda una sala, en un solo archivo HTML, sin conexión. Empieza en una celda oscura y se abre paso a paso. Alpha: el equilibrio procede de partidas automáticas, no de mesas reales.",
+    "pt": "Uma noite de jogo de interpretação para uma sala inteira, num único ficheiro HTML, offline. Começa numa cela escura e abre-se passo a passo. Alpha: o equilíbrio vem de jogo automático, não de mesas reais.",
+    "de": "Ein Rollenspielabend für einen ganzen Saal, in einer einzigen HTML-Datei, offline. Er beginnt in einer dunklen Zelle und öffnet sich Schritt für Schritt. Alpha: Die Balance stammt aus automatischem Spiel, nicht von echten Tischen.",
+    "hu": "Szerepjátékest egy egész teremnek, egyetlen HTML-fájlban, offline. Egy sötét cellában kezdődik, és lépésről lépésre nyílik meg. Alfa: az egyensúly gépi játékból származik, nem valódi asztaloktól."
+   },
+   "readme": "https://github.com/chiuta/COMANDOR#readme",
+   "off": "full",
+   "status": "alpha",
+   "video": "COMANDOR/video.mp4",
+   "poster": "COMANDOR/poster.jpg",
+   "duration": 26.1,
+   "size": 257103,
+   "vtt": {
+    "en": "COMANDOR/en.vtt",
+    "ro": "COMANDOR/ro.vtt",
+    "fr": "COMANDOR/fr.vtt",
+    "it": "COMANDOR/it.vtt",
+    "es": "COMANDOR/es.vtt",
+    "pt": "COMANDOR/pt.vtt",
+    "de": "COMANDOR/de.vtt",
+    "hu": "COMANDOR/hu.vtt",
+    "bg": "COMANDOR/bg.vtt",
+    "crh": "COMANDOR/crh.vtt",
+    "cs": "COMANDOR/cs.vtt",
+    "el": "COMANDOR/el.vtt",
+    "eo": "COMANDOR/eo.vtt",
+    "hr": "COMANDOR/hr.vtt",
+    "hy": "COMANDOR/hy.vtt",
+    "ja": "COMANDOR/ja.vtt",
+    "ko": "COMANDOR/ko.vtt",
+    "la": "COMANDOR/la.vtt",
+    "mk": "COMANDOR/mk.vtt",
+    "pl": "COMANDOR/pl.vtt",
+    "rmy": "COMANDOR/rmy.vtt",
+    "ru": "COMANDOR/ru.vtt",
+    "rue": "COMANDOR/rue.vtt",
+    "sk": "COMANDOR/sk.vtt",
+    "sq": "COMANDOR/sq.vtt",
+    "sr": "COMANDOR/sr.vtt",
+    "tr": "COMANDOR/tr.vtt",
+    "uk": "COMANDOR/uk.vtt",
+    "yi": "COMANDOR/yi.vtt",
+    "zh": "COMANDOR/zh.vtt"
+   },
+   "transcript": "COMANDOR/transcript.json",
+   "videos": {},
+   "url": "https://chiuta.ro/COMANDOR/"
+  },
+  {
+   "slug": "VERTIJ",
+   "title": "VERTIJ",
+   "section": "jocuri",
+   "tags": {
+    "en": [
+     "game"
+    ],
+    "ro": [
+     "joc"
+    ],
+    "fr": [
+     "jeu"
+    ],
+    "it": [
+     "gioco"
+    ],
+    "es": [
+     "juego"
+    ],
+    "pt": [
+     "jogo"
+    ],
+    "de": [
+     "Spiel"
+    ],
+    "hu": [
+     "játék"
+    ]
+   },
+   "line": {
+    "en": "A 13-kilometre lap through a space drawn entirely by mathematics, right in your browser. One file, no install, no accounts, no ads.",
+    "ro": "O cursă de 13 kilometri pe tur printr-un spațiu desenat în întregime de matematică, direct în browser. Un singur fișier, fără instalare, fără conturi, fără reclame.",
+    "fr": "Un tour de 13 kilomètres dans un espace entièrement dessiné par les mathématiques, directement dans le navigateur. Un seul fichier, sans installation, sans compte, sans publicité.",
+    "it": "Un giro di 13 chilometri in uno spazio disegnato interamente dalla matematica, direttamente nel browser. Un solo file, senza installazione, senza account, senza pubblicità.",
+    "es": "Una vuelta de 13 kilómetros por un espacio dibujado por completo con matemáticas, directamente en el navegador. Un solo archivo, sin instalación, sin cuentas, sin anuncios.",
+    "pt": "Uma volta de 13 quilómetros por um espaço desenhado inteiramente pela matemática, diretamente no navegador. Um único ficheiro, sem instalação, sem contas, sem anúncios.",
+    "de": "Eine Runde von 13 Kilometern durch einen Raum, den allein die Mathematik zeichnet, direkt im Browser. Eine einzige Datei, ohne Installation, ohne Konto, ohne Werbung.",
+    "hu": "Körönként 13 kilométer egy olyan térben, amelyet teljes egészében a matematika rajzol, közvetlenül a böngészőben. Egyetlen fájl, telepítés, fiók és reklám nélkül."
+   },
+   "readme": "https://github.com/chiuta/VERTIJ#readme",
+   "off": "part",
+   "status": "experimental",
+   "video": "VERTIJ/video.mp4",
+   "poster": "VERTIJ/poster.jpg",
+   "duration": 22.8,
+   "size": 349058,
+   "vtt": {
+    "en": "VERTIJ/en.vtt",
+    "ro": "VERTIJ/ro.vtt",
+    "fr": "VERTIJ/fr.vtt",
+    "it": "VERTIJ/it.vtt",
+    "es": "VERTIJ/es.vtt",
+    "pt": "VERTIJ/pt.vtt",
+    "de": "VERTIJ/de.vtt",
+    "hu": "VERTIJ/hu.vtt",
+    "bg": "VERTIJ/bg.vtt",
+    "crh": "VERTIJ/crh.vtt",
+    "cs": "VERTIJ/cs.vtt",
+    "el": "VERTIJ/el.vtt",
+    "eo": "VERTIJ/eo.vtt",
+    "hr": "VERTIJ/hr.vtt",
+    "hy": "VERTIJ/hy.vtt",
+    "ja": "VERTIJ/ja.vtt",
+    "ko": "VERTIJ/ko.vtt",
+    "la": "VERTIJ/la.vtt",
+    "mk": "VERTIJ/mk.vtt",
+    "pl": "VERTIJ/pl.vtt",
+    "rmy": "VERTIJ/rmy.vtt",
+    "ru": "VERTIJ/ru.vtt",
+    "rue": "VERTIJ/rue.vtt",
+    "sk": "VERTIJ/sk.vtt",
+    "sq": "VERTIJ/sq.vtt",
+    "sr": "VERTIJ/sr.vtt",
+    "tr": "VERTIJ/tr.vtt",
+    "uk": "VERTIJ/uk.vtt",
+    "yi": "VERTIJ/yi.vtt",
+    "zh": "VERTIJ/zh.vtt"
+   },
+   "transcript": "VERTIJ/transcript.json",
+   "videos": {},
+   "url": "https://vertij.chiuta.ro/"
+  },
+  {
+   "slug": "STENOGRAMA",
+   "title": "STENOGRAMA",
+   "section": "utilitare",
+   "tags": {
+    "en": [
+     "transcription",
+     "audio"
+    ],
+    "ro": [
+     "transcriere",
+     "audio"
+    ],
+    "fr": [
+     "transcription",
+     "audio"
+    ],
+    "it": [
+     "trascrizione",
+     "audio"
+    ],
+    "es": [
+     "transcripción",
+     "audio"
+    ],
+    "pt": [
+     "transcrição",
+     "áudio"
+    ],
+    "de": [
+     "Transkription",
+     "Audio"
+    ],
+    "hu": [
+     "átírás",
+     "hang"
+    ]
+   },
+   "line": {
+    "en": "Long audio transcription right in the browser, with local Whisper: a single HTML file, no account, no server, no watermark. Your audio file never leaves the device; only the Whisper model is downloaded, once.",
+    "ro": "Transcriere audio lungă, direct în browser, cu Whisper local: un singur fișier HTML, fără cont, fără server, fără filigran. Fișierul tău audio nu pleacă din dispozitiv; doar modelul Whisper se descarcă o singură dată.",
+    "fr": "Transcription audio longue directement dans le navigateur, avec Whisper en local : un seul fichier HTML, sans compte, sans serveur, sans filigrane. Votre fichier audio ne quitte pas l’appareil ; seul le modèle Whisper est téléchargé, une fois.",
+    "it": "Trascrizione audio lunga direttamente nel browser, con Whisper in locale: un solo file HTML, senza account, senza server, senza filigrana. Il tuo file audio non lascia il dispositivo; si scarica una sola volta soltanto il modello Whisper.",
+    "es": "Transcripción de audio largo directamente en el navegador, con Whisper local: un solo archivo HTML, sin cuenta, sin servidor, sin marca de agua. Tu archivo de audio no sale del dispositivo; solo se descarga una vez el modelo Whisper.",
+    "pt": "Transcrição de áudio longo diretamente no navegador, com Whisper local: um único ficheiro HTML, sem conta, sem servidor, sem marca de água. O teu ficheiro de áudio não sai do dispositivo; só o modelo Whisper é descarregado, uma vez.",
+    "de": "Lange Audiodateien direkt im Browser transkribieren, mit lokalem Whisper: eine einzige HTML-Datei, ohne Konto, ohne Server, ohne Wasserzeichen. Deine Audiodatei verlässt das Gerät nicht; nur das Whisper-Modell wird einmalig heruntergeladen.",
+    "hu": "Hosszú hangfelvételek átírása közvetlenül a böngészőben, helyi Whisperrel: egyetlen HTML-fájl, fiók, szerver és vízjel nélkül. A hangfájl nem hagyja el az eszközt; csak a Whisper-modell töltődik le egyszer."
+   },
+   "readme": "https://github.com/chiuta/STENOGRAMA#readme",
+   "off": "part",
+   "status": "experimental",
+   "video": "STENOGRAMA/video.mp4",
+   "poster": "STENOGRAMA/poster.jpg",
+   "duration": 23.7,
+   "size": 149128,
+   "vtt": {
+    "en": "STENOGRAMA/en.vtt",
+    "ro": "STENOGRAMA/ro.vtt",
+    "fr": "STENOGRAMA/fr.vtt",
+    "it": "STENOGRAMA/it.vtt",
+    "es": "STENOGRAMA/es.vtt",
+    "pt": "STENOGRAMA/pt.vtt",
+    "de": "STENOGRAMA/de.vtt",
+    "hu": "STENOGRAMA/hu.vtt",
+    "bg": "STENOGRAMA/bg.vtt",
+    "crh": "STENOGRAMA/crh.vtt",
+    "cs": "STENOGRAMA/cs.vtt",
+    "el": "STENOGRAMA/el.vtt",
+    "eo": "STENOGRAMA/eo.vtt",
+    "hr": "STENOGRAMA/hr.vtt",
+    "hy": "STENOGRAMA/hy.vtt",
+    "ja": "STENOGRAMA/ja.vtt",
+    "ko": "STENOGRAMA/ko.vtt",
+    "la": "STENOGRAMA/la.vtt",
+    "mk": "STENOGRAMA/mk.vtt",
+    "pl": "STENOGRAMA/pl.vtt",
+    "rmy": "STENOGRAMA/rmy.vtt",
+    "ru": "STENOGRAMA/ru.vtt",
+    "rue": "STENOGRAMA/rue.vtt",
+    "sk": "STENOGRAMA/sk.vtt",
+    "sq": "STENOGRAMA/sq.vtt",
+    "sr": "STENOGRAMA/sr.vtt",
+    "tr": "STENOGRAMA/tr.vtt",
+    "uk": "STENOGRAMA/uk.vtt",
+    "yi": "STENOGRAMA/yi.vtt",
+    "zh": "STENOGRAMA/zh.vtt"
+   },
+   "transcript": "STENOGRAMA/transcript.json",
+   "videos": {},
+   "url": "https://stenograma.chiuta.ro/"
+  },
+  {
+   "slug": "ODISEEA",
+   "title": "ODISEEA",
+   "section": "stiinta",
+   "tags": {
+    "en": [
+     "Voyager",
+     "documentary"
+    ],
+    "ro": [
+     "Voyager",
+     "documentar"
+    ],
+    "fr": [
+     "Voyager",
+     "documentaire"
+    ],
+    "it": [
+     "Voyager",
+     "documentario"
+    ],
+    "es": [
+     "Voyager",
+     "documental"
+    ],
+    "pt": [
+     "Voyager",
+     "documentário"
+    ],
+    "de": [
+     "Voyager",
+     "Dokumentarfilm"
+    ],
+    "hu": [
+     "Voyager",
+     "dokumentumfilm"
+    ]
+   },
+   "line": {
+    "en": "A documentary of about 4.5 minutes on Voyager 1 and 2, in a single HTML file: scenes generated on the graphics card, 2D and 3D export for VR glasses, in 8 languages.",
+    "ro": "Documentar de circa 4,5 minute despre Voyager 1 și 2, într-un singur fișier HTML: scene generate pe placa video, export 2D și 3D pentru ochelari VR, în 8 limbi.",
+    "fr": "Un documentaire d’environ 4,5 minutes sur Voyager 1 et 2, dans un seul fichier HTML : scènes générées par la carte graphique, export 2D et 3D pour lunettes VR, en 8 langues.",
+    "it": "Un documentario di circa 4,5 minuti su Voyager 1 e 2, in un unico file HTML: scene generate dalla scheda grafica, esportazione 2D e 3D per visori VR, in 8 lingue.",
+    "es": "Un documental de unos 4,5 minutos sobre Voyager 1 y 2, en un único archivo HTML: escenas generadas por la tarjeta gráfica, exportación 2D y 3D para gafas VR, en 8 idiomas.",
+    "pt": "Um documentário de cerca de 4,5 minutos sobre as Voyager 1 e 2, num único ficheiro HTML: cenas geradas pela placa gráfica, exportação 2D e 3D para óculos VR, em 8 idiomas.",
+    "de": "Ein Dokumentarfilm von etwa 4,5 Minuten über Voyager 1 und 2 in einer einzigen HTML-Datei: auf der Grafikkarte erzeugte Szenen, 2D- und 3D-Export für VR-Brillen, in 8 Sprachen.",
+    "hu": "Mintegy 4,5 perces dokumentumfilm a Voyager–1-ről és a Voyager–2-ről egyetlen HTML-fájlban: a videokártyán generált jelenetek, 2D és 3D export VR-szemüvegekhez, 8 nyelven."
+   },
+   "readme": "https://github.com/chiuta/ODISEEA#readme",
+   "off": "no",
+   "status": "stable",
+   "video": "ODISEEA/video.mp4",
+   "poster": "ODISEEA/poster.jpg",
+   "duration": 28.3,
+   "size": 510459,
+   "vtt": {
+    "en": "ODISEEA/en.vtt",
+    "ro": "ODISEEA/ro.vtt",
+    "fr": "ODISEEA/fr.vtt",
+    "it": "ODISEEA/it.vtt",
+    "es": "ODISEEA/es.vtt",
+    "pt": "ODISEEA/pt.vtt",
+    "de": "ODISEEA/de.vtt",
+    "hu": "ODISEEA/hu.vtt",
+    "bg": "ODISEEA/bg.vtt",
+    "crh": "ODISEEA/crh.vtt",
+    "cs": "ODISEEA/cs.vtt",
+    "el": "ODISEEA/el.vtt",
+    "eo": "ODISEEA/eo.vtt",
+    "hr": "ODISEEA/hr.vtt",
+    "hy": "ODISEEA/hy.vtt",
+    "ja": "ODISEEA/ja.vtt",
+    "ko": "ODISEEA/ko.vtt",
+    "la": "ODISEEA/la.vtt",
+    "mk": "ODISEEA/mk.vtt",
+    "pl": "ODISEEA/pl.vtt",
+    "rmy": "ODISEEA/rmy.vtt",
+    "ru": "ODISEEA/ru.vtt",
+    "rue": "ODISEEA/rue.vtt",
+    "sk": "ODISEEA/sk.vtt",
+    "sq": "ODISEEA/sq.vtt",
+    "sr": "ODISEEA/sr.vtt",
+    "tr": "ODISEEA/tr.vtt",
+    "uk": "ODISEEA/uk.vtt",
+    "yi": "ODISEEA/yi.vtt",
+    "zh": "ODISEEA/zh.vtt"
+   },
+   "transcript": "ODISEEA/transcript.json",
+   "videos": {},
+   "url": "https://odiseea.chiuta.ro/"
+  },
+  {
+   "slug": "GENEZA",
+   "title": "GENEZA",
+   "section": "stiinta",
+   "tags": {
+    "en": [
+     "cellular automaton",
+     "solar system"
+    ],
+    "ro": [
+     "automat celular",
+     "sistem solar"
+    ],
+    "fr": [
+     "automate cellulaire",
+     "système solaire"
+    ],
+    "it": [
+     "automa cellulare",
+     "sistema solare"
+    ],
+    "es": [
+     "autómata celular",
+     "sistema solar"
+    ],
+    "pt": [
+     "autómato celular",
+     "sistema solar"
+    ],
+    "de": [
+     "zellulärer Automat",
+     "Sonnensystem"
+    ],
+    "hu": [
+     "sejtautomata",
+     "naprendszer"
+    ]
+   },
+   "line": {
+    "en": "A solar system grown from a Game of Life: a 3D cellular automaton in which a cloud of cells lights a sun and gives birth to its planets. A symbolic model, not a physics simulation.",
+    "ro": "Un sistem solar crescut dintr-un Joc al Vieții: un automat celular 3D în care un nor de celule aprinde un soare și își naște planetele. Model simbolic, nu simulare fizică.",
+    "fr": "Un système solaire né d'un Jeu de la vie : un automate cellulaire 3D dans lequel un nuage de cellules allume un soleil et donne naissance à ses planètes. Un modèle symbolique, pas une simulation physique.",
+    "it": "Un sistema solare cresciuto da un Gioco della vita: un automa cellulare 3D in cui una nube di cellule accende un sole e dà alla luce i suoi pianeti. Un modello simbolico, non una simulazione fisica.",
+    "es": "Un sistema solar crecido a partir de un Juego de la vida: un autómata celular 3D en el que una nube de células enciende un sol y da a luz a sus planetas. Un modelo simbólico, no una simulación física.",
+    "pt": "Um sistema solar crescido a partir de um Jogo da Vida: um autómato celular 3D em que uma nuvem de células acende um sol e dá à luz os seus planetas. Um modelo simbólico, não uma simulação física.",
+    "de": "Ein Sonnensystem, gewachsen aus einem Spiel des Lebens: ein zellulärer 3D-Automat, in dem eine Wolke aus Zellen eine Sonne entzündet und ihre Planeten hervorbringt. Ein symbolisches Modell, keine physikalische Simulation.",
+    "hu": "Egy Életjátékból nőtt naprendszer: 3D sejtautomata, amelyben egy sejtfelhő napot gyújt, és megszüli a bolygóit. Jelképes modell, nem fizikai szimuláció."
+   },
+   "readme": "https://github.com/chiuta/GENEZA#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "GENEZA/video.mp4",
+   "poster": "GENEZA/poster.jpg",
+   "duration": 31.6,
+   "size": 3023956,
+   "vtt": {
+    "en": "GENEZA/en.vtt",
+    "ro": "GENEZA/ro.vtt",
+    "fr": "GENEZA/fr.vtt",
+    "it": "GENEZA/it.vtt",
+    "es": "GENEZA/es.vtt",
+    "pt": "GENEZA/pt.vtt",
+    "de": "GENEZA/de.vtt",
+    "hu": "GENEZA/hu.vtt",
+    "bg": "GENEZA/bg.vtt",
+    "crh": "GENEZA/crh.vtt",
+    "cs": "GENEZA/cs.vtt",
+    "el": "GENEZA/el.vtt",
+    "eo": "GENEZA/eo.vtt",
+    "hr": "GENEZA/hr.vtt",
+    "hy": "GENEZA/hy.vtt",
+    "ja": "GENEZA/ja.vtt",
+    "ko": "GENEZA/ko.vtt",
+    "la": "GENEZA/la.vtt",
+    "mk": "GENEZA/mk.vtt",
+    "pl": "GENEZA/pl.vtt",
+    "rmy": "GENEZA/rmy.vtt",
+    "ru": "GENEZA/ru.vtt",
+    "rue": "GENEZA/rue.vtt",
+    "sk": "GENEZA/sk.vtt",
+    "sq": "GENEZA/sq.vtt",
+    "sr": "GENEZA/sr.vtt",
+    "tr": "GENEZA/tr.vtt",
+    "uk": "GENEZA/uk.vtt",
+    "yi": "GENEZA/yi.vtt",
+    "zh": "GENEZA/zh.vtt"
+   },
+   "transcript": "GENEZA/transcript.json",
+   "videos": {},
+   "url": "https://geneza.chiuta.ro/"
   }
  ],
  "reels": {
@@ -20044,14 +20665,14 @@
    "hu": "Ezek az alkalmazások a hatásosságra tudományos bizonyítékkal nem rendelkező gyakorlatokat (asztrológia, tarot, numerológia, reiki, radiesztézia stb.) kulturális tanulmányozás tárgyaként írják le, nem ajánlásként. Nem helyettesítik az orvosi, jogi vagy pénzügyi tanácsadást."
   },
   "rust": {
-   "ro": "Proiecte scrise în Rust, care nu sunt aplicații HTML dintr-un singur fișier: OSATURA (motor de animație, alpha), VERIGA (verificator de linkuri), TEZAUR (asistent de cercetare pentru teză, versiune 0.x) și LegatorOCR (scanări → PDF cu text căutabil, versiune 0.x).",
-   "en": "Projects written in Rust that are not single-file HTML apps: OSATURA (animation engine, alpha), VERIGA (link checker), TEZAUR (thesis research assistant, version 0.x) and LegatorOCR (scans → searchable PDF, version 0.x).",
-   "fr": "Projets écrits en Rust qui ne sont pas des applications HTML en un seul fichier : OSATURA (moteur d'animation, alpha), VERIGA (vérificateur de liens), TEZAUR (assistant de recherche pour la thèse, version 0.x) et LegatorOCR (numérisations → PDF interrogeable, version 0.x).",
-   "it": "Progetti scritti in Rust che non sono app HTML in un solo file: OSATURA (motore di animazione, alpha), VERIGA (verifica dei link), TEZAUR (assistente di ricerca per la tesi, versione 0.x) e LegatorOCR (scansioni → PDF ricercabile, versione 0.x).",
-   "es": "Proyectos escritos en Rust que no son apps HTML de un solo archivo: OSATURA (motor de animación, alfa), VERIGA (verificador de enlaces), TEZAUR (asistente de investigación para la tesis, versión 0.x) y LegatorOCR (escaneos → PDF con texto buscable, versión 0.x).",
-   "pt": "Projetos escritos em Rust que não são apps HTML de um só ficheiro: OSATURA (motor de animação, alfa), VERIGA (verificador de ligações), TEZAUR (assistente de investigação para a tese, versão 0.x) e LegatorOCR (digitalizações → PDF pesquisável, versão 0.x).",
-   "de": "In Rust geschriebene Projekte, die keine Ein-Datei-HTML-Apps sind: OSATURA (Animations-Engine, Alpha), VERIGA (Linkprüfer), TEZAUR (Recherche-Assistent für die Abschlussarbeit, Version 0.x) und LegatorOCR (Scans → durchsuchbares PDF, Version 0.x).",
-   "hu": "Rustban írt projektek, amelyek nem egyfájlos HTML-alkalmazások: OSATURA (animációs motor, alfa), VERIGA (hivatkozás-ellenőrző), TEZAUR (kutatási segéd a szakdolgozathoz, 0.x verzió) és LegatorOCR (szkennelésből kereshető PDF, 0.x verzió)."
+   "ro": "Proiecte scrise în Rust, care nu sunt aplicații HTML dintr-un singur fișier.",
+   "en": "Projects written in Rust that are not single-file HTML apps.",
+   "fr": "Projets écrits en Rust qui ne sont pas des applications HTML en un seul fichier.",
+   "it": "Progetti scritti in Rust che non sono app HTML in un solo file.",
+   "es": "Proyectos escritos en Rust que no son apps HTML de un solo archivo.",
+   "pt": "Projetos escritos em Rust que não são apps HTML de um só ficheiro.",
+   "de": "In Rust geschriebene Projekte, die keine Ein-Datei-HTML-Apps sind.",
+   "hu": "Rustban írt projektek, amelyek nem egyfájlos HTML-alkalmazások."
   }
  }
 }

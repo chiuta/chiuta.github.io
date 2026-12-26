@@ -29,6 +29,6 @@
 "ai":"Kullanıcının neyin nereye gideceğine karar vermesini sağlayan arayüzler. API anahtarları tarayıcıda kalır, yalnızca \"gizlenmiş\" olarak, şifrelenmemiş: kullanmadan önce README dosyasını okuyun.",
 "utilitare":"Kalıcı olması için yapılmış küçük araçlar: tek dosya, hesap yok.",
 "cultura":"Bu uygulamalar, etkinliğine dair bilimsel kanıtı olmayan uygulamaları (astroloji, tarot, numeroloji, reiki, su falcılığı vb.) bir öneri olarak değil, kültürel inceleme nesnesi olarak anlatır. Tıbbi, hukuki veya finansal tavsiyenin yerini tutmazlar.",
-"rust":"Tek dosyalık HTML uygulaması olmayan, Rust ile yazılmış projeler: OSATURA (animasyon motoru, alpha), VERIGA (bağlantı denetleyicisi), TEZAUR (tez araştırma asistanı, sürüm 0.x) ve LegatorOCR (taramalar → aranabilir PDF, sürüm 0.x)."
+"rust":"Tek dosyalık HTML uygulaması olmayan, Rust ile yazılmış projeler."
 }
 }

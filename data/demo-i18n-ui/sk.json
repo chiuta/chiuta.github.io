@@ -29,6 +29,6 @@
 "ai":"Rozhrania, ktoré nechávajú používateľa rozhodnúť, čo odíde a kam. Kľúče API zostávajú v prehliadači, len „zahmlené“, nie šifrované: pred použitím si prečítajte README.",
 "utilitare":"Malé nástroje, postavené tak, aby vydržali: jeden súbor, bez účtu.",
 "cultura":"Tieto aplikácie opisujú praktiky bez vedeckých dôkazov o účinnosti (astrológia, tarot, numerológia, reiki, rádioestézia atď.) ako predmet kultúrneho štúdia, nie ako odporúčanie. Nenahrádzajú lekárske, právne ani finančné poradenstvo.",
-"rust":"Projekty napísané v jazyku Rust, ktoré nie sú aplikácie HTML v jednom súbore: OSATURA (animačný engine, alpha), VERIGA (kontrolór odkazov), TEZAUR (výskumný asistent pre záverečné práce, verzia 0.x) a LegatorOCR (skeny → PDF s vyhľadávaním, verzia 0.x)."
+"rust":"Projekty napísané v jazyku Rust, ktoré nie sú aplikácie HTML v jednom súbore."
 }
 }
