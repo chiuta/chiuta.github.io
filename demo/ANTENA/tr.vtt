@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+Çalışma sürüyor: tarayıcı ön yüzlü, NEC-2 uyumlu bir tel anten çözücüsü (moment yöntemi).
+
+2
+00:00:07.320 --> 00:00:13.226
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. dipole komutu, MHz cinsinden bir frekans için yarım dalga dipol uzunluğunu verir.
+
+3
+00:00:13.726 --> 00:00:18.942
+gw komutu bir NEC-2 GW kartını ayrıştırır: tel uzunluğu ve segment uzunluğu.
+
+4
+00:00:19.442 --> 00:00:22.600
+Hatalı kart, açık bir hata iletisiyle reddedilir; momentler yöntemi çözücüsü henüz yazılmadı.
+
+5
+00:00:23.100 --> 00:00:26.100
+Ücretsiz ve açık kaynak — chiuta.ro

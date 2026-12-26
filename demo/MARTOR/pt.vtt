@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+Projeto em curso: captura web forense em WARC/WACZ com hashes, assinaturas e selos temporais de confiança, verificável offline.
+
+2
+00:00:07.300 --> 00:00:10.920
+Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. Um pequeno ficheiro HTML faz as vezes de uma página capturada.
+
+3
+00:00:11.420 --> 00:00:15.469
+O comando sha256 mostra o hash do ficheiro: o primeiro tijolo de uma captura verificável.
+
+4
+00:00:15.969 --> 00:00:20.400
+A ferramenta do sistema dá o mesmo hash; um ficheiro em falta dá erro. WARC/WACZ, assinaturas e carimbos temporais ainda não estão escritos.
+
+5
+00:00:20.900 --> 00:00:23.900
+Grátis e de código aberto — chiuta.ro
+

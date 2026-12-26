@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.989
+U izradi: uređivač spektrograma i restauracija zvuka: birajte na spektrogramu, popravljajte, izvozite.
+
+2
+00:00:07.489 --> 00:00:11.548
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba selftest stvara sinusoidu s vremenskim prozorom i pronalazi njezin vrh u spektru.
+
+3
+00:00:12.048 --> 00:00:18.796
+Druge veličine i frekvencije: vrh je ondje gdje se očekuje.
+
+4
+00:00:19.296 --> 00:00:21.300
+Prazan signal se odbija. Uređivač spektrograma i alati za popravak još nisu napisani.
+
+5
+00:00:21.800 --> 00:00:24.800
+Besplatno i otvorenog koda — chiuta.ro

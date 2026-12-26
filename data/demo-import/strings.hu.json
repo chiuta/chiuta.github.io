@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "A Következő téma a színsémák között vált: fehér feketén, sárga feketén, fekete fehéren; az oldal azonnal átalakul.",
+   "Az A+ és az A− a szöveg méretét állítja; a Szöveg lap betűtípusokat, térközöket és olvasási segédvonalat ad hozzá.",
+   "A Felolvasás a böngészőbe telepített hangokat használja; az Olvasás lapon vonalzó és maszk található.",
+   "Az Eszközök lap a WCAG szerint ellenőrzi az oldalt, és felsorolja a javítandókat.",
+   "A profilok gyengénlátáshoz, diszlexiához vagy színtévesztéshez fogják össze a beállításokat. Nincs telemetria, hálózat vagy fiók."
+  ],
+  "LUSTRUM": [
+   "Valódi képernyőképek egy Android-emulátorról, mintafájlokkal. Vizsgálat: tárhely típusonként, fölösleges fájlok és az eszköz állapota.",
+   "Duplikátumok: azonos fájlok, hasonló fotók és hasonló videók, csoportosítva az átnézéshez.",
+   "Lapozás: a fotók egyenként, a legrégebbitől kezdve; semmi nem törlődik, amíg a végén meg nem erősíti.",
+   "Ütemezés: rendszeres tisztítás az Ön által választott időben. Nincs INTERNET-engedély, így semmi nem hagyhatja el a telefont."
+  ],
+  "CUPLAJ": [
+   "Illusztrációk az alkalmazás képernyőiről, nem telefonon készült képek. Ikervonal: több telefon osztozik egy vonalon, mint az 1980-as évek vezetékes telefonjainál; a vezérlőtelefon közbeszólhat.",
+   "Jelzések: csengetés, súgás (egy telefon titkot kap), elsötétítés és hang, a kiválasztott telefonokra küldve.",
+   "CUPLAJ-AIR, mindenféle hálózat nélkül: fény, nem hallható hang vagy rezgés viszi el a jelzést minden telefonra.",
+   "Szavazás: a közönség a telefonjáról szavaz, és a vezérlőtelefon élőben látja az eredményt."
+  ],
+  "ANTENA": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A dipole parancs megadja a félhullámú dipól hosszát egy MHz-ben megadott frekvenciához.",
+   "A gw parancs egy NEC-2 GW kártyát értelmez: a huzal hossza és a szegmens hossza.",
+   "A hibás kártyát egyértelmű hibaüzenettel utasítja el; a momentummódszeres megoldó még nem készült el."
+  ],
+  "ARBITRU": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A perft parancs megszámolja az amőba (3×3) lépéssorozatait egy adott mélységig.",
+   "A 9. mélységen mind a 255 168 teljes játszmát bejárja.",
+   "Az outcomes parancs a befejezett játszmákat számolja: a két fél győzelmeit és a döntetleneket. A deklaratív szabálynyelv még nem készült el."
+  ],
+  "ASTROLABIU": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A jd parancs a naptári dátumot Julián-dátummá alakítja; a J2000.0 értéke 2451545.0.",
+   "Bármely dátum működik, tizedes napokkal is: a mai nap vagy a Voyager 1 indítása.",
+   "Az 1582-es reform körül a naptár megváltozik, így október 4. után rögtön október 15. következik. A fogyatkozások, a kelés és a nyugvás még nem készült el."
+  ],
+  "ECOGRAMA": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A selftest parancs ablakozott szinuszjelet állít elő, és megkeresi a csúcsát a spektrumban.",
+   "Más méretek és frekvenciák: a csúcs a várt helyre esik.",
+   "Az üres jelet elutasítja. A spektrogramszerkesztő és a javítóeszközök még nem készültek el."
+  ],
+  "MARTOR": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. Egy kis HTML-fájl helyettesíti a rögzített oldalt.",
+   "A sha256 parancs kiírja a fájl hash értékét: ez az ellenőrizhető rögzítés első építőköve.",
+   "A rendszereszköz ugyanazt a hash értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el."
+  ],
+  "NEAMURI": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A lépések útvonalából (szülő, gyerek, testvér, házastárs) rokonsági elnevezés lesz, itt románul és angolul.",
+   "Szülő, testvér, gyerek: unokatestvér, nőnemű alakban.",
+   "A házassági rokonság is működik, a még nem lefedett útvonalat pedig jelzi. A GEDCOM-bevitel és a további nyelvek még nem készültek el."
+  ],
+  "TACTIL": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A brf parancs az ASCII Braille-t (BRF) Unicode Braille-cellákká alakítja.",
+   "Betűk, számjegyek és írásjelek, ahogy egy BRF-fájlban.",
+   "A kimenet egyszerű UTF-8, amely kijelzőre vagy Braille-nyomtatóra küldhető. A formátumok, a kijelzők és a rezgés még nem készültek el."
+  ],
+  "EXIF-CURAT": [
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A scan parancs felsorolja egy JPEG metaadat-szegmenseit: itt egy 228 bájtos Exif-blokkot.",
+   "A strip parancs ezek nélkül ír másolatot; a fájl kisebb lesz.",
+   "A másolatban nem marad metaadat-szegmens. Más formátumok, az XMP és a teljes körű vizsgálat még nem készült el."
+  ],
+  "ecou-spectral-rs": [
+   "A teljes program egyelőre: egy zajkapu egyetlen, három értékből álló keretre alkalmazva; a WAV-fájl betöltése és az STFT „good first issue” jelölést kapott.",
+   "Futtatáskor a küszöb alatti értékek elnémulnak.",
+   "A bővítményformátum egy rövid JSON-leírás; a közreműködést szívesen fogadjuk."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Kilistázza az értesítésekhez, kisegítő szolgáltatásokhoz, asszisztensi szerepkörhöz és média/SMS-engedélyekhez hozzáférő appokat, appenkénti és az egész telefonra vonatkozó kockázati pontszámmal.",
+   "Időszakos ellenőrzés hasonlítja össze a telefont egy alappal, és minden új hozzáférésről értesíti. Semmi nem hagyja el a telefont.",
+   "Megnyitja a rendszerbeállítások pontos oldalát a hozzáférés visszavonásához; soha nem változtat semmit titokban.",
+   "Adjon hozzáférést egy feladatra, és 15 perc, 1 óra, 4 óra vagy egy nap múlva emlékeztetőt kap a visszavonásra.",
+   "12 pontos ellenőrzőlista a cikkből, heti emlékeztető, a Signal képernyővédelme és egy üzenet az ismerőseinek."
+  ],
+  "CADENTA": [
+   "Dallamok 1:1 · 1:6 · 1:12 arányban, opcionális „jótékony” frekvenciákkal."
+  ]
+ }
+}

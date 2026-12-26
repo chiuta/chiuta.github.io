@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+Çalışma sürüyor: özetler, imzalar ve güvenilir zaman damgalarıyla WARC/WACZ'de adli web yakalama, çevrimdışı doğrulanabilir.
+
+2
+00:00:07.300 --> 00:00:10.920
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Küçük bir HTML dosyası, yakalanmış bir sayfanın yerini tutar.
+
+3
+00:00:11.420 --> 00:00:15.469
+sha256 komutu dosyanın özet değerini (hash) yazdırır: doğrulanabilir bir yakalamanın ilk yapı taşı.
+
+4
+00:00:15.969 --> 00:00:20.400
+Sistem aracı aynı özet değerini verir; eksik dosya hata verir. WARC/WACZ, imzalar ve zaman damgaları henüz yazılmadı.
+
+5
+00:00:20.900 --> 00:00:23.900
+Ücretsiz ve açık kaynak — chiuta.ro

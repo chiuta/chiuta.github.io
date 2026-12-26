@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.747
+Laboro en progreso: denaska Rust-spektrograma redaktilo kun kromaĵoj por bruoredukto kaj detekto de voĉo.
+
+2
+00:00:07.247 --> 00:00:10.860
+La tuta programo ĝis nun: brupordego aplikata al unu kadro kun tri valoroj; la ŝargado de WAV-dosiero kaj la STFT estas markitaj kiel „good first issue”.
+
+3
+00:00:11.360 --> 00:00:14.951
+Ĉe la rulado, la valoroj sub la sojlo estas silentigitaj.
+
+4
+00:00:15.451 --> 00:00:17.700
+La kromprograma formato estas malgranda JSON-priskribo; kontribuoj estas bonvenaj.
+
+5
+00:00:18.200 --> 00:00:21.200
+Libera kaj malfermitkoda — chiuta.ro

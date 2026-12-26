@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.089
+Vo vývoji: engine nebeských udalostí v čistom Ruste (časové škály, zatmenia, východy a západy, kalendáre).
+
+2
+00:00:07.589 --> 00:00:11.639
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz jd prevedie kalendárny dátum na juliánsky dátum; J2000.0 je 2451545.0.
+
+3
+00:00:12.139 --> 00:00:18.659
+Funguje akýkoľvek dátum, aj s desatinnými dňami: dnešok alebo štart Voyageru 1.
+
+4
+00:00:19.159 --> 00:00:23.800
+V okolí reformy z roku 1582 sa kalendár mení, takže 15. október nasleduje hneď po 4. októbri. Zatmenia, východy a západy zatiaľ nie sú napísané.
+
+5
+00:00:24.300 --> 00:00:27.300
+Zadarmo a open source — chiuta.ro

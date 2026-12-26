@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+Në zhvillim: kapje ligjore e uebit në WARC/WACZ me hashe, nënshkrime dhe vula kohore të besueshme, e verifikueshme jashtë linje.
+
+2
+00:00:07.300 --> 00:00:10.920
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një skedar i vogël HTML zë vendin e një faqeje të kapur.
+
+3
+00:00:11.420 --> 00:00:15.469
+Komanda sha256 shfaq hash-in e skedarit: guri i parë i themelit për një kapje të verifikueshme.
+
+4
+00:00:15.969 --> 00:00:20.400
+Mjeti i sistemit jep të njëjtin hash; një skedar që mungon jep gabim. WARC/WACZ, nënshkrimet dhe vulat kohore nuk janë shkruar ende.
+
+5
+00:00:20.900 --> 00:00:23.900
+Falas dhe me kod të hapur — chiuta.ro

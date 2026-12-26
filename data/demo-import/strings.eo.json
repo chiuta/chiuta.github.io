@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Sekva temo” trairas la kolorskemojn: blanka sur nigro, flava sur nigro, nigra sur blanko; la paĝo tuj ŝanĝiĝas.",
+   "A+ kaj A− skalas la tekston; la langeto „Teksto” aldonas tiparojn, interspacigon kaj legogvidilon.",
+   "„Voĉlegi” uzas la voĉojn instalitajn en la retumilo; la langeto „Legado” havas liniilon kaj maskon.",
+   "La langeto „Iloj” kontrolas la paĝon laŭ WCAG kaj listigas tion, kion necesas ripari.",
+   "Profiloj kunigas agordojn por malforta vidkapablo, disleksio aŭ kolorblindeco. Sen telemetrio, sen reto, sen konto."
+  ],
+  "LUSTRUM": [
+   "Veraj ekrankaptoj el Android-imitilo kun ekzemplaj dosieroj. Skanado: konservejo laŭ tipo, rubaj dosieroj kaj stato de la aparato.",
+   "Duobloj: identaj dosieroj, similaj fotoj kaj similaj filmetoj, grupigitaj por kontrolo.",
+   "Ŝovumado: fotoj unu post la alia, la plej malnovaj unue; nenio estas forigata, ĝis vi konfirmos fine.",
+   "Horaro: regulaj purigoj je la horo, kiun vi elektas. Sen la permeso INTERNET, do nenio povas forlasi la telefonon."
+  ],
+  "CUPLAJ": [
+   "Ilustraĵoj de la ekranoj de la aplikaĵo, ne ekrankaptoj el telefono. La komuna linio: pluraj telefonoj dividas unu linion, kiel ĉe la fiksaj telefonoj de la 1980-aj jaroj; la reganta telefono povas interveni.",
+   "Signaloj: sonorigo, flustro (unu telefono ricevas sekreton), mallumigo kaj sono, senditaj al elektitaj telefonoj.",
+   "CUPLAJ-AIR, tute sen reto: lumo, neaŭdebla sono aŭ vibrado portas la signalon al ĉiu telefono.",
+   "Enketo: la publiko voĉdonas per siaj telefonoj, kaj la reganta telefono vidas la rezulton tuj."
+  ],
+  "ANTENA": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando dipole donas la longon de duononda dipolo por frekvenco en MHz.",
+   "La komando gw analizas GW-karton de NEC-2: la longon de la drato kaj de la segmento.",
+   "Erara karto estas rifuzata kun klara erarmesaĝo; la solvilo per la metodo de momentoj ankoraŭ ne estas verkita."
+  ],
+  "ARBITRU": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando perft kalkulas la sinsekvojn de movoj en krucoj kaj nuloj ĝis difinita profundo.",
+   "Je profundo 9 ĝi trairas ĉiujn 255 168 kompletajn partiojn.",
+   "La komando outcomes kalkulas la finitajn partiojn: venkojn de ĉiu flanko kaj remisojn. La deklara regullingvo ankoraŭ ne estas verkita."
+  ],
+  "ASTROLABIU": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando jd konvertas kalendaran daton al julia tago; J2000.0 estas 2451545.0.",
+   "Ĉiu dato funkcias, kun decimalaj tagoj: hodiaŭ aŭ la lanĉo de Voyager 1.",
+   "Ĉirkaŭ la reformo de 1582 la kalendaro ŝanĝiĝas, tial la 15-a de oktobro sekvas tuj post la 4-a de oktobro. Eklipsoj, leviĝo kaj subiro ankoraŭ ne estas verkitaj."
+  ],
+  "ECOGRAMA": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando selftest konstruas fenestritan sinusoidon kaj trovas ĝian pinton en la spektro.",
+   "Aliaj grandoj kaj frekvencoj: la pinto aperas tie, kie oni atendas.",
+   "Malplena signalo estas rifuzata. La spektrograma redaktilo kaj la riparaj iloj ankoraŭ ne estas verkitaj."
+  ],
+  "MARTOR": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. Malgranda HTML-dosiero anstataŭas kaptitan paĝon.",
+   "La komando sha256 montras la haketaĵon de la dosiero: la unua briko de kontrolebla kapto.",
+   "La sistema ilo donas la saman haketaĵon; mankanta dosiero donas eraron. WARC/WACZ, subskriboj kaj tempostampoj ankoraŭ ne estas verkitaj."
+  ],
+  "NEAMURI": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. Vojo el paŝoj (gepatro, infano, gefrato, edzo) fariĝas parenceca termino, ĉi tie en la rumana kaj la angla.",
+   "Gepatro, gefrato, infano: kuzino, en la ina formo.",
+   "Ankaŭ boparencoj funkcias, kaj vojo ankoraŭ ne kovrita tion diras. Enigo de GEDCOM kaj pliaj lingvoj ankoraŭ ne estas verkitaj."
+  ],
+  "TACTIL": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando brf konvertas ASCII-brajlon (BRF) al Unikodaj brajlaj ĉeloj.",
+   "Literoj, ciferoj kaj interpunkcio, kiel en BRF-dosiero.",
+   "La eligo estas simpla UTF-8, preta por brajla ekrano aŭ reliefpresilo. Formatoj, ekranoj kaj vibrado ankoraŭ ne estas verkitaj."
+  ],
+  "EXIF-CURAT": [
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando scan listigas la metadatumajn segmentojn de JPEG-dosiero: ĉi tie Exif-bloko de 228 bajtoj.",
+   "La komando strip skribas kopion sen ili; la dosiero malgrandiĝas.",
+   "En la kopio restas neniu metadatuma segmento. Aliaj formatoj, XMP kaj kompleta revizio ankoraŭ ne estas verkitaj."
+  ],
+  "ecou-spectral-rs": [
+   "La tuta programo ĝis nun: brupordego aplikata al unu kadro kun tri valoroj; la ŝargado de WAV-dosiero kaj la STFT estas markitaj kiel „good first issue”.",
+   "Ĉe la rulado, la valoroj sub la sojlo estas silentigitaj.",
+   "La kromprograma formato estas malgranda JSON-priskribo; kontribuoj estas bonvenaj."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Listigas la aplikaĵojn kun aliro al sciigoj, alireblaj servoj, rolo de asistanto kaj permesoj por aŭdvidaĵoj/SMS, kun riska poentaro por ĉiu aplikaĵo kaj por la tuta telefono.",
+   "Perioda kontrolo komparas la telefonon kun referenca stato kaj sciigas vin pri ĉiu nova aliro. Nenio forlasas la telefonon.",
+   "Malfermas la ĝustan paĝon de la sistemaj agordoj por nuligi aliron; ĝi neniam ŝanĝas ion kaŝe.",
+   "Donu aliron por unu tasko kaj ricevu memorigon repreni ĝin post 15 minutoj, 1 horo, 4 horoj aŭ unu tago.",
+   "Kontrollisto de 12 punktoj el la artikolo, ĉiusemajna memorigo pri revizio, ekrana sekureco de Signal kaj mesaĝo sendota al viaj kontaktoj."
+  ],
+  "CADENTA": [
+   "Melodioj en proporcio 1:1 · 1:6 · 1:12, kun laŭvolaj „bonfaraj” frekvencoj."
+  ]
+ }
+}

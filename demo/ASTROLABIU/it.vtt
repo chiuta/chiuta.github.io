@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.089
+Progetto in corso: un motore di eventi celesti (scale di tempo, eclissi, sorgere e tramonto, calendari), in puro Rust.
+
+2
+00:00:07.589 --> 00:00:11.639
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando jd converte una data di calendario in giorno giuliano; J2000.0 è 2451545.0.
+
+3
+00:00:12.139 --> 00:00:18.659
+Funziona qualsiasi data, con giorni decimali: oggi, o il lancio di Voyager 1.
+
+4
+00:00:19.159 --> 00:00:23.800
+Con la riforma del 1582 il calendario cambia, quindi il 15 ottobre viene subito dopo il 4 ottobre. Eclissi, alba e tramonto non sono ancora scritti.
+
+5
+00:00:24.300 --> 00:00:27.300
+Gratuito e open source — chiuta.ro
+

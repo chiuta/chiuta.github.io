@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "Sonraki tema, renk düzenleri arasında geçiş yapar: siyah üzerine beyaz, siyah üzerine sarı, beyaz üzerine siyah; sayfa hemen değişir.",
+   "A+ ve A− metni ölçekler; Metin sekmesi yazı tipleri, boşluklar ve bir okuma kılavuzu ekler.",
+   "Sesli oku, tarayıcıda yüklü sesleri kullanır; Okuma sekmesinde bir cetvel ve bir maske vardır.",
+   "Araçlar sekmesi sayfayı WCAG'ye göre denetler ve düzeltilmesi gerekenleri listeler.",
+   "Profiller az görme, disleksi veya renk körlüğü için ayarları bir araya getirir. Telemetri yok, ağ yok, hesap yok."
+  ],
+  "LUSTRUM": [
+   "Örnek dosyalarla bir Android emülatöründen gerçek ekran görüntüleri. Tarama: türe göre depolama, gereksiz dosyalar ve cihaz durumu.",
+   "Yinelenenler: aynı dosyalar, benzer fotoğraflar ve benzer videolar, incelemeniz için gruplanır.",
+   "Kaydırma: fotoğraflar en eskisinden başlayarak teker teker; sonunda onaylamadan hiçbir şey silinmez.",
+   "Zamanlama: seçtiğiniz saatte düzenli temizlik. INTERNET izni yoktur, bu yüzden telefondan hiçbir şey çıkamaz."
+  ],
+  "CUPLAJ": [
+   "Uygulama ekranlarının çizimleri, telefondan alınmış görüntüler değil. Ortak hat: 1980'lerin sabit telefonlarındaki gibi birkaç telefon tek hattı paylaşır; kontrol telefonu araya girebilir.",
+   "İşaretler: zil, fısıltı (tek bir telefon bir sır alır), karartma ve ses, seçilen telefonlara gönderilir.",
+   "CUPLAJ-AIR, hiçbir ağ olmadan: ışık, duyulmayan ses veya titreşim işareti her telefona taşır.",
+   "Anket: seyirciler telefonlarından oy verir ve kontrol telefonu sonucu canlı görür."
+  ],
+  "ANTENA": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. dipole komutu, MHz cinsinden bir frekans için yarım dalga dipol uzunluğunu verir.",
+   "gw komutu bir NEC-2 GW kartını ayrıştırır: tel uzunluğu ve segment uzunluğu.",
+   "Hatalı kart, açık bir hata iletisiyle reddedilir; momentler yöntemi çözücüsü henüz yazılmadı."
+  ],
+  "ARBITRU": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. perft komutu, üç taş (XOX) oyununun hamle dizilerini verilen derinliğe kadar sayar.",
+   "9 derinliğinde 255.168 tam oyunun tümünü dolaşır.",
+   "outcomes komutu biten oyunları sayar: her tarafın galibiyetleri ve beraberlikler. Bildirimsel kural dili henüz yazılmadı."
+  ],
+  "ASTROLABIU": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. jd komutu bir takvim tarihini Jülyen Günü'ne dönüştürür; J2000.0, 2451545.0'dır.",
+   "Ondalıklı günlerle her tarih çalışır: bugün veya Voyager 1'in fırlatılışı.",
+   "1582 reformu sırasında takvim değişir; bu yüzden 4 Ekim'den hemen sonra 15 Ekim gelir. Tutulmalar, doğuş ve batış henüz yazılmadı."
+  ],
+  "ECOGRAMA": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. selftest komutu pencerelenmiş bir sinüs üretir ve spektrumdaki tepe noktasını bulur.",
+   "Başka boyutlar ve frekanslar: tepe beklenen yere düşer.",
+   "Boş sinyal reddedilir. Spektrogram düzenleyici ve onarım araçları henüz yazılmadı."
+  ],
+  "MARTOR": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Küçük bir HTML dosyası, yakalanmış bir sayfanın yerini tutar.",
+   "sha256 komutu dosyanın özet değerini (hash) yazdırır: doğrulanabilir bir yakalamanın ilk yapı taşı.",
+   "Sistem aracı aynı özet değerini verir; eksik dosya hata verir. WARC/WACZ, imzalar ve zaman damgaları henüz yazılmadı."
+  ],
+  "NEAMURI": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Adımlardan oluşan bir yol (ebeveyn, çocuk, kardeş, eş) akrabalık terimine dönüşür; burada Rumence ve İngilizce.",
+   "Ebeveyn, kardeş, çocuk: dişil biçimiyle bir kuzen.",
+   "Evlilik yoluyla akrabalıklar da çalışır; henüz kapsanmayan bir yol bunu belirtir. GEDCOM girişi ve başka diller henüz yazılmadı."
+  ],
+  "TACTIL": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. brf komutu ASCII Braille'i (BRF) Unicode Braille hücrelerine dönüştürür.",
+   "Bir BRF dosyasında olduğu gibi harfler, rakamlar ve noktalama işaretleri.",
+   "Çıktı düz UTF-8'dir; bir Braille ekrana veya kabartma yazıcıya hazırdır. Biçimler, ekranlar ve titreşim henüz yazılmadı."
+  ],
+  "EXIF-CURAT": [
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. scan komutu bir JPEG'in üst veri segmentlerini listeler: burada 228 baytlık bir Exif bloğu.",
+   "strip komutu bunlar olmadan bir kopya yazar; dosya küçülür.",
+   "Kopyada hiç üst veri segmenti kalmaz. Diğer biçimler, XMP ve tam bir denetim henüz yazılmadı."
+  ],
+  "ecou-spectral-rs": [
+   "Şimdilik programın tamamı: üç değerlik tek bir çerçeveye uygulanan bir gürültü kapısı; WAV dosyası yükleme ve STFT “good first issue” olarak işaretlendi.",
+   "Çalıştırıldığında eşiğin altındaki değerler susturulur.",
+   "Eklenti biçimi küçük bir JSON açıklamasıdır; katkılarınızı bekliyoruz."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Bildirim erişimi, erişilebilirlik hizmetleri, asistan rolü ve medya/SMS izinleri olan uygulamaları, her uygulama ve tüm telefon için risk puanıyla listeler.",
+   "Düzenli bir denetim telefonu bir referans durumla karşılaştırır ve her yeni erişimi size bildirir. Telefondan hiçbir şey çıkmaz.",
+   "Bir erişimi iptal etmek için sistem ayarlarının tam ilgili sayfasını açar; hiçbir şeyi asla gizlice değiştirmez.",
+   "Tek bir iş için erişim verin; 15 dakika, 1 saat, 4 saat veya bir gün sonra geri almanız için hatırlatma alın.",
+   "Makaledeki 12 maddelik kontrol listesi, haftalık gözden geçirme hatırlatıcısı, Signal ekran güvenliği ve kişilerinize gönderilecek bir mesaj."
+  ],
+  "CADENTA": [
+   "İsteğe bağlı “yararlı” frekanslarla 1:1 · 1:6 · 1:12 oranında melodiler."
+  ]
+ }
+}

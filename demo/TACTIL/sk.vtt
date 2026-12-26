@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.817
+Vo vývoji: vrstva hmatového výstupu: formáty Braillovho písma (BRF, Unicode), displeje, reliéfne tlačiarne a vibrácie dotykovej obrazovky.
+
+2
+00:00:07.317 --> 00:00:11.044
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz brf prevedie Braillovo písmo v ASCII (BRF) na Braillove znaky Unicode.
+
+3
+00:00:11.544 --> 00:00:18.310
+Písmená, číslice a interpunkcia ako v súbore BRF.
+
+4
+00:00:18.810 --> 00:00:21.700
+Výstupom je obyčajné UTF-8, pripravené pre displej alebo braillovskú tlačiareň. Formáty, displeje a vibrácie zatiaľ nie sú napísané.
+
+5
+00:00:22.200 --> 00:00:25.200
+Zadarmo a open source — chiuta.ro

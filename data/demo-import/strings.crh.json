@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "“Nevbetteki mevzu” renk shemalarını almaştıra: qara üstünde beyaz, qara üstünde sarı, beyaz üstünde qara; saife deral deñişe.",
+   "A+ ve A− metinni büyülte ve kiçirte; “Metin” qıstırması şriftler, aralıqlar ve oquv yolbaşçısı qoşa.",
+   "“Sesnen oqu” brauzerde qurulğan seslerni qullana; “Oquv” qıstırmasında sızğıç ve maska bar.",
+   "“Aletler” qıstırması saifeni WCAG boyunca teşkere ve neni tüzetmek kerekligini sıralay.",
+   "Profiller zayıf körüv, disleksiya ya da daltonizm içün sazlamalarnı birleştire. Telemetriyasız, ağsız, esapsız."
+  ],
+  "LUSTRUM": [
+   "Android emulâtorından, sınav fayllarınen alınğan aqiqiy körünişler. Skanerlev: türlerine köre yer, kereksiz fayllar ve cihaznıñ alı.",
+   "Tekrarlar: aynı fayllar, beñzeş fotoresimler ve beñzeş videolar, közden keçirmek içün gruppalanğan.",
+   "Saifelev: fotoresimler birer-birer, eñ eskisinden başlap; soñunda tasdıqlamağance iç bir şey silinmey.",
+   "Plan: siz saylağan vaqıtta muntazam temizlev. INTERNET ruhsetı yoq, onıñ içün telefondan iç bir şey çıqıp olamaz."
+  ],
+  "CUPLAJ": [
+   "Bular ilâve ekranlarınıñ resimleridir, telefondan alınğan körünişler degil. Umumiy hat: bir qaç telefon bir hatnı paylaşa, 1980-inci yıllarnıñ sabit telefonlarındaki kibi; idare telefonı qoşulıp ola.",
+   "İşaretler: qoñğıraq, fısıltı (bir telefon sır ala), qaranlıq ve ses, saylanğan telefonlarğa yollana.",
+   "CUPLAJ-AIR, iç bir ağsız: ışıq, eşitilmegen ses ya da titreme işaretni er telefonğa yetkize.",
+   "Soraştırma: seyirciler öz telefonlarından rey bere, idare telefonı ise neticeni canlı köre."
+  ],
+  "ANTENA": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. dipole emri MHz ile berilgen sıqlıq içün yarım dalğalı dipolniñ uzunlığını bere.",
+   "gw emri NEC-2 GW kartasını oquy: telniñ uzunlığı ve segment uzunlığı.",
+   "Yañlış karta açıq hata ile red etile; momentler usulınıñ çezicisi daa yazılmadı."
+  ],
+  "ARBITRU": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. perft emri X ve O oyunındaki yürüş sıralarını berilgen derinlikke qadar saya.",
+   "9 derinlikte 255.168 tam oyunnıñ episini keçe.",
+   "outcomes emri bitken oyunlarnı saya: er tarafnıñ ğalebeleri ve beraberlikler. Qaidelerniñ deklarativ tili daa yazılmadı."
+  ],
+  "ASTROLABIU": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. jd emri taqvim tarihını yulian kününe çevire; J2000.0 — 2451545.0.",
+   "Er angi tarih olur, onluq künlernen: bugün ya da Voyager 1-niñ uçurıluvı.",
+   "1582 senesiniñ islâatı etrafında taqvim deñişe, onıñ içün 15 oktâbr 4 oktâbrden soñ deral kele. Tutulmalar, doğuv ve batuv daa yazılmadı."
+  ],
+  "ECOGRAMA": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. selftest emri pencereli sinusoida qura ve spektrde onıñ töpesini tapa.",
+   "Başqa ölçüler ve sıqlıqlar: töpe beklengen yerde çıqa.",
+   "Boş signal red etile. Spektrogramma muarriri ve tamir aletleri daa yazılmadı."
+  ],
+  "MARTOR": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. Kiçik bir HTML faylı tutıp alınğan saifeniñ yerini tuta.",
+   "sha256 emri faylnıñ heşini çıqara: teşkerilip olğan saqlavnıñ birinci temel taşı.",
+   "Sistema aleti aynı heşni bere; olmağan fayl hata bere. WARC/WACZ, imzalar ve vaqıt damğaları daa yazılmadı."
+  ],
+  "NEAMURI": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. Adımlar yolu (ana-baba, bala, qardaş, ömür arqadaşı) soy-soplıq adına çevrile, mında rumın ve ingliz tillerinde.",
+   "Ana-baba, qardaş, bala: kuzen, qadın şeklinde.",
+   "Nikâh vastasınen aqrabalıq da çalışa, daa qaplanmağan yol ise bunı bildire. GEDCOM kirsetüvi ve daa çoq til daa yazılmadı."
+  ],
+  "TACTIL": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. brf emri ASCII brayl (BRF) metnini Unicode brayl közçiklerine çevire.",
+   "Arifler, raqamlar ve noqtalav işaretleri, BRF faylındaki kibi.",
+   "Netice adiy UTF-8, brayl displeyi ya da brayl printeri içün azır. Formatlar, displeyler ve titreme daa yazılmadı."
+  ],
+  "EXIF-CURAT": [
+   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. scan emri JPEG faylınıñ metamalümat segmentlerini sıralay: mında 228 baytlıq Exif blokı.",
+   "strip emri olarsız bir kopiya yaza; fayl kiçire.",
+   "Kopiyada metamalümat segmenti qalmay. Başqa formatlar, XMP ve tam teşkeriv daa yazılmadı."
+  ],
+  "ecou-spectral-rs": [
+   "Şimdilik bütün programma: üç qıymetli tek bir kadrğa qullanılğan şavqun qapısı; WAV faylını yüklev ve STFT “good first issue” olaraq işaretlengen.",
+   "Çalıştırılğanda: sıñırdan aşağıdaki qıymetler susturıla.",
+   "Plagin formatı kiçik bir JSON tarifidir; isse qoşuvlar hoş körüle."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Bildirüvlerge irişim, qolaylıq hızmetleri, yardımcı vazifesi ve media/SMS ruhsetleri olğan ilâvelerni sıralay; er ilâve ve bütün telefon içün havf bahası bere.",
+   "Vaqıt-vaqıt teşkeriv telefonnı başlanğıç alınen teñeştire ve er yañı irişim aqqında haber bere. Telefondan iç bir şey çıqmay.",
+   "İrişimni keri almaq içün sistema sazlamalarınıñ tam kerekli saifesini aça; iç bir vaqıt iç bir şeyni gizliden deñiştirmey.",
+   "Bir vazife içün irişim beriñiz ve onı 15 daqqa, 1 saat, 4 saat ya da bir künden soñ keri almaq içün hatırlatma alıñız.",
+   "Maqaleden 12 maddelik cedvel, aftalıq közden keçirüv hatırlatması, Signal ekran qorçalavı ve temaslarıñızğa yollamaq içün bir mesaj."
+  ],
+  "CADENTA": [
+   "1:1 · 1:6 · 1:12 nisbetinde nağmeler, istege köre “faydalı” sıqlıqlarnen."
+  ]
+ }
+}

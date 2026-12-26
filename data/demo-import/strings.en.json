@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "Next theme cycles the colour schemes: white on black, yellow on black, black on white; the page changes at once.",
+   "A+ and A− scale the text; the Text tab adds fonts, spacing and a reading guide.",
+   "Read aloud uses the voices installed in the browser; the Reading tab has a ruler and a mask.",
+   "The Tools tab checks the page against WCAG and lists what to fix.",
+   "Profiles bundle settings for low vision, dyslexia or colour blindness. No telemetry, no network, no account."
+  ],
+  "LUSTRUM": [
+   "Real captures from an Android emulator with sample files. Scan: storage by type, junk files and device status.",
+   "Duplicates: identical files, similar photos and similar videos, grouped for review.",
+   "Swipe: photos one by one, oldest first; nothing is deleted until you confirm at the end.",
+   "Schedule: regular clean-ups at the time you choose. No INTERNET permission, so nothing can leave the phone."
+  ],
+  "CUPLAJ": [
+   "Illustrations of the app's screens, not captures from a phone. The party line: several phones share one line, as on the fixed telephones of the 1980s; the control phone can cut in.",
+   "Cues: ring, whisper (one phone gets a secret), blackout and sound, sent to chosen phones.",
+   "CUPLAJ-AIR, with no network at all: light, inaudible sound or vibration carry the cue to every phone.",
+   "Poll: the audience votes from their phones and the control phone sees the result live."
+  ],
+  "ANTENA": [
+   "Pre-alpha skeleton: only what you see here exists so far. The dipole command gives the half-wave dipole length for a frequency in MHz.",
+   "The gw command parses a NEC-2 GW card: wire length and segment length.",
+   "A bad card is refused with a clear error; the method-of-moments solver is not written yet."
+  ],
+  "ARBITRU": [
+   "Pre-alpha skeleton: only what you see here exists so far. The perft command counts the move sequences of tic-tac-toe to a given depth.",
+   "At depth 9 it walks all 255,168 complete games.",
+   "The outcomes command counts the finished games: wins for each side and draws. The declarative rule language is not written yet."
+  ],
+  "ASTROLABIU": [
+   "Pre-alpha skeleton: only what you see here exists so far. The jd command converts a calendar date to a Julian Day; J2000.0 is 2451545.0.",
+   "Any date works, with decimal days: today, or the launch of Voyager 1.",
+   "Around the 1582 reform the calendar changes, so 15 October comes right after 4 October. Eclipses, rise and set are not written yet."
+  ],
+  "ECOGRAMA": [
+   "Pre-alpha skeleton: only what you see here exists so far. The selftest command builds a windowed sine and finds its peak bin in the spectrum.",
+   "Other sizes and frequencies: the peak lands where expected.",
+   "An empty signal is refused. The spectrogram editor and the repair tools are not written yet."
+  ],
+  "MARTOR": [
+   "Pre-alpha skeleton: only what you see here exists so far. A small HTML file stands in for a captured page.",
+   "The sha256 command prints the hash of the file: the first building block of a verifiable capture.",
+   "The system tool gives the same hash; a missing file gives an error. WARC/WACZ, signatures and timestamps are not written yet."
+  ],
+  "NEAMURI": [
+   "Pre-alpha skeleton: only what you see here exists so far. A path of steps (parent, child, sibling, spouse) becomes the kinship term, here in Romanian and English.",
+   "Parent, sibling, child: a cousin, with the feminine form.",
+   "In-laws work too, and a path not covered yet says so. GEDCOM input and more languages are not written yet."
+  ],
+  "TACTIL": [
+   "Pre-alpha skeleton: only what you see here exists so far. The brf command turns ASCII braille (BRF) into Unicode braille cells.",
+   "Letters, digits and punctuation, as in a BRF file.",
+   "The output is plain UTF-8, ready for a display or an embosser. Formats, displays and vibration are not written yet."
+  ],
+  "EXIF-CURAT": [
+   "Pre-alpha skeleton: only what you see here exists so far. The scan command lists the metadata segments of a JPEG: here an Exif block of 228 bytes.",
+   "The strip command writes a copy without them; the file gets smaller.",
+   "The copy has no metadata segments left. Other formats, XMP and a full audit are not written yet."
+  ],
+  "ecou-spectral-rs": [
+   "The whole program so far: a noise gate applied to one frame of three values; loading a WAV file and the STFT are marked as good first issues.",
+   "Running it: the values below the threshold are silenced.",
+   "The plugin format is a small JSON description; contributions are welcome."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Lists the apps with notification access, accessibility services, assistant role and media/SMS permissions, with a risk score per app and for the whole phone.",
+   "A periodic check compares the phone with a baseline and notifies you about every new access. Nothing leaves the phone.",
+   "Opens the exact system settings page to revoke an access; it never silently changes anything.",
+   "Grant access for one task and get a reminder to take it back after 15 minutes, 1 hour, 4 hours or a day.",
+   "A 12-item checklist from the article, a weekly review reminder, Signal screen security, and a message to send to your contacts."
+  ],
+  "CADENTA": [
+   "Melodies in a 1:1 · 1:6 · 1:12 ratio, with optional “beneficial” frequencies."
+  ]
+ }
+}

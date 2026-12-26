@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.861
+Proiect în lucru: motor universal de reguli pentru jocuri de masă, de cărți, de zaruri și puzzle-uri, cu un limbaj declarativ de reguli.
+
+2
+00:00:07.361 --> 00:00:15.145
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda perft numără secvențele de mutări din X și 0 până la o adâncime dată.
+
+3
+00:00:15.645 --> 00:00:19.242
+La adâncimea 9 parcurge toate cele 255.168 de partide complete.
+
+4
+00:00:19.742 --> 00:00:21.400
+Comanda outcomes numără partidele încheiate: victorii pentru fiecare parte și remize. Limbajul declarativ de reguli nu e scris încă.
+
+5
+00:00:21.900 --> 00:00:24.900
+Gratuit și open source — chiuta.ro
+

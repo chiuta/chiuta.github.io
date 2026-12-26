@@ -1,0 +1,16 @@
+{
+ "PELICULA": [
+  "Arrows, blur and a spotlight; clicks and shortcuts shown in the clip.",
+  "A link to your own computer, with a password and an expiry date.",
+  "Viewers watch in the browser. You see who watched; nothing leaves your machine.",
+  "The Record tab of PELICULA",
+  "The Settings tab of PELICULA",
+  "PELICULA is a screen recorder written in Rust with self-hosted sharing: no account, no cloud and no tracking."
+ ],
+ "colibri-companion": [
+  "The app measures your computer and recommends a model that will run well.",
+  "Open the recommended card: you see the download size, the memory needed and where it will be saved.",
+  "Tick the model's licence box, then press “Download and install”.",
+  "That's all. You can pause, or even close the window: the download keeps going in the background."
+ ]
+}

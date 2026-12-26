@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+U izradi: rješavač žičanih antena kompatibilan s NEC-2 (metoda momenata), sa sučeljem u pregledniku.
+
+2
+00:00:07.320 --> 00:00:13.226
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba dipole daje duljinu poluvalnog dipola za frekvenciju u MHz.
+
+3
+00:00:13.726 --> 00:00:18.942
+Naredba gw čita karticu GW formata NEC-2: duljinu žice i duljinu segmenta.
+
+4
+00:00:19.442 --> 00:00:22.600
+Neispravna kartica odbija se uz jasnu pogrešku; rješavač metodom momenata još nije napisan.
+
+5
+00:00:23.100 --> 00:00:26.100
+Besplatno i otvorenog koda — chiuta.ro

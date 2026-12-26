@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.747
+U izradi: izvorni Rust uređivač spektrograma s dodacima za smanjenje šuma i otkrivanje zvukova.
+
+2
+00:00:07.247 --> 00:00:10.860
+Cijeli program zasad: vrata šuma primijenjena na jedan okvir od tri vrijednosti; učitavanje WAV datoteke i STFT označeni su kao „good first issue”.
+
+3
+00:00:11.360 --> 00:00:14.951
+Pri pokretanju se vrijednosti ispod praga utišavaju.
+
+4
+00:00:15.451 --> 00:00:17.700
+Format dodatka mali je JSON opis; doprinosi su dobrodošli.
+
+5
+00:00:18.200 --> 00:00:21.200
+Besplatno i otvorenog koda — chiuta.ro

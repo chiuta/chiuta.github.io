@@ -1,0 +1,212 @@
+{
+ "en": [
+  "Work in progress: a spectrogram editor and audio restoration: select on the spectrogram, repair, export.",
+  "Pre-alpha skeleton: only what you see here exists so far. The selftest command builds a windowed sine and finds its peak bin in the spectrum.",
+  "Other sizes and frequencies: the peak lands where expected.",
+  "An empty signal is refused. The spectrogram editor and the repair tools are not written yet.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Proiect în lucru: editor de spectrogramă și restaurare audio: selectezi pe spectrogramă, repari, exporți.",
+  "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda selftest construiește o sinusoidă cu fereastră și îi găsește vârful în spectru.",
+  "Alte mărimi și frecvențe: vârful cade unde trebuie.",
+  "Un semnal gol e refuzat. Editorul de spectrogramă și uneltele de reparare nu sunt scrise încă.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Projet en cours : un éditeur de spectrogramme et de restauration audio : sélectionner sur le spectrogramme, réparer, exporter.",
+  "Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande selftest construit une sinusoïde fenêtrée et trouve son pic dans le spectre.",
+  "Autres tailles et fréquences : le pic tombe là où on l'attend.",
+  "Un signal vide est refusé. L'éditeur de spectrogramme et les outils de réparation ne sont pas encore écrits.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Progetto in corso: un editor di spettrogrammi e restauro audio: selezioni sullo spettrogramma, ripari, esporti.",
+  "Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando selftest costruisce una sinusoide con finestra e ne trova il picco nello spettro.",
+  "Altre dimensioni e frequenze: il picco cade dove previsto.",
+  "Un segnale vuoto viene rifiutato. L'editor di spettrogrammi e gli strumenti di riparazione non sono ancora scritti.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Proyecto en curso: un editor de espectrogramas y restauración de audio: seleccionas en el espectrograma, reparas, exportas.",
+  "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando selftest construye una sinusoide con ventana y localiza su pico en el espectro.",
+  "Otros tamaños y frecuencias: el pico cae donde se espera.",
+  "Una señal vacía se rechaza. El editor de espectrogramas y las herramientas de reparación aún no están escritos.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Projeto em curso: um editor de espectrogramas e restauro de áudio: seleciona no espectrograma, repara, exporta.",
+  "Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando selftest constrói uma sinusoide com janela e encontra o seu pico no espetro.",
+  "Outros tamanhos e frequências: o pico surge onde se espera.",
+  "Um sinal vazio é recusado. O editor de espetrogramas e as ferramentas de reparação ainda não estão escritos.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "In Arbeit: ein Spektrogramm-Editor mit Audiorestaurierung: im Spektrogramm auswählen, reparieren, exportieren.",
+  "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl selftest erzeugt einen gefensterten Sinus und findet dessen Spitze im Spektrum.",
+  "Andere Größen und Frequenzen: Die Spitze liegt dort, wo sie erwartet wird.",
+  "Ein leeres Signal wird abgelehnt. Der Spektrogramm-Editor und die Reparaturwerkzeuge sind noch nicht geschrieben.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Készülő projekt: spektrogramszerkesztő és hangrestaurátor: kijelölsz a spektrogramon, javítasz, exportálsz.",
+  "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A selftest parancs ablakozott szinuszjelet állít elő, és megkeresi a csúcsát a spektrumban.",
+  "Más méretek és frekvenciák: a csúcs a várt helyre esik.",
+  "Az üres jelet elutasítja. A spektrogramszerkesztő és a javítóeszközök még nem készültek el.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "В разработка: редактор на спектрограми и реставрация на звук: избирайте на спектрограмата, поправяйте, експортирайте.",
+  "Пре-алфа скелет: засега съществува само това, което виждате тук. Командата selftest създава синусоида с прозоречна функция и намира пика ѝ в спектъра.",
+  "Други размери и честоти: пикът е там, където се очаква.",
+  "Празен сигнал се отхвърля. Редакторът на спектрограми и инструментите за поправка още не са написани.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Devam etken iş: spektrogramma redaktorı ve audio tiklev: spektrogrammada saylañız, tüzetiñiz, export etiñiz.",
+  "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. selftest emri pencereli sinusoida qura ve spektrde onıñ töpesini tapa.",
+  "Başqa ölçüler ve sıqlıqlar: töpe beklengen yerde çıqa.",
+  "Boş signal red etile. Spektrogramma muarriri ve tamir aletleri daa yazılmadı.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Ve vývoji: editor spektrogramů a restaurování zvuku: vybírejte na spektrogramu, opravujte, exportujte.",
+  "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz selftest vytvoří sinusovku s oknem a najde ve spektru její vrchol.",
+  "Jiné velikosti a frekvence: vrchol vyjde tam, kde se čeká.",
+  "Prázdný signál je odmítnut. Editor spektrogramu a nástroje pro opravy zatím nejsou napsány.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Υπό ανάπτυξη: επεξεργαστής φασματογραφημάτων και αποκατάσταση ήχου: επιλέξτε στο φασματογράφημα, επιδιορθώστε, εξαγάγετε.",
+  "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Η εντολή selftest δημιουργεί ένα ημίτονο με παράθυρο και βρίσκει την κορυφή του στο φάσμα.",
+  "Άλλα μεγέθη και συχνότητες: η κορυφή πέφτει εκεί που αναμένεται.",
+  "Ένα κενό σήμα απορρίπτεται. Ο επεξεργαστής φασματογραφήματος και τα εργαλεία επιδιόρθωσης δεν έχουν γραφτεί ακόμη.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Laboro en progreso: spektrograma redaktilo kaj sona restaŭrado: elektu sur la spektrogramo, riparu, eksportu.",
+  "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando selftest konstruas fenestritan sinusoidon kaj trovas ĝian pinton en la spektro.",
+  "Aliaj grandoj kaj frekvencoj: la pinto aperas tie, kie oni atendas.",
+  "Malplena signalo estas rifuzata. La spektrograma redaktilo kaj la riparaj iloj ankoraŭ ne estas verkitaj.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "U izradi: uređivač spektrograma i restauracija zvuka: birajte na spektrogramu, popravljajte, izvozite.",
+  "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba selftest stvara sinusoidu s vremenskim prozorom i pronalazi njezin vrh u spektru.",
+  "Druge veličine i frekvencije: vrh je ondje gdje se očekuje.",
+  "Prazan signal se odbija. Uređivač spektrograma i alati za popravak još nisu napisani.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մշակման մեջ է․ սպեկտրոգրամների խմբագրիչ և ձայնի վերականգնում․ ընտրեք սպեկտրոգրամի վրա, ուղղեք, արտահանեք։ Առայժմ միայն նախա-ալֆա կմախք։",
+  "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ selftest հրամանը կառուցում է պատուհանավորված սինուսոիդ և սպեկտրում գտնում դրա գագաթը։",
+  "Այլ չափեր և հաճախականություններ․ գագաթը հայտնվում է սպասված տեղում։",
+  "Դատարկ ազդանշանը մերժվում է։ Սպեկտրոգրամի խմբագրիչը և վերականգնման գործիքները դեռ գրված չեն։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "開発中：スペクトログラム編集と音声修復のツールです。スペクトログラム上で選択し、修復して書き出します。現時点ではプレアルファの骨組みのみです。",
+  "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。selftest コマンドは、窓関数をかけた正弦波を作り、スペクトル内のピークのビンを見つけます。",
+  "ほかのサイズや周波数でも、ピークは期待どおりの位置に現れます。",
+  "空の信号は拒否されます。スペクトログラム編集と修復ツールはまだ実装されていません。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "개발 중: 스펙트로그램 편집기 겸 오디오 복원 도구입니다.",
+  "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. selftest 명령은 창 함수를 적용한 사인파를 만들고 스펙트럼에서 피크 빈을 찾습니다.",
+  "다른 크기와 주파수에서도 피크는 예상한 위치에 나타납니다.",
+  "빈 신호는 거부됩니다. 스펙트로그램 편집기와 복원 도구는 아직 작성되지 않았습니다.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Opus in progressu: editor spectrogrammatis et restauratio soni: in spectrogrammate elige, refice, exporta.",
+  "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum selftest undam sinusoidalem fenestratam construit et eius culmen in spectro invenit.",
+  "Aliae magnitudines et frequentiae: culmen ubi exspectatur cadit.",
+  "Signum vacuum reicitur. Editor spectrogrammatis et instrumenta reparandi nondum scripta sunt.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Во изработка: уредувач на спектрограми и реставрација на звук: изберете на спектрограмот, поправете, извезете.",
+  "Пре-алфа скелет: засега постои само она што го гледате овде. Командата selftest создава синусоида со прозорска функција и го наоѓа нејзиниот врв во спектарот.",
+  "Други големини и фреквенции: врвот паѓа таму каде што се очекува.",
+  "Празен сигнал се одбива. Уредувачот на спектрограми и алатките за поправка сè уште не се напишани.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "W budowie: edytor spektrogramów i restauracja dźwięku: zaznaczaj na spektrogramie, naprawiaj, eksportuj.",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie selftest tworzy sinusoidę z oknem i znajduje jej szczyt w widmie.",
+  "Inne rozmiary i częstotliwości: szczyt trafia tam, gdzie powinien.",
+  "Pusty sygnał jest odrzucany. Edytor spektrogramów i narzędzia naprawcze nie są jeszcze napisane.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Buči ande bući: jek editori e spektrogramaqoro thaj restaurarea e audiosqiri: alos pe spektrograma, thov šukar, eksportin.",
+  "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda selftest kerel jek sinusoida e feljastrasa thaj arakhel lako vârfo ando spektro.",
+  "Aver barimata thaj frekvence: o vârfo perel kote trubul.",
+  "Jek čučo semnalo na lel pes. O editori e spektrogramako thaj e lačharimaske instrumenturi inke naj ramome.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "В разработке: редактор спектрограмм и реставрация звука: выделяйте на спектрограмме, восстанавливайте, экспортируйте.",
+  "Преальфа-каркас: пока существует только то, что вы здесь видите. Команда selftest строит синусоиду с оконной функцией и находит её пик в спектре.",
+  "Другие размеры и частоты: пик оказывается там, где ожидается.",
+  "Пустой сигнал отклоняется. Редактор спектрограмм и инструменты восстановления ещё не написаны.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Робота ся проваджать: редактор спектроґрамы і реставрація аудіа: выберте на спектроґрамі, справте, експортуйте.",
+  "Пре-алфа скелет: покы што є лем тото, што ту видите. Команда selftest створить синусоїду з віконечком і найде єй вершок у спектрї.",
+  "Іншы розміры і фреквенції: вершок выходить там, де ся чекать.",
+  "Порожнїй сіґнал буде одвергнутый. Едітор спектроґраму і інштрументы на поправу іщі не суть написаны.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Vo vývoji: editor spektrogramov a reštaurovanie zvuku: vyberajte na spektrograme, opravujte, exportujte.",
+  "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz selftest vytvorí sínusoidu s oknom a nájde v spektre jej vrchol.",
+  "Iné veľkosti a frekvencie: vrchol vyjde tam, kde sa čaká.",
+  "Prázdny signál je odmietnutý. Editor spektrogramu a nástroje na opravu zatiaľ nie sú napísané.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Në zhvillim: redaktues spektrogramesh dhe restaurim zëri: zgjidhni në spektrogram, riparoni, eksportoni.",
+  "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda selftest ndërton një sinusoidë me dritare dhe gjen kulmin e saj në spektër.",
+  "Madhësi dhe frekuenca të tjera: kulmi bie aty ku pritet.",
+  "Një sinjal bosh refuzohet. Redaktori i spektrogramit dhe mjetet e riparimit nuk janë shkruar ende.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "У изради: уређивач спектрограма и рестаурација звука: бирајте на спектрограму, поправљајте, извозите.",
+  "Пре-алфа костур: засад постоји само оно што овде видите. Команда selftest прави синусоиду са прозором и проналази њен врх у спектру.",
+  "Друге величине и фреквенције: врх је тамо где се очекује.",
+  "Празан сигнал се одбија. Уређивач спектрограма и алати за поправку још нису написани.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Çalışma sürüyor: bir spektrogram düzenleyici ve ses restorasyonu: spektrogramda seç, onar, dışa aktar.",
+  "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. selftest komutu pencerelenmiş bir sinüs üretir ve spektrumdaki tepe noktasını bulur.",
+  "Başka boyutlar ve frekanslar: tepe beklenen yere düşer.",
+  "Boş sinyal reddedilir. Spektrogram düzenleyici ve onarım araçları henüz yazılmadı.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Робота триває: редактор спектрограм і реставрація аудіо: виділення на спектрограмі, виправлення, експорт.",
+  "Преальфа-каркас: поки що існує лише те, що ви тут бачите. Команда selftest створює синусоїду з віконною функцією та знаходить її пік у спектрі.",
+  "Інші розміри та частоти: пік опиняється там, де очікується.",
+  "Порожній сигнал відхиляється. Редактор спектрограм та інструменти відновлення ще не написано.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אין אַנטוויקלונג: רעדאַקטאָר פֿון ספּעקטראָגראַמען און קלאַנג־רעסטאַוואַציע: קלײַבט אויפֿן ספּעקטראָגראַם, פֿאַרריכט, עקספּאָרטירט.",
+  "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל selftest בויט אַ סינוסאָיִד מיט אַ פֿענצטער און געפֿינט איר שפּיץ אין ספּעקטער.",
+  "אַנדערע גרייסן און פֿרעקווענצן: דער שפּיץ פֿאַלט וווּ מע ריכט זיך.",
+  "אַ ליידיקער סיגנאַל ווערט אָפּגעוואָרפֿן. דער ספּעקטראָגראַם־רעדאַקטאָר און די פֿאַרריכט־געצײַגן זענען נאָך נישט געשריבן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "开发中：频谱图编辑与音频修复工具：在频谱图上选取、修复、导出。目前只是 pre-alpha 框架。",
+  "Pre-alpha 骨架版：目前只有这里展示的内容。selftest 命令生成一段加窗正弦波，并在频谱中找出峰值频点。",
+  "换用其他长度和频率：峰值仍出现在预期位置。",
+  "空信号会被拒绝。频谱图编辑器和修复工具尚未编写。",
+  "免费开源 — chiuta.ro"
+ ]
+}

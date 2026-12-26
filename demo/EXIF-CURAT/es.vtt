@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.105
+Proyecto en curso: una herramienta para ver y borrar los datos ocultos en los archivos (imágenes, PDF, Office, vídeo: EXIF, GPS, XMP), con analizadores seguros para la memoria, escrita en Rust.
+
+2
+00:00:07.605 --> 00:00:13.686
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando scan enumera los segmentos de metadatos de un JPEG: aquí un bloque Exif de 228 bytes.
+
+3
+00:00:14.186 --> 00:00:20.732
+El comando strip escribe una copia sin ellos; el archivo se vuelve más pequeño.
+
+4
+00:00:21.232 --> 00:00:23.300
+En la copia no queda ningún segmento de metadatos. Otros formatos, XMP y una auditoría completa aún no están escritos.
+
+5
+00:00:23.800 --> 00:00:26.800
+Gratis y de código abierto — chiuta.ro
+

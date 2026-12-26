@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+Készülő projekt: NEC-2-kompatibilis huzalantenna-megoldó (momentumok módszere) böngészős felülettel.
+
+2
+00:00:07.320 --> 00:00:13.226
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A dipole parancs megadja a félhullámú dipól hosszát egy MHz-ben megadott frekvenciához.
+
+3
+00:00:13.726 --> 00:00:18.942
+A gw parancs egy NEC-2 GW kártyát értelmez: a huzal hossza és a szegmens hossza.
+
+4
+00:00:19.442 --> 00:00:22.600
+A hibás kártyát egyértelmű hibaüzenettel utasítja el; a momentummódszeres megoldó még nem készült el.
+
+5
+00:00:23.100 --> 00:00:26.100
+Ingyenes és nyílt forráskódú — chiuta.ro
+

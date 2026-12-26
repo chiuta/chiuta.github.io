@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.747
+Készülő projekt: natív Rust spektrogramszerkesztő zajcsökkentő és hangdetektáló bővítményekkel.
+
+2
+00:00:07.247 --> 00:00:10.860
+A teljes program egyelőre: egy zajkapu egyetlen, három értékből álló keretre alkalmazva; a WAV-fájl betöltése és az STFT „good first issue” jelölést kapott.
+
+3
+00:00:11.360 --> 00:00:14.951
+Futtatáskor a küszöb alatti értékek elnémulnak.
+
+4
+00:00:15.451 --> 00:00:17.700
+A bővítményformátum egy rövid JSON-leírás; a közreműködést szívesen fogadjuk.
+
+5
+00:00:18.200 --> 00:00:21.200
+Ingyenes és nyílt forráskódú — chiuta.ro
+

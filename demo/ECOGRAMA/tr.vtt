@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.989
+Çalışma sürüyor: bir spektrogram düzenleyici ve ses restorasyonu: spektrogramda seç, onar, dışa aktar.
+
+2
+00:00:07.489 --> 00:00:11.548
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. selftest komutu pencerelenmiş bir sinüs üretir ve spektrumdaki tepe noktasını bulur.
+
+3
+00:00:12.048 --> 00:00:18.796
+Başka boyutlar ve frekanslar: tepe beklenen yere düşer.
+
+4
+00:00:19.296 --> 00:00:21.300
+Boş sinyal reddedilir. Spektrogram düzenleyici ve onarım araçları henüz yazılmadı.
+
+5
+00:00:21.800 --> 00:00:24.800
+Ücretsiz ve açık kaynak — chiuta.ro

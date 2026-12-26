@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+In Arbeit: ein NEC-2-kompatibler Drahtantennen-Solver (Momentenmethode) mit Browser-Oberfläche.
+
+2
+00:00:07.320 --> 00:00:13.226
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl dipole liefert die Länge eines Halbwellendipols für eine Frequenz in MHz.
+
+3
+00:00:13.726 --> 00:00:18.942
+Der Befehl gw liest eine NEC-2-GW-Karte: Drahtlänge und Segmentlänge.
+
+4
+00:00:19.442 --> 00:00:22.600
+Eine fehlerhafte Karte wird mit klarer Fehlermeldung abgelehnt; der Löser nach der Momentenmethode ist noch nicht geschrieben.
+
+5
+00:00:23.100 --> 00:00:26.100
+Kostenlos und Open Source — chiuta.ro
+

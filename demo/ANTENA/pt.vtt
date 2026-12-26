@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+Projeto em curso: um solucionador de antenas de fio compatível com NEC-2 (método dos momentos), com interface no navegador.
+
+2
+00:00:07.320 --> 00:00:13.226
+Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando dipole dá o comprimento do dipolo de meia onda para uma frequência em MHz.
+
+3
+00:00:13.726 --> 00:00:18.942
+O comando gw lê um cartão GW do NEC-2: comprimento do fio e do segmento.
+
+4
+00:00:19.442 --> 00:00:22.600
+Um cartão errado é recusado com um erro claro; o algoritmo de resolução pelo método dos momentos ainda não está escrito.
+
+5
+00:00:23.100 --> 00:00:26.100
+Grátis e de código aberto — chiuta.ro
+

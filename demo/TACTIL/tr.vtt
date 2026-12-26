@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.817
+Çalışma sürüyor: bir dokunsal çıktı katmanı: Braille biçimleri (BRF, Unicode), ekranlar, kabartma yazıcılar ve dokunmatik ekran titreşimi.
+
+2
+00:00:07.317 --> 00:00:11.044
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. brf komutu ASCII Braille'i (BRF) Unicode Braille hücrelerine dönüştürür.
+
+3
+00:00:11.544 --> 00:00:18.310
+Bir BRF dosyasında olduğu gibi harfler, rakamlar ve noktalama işaretleri.
+
+4
+00:00:18.810 --> 00:00:21.700
+Çıktı düz UTF-8'dir; bir Braille ekrana veya kabartma yazıcıya hazırdır. Biçimler, ekranlar ve titreşim henüz yazılmadı.
+
+5
+00:00:22.200 --> 00:00:25.200
+Ücretsiz ve açık kaynak — chiuta.ro

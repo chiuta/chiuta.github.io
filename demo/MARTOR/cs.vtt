@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.800
+Ve vývoji: soudní zachycení webu do WARC/WACZ s hashi, podpisy a důvěryhodnými časovými razítky, ověřitelné offline.
+
+2
+00:00:07.300 --> 00:00:10.920
+Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Malý soubor HTML tu zastupuje zachycenou stránku.
+
+3
+00:00:11.420 --> 00:00:15.469
+Příkaz sha256 vypíše hash souboru: první stavební kámen ověřitelného zachycení.
+
+4
+00:00:15.969 --> 00:00:20.400
+Systémový nástroj dá stejný hash; chybějící soubor vyvolá chybu. WARC/WACZ, podpisy a časová razítka zatím nejsou napsány.
+
+5
+00:00:20.900 --> 00:00:23.900
+Zdarma a open source — chiuta.ro

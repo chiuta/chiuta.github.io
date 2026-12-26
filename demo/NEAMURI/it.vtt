@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.807
+Progetto in corso: un motore di parentela, dal percorso nell’albero genealogico al termine di parentela giusto, in molte lingue.
+
+2
+00:00:07.307 --> 00:00:14.689
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Un percorso di passi (genitore, figlio, fratello, coniuge) diventa il termine di parentela, qui in rumeno e inglese.
+
+3
+00:00:15.189 --> 00:00:23.345
+Genitore, fratello, figlio: un cugino, nella forma femminile.
+
+4
+00:00:23.845 --> 00:00:29.500
+Funzionano anche i parenti acquisiti, e un percorso non ancora coperto viene segnalato. L'input GEDCOM e altre lingue non sono ancora scritti.
+
+5
+00:00:30.000 --> 00:00:33.000
+Gratuito e open source — chiuta.ro
+

@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Thema proximum” schemata colorum percurrit: album in nigro, flavum in nigro, nigrum in albo; pagina statim mutatur.",
+   "A+ et A− textum augent vel minuunt; scheda „Textus” fontes, spatia et ducem legendi addit.",
+   "„Recita” vocibus in navigatro institutis utitur; scheda „Lectio” regulam et larvam habet.",
+   "Scheda „Instrumenta” paginam secundum WCAG inspicit et corrigenda enumerat.",
+   "Profila optiones componunt pro visu debili, dyslexia vel caecitate colorum. Sine telemetria, sine reti, sine ratione."
+  ],
+  "LUSTRUM": [
+   "Imagines verae ex emulatore Android cum fasciculis exemplaribus. Perscrutatio: memoria per genera, fasciculi inutiles et status instrumenti.",
+   "Duplicata: fasciculi iidem, photographiae similes et pelliculae similes, ad recognoscendum in greges digestae.",
+   "Tractus digiti: photographiae singillatim, vetustissimae primae; nihil deletur donec in fine confirmes.",
+   "Horarium: purgationes regulares tempore a te electo. Sine permissione INTERNET, ergo nihil e telephono exire potest."
+  ],
+  "CUPLAJ": [
+   "Picturae scrinorum applicationis, non imagines e telephono captae. Linea communis: plura telephona unam lineam participant, ut in telephonis fixis annorum 1980; telephonum moderans interpellare potest.",
+   "Signa: tinnitus, susurrus (unum telephonum secretum accipit), obscuratio et sonus, ad telephona electa missa.",
+   "CUPLAJ-AIR, sine ullo reti: lux, sonus inauditus vel vibratio signum ad omne telephonum ferunt.",
+   "Suffragium: spectatores e telephonis suis suffragantur et telephonum moderans eventum statim videt."
+  ],
+  "ANTENA": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum dipole longitudinem dipoli dimidiae undae pro frequentia in MHz praebet.",
+   "Mandatum gw chartam GW formae NEC-2 legit: longitudinem fili et longitudinem segmenti.",
+   "Charta vitiosa cum errore claro reicitur; solutor methodo momentorum nondum scriptus est."
+  ],
+  "ARBITRU": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum perft series motuum ludi crucium et circulorum usque ad datam altitudinem numerat.",
+   "Ad altitudinem 9 omnes 255.168 ludos completos percurrit.",
+   "Mandatum outcomes ludos finitos numerat: victorias utriusque partis et ludos aequos. Lingua regularum declarativa nondum scripta est."
+  ],
+  "ASTROLABIU": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum jd diem calendarii in diem Iulianum convertit; J2000.0 est 2451545.0.",
+   "Quilibet dies valet, etiam cum partibus decimalibus: hodiernus vel dies quo Voyager 1 emissus est.",
+   "Circa reformationem anni 1582 calendarium mutatur, itaque 15 Octobris statim post 4 Octobris venit. Eclipses, ortus et occasus nondum scripti sunt."
+  ],
+  "ECOGRAMA": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum selftest undam sinusoidalem fenestratam construit et eius culmen in spectro invenit.",
+   "Aliae magnitudines et frequentiae: culmen ubi exspectatur cadit.",
+   "Signum vacuum reicitur. Editor spectrogrammatis et instrumenta reparandi nondum scripta sunt."
+  ],
+  "MARTOR": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Parvus fasciculus HTML vicem paginae captae gerit.",
+   "Mandatum sha256 summam hash fasciculi ostendit: primum fundamentum capturae verificabilis.",
+   "Instrumentum systematis eandem summam reddit; fasciculus absens errorem dat. WARC/WACZ, subscriptiones et signa temporis nondum scripta sunt."
+  ],
+  "NEAMURI": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Via graduum (parens, liber, frater vel soror, coniux) in nomen cognationis vertitur, hic Romanice et Anglice.",
+   "Parens, frater vel soror, liber: consobrina, forma feminina.",
+   "Affines quoque tractantur, et via nondum comprehensa id indicat. Lectio GEDCOM et plures linguae nondum scriptae sunt."
+  ],
+  "TACTIL": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum brf braille ASCII (BRF) in cellulas braille Unicode vertit.",
+   "Litterae, numeri et interpunctio, ut in fasciculo BRF.",
+   "Exitus est simplex UTF-8, paratus ad scrinium braille vel impressorium prominens. Formae, scrinia et vibratio nondum scripta sunt."
+  ],
+  "EXIF-CURAT": [
+   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum scan segmenta metadatorum fasciculi JPEG enumerat: hic massam Exif 228 octetorum.",
+   "Mandatum strip exemplar sine iis scribit; fasciculus minor fit.",
+   "In exemplari nulla segmenta metadatorum restant. Aliae formae, XMP et recensio plena nondum scripta sunt."
+  ],
+  "ecou-spectral-rs": [
+   "Totum programma adhuc: porta strepitus uni quadro trium valorum applicata; lectio fasciculi WAV et STFT ut „good first issue” notantur.",
+   "Cum curritur, valores infra limen ad silentium rediguntur.",
+   "Forma additamenti est brevis descriptio JSON; collationes gratae sunt."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Enumerat applicationes quae accessum ad nuntios monitorios, officia accessibilitatis, munus adiutoris et permissiones mediorum/SMS habent, cum gradu periculi pro singulis et pro toto telephono.",
+   "Inspectio periodica telephonum cum statu primario comparat et te de omni novo accessu certiorem facit. Nihil e telephono exit.",
+   "Ipsam paginam optionum systematis aperit ubi accessus revocetur; numquam quicquam clam mutat.",
+   "Accessum ad unum opus concede et monitum accipe ut eum revoces post 15 minuta, 1 horam, 4 horas vel unum diem.",
+   "Index 12 rerum ex commentario, monitum recensionis hebdomadale, tutela scrinii Signal et nuntius ad necessarios tuos mittendus."
+  ],
+  "CADENTA": [
+   "Melodiae in ratione 1:1 · 1:6 · 1:12, cum frequentiis „beneficis” ad libitum."
+  ]
+ }
+}

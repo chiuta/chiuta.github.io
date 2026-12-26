@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Další motiv“ přepíná barevná schémata: bílá na černé, žlutá na černé, černá na bílé; stránka se změní hned.",
+   "A+ a A− zvětšují a zmenšují text; karta Text přidává písma, mezery a čtecí vodítko.",
+   "Čtení nahlas používá hlasy nainstalované v prohlížeči; na kartě Čtení je pravítko a maska.",
+   "Karta Nástroje zkontroluje stránku podle WCAG a vypíše, co opravit.",
+   "Profily sdružují nastavení pro slabozrakost, dyslexii nebo barvoslepost. Žádná telemetrie, žádná síť, žádný účet."
+  ],
+  "LUSTRUM": [
+   "Skutečné záběry z emulátoru Android s ukázkovými soubory. Skenování: úložiště podle typu, nepotřebné soubory a stav zařízení.",
+   "Duplikáty: totožné soubory, podobné fotky a podobná videa, seskupené ke kontrole.",
+   "Procházení: fotky jedna po druhé, od nejstarší; nic se nesmaže, dokud to na konci nepotvrdíte.",
+   "Plán: pravidelný úklid v čase, který si zvolíte. Bez oprávnění INTERNET, takže z telefonu nemůže nic odejít."
+  ],
+  "CUPLAJ": [
+   "Ilustrace obrazovek aplikace, ne záběry z telefonu. Společná linka: několik telefonů sdílí jednu linku jako u pevných telefonů v 80. letech; řídicí telefon se může vložit do hovoru.",
+   "Pokyny: zvonění, šepot (tajemství dostane jen jeden telefon), zatmění a zvuk, odeslané vybraným telefonům.",
+   "CUPLAJ-AIR, úplně bez sítě: pokyn přenese na každý telefon světlo, neslyšitelný zvuk nebo vibrace.",
+   "Hlasování: publikum hlasuje ze svých telefonů a řídicí telefon vidí výsledek živě."
+  ],
+  "ANTENA": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz dipole udá délku půlvlnného dipólu pro frekvenci v MHz.",
+   "Příkaz gw zpracuje kartu GW formátu NEC-2: délku drátu a délku segmentu.",
+   "Chybná karta je odmítnuta se srozumitelnou chybou; řešič metodou momentů zatím není napsán."
+  ],
+  "ARBITRU": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz perft spočítá posloupnosti tahů v piškvorkách 3×3 do zadané hloubky.",
+   "V hloubce 9 projde všech 255 168 úplných her.",
+   "Příkaz outcomes spočítá dokončené hry: výhry každé strany a remízy. Deklarativní jazyk pravidel zatím není napsán."
+  ],
+  "ASTROLABIU": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz jd převede kalendářní datum na juliánské datum; J2000.0 je 2451545.0.",
+   "Funguje jakékoli datum, i s desetinnými dny: dnešek nebo start Voyageru 1.",
+   "V okolí reformy z roku 1582 se kalendář mění, takže 15. října následuje hned po 4. říjnu. Zatmění, východy a západy zatím nejsou napsány."
+  ],
+  "ECOGRAMA": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz selftest vytvoří sinusovku s oknem a najde ve spektru její vrchol.",
+   "Jiné velikosti a frekvence: vrchol vyjde tam, kde se čeká.",
+   "Prázdný signál je odmítnut. Editor spektrogramu a nástroje pro opravy zatím nejsou napsány."
+  ],
+  "MARTOR": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Malý soubor HTML tu zastupuje zachycenou stránku.",
+   "Příkaz sha256 vypíše hash souboru: první stavební kámen ověřitelného zachycení.",
+   "Systémový nástroj dá stejný hash; chybějící soubor vyvolá chybu. WARC/WACZ, podpisy a časová razítka zatím nejsou napsány."
+  ],
+  "NEAMURI": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Cesta z kroků (rodič, dítě, sourozenec, manžel) se změní na příbuzenský termín, zde v rumunštině a angličtině.",
+   "Rodič, sourozenec, dítě: sestřenice, v ženském tvaru.",
+   "Fungují i sešvagření příbuzní a zatím nepokrytá cesta to oznámí. Vstup GEDCOM a další jazyky zatím nejsou napsány."
+  ],
+  "TACTIL": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz brf převede braillské písmo v ASCII (BRF) na braillské znaky Unicode.",
+   "Písmena, číslice a interpunkce jako v souboru BRF.",
+   "Výstupem je prosté UTF-8, připravené pro displej nebo braillskou tiskárnu. Formáty, displeje a vibrace zatím nejsou napsány."
+  ],
+  "EXIF-CURAT": [
+   "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz scan vypíše segmenty metadat v souboru JPEG: zde blok Exif o velikosti 228 bajtů.",
+   "Příkaz strip zapíše kopii bez nich; soubor se zmenší.",
+   "V kopii nezůstaly žádné segmenty metadat. Další formáty, XMP a úplný audit zatím nejsou napsány."
+  ],
+  "ecou-spectral-rs": [
+   "Zatím celý program: šumová brána použitá na jeden rámec se třemi hodnotami; načítání souboru WAV a STFT jsou označeny jako „good first issue“.",
+   "Po spuštění se hodnoty pod prahem ztiší.",
+   "Formát pluginu je malý popis v JSON; příspěvky jsou vítány."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Vypíše aplikace s přístupem k oznámením, službami přístupnosti, rolí asistenta a oprávněními k médiím a SMS, se skóre rizika pro každou aplikaci i pro celý telefon.",
+   "Pravidelná kontrola porovná telefon s výchozím stavem a upozorní vás na každý nový přístup. Nic neopouští telefon.",
+   "Otevře přesně tu stránku systémového nastavení, kde přístup odeberete; nikdy nic nemění potají.",
+   "Udělte přístup na jeden úkol a za 15 minut, 1 hodinu, 4 hodiny nebo den dostanete připomínku, abyste ho odebrali.",
+   "Kontrolní seznam o 12 bodech z článku, týdenní připomínka kontroly, zabezpečení obrazovky v aplikaci Signal a zpráva pro vaše kontakty."
+  ],
+  "CADENTA": [
+   "Melodie v poměru 1:1 · 1:6 · 1:12, s volitelnými „prospěšnými“ frekvencemi."
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "en": [
+  "Work in progress: a sky-events engine (time scales, eclipses, rise and set, calendars), in pure Rust.",
+  "Pre-alpha skeleton: only what you see here exists so far. The jd command converts a calendar date to a Julian Day; J2000.0 is 2451545.0.",
+  "Any date works, with decimal days: today, or the launch of Voyager 1.",
+  "Around the 1582 reform the calendar changes, so 15 October comes right after 4 October. Eclipses, rise and set are not written yet.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Proiect în lucru: motor de evenimente cerești (scări de timp, eclipse, răsărit și apus, calendare), în Rust pur.",
+  "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda jd transformă o dată calendaristică în zi iuliană; J2000.0 este 2451545.0.",
+  "Merge orice dată, cu zile zecimale: azi, sau lansarea lui Voyager 1.",
+  "În jurul reformei din 1582 calendarul se schimbă, așa că 15 octombrie vine imediat după 4 octombrie. Eclipsele, răsăritul și apusul nu sunt scrise încă.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Projet en cours : un moteur d’événements célestes (échelles de temps, éclipses, lever et coucher, calendriers), en Rust pur.",
+  "Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande jd convertit une date du calendrier en jour julien ; J2000.0 vaut 2451545.0.",
+  "Toute date fonctionne, avec des jours décimaux : aujourd'hui, ou le lancement de Voyager 1.",
+  "Lors de la réforme de 1582, le calendrier change : le 15 octobre suit directement le 4 octobre. Les éclipses, les levers et les couchers ne sont pas encore écrits.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Progetto in corso: un motore di eventi celesti (scale di tempo, eclissi, sorgere e tramonto, calendari), in puro Rust.",
+  "Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando jd converte una data di calendario in giorno giuliano; J2000.0 è 2451545.0.",
+  "Funziona qualsiasi data, con giorni decimali: oggi, o il lancio di Voyager 1.",
+  "Con la riforma del 1582 il calendario cambia, quindi il 15 ottobre viene subito dopo il 4 ottobre. Eclissi, alba e tramonto non sono ancora scritti.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Proyecto en curso: un motor de eventos celestes (escalas de tiempo, eclipses, salida y puesta, calendarios), en Rust puro.",
+  "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando jd convierte una fecha del calendario en día juliano; J2000.0 es 2451545.0.",
+  "Sirve cualquier fecha, con días decimales: hoy, o el lanzamiento de la Voyager 1.",
+  "Con la reforma de 1582 el calendario cambia, así que el 15 de octubre viene justo después del 4 de octubre. Los eclipses, ortos y ocasos aún no están escritos.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Projeto em curso: um motor de eventos celestes (escalas de tempo, eclipses, nascer e pôr, calendários), em Rust puro.",
+  "Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando jd converte uma data do calendário em dia juliano; J2000.0 é 2451545.0.",
+  "Qualquer data funciona, com dias decimais: hoje, ou o lançamento da Voyager 1.",
+  "Com a reforma de 1582 o calendário muda, por isso o 15 de outubro vem logo a seguir ao 4 de outubro. Os eclipses, o nascer e o ocaso ainda não estão escritos.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "In Arbeit: eine Himmelsereignis-Engine (Zeitskalen, Finsternisse, Auf- und Untergang, Kalender) in reinem Rust.",
+  "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl jd wandelt ein Kalenderdatum in ein Julianisches Datum um; J2000.0 ist 2451545.0.",
+  "Jedes Datum funktioniert, auch mit Dezimaltagen: heute oder der Start von Voyager 1.",
+  "Mit der Reform von 1582 ändert sich der Kalender, daher folgt der 15. Oktober direkt auf den 4. Oktober. Finsternisse, Auf- und Untergang sind noch nicht geschrieben.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Készülő projekt: égi események motorja (időskálák, fogyatkozások, kelés és nyugvás, naptárak) tiszta Rustban.",
+  "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A jd parancs a naptári dátumot Julián-dátummá alakítja; a J2000.0 értéke 2451545.0.",
+  "Bármely dátum működik, tizedes napokkal is: a mai nap vagy a Voyager 1 indítása.",
+  "Az 1582-es reform körül a naptár megváltozik, így október 4. után rögtön október 15. következik. A fogyatkozások, a kelés és a nyugvás még nem készült el.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "В разработка: двигател за небесни събития на чист Rust (времеви скали, затъмнения, изгреви и залези, календари).",
+  "Пре-алфа скелет: засега съществува само това, което виждате тук. Командата jd превръща календарна дата в юлиански ден; J2000.0 е 2451545.0.",
+  "Работи с всяка дата, и с десетични дни: днес или изстрелването на Voyager 1.",
+  "Около реформата от 1582 г. календарът се променя, така че 15 октомври идва веднага след 4 октомври. Затъмненията, изгревът и залезът още не са написани.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Devam etken iş: sap Rust'ta kök vaqiaları motorı (vaqıt şkalaları, tutulmalar, doğuş ve batış, taqvimler).",
+  "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. jd emri taqvim tarihını yulian kününe çevire; J2000.0 — 2451545.0.",
+  "Er angi tarih olur, onluq künlernen: bugün ya da Voyager 1-niñ uçurıluvı.",
+  "1582 senesiniñ islâatı etrafında taqvim deñişe, onıñ içün 15 oktâbr 4 oktâbrden soñ deral kele. Tutulmalar, doğuv ve batuv daa yazılmadı.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Ve vývoji: engine nebeských událostí v čistém Rustu (časové škály, zatmění, východy a západy, kalendáře).",
+  "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz jd převede kalendářní datum na juliánské datum; J2000.0 je 2451545.0.",
+  "Funguje jakékoli datum, i s desetinnými dny: dnešek nebo start Voyageru 1.",
+  "V okolí reformy z roku 1582 se kalendář mění, takže 15. října následuje hned po 4. říjnu. Zatmění, východy a západy zatím nejsou napsány.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Υπό ανάπτυξη: μηχανή ουράνιων γεγονότων σε καθαρό Rust (κλίμακες χρόνου, εκλείψεις, ανατολές και δύσεις, ημερολόγια).",
+  "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Η εντολή jd μετατρέπει μια ημερολογιακή ημερομηνία σε ιουλιανή ημέρα· η J2000.0 είναι 2451545.0.",
+  "Δουλεύει με κάθε ημερομηνία, με δεκαδικές ημέρες: σήμερα ή την εκτόξευση του Voyager 1.",
+  "Γύρω από τη μεταρρύθμιση του 1582 το ημερολόγιο αλλάζει, έτσι η 15η Οκτωβρίου έρχεται αμέσως μετά την 4η Οκτωβρίου. Εκλείψεις, ανατολή και δύση δεν έχουν γραφτεί ακόμη.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Laboro en progreso: motoro de ĉielaj eventoj (temposkaloj, eklipsoj, leviĝo kaj subiro, kalendaroj), en pura Rust.",
+  "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando jd konvertas kalendaran daton al julia tago; J2000.0 estas 2451545.0.",
+  "Ĉiu dato funkcias, kun decimalaj tagoj: hodiaŭ aŭ la lanĉo de Voyager 1.",
+  "Ĉirkaŭ la reformo de 1582 la kalendaro ŝanĝiĝas, tial la 15-a de oktobro sekvas tuj post la 4-a de oktobro. Eklipsoj, leviĝo kaj subiro ankoraŭ ne estas verkitaj.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "U izradi: mehanizam nebeskih događaja u čistom Rustu (vremenske skale, pomrčine, izlasci i zalasci, kalendari).",
+  "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba jd pretvara kalendarski datum u julijanski dan; J2000.0 je 2451545.0.",
+  "Radi s bilo kojim datumom, i s decimalnim danima: danas ili lansiranje Voyagera 1.",
+  "Oko reforme iz 1582. kalendar se mijenja, pa 15. listopada dolazi odmah nakon 4. listopada. Pomrčine, izlazak i zalazak još nisu napisani.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մշակման մեջ է․ երկնային իրադարձությունների շարժիչ մաքուր Rust-ով (ժամանակի սանդղակներ, խավարումներ, ծագումներ և մայրամուտներ, օրացույցներ)։ Առայժմ միայն նախա-ալֆա կմախք։",
+  "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ jd հրամանը օրացուցային ամսաթիվը փոխակերպում է հուլյան օրվա․ J2000.0-ն 2451545.0 է։",
+  "Աշխատում է ցանկացած ամսաթիվ՝ տասնորդական օրերով․ այսօր կամ Voyager 1-ի արձակման օրը։",
+  "1582 թվականի բարեփոխման շուրջ օրացույցը փոխվում է, ուստի հոկտեմբերի 15-ը գալիս է հոկտեմբերի 4-ից անմիջապես հետո։ Խավարումները, ծագումն ու մայրամուտը դեռ գրված չեն։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "開発中：純Rustの天文現象エンジン（時刻系、食、出没、暦）です。現時点ではプレアルファの骨組みのみです。",
+  "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。jd コマンドは暦の日付をユリウス日に変換します。J2000.0 は 2451545.0 です。",
+  "小数を含む日付も含め、どの日付でも使えます。今日でも、ボイジャー1号の打ち上げ日でも。",
+  "1582年の改暦の前後では暦が切り替わるため、10月4日の翌日は10月15日です。日食・月食と出没の計算はまだ実装されていません。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "개발 중: 순수 Rust로 만드는 천문 현상 엔진(시간 척도, 일식·월식, 뜨고 지는 시각, 달력)입니다.",
+  "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. jd 명령은 달력 날짜를 율리우스일로 변환합니다. J2000.0은 2451545.0입니다.",
+  "소수점 날짜를 포함해 어떤 날짜든 됩니다. 오늘도, 보이저 1호 발사일도 가능합니다.",
+  "1582년 역법 개정 시기에는 달력이 바뀌어 10월 4일 바로 다음이 10월 15일입니다. 일식·월식과 뜨고 지는 시각 계산은 아직 작성되지 않았습니다.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Opus in progressu: motor eventorum caeli (scalae temporis, eclipses, ortus et occasus, calendaria), in Rust puro.",
+  "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum jd diem calendarii in diem Iulianum convertit; J2000.0 est 2451545.0.",
+  "Quilibet dies valet, etiam cum partibus decimalibus: hodiernus vel dies quo Voyager 1 emissus est.",
+  "Circa reformationem anni 1582 calendarium mutatur, itaque 15 Octobris statim post 4 Octobris venit. Eclipses, ortus et occasus nondum scripti sunt.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Во изработка: мотор на небесни настани во чист Rust (временски скали, затемнувања, изгреви и зајдиси, календари).",
+  "Пре-алфа скелет: засега постои само она што го гледате овде. Командата jd претвора календарски датум во јулијански ден; J2000.0 е 2451545.0.",
+  "Може секој датум, со децимални денови: денес или лансирањето на Voyager 1.",
+  "Околу реформата од 1582 година календарот се менува, па 15 октомври доаѓа веднаш по 4 октомври. Затемнувањата, изгревот и заоѓањето сè уште не се напишани.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "W budowie: silnik zdarzeń niebieskich w czystym Ruście (skale czasu, zaćmienia, wschody i zachody, kalendarze).",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie jd zamienia datę kalendarzową na dzień juliański; J2000.0 to 2451545.0.",
+  "Działa każda data, także z ułamkami dnia: dzisiaj albo start sondy Voyager 1.",
+  "W okolicy reformy z 1582 roku kalendarz się zmienia, więc 15 października następuje zaraz po 4 października. Zaćmienia, wschody i zachody nie są jeszcze napisane.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Buči ande bući: jek motoro e nebosqere evenimenturengo (vaktosqe skali, eklipsi, ankhipe thaj bešipe, kalendaruri), ande čisto Rust.",
+  "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda jd paruvel jek kalendaroski data ando Julianosko Dive; J2000.0 si 2451545.0.",
+  "Kerel buči sako data, vi e decimalo dive: avdive, vaj o dive kana teljardas o Voyager 1.",
+  "Pašal e reforma andar 1582 o kalendari paruvel pes, kadja 15 oktombro avel strazo pala 4 oktombro. E eklipse, o ankljipe thaj o perajipe inke naj ramome.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "В разработке: движок небесных событий на чистом Rust (шкалы времени, затмения, восходы и закаты, календари).",
+  "Преальфа-каркас: пока существует только то, что вы здесь видите. Команда jd переводит календарную дату в юлианский день; J2000.0 — это 2451545.0.",
+  "Подходит любая дата, с дробными долями суток: сегодня или запуск Voyager 1.",
+  "Во время реформы 1582 года календарь меняется, поэтому 15 октября идёт сразу после 4 октября. Затмения, восход и заход ещё не написаны.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Робота ся проваджать: двигун небесных подій (шкалы часу, затьмінья, схід і захід, календарі), чістый Rust.",
+  "Пре-алфа скелет: покы што є лем тото, што ту видите. Команда jd перемінить календарный датум на юліаньскый день; J2000.0 є 2451545.0.",
+  "Функціонує каждый датум, і з десятинныма днями: днесь, або штарт Voyager 1.",
+  "Коло реформы з 1582 року ся календарь мінить, также 15 октобра приходить одразу по 4 октобрї. Затміня, сход і заход іщі не суть написаны.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Vo vývoji: engine nebeských udalostí v čistom Ruste (časové škály, zatmenia, východy a západy, kalendáre).",
+  "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz jd prevedie kalendárny dátum na juliánsky dátum; J2000.0 je 2451545.0.",
+  "Funguje akýkoľvek dátum, aj s desatinnými dňami: dnešok alebo štart Voyageru 1.",
+  "V okolí reformy z roku 1582 sa kalendár mení, takže 15. október nasleduje hneď po 4. októbri. Zatmenia, východy a západy zatiaľ nie sú napísané.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Në zhvillim: motor ngjarjesh qiellore në Rust të pastër (shkallë kohore, eklipse, lindje dhe perëndime, kalendarë).",
+  "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda jd e shndërron një datë kalendarike në ditë juliane; J2000.0 është 2451545.0.",
+  "Pranohet çdo datë, me ditë dhjetore: sot ose nisja e Voyager 1.",
+  "Rreth reformës së vitit 1582 kalendari ndryshon, prandaj 15 tetori vjen menjëherë pas 4 tetorit. Eklipset, lindja dhe perëndimi nuk janë shkruar ende.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "У изради: мотор небеских догађаја у чистом Rust-у (временске скале, помрачења, излазак и залазак, календари).",
+  "Пре-алфа костур: засад постоји само оно што овде видите. Команда jd претвара календарски датум у јулијански дан; J2000.0 је 2451545.0.",
+  "Ради са било којим датумом, и са децималним данима: данас или лансирање Voyager 1.",
+  "Око реформе из 1582. календар се мења, па 15. октобар долази одмах после 4. октобра. Помрачења, излазак и залазак још нису написани.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Çalışma sürüyor: saf Rust ile bir gökyüzü olayları motoru (zaman ölçekleri, tutulmalar, doğuş ve batış, takvimler).",
+  "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. jd komutu bir takvim tarihini Jülyen Günü'ne dönüştürür; J2000.0, 2451545.0'dır.",
+  "Ondalıklı günlerle her tarih çalışır: bugün veya Voyager 1'in fırlatılışı.",
+  "1582 reformu sırasında takvim değişir; bu yüzden 4 Ekim'den hemen sonra 15 Ekim gelir. Tutulmalar, doğuş ve batış henüz yazılmadı.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Робота триває: рушій небесних подій (шкали часу, затемнення, схід і захід, календарі) на чистому Rust.",
+  "Преальфа-каркас: поки що існує лише те, що ви тут бачите. Команда jd перетворює календарну дату на юліанський день; J2000.0 — це 2451545.0.",
+  "Підходить будь-яка дата, з десятковими частками доби: сьогодні або запуск Voyager 1.",
+  "Під час реформи 1582 року календар змінюється, тож 15 жовтня настає одразу після 4 жовтня. Затемнення, схід і захід ще не написано.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אין אַנטוויקלונג: מאָטאָר פֿאַר הימלישע געשעענישן אין ריינעם Rust (צײַט־סקאַלעס, פֿינצטערנישן, אויפֿגאַנגען און אונטערגאַנגען, קאַלענדאַרן).",
+  "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל jd פֿאַרוואַנדלט אַ קאַלענדאַר־דאַטע אין אַ יוליאַנישן טאָג; J2000.0 איז 2451545.0.",
+  "יעדע דאַטע אַרבעט, מיט צענטלעכע טעג: הײַנט, אָדער דער אָפּשוס פֿון Voyager 1.",
+  "אַרום דער רעפֿאָרם פֿון 1582 ענדערט זיך דער קאַלענדאַר, דערפֿאַר קומט דער 15טער אָקטאָבער תּיכּף נאָכן 4טן אָקטאָבער. ליקויים, אויפֿגאַנג און אונטערגאַנג זענען נאָך נישט געשריבן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "开发中：纯 Rust 编写的天象事件引擎（时间尺度、日月食、升落时刻、历法）。目前只是 pre-alpha 框架。",
+  "Pre-alpha 骨架版：目前只有这里展示的内容。jd 命令把日历日期转换为儒略日；J2000.0 即 2451545.0。",
+  "任何日期都可以，日数可带小数：今天，或旅行者 1 号的发射日。",
+  "1582 年历法改革前后日历发生变化，因此 10 月 4 日之后紧接着就是 10 月 15 日。日月食和升落时间尚未编写。",
+  "免费开源 — chiuta.ro"
+ ]
+}

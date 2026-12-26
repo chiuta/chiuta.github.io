@@ -15,8 +15,10 @@ const APPS = {FARFURIA: {dir: 'FARFURIA', loc: true}, VITALIS: {dir: 'VITALIS', 
   DESCANTAR: {dir: 'DESCANTAR', loc: true}, PatruZeci: {dir: 'PatruZeci', loc: true}, 'atelier-verificare': {dir: 'atelier-verificare', loc: true}, balanta: {dir: 'balanta', loc: true}, calendarium: {dir: 'calendarium', loc: true},
   glosar: {dir: 'glosar', loc: true}, graiul: {dir: 'graiul', loc: true}, 'indicativ-international': {dir: 'indicativ-international', loc: true}, 'proiector-fara-frontiere': {dir: 'proiector-fara-frontiere', loc: true},
   regula: {dir: 'regula', loc: true}, 'vietar-packs': {dir: 'vietar-packs', loc: true},
-  LAURI: {dir: 'LAURI'}, CADENTA: {dir: 'CADENTA'}, COMANDOR: {dir: 'COMANDOR'}, VERTIJ: {dir: 'VERTIJ'}, STENOGRAMA: {dir: 'STENOGRAMA'}, ODISEEA: {dir: 'ODISEEA'},
-  GENEZA: {dir: 'GENEZA', file: 'site/app/viata3d.html'}};
+  // --- decembrie 2026: cardurile rămase fără filmuleț. file = pagina aplicației în depozit; langSel = selectorul de limbă al paginii; clock = filmare pe timp virtual (WebGL greu); slow = fără reluare la cadre puține
+  LAURI: {dir: 'LAURI', loc: true, file: 'app/index.html'}, ODISEEA: {dir: 'ODISEEA', loc: true, slow: true}   /* în timp real: cronologia filmului urmează ceasul audio, nu ceasul paginii */, GENEZA: {dir: 'GENEZA', loc: true, file: 'site/app/jocul-vietii.html', clock: true},
+  CADENTA: {dir: 'CADENTA', loc: ['ro']}, COMANDOR: {dir: 'COMANDOR', loc: true, file: 'COMANDOR.html', langSel: '#lg'}, VERTIJ: {dir: 'VERTIJ', loc: true, file: 'vertij.html', langSel: '#selLang', clock: true},
+  STENOGRAMA: {dir: 'STENOGRAMA', loc: true, langSel: '#ui'}, TURNIR: {dir: 'TURNIR', loc: true, file: 'site/demo/duel.html', langSel: '#i18n-pick'}, PolyArcade: {dir: 'PolyArcade', loc: true, file: 'dist/index.html', clock: true}};
 
 const SAMPLE = '/tmp/demo-sample.wav'; if (!fs.existsSync(SAMPLE)) spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=f=180:d=45', '-f', 'lavfi', '-i', 'sine=f=330:d=45', '-filter_complex', '[0][1]amix=inputs=2,tremolo=f=3:d=0.7,volume=2', '-ar', '16000', '-ac', '1', SAMPLE]);
 const T = (m) => (l) => m[l] || m.en;
@@ -54,62 +56,34 @@ const SCENES = {
   'Index-fara-frontiere': {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
     explore: [['type', '#search', 'AI'], ['wait', 2500], ['fill', '#search', ''], ['wait', 1000]],
     try: [['click', '#theme-btn'], ['wait', 1600], ['click', '#theme-btn'], ['wait', 1200]], offline: [['scroll', 600], ['wait', 1500], ['scroll', -600]]},
-  // --- aplicații adăugate (decembrie 2026)
-  LAURI: {intro: [['wait', 2400]],
-    explore: [['goto', 'app/index.html'], ['wait', 900], ['sel', '#lang', 0], ['wait', 1500], ['nth', 'button:has-text("Braille")', 0], ['wait', 2600], ['key', 'Escape'], ['scroll', 500], ['wait', 1500]],
-    try: [['goto', 'univers/index.html'], ['wait', 900], ['sel', '#glang', 0], ['wait', 900], ['click', '#go'], ['wait', 1500], ['key', 'ArrowRight'], ['key', 'ArrowUp'], ['wait', 4500]], offline: [['goto', 'index.html'], ['wait', 1200], ['scroll', 700], ['wait', 1800]]},
-  CADENTA: {intro: [['wait', 2000]],
-    explore: [['nth', 'button:has-text("The Heart")', 0], ['wait', 1600], ['nth', 'button:has-text("Cosmos")', 0], ['wait', 1600], ['nth', 'button:has-text("Breath")', 0], ['wait', 900]],
-    try: [['click', '#bPlay'], ['wait', 4500], ['nth', '#lvl button', 1], ['wait', 2600], ['nth', '#lvl button', 2], ['wait', 2600]], offline: [['scroll', 500], ['wait', 1600], ['scroll', -500], ['click', '#bFade'], ['wait', 1200]]},
-  COMANDOR: {intro: [['wait', 2400]],
-    explore: [['click', '#gand'], ['wait', 1600], ['click', '#gand'], ['wait', 1600], ['click', '#gand'], ['wait', 2600]],
-    try: [['nth', 'a.btn', 1], ['wait', 2200], ['scroll', 600], ['wait', 1500], ['scroll', 800], ['wait', 1500]], offline: [['scroll', 900], ['wait', 1800], ['scroll', -5000], ['wait', 1200]]},
-  VERTIJ: {intro: [['wait', 2600]],
-    explore: [['scroll', 650], ['wait', 1800], ['scroll', 650], ['wait', 1800]],
-    try: [['scroll', 800], ['wait', 1800], ['scroll', 800], ['wait', 1800]], offline: [['scroll', -5000], ['wait', 2200]]},
-  STENOGRAMA: {intro: [['wait', 2000]],
-    explore: [['sel', '#model', 0], ['wait', 1400], ['sel', '#model', 1], ['wait', 1200], ['sel', '#lang', 1], ['wait', 1400]],
-    try: [['file', '#file', SAMPLE], ['wait', 2500], ['click', '#withts'], ['wait', 900], ['scroll', 400], ['wait', 1600], ['scroll', 400], ['wait', 1400]], offline: [['scroll', -900], ['wait', 1800]]},
-  ODISEEA: {intro: [['wait', 1200], ['click', '#bPlay'], ['wait', 2200]],
-    explore: [['wait', 6000]],
-    try: [['sel', '#mode', 1], ['wait', 4500], ['sel', '#mode', 0], ['wait', 1500]], offline: [['scroll', 450], ['wait', 1800], ['scroll', -450], ['wait', 2000]]},
-  GENEZA: {intro: [['sel', '#lang', 1], ['wait', 2600]],
-    explore: [['click', 'button[data-s="E"]'], ['wait', 2600], ['click', 'button[data-s="R"]'], ['wait', 2600], ['click', 'button[data-s="G"]'], ['wait', 2600]],
-    try: [['click', 'button[data-s="N"]'], ['wait', 1500], ['click', '#newseed'], ['wait', 2600], ['click', '#probe'], ['wait', 2600]], offline: [['scroll', 450], ['wait', 1600], ['scroll', -450], ['wait', 1200]]},
-  // --- aplicații noi (noiembrie 2026): acțiuni reale ale paginilor; selectorii independenți de limbă (id-uri/structură), fără text tradus
-  DESCANTAR: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['nth', 'nav button', 1], ['wait', 2200], ['scroll', 400], ['wait', 1200], ['scroll', -400], ['nth', 'nav button', 2], ['wait', 1800], ['nth', 'nav button', 0], ['wait', 1200]],
-    try: [['fill', '#q', DQ], ['nth', 'button.chip', 2], ['wait', 900], ['click', '#bsh'], ['wait', 1200], ['click', '#brow'], ['wait', 3200], ['scroll', 350], ['wait', 1500]], offline: [['nth', 'nav button', 3], ['wait', 1500], ['scroll', 500], ['wait', 1500]]},
-  PatruZeci: {intro: [['wait', 1800], ['scroll', 400], ['wait', 1200], ['scroll', -400]],
-    explore: [['nth', '#tabs button', 1], ['wait', 2200], ['scroll', 600], ['wait', 1200], ['scroll', -600], ['nth', '#tabs button', 2], ['wait', 2000], ['nth', '#tabs button', 3], ['wait', 1800]],
-    try: [['nth', '#tabs button', 0], ['wait', 1200], ['nth', 'button.chip', 1], ['wait', 1800], ['click', '#safe'], ['wait', 1500], ['click', '#safe'], ['click', '#rnd'], ['wait', 2200], ['key', 'Escape'], ['wait', 700]], offline: [['click', '#motion'], ['wait', 1500], ['click', '#motion'], ['scroll', 600], ['wait', 1500]]},
-  'atelier-verificare': {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['fill', '#at-title', 'Case 2026-11'], ['nth', '#app button.btn.alt', 1], ['wait', 1800], ['nth', '#app button.btn:not(.alt)', 1], ['wait', 4500]],
-    try: [['scroll', 500], ['wait', 1800], ['scroll', 500], ['wait', 1800]], offline: [['scroll', 1400], ['wait', 1200], ['click', '#vex'], ['wait', 1200], ['click', '#vgo'], ['wait', 1800]]},
-  balanta: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1500], ['click', '#ba-apply'], ['wait', 1800], ['click', '#ba-t-answers'], ['wait', 2000], ['click', '#ba-t-vote'], ['wait', 1600], ['click', '#ba-t-results'], ['wait', 1600], ['click', '#ba-t-prompts'], ['wait', 1800]],
-    try: [['click', '#ba-t-setup'], ['wait', 1000], ['fill', '#ba-seed', 'demo'], ['click', '#ba-apply'], ['wait', 1800], ['click', '#ba-t-answers'], ['wait', 2200]], offline: [['scroll', 1400], ['wait', 1200], ['click', '#vex'], ['wait', 1200], ['click', '#vgo'], ['wait', 1800]]},
-  calendarium: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['sel', '#cal-sel', 3], ['wait', 1800], ['sel', '#cal-sel', 6], ['wait', 1800], ['sel', '#cal-sel', 0], ['wait', 1200]],
-    try: [['fill', '#cal-f-year', '2027'], ['fill', '#cal-f-day', '1'], ['wait', 1500], ['click', '#cal-today'], ['wait', 1500], ['sel', '#cal-other', 4], ['wait', 1800], ['nth', 'button.cal-cell', 10], ['wait', 1800]], offline: [['scroll', 900], ['wait', 1500], ['scroll', 900], ['wait', 1500]]},
-  glosar: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['click', '#gl-t-cover'], ['wait', 2200], ['click', '#gl-t-add'], ['wait', 1800], ['click', '#gl-t-export'], ['wait', 1800], ['click', '#gl-t-guide'], ['wait', 1800]],
-    try: [['click', '#gl-t-search'], ['wait', 1000], ['sel', '#gl-flang', 1], ['wait', 1500], ['type', '#gl-q', 'a'], ['wait', 2200], ['scroll', 300], ['wait', 1500]], offline: [['scroll', 1400], ['wait', 1200], ['click', '#vex'], ['wait', 1200], ['click', '#vgo'], ['wait', 1800]]},
-  graiul: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['click', '#gr-tt-today'], ['wait', 2200], ['click', '#gr-tt-map'], ['wait', 2200], ['click', '#gr-tt-guide'], ['wait', 1800]],
-    try: [['click', '#gr-tt-search'], ['wait', 1000], ['sel', '#gr-ftype', 1], ['wait', 1500], ['sel', '#gr-ftype', 2], ['wait', 1500], ['type', '#gr-q', 'a'], ['wait', 2200]], offline: [['scroll', 1400], ['wait', 1200], ['click', '#vex'], ['wait', 1200], ['click', '#vgo'], ['wait', 1800]]},
-  'indicativ-international': {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['click', '#in-tt-exam'], ['wait', 2000], ['click', '#in-tt-packs'], ['wait', 2000], ['click', '#in-tt-guide'], ['wait', 1800]],
-    try: [['click', '#in-tt-train'], ['wait', 1000], ['sel', '#in-topic', 1], ['wait', 1200], ['click', '#in-start'], ['wait', 2600], ['scroll', 300], ['wait', 1500]], offline: [['scroll', 1400], ['wait', 1200], ['click', '#vex'], ['wait', 1200], ['click', '#vgo'], ['wait', 1800]]},
-  'proiector-fara-frontiere': {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['click', '#pf-hc'], ['wait', 1500], ['click', '#pf-xl'], ['wait', 1500], ['click', '#pf-hc'], ['click', '#pf-xl'], ['wait', 1000]],
-    try: [['click', '#pf-start-host'], ['wait', 4200], ['scroll', 300], ['wait', 1500]], offline: [['wait', 1500], ['scroll', -300], ['wait', 1500]]},
-  regula: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['sel', '#rg-game', 1], ['wait', 1800], ['sel', '#rg-game', 2], ['wait', 1800], ['sel', '#rg-game', 0], ['wait', 1200]],
-    try: [['sel', '#rg-lv1', 1], ['click', '#rg-new'], ['wait', 1200], ['nth', 'button.rg-pt', 0], ['wait', 2200], ['click', '#rg-hint'], ['wait', 1800], ['click', '#rg-undo'], ['wait', 1500]], offline: [['scroll', 700], ['wait', 1500], ['scroll', 700], ['wait', 1500]]},
-  'vietar-packs': {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
-    explore: [['click', 'a.btn.pri'], ['wait', 1800], ['click', '#vp-tt-packs'], ['wait', 2000], ['click', '#vp-tt-build'], ['wait', 2000], ['click', '#vp-tt-guide'], ['wait', 1800]],
-    try: [['click', '#vp-tt-browse'], ['wait', 1000], ['sel', '#vp-tox', 1], ['wait', 1500], ['nth', 'button.vp-sp', 0], ['wait', 2200], ['scroll', 300], ['wait', 1500]], offline: [['scroll', 1400], ['wait', 1200], ['click', '#vex'], ['wait', 1200], ['click', '#vgo'], ['wait', 1800]]}
+  // --- decembrie 2026 (selectori structurali, independenți de limbă; doar acțiuni reale ale paginilor)
+  LAURI: {intro: [['wait', 1500], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
+    explore: [['nth', '#nav button.c', 1], ['wait', 2000], ['nth', '#nav button.c', 2], ['wait', 2000], ['nth', '#nav button.c', 3], ['wait', 2000]],
+    try: [['nth', '#nav button.c', 0], ['wait', 800], ['nth', '#grid > button', 0], ['wait', 2500], ['scroll', 300], ['wait', 1500], ['scroll', -300], ['nth', '#grid > button', 9], ['wait', 2500]], offline: [['nth', '#nav button.c', 9], ['wait', 1500], ['scroll', 400], ['wait', 1200]]},
+  ODISEEA: {intro: [['wait', 1500], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
+    explore: [['sel', '#aQ', 2], ['wait', 600], ['click', '#bPlay'], ['wait', 9000]],
+    try: [['sel', '#mode', 2], ['wait', 3000], ['sel', '#mode', 0], ['wait', 1500], ['click', '#bPause'], ['wait', 800], ['scroll', 1400], ['wait', 1500], ['scroll', -1400]], offline: [['scroll', 600], ['wait', 1200], ['scroll', -600]]},
+  GENEZA: {intro: [['wait', 1500], ['scroll', 200], ['wait', 1000], ['scroll', -200]],
+    explore: [['sel', '#pat', 1], ['wait', 2500], ['sel', '#pat', 3], ['wait', 2500], ['click', '#rand'], ['wait', 2500]],
+    try: [['click', '#play'], ['wait', 600], ['click', '#step'], ['wait', 500], ['click', '#step'], ['wait', 500], ['click', '#hlgo'], ['wait', 2500], ['goto', 'site/app/viata3d.html', 2500], ['nth', 'button:visible', 1], ['wait', 4000]], offline: [['scroll', 500], ['wait', 1500], ['scroll', -500]]},
+  CADENTA: {intro: [['wait', 1500], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
+    explore: [['nth', 'div.atm > button', 1], ['wait', 1200], ['click', '#bPlay'], ['wait', 5000], ['nth', 'div.atm > button', 7], ['wait', 3000]],
+    try: [['nth', '#lvl > button', 2], ['wait', 2500], ['scroll', 400], ['wait', 1500], ['scroll', -400], ['nth', '#lvl > button', 0], ['wait', 1200]], offline: [['click', '#bFade'], ['wait', 2500]]},
+  COMANDOR: {intro: [['wait', 1800], ['scroll', 300], ['wait', 1200], ['scroll', -300]],
+    explore: [['nth', 'button.sm:visible', 0], ['wait', 1500], ['nth', '#nav button', 2], ['wait', 2000], ['nth', '#nav button', 3], ['wait', 2000], ['nth', '#nav button', 7], ['wait', 2000]],
+    try: [['nth', '#nav button', 6], ['wait', 1000], ['click', 'button:visible:has-text("🤖")'], ['wait', 2000], ['nth', 'button.pri:visible', 1], ['wait', 2500], ['scroll', 500], ['wait', 1500]], offline: [['nth', '#nav button', 8], ['wait', 1200], ['scroll', 400], ['wait', 1200]]},
+  VERTIJ: {intro: [['wait', 1500], ['click', '#bInNext'], ['wait', 1500], ['click', '#bInNext'], ['wait', 1200], ['click', '#bInSkip'], ['wait', 2500]],
+    explore: [['wait', 3000], ['click', '#bTurbo'], ['wait', 4000], ['click', '#bJump'], ['wait', 2500], ['click', '#bMenu'], ['wait', 1200], ['click', '#bNext'], ['wait', 4000]],
+    try: [['click', '#bMenu'], ['wait', 1000], ['click', '#bKal'], ['wait', 4000], ['click', '#bMenu'], ['wait', 800], ['click', '#bDemo'], ['wait', 6000]], offline: [['click', '#bBrake'], ['wait', 2500]]},
+  STENOGRAMA: {intro: [['wait', 1500], ['scroll', 200], ['wait', 1000], ['scroll', -200]],
+    explore: [['file', '#file', SAMPLE], ['wait', 2500], ['sel', '#model', 2], ['wait', 1200], ['sel', '#lang', 2], ['wait', 1000]],
+    try: [['scroll', 400], ['wait', 1500], ['scroll', -400], ['wait', 800]], offline: [['click', '#clear'], ['wait', 1200]]},
+  TURNIR: {intro: [['wait', 1500], ['scroll', 200], ['wait', 1000], ['scroll', -200]],
+    explore: [['sel', '#bo', 1], ['wait', 800], ['click', '#m-demo'], ['wait', 12000], ['click', '#leave'], ['wait', 1000]],
+    try: [['scroll', 400], ['wait', 800], ['click', '#botbox summary'], ['wait', 1200], ['click', '#m-script2'], ['wait', 8000], ['click', '#leave'], ['wait', 800]], offline: [['goto', 'site/demo/arhiva.html', 2000], ['nth', 'button.pri:visible', 0], ['wait', 2500], ['scroll', 400], ['wait', 1500]]},
+  PolyArcade: {intro: [['wait', 1500]],
+    explore: [['sel', '#game', 5], ['wait', 2500], ['click', '#hint'], ['wait', 2000], ['sel', '#game', 12], ['wait', 1500], ['key', 'ArrowRight'], ['wait', 700], ['key', 'ArrowDown'], ['wait', 700], ['key', 'ArrowLeft'], ['wait', 900], ['sel', '#game', 16], ['wait', 2000]],
+    try: [['sel', '#game', 21], ['wait', 2000], ['click', '#hint'], ['wait', 2000], ['click', '#mode'], ['wait', 2500], ['click', '#mode'], ['wait', 800]], offline: [['click', '#menubtn'], ['wait', 1500], ['click', '#daily'], ['wait', 2000]]},
 };
 const html = fs.readFileSync(path.join(HUB, 'index.html'), 'utf8');
 const CONTENT = JSON.parse(html.match(/const CONTENT=(\{.*?\});\n/s)[1]);
@@ -128,31 +102,38 @@ const ts = (t) => { const h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60
 function vtt(lines, marks) { let o = 'WEBVTT\n\n'; lines.forEach((t, i) => { o += `${i + 1}\n${ts(marks[i] + 0.3)} --> ${ts(marks[i + 1] - 0.2)}\n${t}\n\n`; }); return o; }
 async function safeClick(page, loc) { try { await loc.click({timeout: 2500, trial: false}); return true; } catch { return false; } }
 async function record(slug, lang, loc, outDir) {
-  const dir = path.join(ROOT, APPS[slug].dir); const file = 'file://' + path.join(dir, APPS[slug].file || 'index.html');
+const A0 = APPS[slug]; const dir = path.join(ROOT, A0.dir); const file = 'file://' + path.join(dir, A0.file || 'index.html'); const LSEL = A0.langSel || '#lang, #langsel';
+  // clock: pagini grele (WebGL, raymarching) filmate pe timp virtual (Playwright clock): 8 cadre pe secundă virtuală, mișcare fluidă oricât de lent randează mașina
+  const clock = !!A0.clock; const STEP = 125; let vt = 0; const T0 = new Date('2026-12-26T12:00:00Z');
   const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox']});
   const tmp = fs.mkdtempSync('/tmp/demo-' + slug + '-');
   const ctx = await b.newContext({viewport: {width: 1280, height: 720}, serviceWorkers: 'block', locale: lang === 'en' ? 'en-US' : lang});
   await ctx.route(/^https?:/, (r) => r.abort());
-  const page = await ctx.newPage(); const frames = []; let rec = true; const t0 = Date.now();
+  const page = await ctx.newPage(); const frames = []; let rec = !clock; const t0 = Date.now(); let fi = 0;
+  const snap = async () => { const f = path.join(tmp, 'f' + String(fi++).padStart(5, '0') + '.jpg'); try { await page.screenshot({path: f, type: 'jpeg', quality: 70, timeout: 20000}); frames.push({f, t: vt}); } catch {} };
+  const wait = async (ms) => { if (!clock) return sleep(ms); for (let r = ms; r > 0; r -= STEP) { await page.clock.fastForward(STEP); vt += STEP / 1000; await snap(); } };
+  if (clock) { await page.clock.install({time: T0}); await page.clock.pauseAt(new Date(T0.getTime() + 1000)); }
   // Playwright nu are ffmpeg-ul lui aici: capturi JPEG în buclă (≈10 cadre/s), asamblate cu ffmpeg din sistem după durata reală a fiecărui cadru
-  const loop = (async () => { let i = 0; while (rec) { const f = path.join(tmp, 'f' + String(i++).padStart(5, '0') + '.jpg'); const t = (Date.now() - t0) / 1000; try { await page.screenshot({path: f, type: 'jpeg', quality: 70, timeout: 6000}); frames.push({f, t}); } catch (e) { if (process.env.DEMO_DEBUG && !globalThis.__e) { globalThis.__e = 1; console.log('  screenshot:', String(e.message).split('\n')[0]); } await sleep(150); } } })(); const T = () => (Date.now() - t0) / 1000; const marks = [0];
+  const loop = (async () => { let i = 0; while (rec) { const f = path.join(tmp, 'f' + String(i++).padStart(5, '0') + '.jpg'); const t = (Date.now() - t0) / 1000; try { await page.screenshot({path: f, type: 'jpeg', quality: 70, timeout: 6000}); frames.push({f, t}); } catch (e) { if (process.env.DEMO_DEBUG && !globalThis.__e) { globalThis.__e = 1; console.log('  screenshot:', String(e.message).split('\n')[0]); } await sleep(150); } } })(); const T = () => clock ? vt : (Date.now() - t0) / 1000; const marks = [0];
   await page.addInitScript(([l, s]) => { try { localStorage.setItem(s + '.lang', l); localStorage.setItem('lang', l); } catch (e) {} }, [lang, slug.toLowerCase()]);
-  await page.goto(file); await sleep(1200);
-  if (loc) { try { const sel = await page.$('#lang, #langsel'); if (sel) { const idx = await sel.evaluate((s, l) => [...s.options].findIndex((o) => o.value === l || o.value.slice(0, 2) === l), lang); if (idx >= 0) await sel.selectOption({index: idx}); } } catch {} }
-  await sleep(1500);
+  await page.goto(file); await wait(1200);
+  if (loc) { try { const sel = await page.$(LSEL); if (sel) { const idx = await sel.evaluate((s, l) => [...s.options].findIndex((o) => o.value === l || o.value.slice(0, 2) === l), lang); if (idx >= 0) await sel.selectOption({index: idx}); } } catch {} }
+  await wait(1500);
   const mark = () => marks.push(T());
   const SC = SCENES[slug]; const run = async (steps) => { for (const st of steps) { const [k, x, y] = st; try {
     if (k === 'click') await page.locator(x).first().click({timeout: 2500}); else if (k === 'nth') await page.locator(x).nth(y).click({timeout: 2500});
     else if (k === 'fill') await page.locator(x).first().fill(typeof y === 'function' ? y(lang) : y, {timeout: 2500}); else if (k === 'type') { await page.locator(x).first().click({timeout: 2500}); await page.keyboard.type(typeof y === 'function' ? y(lang) : y, {delay: 70}); }
     else if (k === 'file') await page.locator(x).first().setInputFiles(y, {timeout: 4000}); else if (k === 'sel') await page.locator(x).first().selectOption({index: y}, {timeout: 2500});
-    else if (k === 'key') await page.keyboard.press(x); else if (k === 'goto') await page.goto('file://' + path.join(dir, x)); else if (k === 'scroll') await page.mouse.wheel(0, x); else if (k === 'wait') await sleep(x); } catch (e) { console.log('  pas omis', slug, lang, JSON.stringify(st).slice(0, 60), String(e.message).split('\n')[0].slice(0, 80)); } await sleep(350); } };
-  await sleep(1500); await run(SC.intro); mark();       // 1 — prezentare
+    else if (k === 'key') await page.keyboard.press(x); else if (k === 'scroll') await page.mouse.wheel(0, x); else if (k === 'wait') await wait(x);
+    else if (k === 'goto') { await page.goto('file://' + path.join(dir, x)); await wait(y || 1200); } else if (k === 'tap') await page.mouse.click(x, y); else if (k === 'drag') { await page.mouse.move(x[0], x[1]); await page.mouse.down(); for (let i = 1; i <= 6; i++) { await page.mouse.move(x[0] + (y[0] - x[0]) * i / 6, x[1] + (y[1] - x[1]) * i / 6); await wait(60); } await page.mouse.up(); }
+    else if (k === 'hold') { await page.keyboard.down(x); await wait(y); await page.keyboard.up(x); } } catch (e) { console.log('  pas omis', slug, lang, JSON.stringify(st).slice(0, 60), String(e.message).split('\n')[0].slice(0, 80)); } await wait(350); } };
+  await wait(1500); await run(SC.intro); mark();       // 1 — prezentare
   await run(SC.explore); mark();                          // 2 — secțiunile
-  await run(SC.try); await sleep(1200); mark();           // 3 — încearcă
-  if (loc) { const sel = await page.$('#lang, #langsel'); if (sel) { try { const n2 = await sel.evaluate((s) => s.options.length); for (const i of [1, 3, 0]) { await sel.selectOption({index: i % n2}); await sleep(1100); } const idx = await sel.evaluate((s, l) => [...s.options].findIndex((o) => o.value === l || o.value.slice(0, 2) === l), lang); if (idx >= 0) await sel.selectOption({index: idx}); } catch {} } await sleep(900); mark(); }  // 4 — limba
-  await run(SC.offline); await sleep(1000); mark();      // 5 — offline
-  await sleep(3000); mark();                              // 6 — final
-  const total = T(); rec = false; await loop; if (process.env.DEMO_DEBUG) console.log('  cadre', frames.length, 'total', total.toFixed(1)); await ctx.close(); await b.close(); fs.mkdirSync(outDir, {recursive: true});
+  await run(SC.try); await wait(1200); mark();           // 3 — încearcă
+  if (loc) { const sel = await page.$(LSEL); if (sel) { try { const n2 = await sel.evaluate((s) => s.options.length); for (const i of [1, 3, 0]) { await sel.selectOption({index: i % n2}); await wait(1100); } const idx = await sel.evaluate((s, l) => [...s.options].findIndex((o) => o.value === l || o.value.slice(0, 2) === l), lang); if (idx >= 0) await sel.selectOption({index: idx}); } catch {} } await wait(900); mark(); }  // 4 — limba
+  await run(SC.offline); await wait(1000); mark();      // 5 — offline
+  await wait(3000); mark();                              // 6 — final
+  const total = T(); rec = false; if (!clock) await loop; if (process.env.DEMO_DEBUG) console.log('  cadre', frames.length, 'total', total.toFixed(1)); await ctx.close(); await b.close(); fs.mkdirSync(outDir, {recursive: true});
   const list = frames.map((x, i) => `file '${x.f}'\nduration ${((i + 1 < frames.length ? frames[i + 1].t : total) - x.t).toFixed(3)}`).join('\n') + `\nfile '${frames[frames.length - 1].f}'\n`; fs.writeFileSync(path.join(tmp, 'list.txt'), list);
   const mp4 = path.join(outDir, 'video.mp4');
   const r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'list.txt'), '-vf', 'scale=1280:720', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '30', '-pix_fmt', 'yuv420p', '-r', '30', '-movflags', '+faststart', '-an', mp4]);
@@ -166,19 +147,19 @@ async function record(slug, lang, loc, outDir) {
   if (!process.env.DEMO_DEBUG) fs.rmSync(tmp, {recursive: true, force: true}); else console.log('  tmp', tmp);
   return {dur, marks: mk, size: fs.statSync(mp4).size, frames: frames.length, total};
 }
-const out = [];
+const out = []; const made = [];
 for (const slug of Object.keys(APPS)) {
   if (only && !only.includes(slug)) continue; const A = APPS[slug];
   const base = path.join(HUB, 'demo', slug); fs.mkdirSync(base, {recursive: true});
-  const todo = A.loc ? langs : ['en']; const res = {};
-  for (let i = 0; i < todo.length; i += 3) { const part = todo.slice(i, i + 3); const recs = await Promise.all(part.map((l) => record(slug, l, A.loc, l === 'en' ? base : path.join(base, 'loc', l)))); part.forEach((l, j) => { res[l] = recs[j]; }); }
+  const todo = A.loc === true ? langs : Array.isArray(A.loc) ? ['en', ...A.loc.filter((l) => l !== 'en' && langs.includes(l))] : ['en']; const res = {};
+  const PAR = +(process.env.DEMO_PAR || 3); for (let i = 0; i < todo.length; i += PAR) { const part = todo.slice(i, i + PAR); const recs = await Promise.all(part.map((l) => record(slug, l, A.loc, l === 'en' ? base : path.join(base, 'loc', l)))); part.forEach((l, j) => { res[l] = recs[j]; }); }
   // înregistrările cu cadre prea puține (captură blocată sub încărcare) se refac, una câte una
-  for (const l of todo) { for (let k = 0; k < 3 && res[l].frames < res[l].total * 12; k++) { console.log('  refac', slug, l, res[l].frames, 'cadre'); res[l] = await record(slug, l, A.loc, l === 'en' ? base : path.join(base, 'loc', l)); } }
+  for (const l of todo) { for (let k = 0; k < 3 && !A.clock && !A.slow && res[l].frames < res[l].total * 12; k++) { console.log('  refac', slug, l, res[l].frames, 'cadre'); res[l] = await record(slug, l, A.loc, l === 'en' ? base : path.join(base, 'loc', l)); } }
   const tr = {}; const vt = {};
   for (const l of LANGS) {
-    const rr = res[A.loc ? l : 'en'] || res.en; const lines = cuesFor(slug, l, A.loc); tr[l] = lines;
+    const rr = res[todo.includes(l) ? l : 'en'] || res.en; const lines = cuesFor(slug, l, A.loc); tr[l] = lines;
     const v = vtt(lines, rr.marks); fs.writeFileSync(path.join(base, l + '.vtt'), v); vt[l] = `${slug}/${l}.vtt`;
-    if (A.loc && l !== 'en') { fs.mkdirSync(path.join(base, 'loc', l), {recursive: true}); fs.writeFileSync(path.join(base, 'loc', l, l + '.vtt'), v); }
+    if (todo.includes(l) && l !== 'en') { fs.mkdirSync(path.join(base, 'loc', l), {recursive: true}); fs.writeFileSync(path.join(base, 'loc', l, l + '.vtt'), v); }
   }
   fs.writeFileSync(path.join(base, 'transcript.json'), JSON.stringify(tr));
   const card = {slug, res};
@@ -191,8 +172,11 @@ for (const slug of Object.keys(APPS)) {
   const it = {slug, title: slug, section: sec, tags: Object.fromEntries(LANGS.map((l) => [l, CONTENT[l].apps[slug].tags])), line: Object.fromEntries(LANGS.map((l) => [l, CONTENT[l].apps[slug].line])),
     url: (html.slice(cs, html.indexOf('<div class="app-card', ti)).match(/href="(https:\/\/(?!github\.com)[^"]+)"/) || [])[1], readme: `https://github.com/chiuta/${slug}#readme`, off: at('off'), status: at('status') || 'stable',
     video: `${slug}/video.mp4`, poster: `${slug}/poster.jpg`, duration: +res.en.dur.toFixed(1), size: res.en.size, vtt: vt, transcript: `${slug}/transcript.json`,
-    videos: A.loc ? Object.fromEntries(LANGS.filter((l) => l !== 'en').map((l) => [l, {video: `${slug}/loc/${l}/video.mp4`, vtt: `${slug}/loc/${l}/${l}.vtt`, duration: +res[l].dur.toFixed(1), size: res[l].size}])) : {}};
-  if (old >= 0) man.items[old] = it; else man.items.push(it);
+    videos: A.loc ? Object.fromEntries(todo.filter((l) => l !== 'en').map((l) => [l, {video: `${slug}/loc/${l}/video.mp4`, vtt: `${slug}/loc/${l}/${l}.vtt`, duration: +res[l].dur.toFixed(1), size: res[l].size}])) : {}};
+  if (old >= 0) man.items[old] = it; else man.items.push(it); made.push(it);
   console.log(slug, 'ok', Object.keys(res).length, 'înregistrări', res.en.dur.toFixed(1) + 's');
 }
-fs.writeFileSync(path.join(HUB, 'demo/manifest.json'), JSON.stringify(man, null, 1) + '\n');
+// manifestul se recitește înainte de scriere: alte unelte (demo-import, subs-extra) pot să-l fi schimbat între timp; se înlocuiesc doar intrările făcute aici
+const fresh = JSON.parse(fs.readFileSync(path.join(HUB, 'demo/manifest.json'), 'utf8'));
+for (const it of made) { const i = fresh.items.findIndex((x) => x.slug === it.slug); if (i >= 0) fresh.items[i] = it; else fresh.items.push(it); }
+fs.writeFileSync(path.join(HUB, 'demo/manifest.json'), JSON.stringify(fresh, null, 1) + '\n');

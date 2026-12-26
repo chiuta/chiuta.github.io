@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+Projet en cours : un solveur d’antennes filaires compatible NEC-2 (méthode des moments), avec interface dans le navigateur.
+
+2
+00:00:07.320 --> 00:00:13.226
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande dipole donne la longueur d'un dipôle demi-onde pour une fréquence en MHz.
+
+3
+00:00:13.726 --> 00:00:18.942
+La commande gw lit une carte GW NEC-2 : longueur du fil et longueur du segment.
+
+4
+00:00:19.442 --> 00:00:22.600
+Une carte incorrecte est refusée avec une erreur claire ; le solveur par la méthode des moments n'est pas encore écrit.
+
+5
+00:00:23.100 --> 00:00:26.100
+Gratuit et open source — chiuta.ro
+

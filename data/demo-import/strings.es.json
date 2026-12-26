@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "«Tema siguiente» recorre los esquemas de color: blanco sobre negro, amarillo sobre negro, negro sobre blanco; la página cambia al instante.",
+   "A+ y A− cambian el tamaño del texto; la pestaña Texto añade fuentes, espaciado y una guía de lectura.",
+   "La lectura en voz alta usa las voces instaladas en el navegador; la pestaña Lectura tiene una regla y una máscara.",
+   "La pestaña Herramientas comprueba la página según las WCAG y enumera lo que hay que corregir.",
+   "Los perfiles agrupan ajustes para baja visión, dislexia o daltonismo. Sin telemetría, sin red, sin cuenta."
+  ],
+  "LUSTRUM": [
+   "Capturas reales de un emulador Android con archivos de ejemplo. Análisis: almacenamiento por tipo, archivos basura y estado del dispositivo.",
+   "Duplicados: archivos idénticos, fotos similares y vídeos similares, agrupados para revisarlos.",
+   "Deslizar: las fotos una a una, de la más antigua en adelante; no se borra nada hasta que confirmes al final.",
+   "Programación: limpiezas periódicas a la hora que elijas. Sin permiso INTERNET, así que nada puede salir del teléfono."
+  ],
+  "CUPLAJ": [
+   "Ilustraciones de las pantallas de la aplicación, no capturas de un teléfono. La línea compartida: varios teléfonos en una sola línea, como en los teléfonos fijos de los años 80; el teléfono de control puede intervenir.",
+   "Señales: timbre, susurro (un solo teléfono recibe un secreto), apagón y sonido, enviadas a los teléfonos elegidos.",
+   "CUPLAJ-AIR, sin ninguna red: la luz, un sonido inaudible o la vibración llevan la señal a cada teléfono.",
+   "Encuesta: el público vota desde sus teléfonos y el teléfono de control ve el resultado en directo."
+  ],
+  "ANTENA": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando dipole da la longitud del dipolo de media onda para una frecuencia en MHz.",
+   "El comando gw lee una tarjeta GW de NEC-2: longitud del hilo y del segmento.",
+   "Una tarjeta errónea se rechaza con un error claro; el solucionador por el método de los momentos aún no está escrito."
+  ],
+  "ARBITRU": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando perft cuenta las secuencias de jugadas del tres en raya hasta una profundidad dada.",
+   "A profundidad 9 recorre las 255.168 partidas completas.",
+   "El comando outcomes cuenta las partidas terminadas: victorias de cada bando y empates. El lenguaje declarativo de reglas aún no está escrito."
+  ],
+  "ASTROLABIU": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando jd convierte una fecha del calendario en día juliano; J2000.0 es 2451545.0.",
+   "Sirve cualquier fecha, con días decimales: hoy, o el lanzamiento de la Voyager 1.",
+   "Con la reforma de 1582 el calendario cambia, así que el 15 de octubre viene justo después del 4 de octubre. Los eclipses, ortos y ocasos aún no están escritos."
+  ],
+  "ECOGRAMA": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando selftest construye una sinusoide con ventana y localiza su pico en el espectro.",
+   "Otros tamaños y frecuencias: el pico cae donde se espera.",
+   "Una señal vacía se rechaza. El editor de espectrogramas y las herramientas de reparación aún no están escritos."
+  ],
+  "MARTOR": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. Un pequeño archivo HTML hace de página capturada.",
+   "El comando sha256 muestra el hash del archivo: el primer pilar de una captura verificable.",
+   "La herramienta del sistema da el mismo hash; un archivo inexistente da error. WARC/WACZ, firmas y sellos de tiempo aún no están escritos."
+  ],
+  "NEAMURI": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. Una ruta de pasos (progenitor, hijo, hermano, cónyuge) se convierte en el término de parentesco, aquí en rumano e inglés.",
+   "Progenitor, hermano, hijo: un primo, en su forma femenina.",
+   "También funciona con los parientes políticos, y una ruta aún no cubierta lo indica. La entrada GEDCOM y más idiomas aún no están escritos."
+  ],
+  "TACTIL": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando brf convierte el braille ASCII (BRF) en celdas braille Unicode.",
+   "Letras, cifras y puntuación, como en un archivo BRF.",
+   "La salida es UTF-8 simple, lista para una línea braille o una impresora braille. Los formatos, las líneas braille y la vibración aún no están escritos."
+  ],
+  "EXIF-CURAT": [
+   "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando scan enumera los segmentos de metadatos de un JPEG: aquí un bloque Exif de 228 bytes.",
+   "El comando strip escribe una copia sin ellos; el archivo se vuelve más pequeño.",
+   "En la copia no queda ningún segmento de metadatos. Otros formatos, XMP y una auditoría completa aún no están escritos."
+  ],
+  "ecou-spectral-rs": [
+   "Todo el programa hasta ahora: una puerta de ruido aplicada a una trama de tres valores; la carga de un archivo WAV y la STFT están marcadas como «good first issue».",
+   "Al ejecutarlo, los valores por debajo del umbral se silencian.",
+   "El formato de los plugins es una pequeña descripción JSON; las contribuciones son bienvenidas."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Lista las apps con acceso a notificaciones, servicios de accesibilidad, rol de asistente y permisos de medios/SMS, con una puntuación de riesgo por app y para todo el teléfono.",
+   "Una comprobación periódica compara el teléfono con una referencia y te avisa de cada acceso nuevo. Nada sale del teléfono.",
+   "Abre la página exacta de ajustes del sistema para retirar un acceso; nunca cambia nada en silencio.",
+   "Concede acceso para una tarea y recibe un recordatorio para retirarlo a los 15 minutos, 1 hora, 4 horas o un día.",
+   "Una lista de 12 puntos del artículo, recordatorio semanal, seguridad de pantalla de Signal y un mensaje para tus contactos."
+  ],
+  "CADENTA": [
+   "Melodías en la proporción 1:1 · 1:6 · 1:12, con frecuencias «benéficas» opcionales."
+  ]
+ }
+}

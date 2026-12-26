@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.300
+Un enregistreur d’écran qui coupe les silences, masque les données sensibles, zoome à chaque clic et écrit des guides pas à pas à partir de ce que vous avez enregistré, le tout en local.
+
+2
+00:00:06.800 --> 00:00:09.900
+Flèches, flou et projecteur ; les clics et raccourcis apparaissent dans le clip.
+
+3
+00:00:10.400 --> 00:00:13.500
+Un lien vers votre propre ordinateur, avec mot de passe et date d’expiration.
+
+4
+00:00:14.000 --> 00:00:17.100
+Les spectateurs regardent dans le navigateur. Vous voyez qui a regardé ; rien ne quitte votre machine.
+
+5
+00:00:17.600 --> 00:00:21.300
+L’onglet Enregistrement de PELICULA
+
+6
+00:00:21.800 --> 00:00:25.500
+L’onglet Réglages de PELICULA
+
+7
+00:00:26.000 --> 00:00:31.240
+PELICULA est un enregistreur d'écran écrit en Rust avec partage auto-hébergé : sans compte, sans cloud et sans suivi.
+

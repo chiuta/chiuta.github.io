@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.861
+W budowie: uniwersalny silnik zasad do gier planszowych, karcianych, kościanych i łamigłówek z deklaratywnym językiem reguł.
+
+2
+00:00:07.361 --> 00:00:15.145
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie perft liczy sekwencje ruchów w kółko i krzyżyk do zadanej głębokości.
+
+3
+00:00:15.645 --> 00:00:19.242
+Na głębokości 9 przechodzi przez wszystkie 255 168 pełnych partii.
+
+4
+00:00:19.742 --> 00:00:21.400
+Polecenie outcomes liczy zakończone partie: wygrane każdej ze stron i remisy. Deklaratywny język reguł nie jest jeszcze napisany.
+
+5
+00:00:21.900 --> 00:00:24.900
+Darmowe i open source — chiuta.ro

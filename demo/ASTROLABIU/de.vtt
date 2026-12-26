@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.089
+In Arbeit: eine Himmelsereignis-Engine (Zeitskalen, Finsternisse, Auf- und Untergang, Kalender) in reinem Rust.
+
+2
+00:00:07.589 --> 00:00:11.639
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl jd wandelt ein Kalenderdatum in ein Julianisches Datum um; J2000.0 ist 2451545.0.
+
+3
+00:00:12.139 --> 00:00:18.659
+Jedes Datum funktioniert, auch mit Dezimaltagen: heute oder der Start von Voyager 1.
+
+4
+00:00:19.159 --> 00:00:23.800
+Mit der Reform von 1582 ändert sich der Kalender, daher folgt der 15. Oktober direkt auf den 4. Oktober. Finsternisse, Auf- und Untergang sind noch nicht geschrieben.
+
+5
+00:00:24.300 --> 00:00:27.300
+Kostenlos und Open Source — chiuta.ro
+

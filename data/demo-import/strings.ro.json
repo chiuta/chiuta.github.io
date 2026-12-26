@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Tema următoare” trece prin schemele de culori: alb pe negru, galben pe negru, negru pe alb; pagina se schimbă pe loc.",
+   "A+ și A− măresc sau micșorează textul; fila Text adaugă fonturi, spațiere și un ghid de citire.",
+   "Citirea cu voce tare folosește vocile instalate în browser; fila Citire are o riglă și o mască.",
+   "Fila Unelte verifică pagina după WCAG și listează ce e de reparat.",
+   "Profilurile grupează setări pentru vedere slabă, dislexie sau daltonism. Fără telemetrie, fără rețea, fără cont."
+  ],
+  "LUSTRUM": [
+   "Capturi reale de pe un emulator Android cu fișiere de probă. Scanare: spațiul pe tipuri, fișiere inutile și starea dispozitivului.",
+   "Duplicate: fișiere identice, poze asemănătoare și videoclipuri asemănătoare, grupate pentru verificare.",
+   "Răsfoire: pozele una câte una, de la cea mai veche; nimic nu se șterge până nu confirmi la sfârșit.",
+   "Programare: curățenie regulată, la ora aleasă de tine. Fără permisiunea INTERNET, deci nimic nu poate pleca din telefon."
+  ],
+  "CUPLAJ": [
+   "Ilustrații ale ecranelor aplicației, nu capturi de pe telefon. Linia comună: mai multe telefoane împart o linie, ca la telefoanele fixe din anii ’80; telefonul de control poate interveni.",
+   "Indicații: sonerie, șoaptă (un singur telefon primește un secret), blackout și sunet, trimise telefoanelor alese.",
+   "CUPLAJ-AIR, fără nicio rețea: lumina, un sunet inaudibil sau vibrația duc indicația la fiecare telefon.",
+   "Sondaj: publicul votează de pe telefoane, iar telefonul de control vede rezultatul pe loc."
+  ],
+  "ANTENA": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda dipole dă lungimea dipolului în semiundă pentru o frecvență în MHz.",
+   "Comanda gw citește un card GW din NEC-2: lungimea firului și a segmentului.",
+   "Un card greșit e refuzat cu o eroare clară; solverul cu metoda momentelor nu e scris încă."
+  ],
+  "ARBITRU": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda perft numără secvențele de mutări din X și 0 până la o adâncime dată.",
+   "La adâncimea 9 parcurge toate cele 255.168 de partide complete.",
+   "Comanda outcomes numără partidele încheiate: victorii pentru fiecare parte și remize. Limbajul declarativ de reguli nu e scris încă."
+  ],
+  "ASTROLABIU": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda jd transformă o dată calendaristică în zi iuliană; J2000.0 este 2451545.0.",
+   "Merge orice dată, cu zile zecimale: azi, sau lansarea lui Voyager 1.",
+   "În jurul reformei din 1582 calendarul se schimbă, așa că 15 octombrie vine imediat după 4 octombrie. Eclipsele, răsăritul și apusul nu sunt scrise încă."
+  ],
+  "ECOGRAMA": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda selftest construiește o sinusoidă cu fereastră și îi găsește vârful în spectru.",
+   "Alte mărimi și frecvențe: vârful cade unde trebuie.",
+   "Un semnal gol e refuzat. Editorul de spectrogramă și uneltele de reparare nu sunt scrise încă."
+  ],
+  "MARTOR": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Un fișier HTML mic ține locul unei pagini capturate.",
+   "Comanda sha256 afișează hash-ul fișierului: prima cărămidă a unei capturi verificabile.",
+   "Unealta de sistem dă același hash; un fișier lipsă dă eroare. WARC/WACZ, semnăturile și marcajele de timp nu sunt scrise încă."
+  ],
+  "NEAMURI": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Un drum de pași (părinte, copil, frate, soț) devine termenul de rudenie, aici în română și engleză.",
+   "Părinte, frate, copil: o verișoară, la forma feminină.",
+   "Merg și rudele prin alianță, iar un drum neacoperit încă spune asta. Citirea GEDCOM și mai multe limbi nu sunt scrise încă."
+  ],
+  "TACTIL": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda brf transformă braille ASCII (BRF) în celule braille Unicode.",
+   "Litere, cifre și punctuație, ca într-un fișier BRF.",
+   "Rezultatul e UTF-8 simplu, gata pentru un afișaj sau o imprimantă braille. Formatele, afișajele și vibrația nu sunt scrise încă."
+  ],
+  "EXIF-CURAT": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda scan listează segmentele de metadate ale unui JPEG: aici un bloc Exif de 228 de octeți.",
+   "Comanda strip scrie o copie fără ele; fișierul devine mai mic.",
+   "Copia nu mai are niciun segment de metadate. Alte formate, XMP și un audit complet nu sunt scrise încă."
+  ],
+  "ecou-spectral-rs": [
+   "Tot programul de până acum: o poartă de zgomot aplicată unui singur cadru cu trei valori; citirea unui WAV și STFT-ul sunt marcate ca „good first issue”.",
+   "La rulare, valorile sub prag sunt reduse la tăcere.",
+   "Formatul de plugin e o descriere JSON mică; contribuțiile sunt binevenite."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Listează aplicațiile cu acces la notificări, servicii de accesibilitate, rol de asistent și permisiuni media/SMS, cu un scor de risc pentru fiecare și pentru tot telefonul.",
+   "O verificare periodică compară telefonul cu o stare de referință și te anunță la fiecare acces nou. Nimic nu iese din telefon.",
+   "Deschide exact pagina de setări de sistem unde retragi un acces; nu schimbă nimic pe ascuns.",
+   "Dai acces pentru o sarcină și primești un memento să-l retragi după 15 minute, 1 oră, 4 ore sau o zi.",
+   "O listă de 12 puncte din articol, memento săptămânal, protecția ecranului în Signal și un mesaj pentru contactele tale."
+  ],
+  "CADENTA": [
+   "Melodii în raportul 1:1 · 1:6 · 1:12, cu frecvențe „benefice” opționale."
+  ]
+ }
+}

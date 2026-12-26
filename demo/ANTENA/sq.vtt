@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.820
+Në zhvillim: zgjidhës antenash me tel i përputhshëm me NEC-2 (metoda e momenteve), me ndërfaqe në shfletues.
+
+2
+00:00:07.320 --> 00:00:13.226
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda dipole jep gjatësinë e dipolit gjysmëvalor për një frekuencë në MHz.
+
+3
+00:00:13.726 --> 00:00:18.942
+Komanda gw lexon një kartë GW të NEC-2: gjatësinë e telit dhe të segmentit.
+
+4
+00:00:19.442 --> 00:00:22.600
+Një kartë e gabuar refuzohet me një gabim të qartë; zgjidhësi me metodën e momenteve nuk është shkruar ende.
+
+5
+00:00:23.100 --> 00:00:26.100
+Falas dhe me kod të hapur — chiuta.ro

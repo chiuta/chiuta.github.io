@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.989
+W budowie: edytor spektrogramów i restauracja dźwięku: zaznaczaj na spektrogramie, naprawiaj, eksportuj.
+
+2
+00:00:07.489 --> 00:00:11.548
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie selftest tworzy sinusoidę z oknem i znajduje jej szczyt w widmie.
+
+3
+00:00:12.048 --> 00:00:18.796
+Inne rozmiary i częstotliwości: szczyt trafia tam, gdzie powinien.
+
+4
+00:00:19.296 --> 00:00:21.300
+Pusty sygnał jest odrzucany. Edytor spektrogramów i narzędzia naprawcze nie są jeszcze napisane.
+
+5
+00:00:21.800 --> 00:00:24.800
+Darmowe i open source — chiuta.ro

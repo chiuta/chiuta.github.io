@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.747
+Proiect în lucru: editor nativ de spectrogramă în Rust, cu pluginuri pentru reducerea zgomotului și detecția vocii.
+
+2
+00:00:07.247 --> 00:00:10.860
+Tot programul de până acum: o poartă de zgomot aplicată unui singur cadru cu trei valori; citirea unui WAV și STFT-ul sunt marcate ca „good first issue”.
+
+3
+00:00:11.360 --> 00:00:14.951
+La rulare, valorile sub prag sunt reduse la tăcere.
+
+4
+00:00:15.451 --> 00:00:17.700
+Formatul de plugin e o descriere JSON mică; contribuțiile sunt binevenite.
+
+5
+00:00:18.200 --> 00:00:21.200
+Gratuit și open source — chiuta.ro
+

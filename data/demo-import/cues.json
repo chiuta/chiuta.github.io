@@ -1,0 +1,155 @@
+{
+ "_note": "Replici proprii (en, ro scrise de autor/asistent; celelalte limbi: traduceri automate, nerevizuite) pentru demo-urile importate sau de terminal din decembrie 2026. Cheile: slug → limbă → listă de replici (fără prima replică = prima propoziție din fișa cardului, și fără ultima = replica generică „Free and open source — chiuta.ro”, luate din index.html / demo/ACORDAJ/transcript.json).",
+ "Claritas": {
+  "en": [
+   "Next theme cycles the colour schemes: white on black, yellow on black, black on white; the page changes at once.",
+   "A+ and A− scale the text; the Text tab adds fonts, spacing and a reading guide.",
+   "Read aloud uses the voices installed in the browser; the Reading tab has a ruler and a mask.",
+   "The Tools tab checks the page against WCAG and lists what to fix.",
+   "Profiles bundle settings for low vision, dyslexia or colour blindness. No telemetry, no network, no account."
+  ],
+  "ro": [
+   "„Tema următoare” trece prin schemele de culori: alb pe negru, galben pe negru, negru pe alb; pagina se schimbă pe loc.",
+   "A+ și A− măresc sau micșorează textul; fila Text adaugă fonturi, spațiere și un ghid de citire.",
+   "Citirea cu voce tare folosește vocile instalate în browser; fila Citire are o riglă și o mască.",
+   "Fila Unelte verifică pagina după WCAG și listează ce e de reparat.",
+   "Profilurile grupează setări pentru vedere slabă, dislexie sau daltonism. Fără telemetrie, fără rețea, fără cont."
+  ]
+ },
+ "LUSTRUM": {
+  "en": [
+   "Real captures from an Android emulator with sample files. Scan: storage by type, junk files and device status.",
+   "Duplicates: identical files, similar photos and similar videos, grouped for review.",
+   "Swipe: photos one by one, oldest first; nothing is deleted until you confirm at the end.",
+   "Schedule: regular clean-ups at the time you choose. No INTERNET permission, so nothing can leave the phone."
+  ],
+  "ro": [
+   "Capturi reale de pe un emulator Android cu fișiere de probă. Scanare: spațiul pe tipuri, fișiere inutile și starea dispozitivului.",
+   "Duplicate: fișiere identice, poze asemănătoare și videoclipuri asemănătoare, grupate pentru verificare.",
+   "Răsfoire: pozele una câte una, de la cea mai veche; nimic nu se șterge până nu confirmi la sfârșit.",
+   "Programare: curățenie regulată, la ora aleasă de tine. Fără permisiunea INTERNET, deci nimic nu poate pleca din telefon."
+  ]
+ },
+ "CUPLAJ": {
+  "en": [
+   "Illustrations of the app's screens, not captures from a phone. The party line: several phones share one line, as on the fixed telephones of the 1980s; the control phone can cut in.",
+   "Cues: ring, whisper (one phone gets a secret), blackout and sound, sent to chosen phones.",
+   "CUPLAJ-AIR, with no network at all: light, inaudible sound or vibration carry the cue to every phone.",
+   "Poll: the audience votes from their phones and the control phone sees the result live."
+  ],
+  "ro": [
+   "Ilustrații ale ecranelor aplicației, nu capturi de pe telefon. Linia comună: mai multe telefoane împart o linie, ca la telefoanele fixe din anii ’80; telefonul de control poate interveni.",
+   "Indicații: sonerie, șoaptă (un singur telefon primește un secret), blackout și sunet, trimise telefoanelor alese.",
+   "CUPLAJ-AIR, fără nicio rețea: lumina, un sunet inaudibil sau vibrația duc indicația la fiecare telefon.",
+   "Sondaj: publicul votează de pe telefoane, iar telefonul de control vede rezultatul pe loc."
+  ]
+ },
+ "ANTENA": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. The dipole command gives the half-wave dipole length for a frequency in MHz.",
+   "The gw command parses a NEC-2 GW card: wire length and segment length.",
+   "A bad card is refused with a clear error; the method-of-moments solver is not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda dipole dă lungimea dipolului în semiundă pentru o frecvență în MHz.",
+   "Comanda gw citește un card GW din NEC-2: lungimea firului și a segmentului.",
+   "Un card greșit e refuzat cu o eroare clară; solverul cu metoda momentelor nu e scris încă."
+  ]
+ },
+ "ARBITRU": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. The perft command counts the move sequences of tic-tac-toe to a given depth.",
+   "At depth 9 it walks all 255,168 complete games.",
+   "The outcomes command counts the finished games: wins for each side and draws. The declarative rule language is not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda perft numără secvențele de mutări din X și 0 până la o adâncime dată.",
+   "La adâncimea 9 parcurge toate cele 255.168 de partide complete.",
+   "Comanda outcomes numără partidele încheiate: victorii pentru fiecare parte și remize. Limbajul declarativ de reguli nu e scris încă."
+  ]
+ },
+ "ASTROLABIU": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. The jd command converts a calendar date to a Julian Day; J2000.0 is 2451545.0.",
+   "Any date works, with decimal days: today, or the launch of Voyager 1.",
+   "Around the 1582 reform the calendar changes, so 15 October comes right after 4 October. Eclipses, rise and set are not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda jd transformă o dată calendaristică în zi iuliană; J2000.0 este 2451545.0.",
+   "Merge orice dată, cu zile zecimale: azi, sau lansarea lui Voyager 1.",
+   "În jurul reformei din 1582 calendarul se schimbă, așa că 15 octombrie vine imediat după 4 octombrie. Eclipsele, răsăritul și apusul nu sunt scrise încă."
+  ]
+ },
+ "ECOGRAMA": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. The selftest command builds a windowed sine and finds its peak bin in the spectrum.",
+   "Other sizes and frequencies: the peak lands where expected.",
+   "An empty signal is refused. The spectrogram editor and the repair tools are not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda selftest construiește o sinusoidă cu fereastră și îi găsește vârful în spectru.",
+   "Alte mărimi și frecvențe: vârful cade unde trebuie.",
+   "Un semnal gol e refuzat. Editorul de spectrogramă și uneltele de reparare nu sunt scrise încă."
+  ]
+ },
+ "MARTOR": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. A small HTML file stands in for a captured page.",
+   "The sha256 command prints the hash of the file: the first building block of a verifiable capture.",
+   "The system tool gives the same hash; a missing file gives an error. WARC/WACZ, signatures and timestamps are not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Un fișier HTML mic ține locul unei pagini capturate.",
+   "Comanda sha256 afișează hash-ul fișierului: prima cărămidă a unei capturi verificabile.",
+   "Unealta de sistem dă același hash; un fișier lipsă dă eroare. WARC/WACZ, semnăturile și marcajele de timp nu sunt scrise încă."
+  ]
+ },
+ "NEAMURI": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. A path of steps (parent, child, sibling, spouse) becomes the kinship term, here in Romanian and English.",
+   "Parent, sibling, child: a cousin, with the feminine form.",
+   "In-laws work too, and a path not covered yet says so. GEDCOM input and more languages are not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Un drum de pași (părinte, copil, frate, soț) devine termenul de rudenie, aici în română și engleză.",
+   "Părinte, frate, copil: o verișoară, la forma feminină.",
+   "Merg și rudele prin alianță, iar un drum neacoperit încă spune asta. Citirea GEDCOM și mai multe limbi nu sunt scrise încă."
+  ]
+ },
+ "TACTIL": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. The brf command turns ASCII braille (BRF) into Unicode braille cells.",
+   "Letters, digits and punctuation, as in a BRF file.",
+   "The output is plain UTF-8, ready for a display or an embosser. Formats, displays and vibration are not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda brf transformă braille ASCII (BRF) în celule braille Unicode.",
+   "Litere, cifre și punctuație, ca într-un fișier BRF.",
+   "Rezultatul e UTF-8 simplu, gata pentru un afișaj sau o imprimantă braille. Formatele, afișajele și vibrația nu sunt scrise încă."
+  ]
+ },
+ "EXIF-CURAT": {
+  "en": [
+   "Pre-alpha skeleton: only what you see here exists so far. The scan command lists the metadata segments of a JPEG: here an Exif block of 228 bytes.",
+   "The strip command writes a copy without them; the file gets smaller.",
+   "The copy has no metadata segments left. Other formats, XMP and a full audit are not written yet."
+  ],
+  "ro": [
+   "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda scan listează segmentele de metadate ale unui JPEG: aici un bloc Exif de 228 de octeți.",
+   "Comanda strip scrie o copie fără ele; fișierul devine mai mic.",
+   "Copia nu mai are niciun segment de metadate. Alte formate, XMP și un audit complet nu sunt scrise încă."
+  ]
+ },
+ "ecou-spectral-rs": {
+  "en": [
+   "The whole program so far: a noise gate applied to one frame of three values; loading a WAV file and the STFT are marked as good first issues.",
+   "Running it: the values below the threshold are silenced.",
+   "The plugin format is a small JSON description; contributions are welcome."
+  ],
+  "ro": [
+   "Tot programul de până acum: o poartă de zgomot aplicată unui singur cadru cu trei valori; citirea unui WAV și STFT-ul sunt marcate ca „good first issue”.",
+   "La rulare, valorile sub prag sunt reduse la tăcere.",
+   "Formatul de plugin e o descriere JSON mică; contribuțiile sunt binevenite."
+  ]
+ }
+}

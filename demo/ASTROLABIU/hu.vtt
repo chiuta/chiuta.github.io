@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.089
+Készülő projekt: égi események motorja (időskálák, fogyatkozások, kelés és nyugvás, naptárak) tiszta Rustban.
+
+2
+00:00:07.589 --> 00:00:11.639
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A jd parancs a naptári dátumot Julián-dátummá alakítja; a J2000.0 értéke 2451545.0.
+
+3
+00:00:12.139 --> 00:00:18.659
+Bármely dátum működik, tizedes napokkal is: a mai nap vagy a Voyager 1 indítása.
+
+4
+00:00:19.159 --> 00:00:23.800
+Az 1582-es reform körül a naptár megváltozik, így október 4. után rögtön október 15. következik. A fogyatkozások, a kelés és a nyugvás még nem készült el.
+
+5
+00:00:24.300 --> 00:00:27.300
+Ingyenes és nyílt forráskódú — chiuta.ro
+

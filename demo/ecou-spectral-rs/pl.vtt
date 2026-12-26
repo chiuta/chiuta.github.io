@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.747
+W budowie: natywny edytor spektrogramów w Ruście z wtyczkami redukcji szumu i wykrywania dźwięków.
+
+2
+00:00:07.247 --> 00:00:10.860
+Cały program na tę chwilę: bramka szumów zastosowana do jednej ramki z trzema wartościami; wczytywanie pliku WAV i STFT oznaczono jako „good first issue”.
+
+3
+00:00:11.360 --> 00:00:14.951
+Po uruchomieniu wartości poniżej progu są wyciszane.
+
+4
+00:00:15.451 --> 00:00:17.700
+Format wtyczki to mały opis w JSON; wkład w projekt mile widziany.
+
+5
+00:00:18.200 --> 00:00:21.200
+Darmowe i open source — chiuta.ro

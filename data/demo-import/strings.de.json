@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Nächstes Design“ wechselt durch die Farbschemata: Weiß auf Schwarz, Gelb auf Schwarz, Schwarz auf Weiß; die Seite ändert sich sofort.",
+   "A+ und A− skalieren den Text; der Tab „Text“ ergänzt Schriftarten, Abstände und eine Lesehilfe.",
+   "„Vorlesen“ nutzt die im Browser installierten Stimmen; der Tab „Lesen“ bietet ein Lineal und eine Maske.",
+   "Der Tab „Werkzeuge“ prüft die Seite nach WCAG und listet auf, was zu beheben ist.",
+   "Profile bündeln Einstellungen für Sehschwäche, Legasthenie oder Farbenblindheit. Keine Telemetrie, kein Netzwerk, kein Konto."
+  ],
+  "LUSTRUM": [
+   "Echte Aufnahmen aus einem Android-Emulator mit Beispieldateien. Scan: Speicher nach Typ, unnötige Dateien und Gerätestatus.",
+   "Duplikate: identische Dateien, ähnliche Fotos und ähnliche Videos, zur Prüfung gruppiert.",
+   "Wischen: Fotos einzeln, die ältesten zuerst; nichts wird gelöscht, bevor Sie am Ende bestätigen.",
+   "Zeitplan: regelmäßige Bereinigung zur gewählten Zeit. Keine INTERNET-Berechtigung, daher kann nichts das Telefon verlassen."
+  ],
+  "CUPLAJ": [
+   "Illustrationen der App-Bildschirme, keine Aufnahmen von einem Telefon. Die gemeinsame Leitung: Mehrere Telefone teilen sich eine Leitung, wie bei den Festnetztelefonen der 1980er; das Steuertelefon kann sich einschalten.",
+   "Signale: Klingeln, Flüstern (ein Telefon erhält ein Geheimnis), Blackout und Ton, an ausgewählte Telefone gesendet.",
+   "CUPLAJ-AIR, ganz ohne Netzwerk: Licht, unhörbarer Schall oder Vibration bringen das Signal auf jedes Telefon.",
+   "Umfrage: Das Publikum stimmt per Telefon ab, und das Steuertelefon sieht das Ergebnis live."
+  ],
+  "ANTENA": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl dipole liefert die Länge eines Halbwellendipols für eine Frequenz in MHz.",
+   "Der Befehl gw liest eine NEC-2-GW-Karte: Drahtlänge und Segmentlänge.",
+   "Eine fehlerhafte Karte wird mit klarer Fehlermeldung abgelehnt; der Löser nach der Momentenmethode ist noch nicht geschrieben."
+  ],
+  "ARBITRU": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl perft zählt die Zugfolgen von Tic-Tac-Toe bis zu einer gegebenen Tiefe.",
+   "Bei Tiefe 9 durchläuft er alle 255.168 vollständigen Partien.",
+   "Der Befehl outcomes zählt die beendeten Partien: Siege jeder Seite und Unentschieden. Die deklarative Regelsprache ist noch nicht geschrieben."
+  ],
+  "ASTROLABIU": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl jd wandelt ein Kalenderdatum in ein Julianisches Datum um; J2000.0 ist 2451545.0.",
+   "Jedes Datum funktioniert, auch mit Dezimaltagen: heute oder der Start von Voyager 1.",
+   "Mit der Reform von 1582 ändert sich der Kalender, daher folgt der 15. Oktober direkt auf den 4. Oktober. Finsternisse, Auf- und Untergang sind noch nicht geschrieben."
+  ],
+  "ECOGRAMA": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl selftest erzeugt einen gefensterten Sinus und findet dessen Spitze im Spektrum.",
+   "Andere Größen und Frequenzen: Die Spitze liegt dort, wo sie erwartet wird.",
+   "Ein leeres Signal wird abgelehnt. Der Spektrogramm-Editor und die Reparaturwerkzeuge sind noch nicht geschrieben."
+  ],
+  "MARTOR": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Eine kleine HTML-Datei steht für eine erfasste Seite.",
+   "Der Befehl sha256 gibt den Hash der Datei aus: der erste Baustein einer überprüfbaren Erfassung.",
+   "Das Systemwerkzeug liefert denselben Hash; eine fehlende Datei führt zu einem Fehler. WARC/WACZ, Signaturen und Zeitstempel sind noch nicht geschrieben."
+  ],
+  "NEAMURI": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Ein Pfad aus Schritten (Elternteil, Kind, Geschwister, Ehepartner) wird zur Verwandtschaftsbezeichnung, hier auf Rumänisch und Englisch.",
+   "Elternteil, Geschwister, Kind: ein Cousin, in der weiblichen Form.",
+   "Angeheiratete funktionieren auch, und ein noch nicht abgedeckter Pfad wird gemeldet. GEDCOM-Import und weitere Sprachen sind noch nicht geschrieben."
+  ],
+  "TACTIL": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl brf wandelt ASCII-Braille (BRF) in Unicode-Braillezellen um.",
+   "Buchstaben, Ziffern und Satzzeichen, wie in einer BRF-Datei.",
+   "Die Ausgabe ist reines UTF-8, bereit für eine Braillezeile oder einen Brailledrucker. Formate, Braillezeilen und Vibration sind noch nicht geschrieben."
+  ],
+  "EXIF-CURAT": [
+   "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl scan listet die Metadatensegmente eines JPEG auf: hier ein Exif-Block mit 228 Bytes.",
+   "Der Befehl strip schreibt eine Kopie ohne sie; die Datei wird kleiner.",
+   "Die Kopie enthält keine Metadatensegmente mehr. Andere Formate, XMP und ein vollständiges Audit sind noch nicht geschrieben."
+  ],
+  "ecou-spectral-rs": [
+   "Das ganze Programm bisher: ein Noise Gate, angewendet auf einen Frame mit drei Werten; das Laden einer WAV-Datei und die STFT sind als „good first issue“ markiert.",
+   "Beim Ausführen werden die Werte unter dem Schwellenwert stummgeschaltet.",
+   "Das Plugin-Format ist eine kleine JSON-Beschreibung; Beiträge sind willkommen."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Listet Apps mit Zugriff auf Benachrichtigungen, Bedienungshilfen-Diensten, Assistentenrolle und Medien-/SMS-Berechtigungen, mit Risikowert pro App und für das ganze Handy.",
+   "Eine regelmäßige Prüfung vergleicht das Handy mit einer Referenz und meldet jeden neuen Zugriff. Nichts verlässt das Handy.",
+   "Öffnet genau die Systemeinstellung, in der Sie einen Zugriff entziehen; ändert nie etwas heimlich.",
+   "Geben Sie Zugriff für eine Aufgabe und erhalten Sie nach 15 Minuten, 1 Stunde, 4 Stunden oder einem Tag eine Erinnerung zum Entziehen.",
+   "Eine Checkliste mit 12 Punkten aus dem Artikel, wöchentliche Erinnerung, Signal-Bildschirmschutz und eine Nachricht für Ihre Kontakte."
+  ],
+  "CADENTA": [
+   "Melodien im Verhältnis 1:1 · 1:6 · 1:12, mit optionalen „wohltuenden“ Frequenzen."
+  ]
+ }
+}

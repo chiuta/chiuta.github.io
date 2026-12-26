@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.105
+Devam etken iş: fayllardaki (suretler, PDF, Office, video: EXIF, GPS, XMP) kizli malümatnı körmek ve silmek içün alet, memoriya emniyetli parserlerli, Rust'ta yazılğan.
+
+2
+00:00:07.605 --> 00:00:13.686
+Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. scan emri JPEG faylınıñ metamalümat segmentlerini sıralay: mında 228 baytlıq Exif blokı.
+
+3
+00:00:14.186 --> 00:00:20.732
+strip emri olarsız bir kopiya yaza; fayl kiçire.
+
+4
+00:00:21.232 --> 00:00:23.300
+Kopiyada metamalümat segmenti qalmay. Başqa formatlar, XMP ve tam teşkeriv daa yazılmadı.
+
+5
+00:00:23.800 --> 00:00:26.800
+Meccanen ve açıq kodlı — chiuta.ro

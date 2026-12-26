@@ -1,0 +1,212 @@
+{
+ "en": [
+  "Work in progress: a tool to see and strip the hidden data in files (images, PDF, Office, video: EXIF, GPS, XMP), with memory-safe parsers, written in Rust.",
+  "Pre-alpha skeleton: only what you see here exists so far. The scan command lists the metadata segments of a JPEG: here an Exif block of 228 bytes.",
+  "The strip command writes a copy without them; the file gets smaller.",
+  "The copy has no metadata segments left. Other formats, XMP and a full audit are not written yet.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Proiect în lucru: instrument pentru a vedea și a șterge datele ascunse din fișiere (imagini, PDF, Office, video: EXIF, GPS, XMP), cu parsere sigure pentru memorie, scris în Rust.",
+  "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda scan listează segmentele de metadate ale unui JPEG: aici un bloc Exif de 228 de octeți.",
+  "Comanda strip scrie o copie fără ele; fișierul devine mai mic.",
+  "Copia nu mai are niciun segment de metadate. Alte formate, XMP și un audit complet nu sunt scrise încă.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Projet en cours : un outil pour voir et supprimer les données cachées dans les fichiers (images, PDF, Office, vidéo : EXIF, GPS, XMP), avec des analyseurs sûrs en mémoire, écrit en Rust.",
+  "Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande scan liste les segments de métadonnées d'un JPEG : ici un bloc Exif de 228 octets.",
+  "La commande strip écrit une copie sans eux ; le fichier devient plus petit.",
+  "La copie ne contient plus aucun segment de métadonnées. Les autres formats, XMP et un audit complet ne sont pas encore écrits.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Progetto in corso: uno strumento per vedere e rimuovere i dati nascosti nei file (immagini, PDF, Office, video: EXIF, GPS, XMP), con parser sicuri per la memoria, scritto in Rust.",
+  "Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando scan elenca i segmenti di metadati di un JPEG: qui un blocco Exif di 228 byte.",
+  "Il comando strip scrive una copia senza di essi; il file diventa più piccolo.",
+  "Nella copia non restano segmenti di metadati. Altri formati, XMP e una verifica completa non sono ancora scritti.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Proyecto en curso: una herramienta para ver y borrar los datos ocultos en los archivos (imágenes, PDF, Office, vídeo: EXIF, GPS, XMP), con analizadores seguros para la memoria, escrita en Rust.",
+  "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando scan enumera los segmentos de metadatos de un JPEG: aquí un bloque Exif de 228 bytes.",
+  "El comando strip escribe una copia sin ellos; el archivo se vuelve más pequeño.",
+  "En la copia no queda ningún segmento de metadatos. Otros formatos, XMP y una auditoría completa aún no están escritos.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Projeto em curso: uma ferramenta para ver e apagar os dados ocultos nos ficheiros (imagens, PDF, Office, vídeo: EXIF, GPS, XMP), com analisadores seguros para a memória, escrita em Rust.",
+  "Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando scan lista os segmentos de metadados de um JPEG: aqui um bloco Exif de 228 bytes.",
+  "O comando strip escreve uma cópia sem eles; o ficheiro fica mais pequeno.",
+  "A cópia já não tem segmentos de metadados. Outros formatos, XMP e uma auditoria completa ainda não estão escritos.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Projekt in Arbeit: ein Werkzeug, das versteckte Daten in Dateien (Bilder, PDF, Office, Video: EXIF, GPS, XMP) anzeigt und entfernt, mit speichersicheren Parsern, geschrieben in Rust.",
+  "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl scan listet die Metadatensegmente eines JPEG auf: hier ein Exif-Block mit 228 Bytes.",
+  "Der Befehl strip schreibt eine Kopie ohne sie; die Datei wird kleiner.",
+  "Die Kopie enthält keine Metadatensegmente mehr. Andere Formate, XMP und ein vollständiges Audit sind noch nicht geschrieben.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Készülő projekt: eszköz a fájlokban rejtett adatok (képek, PDF, Office, videó: EXIF, GPS, XMP) megjelenítésére és törlésére, memóriabiztos elemzőkkel, Rustban írva.",
+  "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A scan parancs felsorolja egy JPEG metaadat-szegmenseit: itt egy 228 bájtos Exif-blokkot.",
+  "A strip parancs ezek nélkül ír másolatot; a fájl kisebb lesz.",
+  "A másolatban nem marad metaadat-szegmens. Más formátumok, az XMP és a teljes körű vizsgálat még nem készült el.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "В разработка: инструмент на Rust с безопасни за паметта парсери за преглед и почистване на скрити данни във файлове (изображения, PDF, Office, видео: EXIF, GPS, XMP).",
+  "Пре-алфа скелет: засега съществува само това, което виждате тук. Командата scan изброява сегментите с метаданни в JPEG файл: тук Exif блок от 228 байта.",
+  "Командата strip записва копие без тях; файлът става по-малък.",
+  "В копието не остават сегменти с метаданни. Други формати, XMP и пълен одит още не са написани.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Devam etken iş: fayllardaki (suretler, PDF, Office, video: EXIF, GPS, XMP) kizli malümatnı körmek ve silmek içün alet, memoriya emniyetli parserlerli, Rust'ta yazılğan.",
+  "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. scan emri JPEG faylınıñ metamalümat segmentlerini sıralay: mında 228 baytlıq Exif blokı.",
+  "strip emri olarsız bir kopiya yaza; fayl kiçire.",
+  "Kopiyada metamalümat segmenti qalmay. Başqa formatlar, XMP ve tam teşkeriv daa yazılmadı.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Ve vývoji: nástroj v Rustu s paměťově bezpečnými parsery pro zobrazení a čištění skrytých údajů v souborech (obrázky, PDF, Office, video: EXIF, GPS, XMP).",
+  "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz scan vypíše segmenty metadat v souboru JPEG: zde blok Exif o velikosti 228 bajtů.",
+  "Příkaz strip zapíše kopii bez nich; soubor se zmenší.",
+  "V kopii nezůstaly žádné segmenty metadat. Další formáty, XMP a úplný audit zatím nejsou napsány.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Υπό ανάπτυξη: εργαλείο σε Rust με ασφαλείς ως προς τη μνήμη αναλυτές για προβολή και καθαρισμό κρυφών δεδομένων σε αρχεία (εικόνες, PDF, Office, βίντεο: EXIF, GPS, XMP).",
+  "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Η εντολή scan παραθέτει τα τμήματα μεταδεδομένων ενός JPEG: εδώ ένα μπλοκ Exif των 228 byte.",
+  "Η εντολή strip γράφει ένα αντίγραφο χωρίς αυτά· το αρχείο γίνεται μικρότερο.",
+  "Στο αντίγραφο δεν μένουν τμήματα μεταδεδομένων. Άλλες μορφές, XMP και πλήρης έλεγχος δεν έχουν γραφτεί ακόμη.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Laboro en progreso: ilo por vidi kaj forigi la kaŝitajn datumojn en dosieroj (bildoj, PDF, Office, video: EXIF, GPS, XMP), kun memor-sekuraj analiziloj, skribita en Rust.",
+  "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando scan listigas la metadatumajn segmentojn de JPEG-dosiero: ĉi tie Exif-bloko de 228 bajtoj.",
+  "La komando strip skribas kopion sen ili; la dosiero malgrandiĝas.",
+  "En la kopio restas neniu metadatuma segmento. Aliaj formatoj, XMP kaj kompleta revizio ankoraŭ ne estas verkitaj.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "U izradi: alat u Rustu s memorijski sigurnim parserima za pregled i čišćenje skrivenih podataka u datotekama (slike, PDF, Office, video: EXIF, GPS, XMP).",
+  "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba scan navodi segmente metapodataka u JPEG datoteci: ovdje blok Exif od 228 bajtova.",
+  "Naredba strip zapisuje kopiju bez njih; datoteka se smanjuje.",
+  "U kopiji više nema segmenata metapodataka. Drugi formati, XMP i potpuna revizija još nisu napisani.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մշակման մեջ է․ Rust-ով գործիք՝ հիշողությամբ անվտանգ վերլուծիչներով ֆայլերի թաքնված տվյալները դիտելու և մաքրելու համար (պատկերներ, PDF, Office, վիդեո․ EXIF, GPS, XMP)։ Առայժմ միայն նախա-ալֆա կմախք։",
+  "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ scan հրամանը թվարկում է JPEG ֆայլի մետատվյալների հատվածները․ այստեղ՝ 228 բայթանոց Exif բլոկ։",
+  "strip հրամանը գրում է պատճեն առանց դրանց․ ֆայլը փոքրանում է։",
+  "Պատճենում մետատվյալների հատվածներ չեն մնում։ Այլ ձևաչափերը, XMP-ն և ամբողջական աուդիտը դեռ գրված չեն։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "開発中：ファイル（画像、PDF、Office、動画：EXIF、GPS、XMP）の隠れたデータを確認・除去する、メモリー安全なパーサーを備えたRust製ツールです。現時点ではプレアルファの骨組みのみです。",
+  "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。scan コマンドは JPEG のメタデータセグメントを一覧表示します。ここでは 228 バイトの Exif ブロックです。",
+  "strip コマンドはそれらを除いたコピーを書き出し、ファイルは小さくなります。",
+  "コピーにはメタデータセグメントが残っていません。ほかの形式、XMP、完全な監査はまだ実装されていません。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "개발 중: 파일(이미지, PDF, Office, 영상: EXIF, GPS, XMP)의 숨은 데이터를 보고 제거하는 도구로, 메모리 안전 파서를 갖추고 Rust로 작성합니다.",
+  "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. scan 명령은 JPEG의 메타데이터 세그먼트를 나열합니다. 여기서는 228바이트짜리 Exif 블록입니다.",
+  "strip 명령은 이를 뺀 사본을 만들며, 파일 크기가 줄어듭니다.",
+  "사본에는 메타데이터 세그먼트가 남아 있지 않습니다. 다른 형식, XMP, 전체 감사 기능은 아직 작성되지 않았습니다.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Opus in progressu: instrumentum ad data occulta in fasciculis (imagines, PDF, Office, video: EXIF, GPS, XMP) videnda et removenda, cum analysatoribus memoriae tutis, in Rust scriptum.",
+  "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum scan segmenta metadatorum fasciculi JPEG enumerat: hic massam Exif 228 octetorum.",
+  "Mandatum strip exemplar sine iis scribit; fasciculus minor fit.",
+  "In exemplari nulla segmenta metadatorum restant. Aliae formae, XMP et recensio plena nondum scripta sunt.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Во изработка: алатка во Rust со мемориски безбедни парсери за преглед и чистење на скриени податоци во датотеки (слики, PDF, Office, видео: EXIF, GPS, XMP).",
+  "Пре-алфа скелет: засега постои само она што го гледате овде. Командата scan ги наведува сегментите со метаподатоци на JPEG: овде Exif блок од 228 бајти.",
+  "Командата strip запишува копија без нив; датотеката станува помала.",
+  "Во копијата не остануваат сегменти со метаподатоци. Другите формати, XMP и целосната ревизија сè уште не се напишани.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "W budowie: narzędzie w Ruście z bezpiecznymi dla pamięci parserami do podglądu i czyszczenia ukrytych danych w plikach (obrazy, PDF, Office, wideo: EXIF, GPS, XMP).",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie scan wymienia segmenty metadanych pliku JPEG: tutaj blok Exif o rozmiarze 228 bajtów.",
+  "Polecenie strip zapisuje kopię bez nich; plik staje się mniejszy.",
+  "W kopii nie zostaje żaden segment metadanych. Inne formaty, XMP i pełny audyt nie są jeszcze napisane.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Buči ande bući: jek instrumento te dikhes thaj te nikalos e garade datele ande fišuri (imaginja, PDF, Office, video: EXIF, GPS, XMP), e memoriasa siguro parseruri, ramimo ande Rust.",
+  "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda scan del lista e segmentonqi e metadaturenqe andar jek JPEG: kathe jek Exif bloko e 228 bajtenqo.",
+  "E komanda strip ramol jek kopia bi lenqo; o file ačhel maj cikno.",
+  "E kopia naj la maj nijek segmento e metadaturenqo. Aver formatura, XMP thaj jek pherdo auditi inke naj ramome.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "В разработке: инструмент на Rust с безопасными по памяти парсерами для просмотра и очистки скрытых данных в файлах (изображения, PDF, Office, видео: EXIF, GPS, XMP).",
+  "Преальфа-каркас: пока существует только то, что вы здесь видите. Команда scan перечисляет сегменты метаданных JPEG: здесь это блок Exif размером 228 байт.",
+  "Команда strip записывает копию без них; файл становится меньше.",
+  "В копии не осталось сегментов метаданных. Другие форматы, XMP и полный аудит ещё не написаны.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Робота ся проваджать: інштрумент на перегляд і выдаляня скрытых даных у файлах (образы, PDF, Office, відео: EXIF, GPS, XMP), з парсерами безпечныма для пам'яті, написаный в Rust.",
+  "Пре-алфа скелет: покы што є лем тото, што ту видите. Команда scan выпише сеґменты метадат файлу JPEG: ту блок Exif о великости 228 байтів.",
+  "Команда strip запише копію без них; файл буде меншый.",
+  "У копії уж не зістали жадны сеґменты метадат. Іншы форматы, XMP і повный аудіт іщі не суть написаны.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Vo vývoji: nástroj v Ruste s pamäťovo bezpečnými parsermi na zobrazenie a čistenie skrytých údajov v súboroch (obrázky, PDF, Office, video: EXIF, GPS, XMP).",
+  "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz scan vypíše segmenty metadát v súbore JPEG: tu blok Exif s veľkosťou 228 bajtov.",
+  "Príkaz strip zapíše kópiu bez nich; súbor sa zmenší.",
+  "V kópii nezostali žiadne segmenty metadát. Ďalšie formáty, XMP a úplný audit zatiaľ nie sú napísané.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Në zhvillim: mjet në Rust me analizues të sigurt për memorien për të parë dhe pastruar të dhëna të fshehura në skedarë (imazhe, PDF, Office, video: EXIF, GPS, XMP).",
+  "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda scan rendit segmentet e metadatave të një JPEG: këtu një bllok Exif prej 228 bajtësh.",
+  "Komanda strip shkruan një kopje pa to; skedari bëhet më i vogël.",
+  "Kopjes nuk i mbetet asnjë segment metadatash. Formatet e tjera, XMP dhe një auditim i plotë nuk janë shkruar ende.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "У изради: алат у Rust-у са меморијски безбедним парсерима за преглед и чишћење скривених података у датотекама (слике, PDF, Office, видео: EXIF, GPS, XMP).",
+  "Пре-алфа костур: засад постоји само оно што овде видите. Команда scan наводи сегменте метаподатака у JPEG датотеци: овде Exif блок од 228 бајтова.",
+  "Команда strip уписује копију без њих; датотека се смањује.",
+  "У копији више нема сегмената метаподатака. Други формати, XMP и потпуна ревизија још нису написани.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Çalışma sürüyor: dosyalardaki (görüntüler, PDF, Office, video: EXIF, GPS, XMP) gizli verileri görmek ve temizlemek için bellek güvenli ayrıştırıcılarla Rust'ta yazılmış bir araç.",
+  "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. scan komutu bir JPEG'in üst veri segmentlerini listeler: burada 228 baytlık bir Exif bloğu.",
+  "strip komutu bunlar olmadan bir kopya yazar; dosya küçülür.",
+  "Kopyada hiç üst veri segmenti kalmaz. Diğer biçimler, XMP ve tam bir denetim henüz yazılmadı.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Робота триває: інструмент для перегляду і видалення прихованих даних у файлах (зображення, PDF, Office, відео: EXIF, GPS, XMP), з безпечними щодо пам'яті парсерами, написаний на Rust.",
+  "Преальфа-каркас: поки що існує лише те, що ви тут бачите. Команда scan перелічує сегменти метаданих JPEG: тут це блок Exif розміром 228 байтів.",
+  "Команда strip записує копію без них; файл стає меншим.",
+  "У копії не залишилося сегментів метаданих. Інші формати, XMP і повний аудит ще не написано.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אין אַנטוויקלונג: געצייג אין Rust מיט זיכערע פּאַרסערס צו קוקן און רײניקן באַהאַלטענע דאַטן אין טעקעס (בילדער, PDF, Office, ווידעאָ: EXIF, GPS, XMP).",
+  "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל scan רעכנט אויס די מעטאַדאַטן־סעגמענטן פֿון אַ JPEG: דאָ אַן Exif־בלאָק פֿון 228 בײַטן.",
+  "דער באַפֿעל strip שרײַבט אַ קאָפּיע אָן זיי; די טעקע ווערט קלענער.",
+  "אין דער קאָפּיע בלײַבן נישט קיין מעטאַדאַטן־סעגמענטן. אַנדערע פֿאָרמאַטן, XMP און אַ פֿולער אוידיט זענען נאָך נישט געשריבן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "开发中：查看并清除文件（图像、PDF、Office、视频：EXIF、GPS、XMP）中隐藏数据的工具，带内存安全的解析器，用 Rust 编写。目前只是 pre-alpha 框架。",
+  "Pre-alpha 骨架版：目前只有这里展示的内容。scan 命令列出 JPEG 的元数据段：此处是一个 228 字节的 Exif 块。",
+  "strip 命令写出一个去除这些段的副本；文件随之变小。",
+  "副本中已没有任何元数据段。其他格式、XMP 和完整审计尚未编写。",
+  "免费开源 — chiuta.ro"
+ ]
+}

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.817
+W budowie: warstwa wyjścia dotykowego: formaty Braille'a (BRF, Unicode), wyświetlacze, drukarki reliefowe i wibracje ekranu dotykowego.
+
+2
+00:00:07.317 --> 00:00:11.044
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie brf zamienia brajla ASCII (BRF) na komórki brajlowskie Unicode.
+
+3
+00:00:11.544 --> 00:00:18.310
+Litery, cyfry i interpunkcja, jak w pliku BRF.
+
+4
+00:00:18.810 --> 00:00:21.700
+Wynik to zwykły UTF-8, gotowy na monitor brajlowski lub drukarkę brajlowską. Formaty, monitory i wibracje nie są jeszcze napisane.
+
+5
+00:00:22.200 --> 00:00:25.200
+Darmowe i open source — chiuta.ro

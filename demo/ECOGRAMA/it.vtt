@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.989
+Progetto in corso: un editor di spettrogrammi e restauro audio: selezioni sullo spettrogramma, ripari, esporti.
+
+2
+00:00:07.489 --> 00:00:11.548
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando selftest costruisce una sinusoide con finestra e ne trova il picco nello spettro.
+
+3
+00:00:12.048 --> 00:00:18.796
+Altre dimensioni e frequenze: il picco cade dove previsto.
+
+4
+00:00:19.296 --> 00:00:21.300
+Un segnale vuoto viene rifiutato. L'editor di spettrogrammi e gli strumenti di riparazione non sono ancora scritti.
+
+5
+00:00:21.800 --> 00:00:24.800
+Gratuito e open source — chiuta.ro
+

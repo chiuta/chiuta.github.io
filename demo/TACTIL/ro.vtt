@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:06.817
+Proiect în lucru: strat de ieșire tactilă, cu formate braille (BRF, Unicode), afișaje, imprimante și vibrație pe ecranul tactil.
+
+2
+00:00:07.317 --> 00:00:11.044
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda brf transformă braille ASCII (BRF) în celule braille Unicode.
+
+3
+00:00:11.544 --> 00:00:18.310
+Litere, cifre și punctuație, ca într-un fișier BRF.
+
+4
+00:00:18.810 --> 00:00:21.700
+Rezultatul e UTF-8 simplu, gata pentru un afișaj sau o imprimantă braille. Formatele, afișajele și vibrația nu sunt scrise încă.
+
+5
+00:00:22.200 --> 00:00:25.200
+Gratuit și open source — chiuta.ro
+

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.089
+Laboro en progreso: motoro de ĉielaj eventoj (temposkaloj, eklipsoj, leviĝo kaj subiro, kalendaroj), en pura Rust.
+
+2
+00:00:07.589 --> 00:00:11.639
+Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando jd konvertas kalendaran daton al julia tago; J2000.0 estas 2451545.0.
+
+3
+00:00:12.139 --> 00:00:18.659
+Ĉiu dato funkcias, kun decimalaj tagoj: hodiaŭ aŭ la lanĉo de Voyager 1.
+
+4
+00:00:19.159 --> 00:00:23.800
+Ĉirkaŭ la reformo de 1582 la kalendaro ŝanĝiĝas, tial la 15-a de oktobro sekvas tuj post la 4-a de oktobro. Eklipsoj, leviĝo kaj subiro ankoraŭ ne estas verkitaj.
+
+5
+00:00:24.300 --> 00:00:27.300
+Libera kaj malfermitkoda — chiuta.ro
