@@ -273,3 +273,18 @@ for _l in EXTRA:
     for _slug, _t in _d['titles'].items(): TITLES[_slug][1][_l] = _t
     UI[_l] = dict(_d['ui']); UI[_l].setdefault('rev', '')
 LANGS = CORE + EXTRA
+
+# ---- cele 9 schelete pre-alfa: nimic copiat aici — replicile vin din data/demo-import/strings.<lg>.json, iar descrierea din
+# prima propoziție a rândului de pe cardul din hub (index.html CONTENT pentru cele 8 limbi, data/hub-i18n/apps/<lg>.json pentru rest).
+import re as _re
+_HUB = _pl.Path(__file__).resolve().parents[2]
+SKELETONS = ['ANTENA', 'ARBITRU', 'ASTROLABIU', 'ECOGRAMA', 'MARTOR', 'NEAMURI', 'TACTIL', 'EXIF-CURAT', 'ecou-spectral-rs']
+_html = (_HUB / 'index.html').read_text(encoding='utf8')
+_content = _json.JSONDecoder().raw_decode(_html, _html.index('const CONTENT={') + len('const CONTENT='))[0]
+def _load(p): return _json.loads((_HUB / 'data' / p).read_text(encoding='utf8'))
+_cues = {l: _load(f'demo-import/strings.{l}.json')['cues'] for l in LANGS}
+_apps = {l: _content[l]['apps'] if l in CORE else _load(f'hub-i18n/apps/{l}.json')['apps'] for l in LANGS}
+def _first(s): return _re.split(r'(?<=[.!?։])\s+|(?<=。)', s.strip())[0]
+for _n in SKELETONS:
+    NARR[_n.lower()] = [{l: _cues[l][_n][i] for l in LANGS} for i in range(len(_cues['en'][_n]))]
+    TITLES[_n.lower()] = (_n, {l: _first(_apps[l][_n]['line']) for l in LANGS})

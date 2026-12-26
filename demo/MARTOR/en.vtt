@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.800
+00:00:00.300 --> 00:00:08.263
 Work in progress: forensic web capture in WARC/WACZ with hashes, signatures and trusted timestamps, verifiable offline.
 
 2
-00:00:07.300 --> 00:00:10.920
+00:00:08.763 --> 00:00:15.890
 Pre-alpha skeleton: only what you see here exists so far. A small HTML file stands in for a captured page.
 
 3
-00:00:11.420 --> 00:00:15.469
+00:00:16.390 --> 00:00:22.995
 The sha256 command prints the hash of the file: the first building block of a verifiable capture.
 
 4
-00:00:15.969 --> 00:00:20.400
+00:00:23.495 --> 00:00:33.600
 The system tool gives the same hash; a missing file gives an error. WARC/WACZ, signatures and timestamps are not written yet.
 
 5
-00:00:20.900 --> 00:00:23.900
+00:00:34.100 --> 00:00:37.100
 Free and open source — chiuta.ro
 

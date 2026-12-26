@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "„Sekva temo” trairas la kolorskemojn: blanka sur nigro, flava sur nigro, nigra sur blanko; la paĝo tuj ŝanĝiĝas.",
-   "A+ kaj A− skalas la tekston; la langeto „Teksto” aldonas tiparojn, interspacigon kaj legogvidilon.",
-   "„Voĉlegi” uzas la voĉojn instalitajn en la retumilo; la langeto „Legado” havas liniilon kaj maskon.",
-   "La langeto „Iloj” kontrolas la paĝon laŭ WCAG kaj listigas tion, kion necesas ripari.",
-   "Profiloj kunigas agordojn por malforta vidkapablo, disleksio aŭ kolorblindeco. Sen telemetrio, sen reto, sen konto."
+   "„Next theme” rondiras tra la kolorskemoj: blanka sur nigro, flava sur nigro, nigra sur blanko; la paĝo tuj ŝanĝiĝas.",
+   "A+ kaj A− ŝanĝas la tekstograndon; la langeto „Text” aldonas tiparojn kaj interspacigon.",
+   "„Read aloud” uzas la voĉojn instalitajn en la retumilo; la langeto „Reading” havas liniilon kaj maskon.",
+   "La langeto „Tools” kontrolas la paĝon laŭ WCAG kaj listigas tion, kion necesas ripari.",
+   "„Profiles” (profiloj) kunigas agordojn por malforta vidkapablo, disleksio aŭ kolorblindeco. Sen telemetrio, sen reto, sen konto."
   ],
   "LUSTRUM": [
-   "Veraj ekrankaptoj el Android-imitilo kun ekzemplaj dosieroj. Skanado: konservejo laŭ tipo, rubaj dosieroj kaj stato de la aparato.",
-   "Duobloj: identaj dosieroj, similaj fotoj kaj similaj filmetoj, grupigitaj por kontrolo.",
-   "Ŝovumado: fotoj unu post la alia, la plej malnovaj unue; nenio estas forigata, ĝis vi konfirmos fine.",
-   "Horaro: regulaj purigoj je la horo, kiun vi elektas. Sen la permeso INTERNET, do nenio povas forlasi la telefonon."
+   "Veraj ekrankaptoj el Android-emulilo kun ekzemplaj dosieroj. „Scan”: memoro laŭ tipo, rubaj dosieroj kaj stato de la aparato.",
+   "„Duplicates” (duobloj): identaj dosieroj, similaj fotoj kaj similaj filmetoj, grupigitaj por kontrolo.",
+   "„Swipe”: fotoj unu post la alia, la plej malnovaj unue; nenio foriĝas, ĝis vi fine konfirmos.",
+   "„Schedule”:regulaj purigoj je la horo, kiun vi elektas. Sen la permeso INTERNET, do nenio povas forlasi la telefonon."
   ],
   "CUPLAJ": [
    "Ilustraĵoj de la ekranoj de la aplikaĵo, ne ekrankaptoj el telefono. La komuna linio: pluraj telefonoj dividas unu linion, kiel ĉe la fiksaj telefonoj de la 1980-aj jaroj; la reganta telefono povas interveni.",
@@ -45,7 +45,7 @@
    "La sistema ilo donas la saman haketaĵon; mankanta dosiero donas eraron. WARC/WACZ, subskriboj kaj tempostampoj ankoraŭ ne estas verkitaj."
   ],
   "NEAMURI": [
-   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. Vojo el paŝoj (gepatro, infano, gefrato, edzo) fariĝas parenceca termino, ĉi tie en la rumana kaj la angla.",
+   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. Vojo el paŝoj (gepatro, infano, gefrato, edz(in)o) fariĝas parenceca termino, ĉi tie en la rumana kaj la angla.",
    "Gepatro, gefrato, infano: kuzino, en la ina formo.",
    "Ankaŭ boparencoj funkcias, kaj vojo ankoraŭ ne kovrita tion diras. Enigo de GEDCOM kaj pliaj lingvoj ankoraŭ ne estas verkitaj."
   ],
@@ -61,13 +61,13 @@
   ],
   "ecou-spectral-rs": [
    "La tuta programo ĝis nun: brupordego aplikata al unu kadro kun tri valoroj; la ŝargado de WAV-dosiero kaj la STFT estas markitaj kiel „good first issue”.",
-   "Ĉe la rulado, la valoroj sub la sojlo estas silentigitaj.",
+   "Rulante ĝin: la valoroj sub la sojlo estas silentigitaj.",
    "La kromprograma formato estas malgranda JSON-priskribo; kontribuoj estas bonvenaj."
   ]
  },
  "extra": {
   "STRAJA": [
-   "Listigas la aplikaĵojn kun aliro al sciigoj, alireblaj servoj, rolo de asistanto kaj permesoj por aŭdvidaĵoj/SMS, kun riska poentaro por ĉiu aplikaĵo kaj por la tuta telefono.",
+   "Listigas la aplikaĵojn kun aliro al sciigoj, alireblecaj servoj, rolo de asistanto kaj permesoj por aŭdvidaĵoj/SMS, kun riska poentaro por ĉiu aplikaĵo kaj por la tuta telefono.",
    "Perioda kontrolo komparas la telefonon kun referenca stato kaj sciigas vin pri ĉiu nova aliro. Nenio forlasas la telefonon.",
    "Malfermas la ĝustan paĝon de la sistemaj agordoj por nuligi aliron; ĝi neniam ŝanĝas ion kaŝe.",
    "Donu aliron por unu tasko kaj ricevu memorigon repreni ĝin post 15 minutoj, 1 horo, 4 horoj aŭ unu tago.",

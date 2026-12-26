@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.584
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Mały plik HTML zastępuje przechwyconą stronę.
+
+00:00:13.351 --> 00:00:22.727
+Polecenie sha256 wypisuje skrót (hash) pliku: to pierwsza cegiełka weryfikowalnego przechwycenia.
+
+00:00:25.444 --> 00:00:36.096
+Narzędzie systemowe daje ten sam skrót; brakujący plik daje błąd. WARC/WACZ, podpisy i znaczniki czasu nie są jeszcze napisane.

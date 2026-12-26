@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.213
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A scan parancs felsorolja egy JPEG metaadat-szegmenseit: itt egy 228 bájtos Exif-blokkot.
+
+00:00:19.029 --> 00:00:24.089
+A strip parancs ezek nélkül ír másolatot; a fájl kisebb lesz.
+
+00:00:26.078 --> 00:00:35.165
+A másolatban nem marad metaadat-szegmens. Más formátumok, az XMP és a teljes körű vizsgálat még nem készült el.

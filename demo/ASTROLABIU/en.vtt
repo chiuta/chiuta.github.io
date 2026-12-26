@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:07.089
+00:00:00.300 --> 00:00:07.179
 Work in progress: a sky-events engine (time scales, eclipses, rise and set, calendars), in pure Rust.
 
 2
-00:00:07.589 --> 00:00:11.639
+00:00:07.679 --> 00:00:16.741
 Pre-alpha skeleton: only what you see here exists so far. The jd command converts a calendar date to a Julian Day; J2000.0 is 2451545.0.
 
 3
-00:00:12.139 --> 00:00:18.659
+00:00:17.241 --> 00:00:23.653
 Any date works, with decimal days: today, or the launch of Voyager 1.
 
 4
-00:00:19.159 --> 00:00:23.800
+00:00:24.153 --> 00:00:34.600
 Around the 1582 reform the calendar changes, so 15 October comes right after 4 October. Eclipses, rise and set are not written yet.
 
 5
-00:00:24.300 --> 00:00:27.300
+00:00:35.100 --> 00:00:38.100
 Free and open source — chiuta.ro
 

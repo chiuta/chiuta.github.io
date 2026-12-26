@@ -51,12 +51,12 @@
  "hu": [
   "Készülő projekt: kriminalisztikai webrögzítés WARC/WACZ formátumban, hash-ekkel, aláírásokkal és megbízható időbélyegekkel, offline ellenőrizhető.",
   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. Egy kis HTML-fájl helyettesíti a rögzített oldalt.",
-  "A sha256 parancs kiírja a fájl hash értékét: ez az ellenőrizhető rögzítés első építőköve.",
-  "A rendszereszköz ugyanazt a hash értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el.",
+  "A sha256 parancs kiírja a fájl hash-értékét: ez az ellenőrizhető rögzítés első építőköve.",
+  "A rendszereszköz ugyanazt a hash-értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el.",
   "Ingyenes és nyílt forráskódú — chiuta.ro"
  ],
  "bg": [
-  "В разработка: съдебно улавяне на уеб в WARC/WACZ с хешове, подписи и надеждни времеви печати, проверимо офлайн.",
+  "В разработка: криминалистично заснемане на уеб в WARC/WACZ с хешове, подписи и доверени времеви печати, проверимо офлайн.",
   "Пре-алфа скелет: засега съществува само това, което виждате тук. Малък HTML файл замества заснета страница.",
   "Командата sha256 извежда хеша на файла: първият градивен елемент на проверимо заснемане.",
   "Системният инструмент дава същия хеш; липсващ файл дава грешка. WARC/WACZ, подписите и времевите печати още не са написани.",
@@ -65,7 +65,7 @@
  "crh": [
   "Devam etken iş: heşler, imzalar ve ışanılır vaqıt damğaları ile WARC/WACZ'da sudiy web alıv, internetsiz teşkerilebilgen.",
   "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. Kiçik bir HTML faylı tutıp alınğan saifeniñ yerini tuta.",
-  "sha256 emri faylnıñ heşini çıqara: teşkerilip olğan saqlavnıñ birinci temel taşı.",
+  "sha256 emri faylnıñ heşini çıqara: teşkerile bilgen saqlavnıñ birinci temel taşı.",
   "Sistema aleti aynı heşni bere; olmağan fayl hata bere. WARC/WACZ, imzalar ve vaqıt damğaları daa yazılmadı.",
   "Meccanen ve açıq kodlı — chiuta.ro"
  ],
@@ -84,28 +84,28 @@
   "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
  ],
  "eo": [
-  "Laboro en progreso: jurmedicina reta kapto en WARC/WACZ kun haŝoj, subskriboj kaj fidindaj tempomarkoj, kontrolebla senrete.",
+  "Laboro en progreso: jurscienca reta kapto en WARC/WACZ kun haŝoj, subskriboj kaj fidindaj tempomarkoj, kontrolebla senrete.",
   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. Malgranda HTML-dosiero anstataŭas kaptitan paĝon.",
   "La komando sha256 montras la haketaĵon de la dosiero: la unua briko de kontrolebla kapto.",
   "La sistema ilo donas la saman haketaĵon; mankanta dosiero donas eraron. WARC/WACZ, subskriboj kaj tempostampoj ankoraŭ ne estas verkitaj.",
   "Libera kaj malfermitkoda — chiuta.ro"
  ],
  "hr": [
-  "U izradi: sudsko hvatanje weba u WARC/WACZ s hashevima, potpisima i pouzdanim vremenskim žigovima, provjerljivo izvan mreže.",
+  "U izradi: forenzičko snimanje weba u WARC/WACZ s hashevima, potpisima i pouzdanim vremenskim žigovima, provjerljivo izvan mreže.",
   "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Mala HTML datoteka zamjenjuje snimljenu stranicu.",
   "Naredba sha256 ispisuje hash datoteke: prvi gradivni element provjerljive snimke.",
   "Sistemski alat daje isti hash; datoteka koja nedostaje daje pogrešku. WARC/WACZ, potpisi i vremenski žigovi još nisu napisani.",
   "Besplatno i otvorenog koda — chiuta.ro"
  ],
  "hy": [
-  "Մշակման մեջ է․ վեբի դատաբժշկական գրավում WARC/WACZ-ով՝ հեշերով, ստորագրություններով և վստահելի ժամանակի կնիքներով, անցանց ստուգելի։ Առայժմ միայն նախա-ալֆա կմախք։",
+  "Մշակման մեջ է․ վեբ էջերի պահպանում դատական փորձաքննության համար WARC/WACZ-ով՝ հեշերով, ստորագրություններով և վստահելի ժամադրոշմներով, անցանց ստուգելի։",
   "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ Փոքր HTML ֆայլը փոխարինում է պահպանված էջին։",
   "sha256 հրամանը տպում է ֆայլի հեշը՝ ստուգելի պահպանման առաջին հիմնաքարը։",
   "Համակարգային գործիքը տալիս է նույն հեշը․ բացակայող ֆայլի դեպքում ստացվում է սխալ։ WARC/WACZ-ը, ստորագրությունները և ժամադրոշմները դեռ գրված չեն։",
   "Անվճար և բաց կոդով — chiuta.ro"
  ],
  "ja": [
-  "開発中：ハッシュ、署名、信頼できるタイムスタンプを付けてWARC/WACZ形式で保存し、オフラインで検証できるフォレンジックなウェブ取得ツールです。現時点ではプレアルファの骨組みのみです。",
+  "開発中：ハッシュ、署名、信頼できるタイムスタンプを付けてWARC/WACZ形式で保存し、オフラインで検証できるフォレンジックなウェブ取得ツールです。",
   "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。小さな HTML ファイルを、キャプチャしたページの代わりに使います。",
   "sha256 コマンドはファイルのハッシュを表示します。検証可能なキャプチャの最初の部品です。",
   "システムのツールでも同じハッシュになり、存在しないファイルはエラーになります。WARC/WACZ、署名、タイムスタンプはまだ実装されていません。",
@@ -119,28 +119,28 @@
   "무료 오픈 소스 — chiuta.ro"
  ],
  "la": [
-  "Opus in progressu: captura interretialis forensica in WARC/WACZ cum hashes, subscriptionibus et notis temporis fide dignis, sine nexu verificabilis.",
+  "Opus in progressu: captura interretialis forensica in WARC/WACZ cum summis hash, subscriptionibus et notis temporis fide dignis, sine nexu verificabilis.",
   "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Parvus fasciculus HTML vicem paginae captae gerit.",
   "Mandatum sha256 summam hash fasciculi ostendit: primum fundamentum capturae verificabilis.",
   "Instrumentum systematis eandem summam reddit; fasciculus absens errorem dat. WARC/WACZ, subscriptiones et signa temporis nondum scripta sunt.",
   "Liberum et apertum — chiuta.ro"
  ],
  "mk": [
-  "Во изработка: судско снимање на веб во WARC/WACZ со хешови, потписи и доверливи временски жигови, проверливо без мрежа.",
+  "Во изработка: форензичко снимање на веб во WARC/WACZ со хешови, потписи и доверливи временски жигови, проверливо без мрежа.",
   "Пре-алфа скелет: засега постои само она што го гледате овде. Мала HTML датотека ја заменува снимената страница.",
   "Командата sha256 го испишува хешот на датотеката: првиот градежен елемент на проверлива снимка.",
   "Системската алатка го дава истиот хеш; датотека што недостасува дава грешка. WARC/WACZ, потписите и временските жигови сè уште не се напишани.",
   "Бесплатно и со отворен код — chiuta.ro"
  ],
  "pl": [
-  "W budowie: sądowe przechwytywanie stron internetowych do WARC/WACZ z hashami, podpisami i zaufanymi znacznikami czasu, weryfikowalne offline.",
+  "W budowie: dowodowe przechwytywanie stron internetowych do WARC/WACZ z hashami, podpisami i zaufanymi znacznikami czasu, weryfikowalne offline.",
   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Mały plik HTML zastępuje przechwyconą stronę.",
   "Polecenie sha256 wypisuje skrót (hash) pliku: to pierwsza cegiełka weryfikowalnego przechwycenia.",
   "Narzędzie systemowe daje ten sam skrót; brakujący plik daje błąd. WARC/WACZ, podpisy i znaczniki czasu nie są jeszcze napisane.",
   "Darmowe i open source — chiuta.ro"
  ],
  "rmy": [
-  "Buči ande bući: forensiko web capture ande WARC/WACZ e hašurenca, semnurenca thaj pačivale vakti-semnuri, verifikabilo bi internetosko.",
+  "Buči ande buči: forensiko web capture ande WARC/WACZ e hašurenca, semnurenca thaj pačivale vakti-semnuri, verifikabilo bi internetosko.",
   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. Jek cikno HTML file si ko than jekhe kaptume patrinako.",
   "E komanda sha256 sikavel o hash e file-osko: e angluni cigla jekhe kapturako so šaj verifikil pes.",
   "O sistemosko instrumento del o sasto hash; jek file so naj del eroro. WARC/WACZ, e semnatura thaj e vramaqe marke inke naj ramome.",
@@ -150,7 +150,7 @@
   "В разработке: судебный захват веб-страниц в WARC/WACZ с хешами, подписями и доверенными метками времени, проверяемый офлайн.",
   "Преальфа-каркас: пока существует только то, что вы здесь видите. Небольшой HTML-файл заменяет захваченную страницу.",
   "Команда sha256 выводит хеш файла: это первый кирпичик проверяемого захвата.",
-  "Системный инструмент даёт тот же хеш; отсутствующий файл вызывает ошибку. WARC/WACZ, подписи и метки времени ещё не написаны.",
+  "Системный инструмент даёт тот же хеш; отсутствующий файл вызывает ошибку. Поддержка WARC/WACZ, подписей и меток времени ещё не реализована.",
   "Бесплатно и с открытым кодом — chiuta.ro"
  ],
  "rue": [
@@ -161,28 +161,28 @@
   "Беспланно і з отвореным кодом — chiuta.ro"
  ],
  "sk": [
-  "Vo vývoji: súdne zachytávanie webu do WARC/WACZ s hashmi, podpismi a dôveryhodnými časovými pečiatkami, overiteľné offline.",
+  "Vo vývoji: forenzné zachytávanie webu do WARC/WACZ s hashmi, podpismi a dôveryhodnými časovými pečiatkami, overiteľné offline.",
   "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Malý súbor HTML tu zastupuje zachytenú stránku.",
   "Príkaz sha256 vypíše hash súboru: prvý stavebný kameň overiteľného zachytenia.",
-  "Systémový nástroj dá rovnaký hash; chýbajúci súbor vyvolá chybu. WARC/WACZ, podpisy a časové pečiatky zatiaľ nie sú napísané.",
+  "Systémový nástroj dá rovnaký hash; chýbajúci súbor vyvolá chybu. WARC/WACZ, podpisy a časové pečiatky zatiaľ nie sú implementované.",
   "Zadarmo a open source — chiuta.ro"
  ],
  "sq": [
-  "Në zhvillim: kapje ligjore e uebit në WARC/WACZ me hashe, nënshkrime dhe vula kohore të besueshme, e verifikueshme jashtë linje.",
+  "Në zhvillim: kapje forenzike e uebit në WARC/WACZ me hash-e, nënshkrime dhe vula kohore të besueshme, e verifikueshme offline.",
   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një skedar i vogël HTML zë vendin e një faqeje të kapur.",
   "Komanda sha256 shfaq hash-in e skedarit: guri i parë i themelit për një kapje të verifikueshme.",
   "Mjeti i sistemit jep të njëjtin hash; një skedar që mungon jep gabim. WARC/WACZ, nënshkrimet dhe vulat kohore nuk janë shkruar ende.",
   "Falas dhe me kod të hapur — chiuta.ro"
  ],
  "sr": [
-  "У изради: судско хватање веба у WARC/WACZ са хешевима, потписима и поузданим временским печатима, проверљиво ван мреже.",
-  "Пре-алфа костур: засад постоји само оно што овде видите. Мала HTML датотека замењује снимљену страницу.",
+  "У изради: форензичко снимање веба у WARC/WACZ са хешевима, потписима и поузданим временским жиговима, проверљиво ван мреже.",
+  "Преалфа костур: засад постоји само оно што овде видите. Мала HTML датотека замењује снимљену страницу.",
   "Команда sha256 исписује хеш датотеке: први градивни елемент проверљивог снимка.",
   "Системски алат даје исти хеш; датотека која недостаје даје грешку. WARC/WACZ, потписи и временски жигови још нису написани.",
   "Бесплатно и отвореног кода — chiuta.ro"
  ],
  "tr": [
-  "Çalışma sürüyor: özetler, imzalar ve güvenilir zaman damgalarıyla WARC/WACZ'de adli web yakalama, çevrimdışı doğrulanabilir.",
+  "Çalışma sürüyor: özet değerleri, imzalar ve güvenilir zaman damgalarıyla WARC/WACZ'de adli web yakalama, çevrimdışı doğrulanabilir.",
   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Küçük bir HTML dosyası, yakalanmış bir sayfanın yerini tutar.",
   "sha256 komutu dosyanın özet değerini (hash) yazdırır: doğrulanabilir bir yakalamanın ilk yapı taşı.",
   "Sistem aracı aynı özet değerini verir; eksik dosya hata verir. WARC/WACZ, imzalar ve zaman damgaları henüz yazılmadı.",
@@ -196,14 +196,14 @@
   "Вільний і відкритий код — chiuta.ro"
  ],
  "yi": [
-  "אין אַנטוויקלונג: פֿאָרענזישע אָפּנעמען פֿון וועב מיט WARC/WACZ, מיט האַשעס, אונטערשריפֿטן און פֿאַרטרויטע צײַט־שטעמפּלען, אָפֿלײַן קאָנטראָלירבאַר.",
+  "אין אַנטוויקלונג: פֿאָרענזיש אָפּכאַפּן פֿון וועב־זײַטן אין WARC/WACZ, מיט האַשעס, אונטערשריפֿטן און פֿאַרטרויִבאַרע צײַט־שטעמפּלען, אָפֿליין קאָנטראָלירבאַר.",
   "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. אַ קליינע HTML־טעקע פֿאַרטרעט אַ געכאַפּטן בלאַט.",
   "דער באַפֿעל sha256 ווײַזט דעם האַש פֿון דער טעקע: דער ערשטער בוי־שטיין פֿון אַ באַשטעטיקלעכן כאַפּ.",
   "דער סיסטעם־געצײַג גיט דעם זעלבן האַש; אַ פֿעלנדיקע טעקע גיט אַ פֿעלער. WARC/WACZ, אונטערשריפֿטן און צײַט־שטעמפּלען זענען נאָך נישט געשריבן.",
   "פֿרײַ און אָפֿן — chiuta.ro"
  ],
  "zh": [
-  "开发中：以 WARC/WACZ 格式进行取证级网页抓取，带哈希、签名和可信时间戳，可离线验证。目前只是 pre-alpha 框架。",
+  "开发中：以 WARC/WACZ 格式进行取证级网页抓取，带哈希、签名和可信时间戳，可离线验证。",
   "Pre-alpha 骨架版：目前只有这里展示的内容。这里用一个小型 HTML 文件代替抓取到的网页。",
   "sha256 命令输出文件的哈希值：这是可验证抓取的第一块基石。",
   "系统工具得出相同的哈希值；文件不存在时会报错。WARC/WACZ、签名和时间戳尚未编写。",

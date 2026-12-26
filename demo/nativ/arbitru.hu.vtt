@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.196
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A perft parancs megszámolja az amőba (3×3) lépéssorozatait egy adott mélységig.
+
+00:00:18.470 --> 00:00:25.301
+A 9. mélységen mind a 255 168 teljes játszmát bejárja.
+
+00:00:28.595 --> 00:00:39.312
+Az outcomes parancs a befejezett játszmákat számolja: a két fél győzelmeit és a döntetleneket. A deklaratív szabálynyelv még nem készült el.

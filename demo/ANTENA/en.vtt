@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.820
+00:00:00.300 --> 00:00:07.200
 Work in progress: a NEC-2-compatible wire-antenna solver (method of moments) with a browser front end.
 
 2
-00:00:07.320 --> 00:00:13.226
+00:00:07.700 --> 00:00:16.684
 Pre-alpha skeleton: only what you see here exists so far. The dipole command gives the half-wave dipole length for a frequency in MHz.
 
 3
-00:00:13.726 --> 00:00:18.942
+00:00:17.184 --> 00:00:22.306
 The gw command parses a NEC-2 GW card: wire length and segment length.
 
 4
-00:00:19.442 --> 00:00:22.600
+00:00:22.806 --> 00:00:31.000
 A bad card is refused with a clear error; the method-of-moments solver is not written yet.
 
 5
-00:00:23.100 --> 00:00:26.100
+00:00:31.500 --> 00:00:34.500
 Free and open source — chiuta.ro
 

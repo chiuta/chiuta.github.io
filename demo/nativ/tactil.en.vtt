@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.995
+Pre-alpha skeleton: only what you see here exists so far. The brf command turns ASCII braille (BRF) into Unicode braille cells.
+
+00:00:16.108 --> 00:00:20.261
+Letters, digits and punctuation, as in a BRF file.
+
+00:00:23.686 --> 00:00:32.178
+The output is plain UTF-8, ready for a display or an embosser. Formats, displays and vibration are not written yet.

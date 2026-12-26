@@ -1,0 +1,47 @@
+{
+ "slug": "neamuri",
+ "version": "neamuri 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "neamuri --version",
+    "out": "neamuri 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "neamuri term ro male parent parent",
+    "out": "bunic\n",
+    "code": 0
+   },
+   {
+    "cmd": "neamuri term en male parent parent",
+    "out": "grandfather\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "neamuri term ro female parent sibling child",
+    "out": "verișoară\n",
+    "code": 0
+   },
+   {
+    "cmd": "neamuri term en female parent sibling child",
+    "out": "cousin\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "neamuri term ro male spouse parent",
+    "out": "socru\n",
+    "code": 0
+   },
+   {
+    "cmd": "neamuri term ro male child child child",
+    "out": "path not covered yet\n",
+    "code": 1
+   }
+  ]
+ ]
+}

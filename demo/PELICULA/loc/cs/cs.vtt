@@ -1,30 +1,30 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.300
+00:00:00.300 --> 00:00:07.000
 Záznamník obrazovky, který stříhá pauzy, zakrývá citlivé údaje, přibližuje při každém kliknutí a z nahraného píše návody krok za krokem, to vše lokálně.
 
 2
-00:00:06.800 --> 00:00:09.900
+00:00:07.500 --> 00:00:10.600
 Šipky, rozostření a reflektor; kliknutí a zkratky se zobrazí v klipu.
 
 3
-00:00:10.400 --> 00:00:13.500
+00:00:11.100 --> 00:00:14.200
 Odkaz na váš vlastní počítač, s heslem a datem vypršení.
 
 4
-00:00:14.000 --> 00:00:17.100
+00:00:14.700 --> 00:00:17.800
 Diváci sledují v prohlížeči. Vy vidíte, kdo se díval; nic neopouští váš počítač.
 
 5
-00:00:17.600 --> 00:00:21.300
+00:00:18.300 --> 00:00:22.000
 Karta Nahrávání v programu PELICULA
 
 6
-00:00:21.800 --> 00:00:25.500
+00:00:22.500 --> 00:00:26.200
 Karta Nastavení v programu PELICULA
 
 7
-00:00:26.000 --> 00:00:32.000
+00:00:26.700 --> 00:00:30.200
 PELICULA je program pro nahrávání obrazovky napsaný v jazyce Rust se sdílením na vlastním serveru: bez účtu, bez cloudu a bez sledování.
 

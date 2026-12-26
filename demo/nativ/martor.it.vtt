@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.436
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Un piccolo file HTML fa le veci di una pagina catturata.
+
+00:00:13.351 --> 00:00:20.450
+Il comando sha256 stampa l'hash del file: il primo mattone di una cattura verificabile.
+
+00:00:25.444 --> 00:00:35.341
+Lo strumento di sistema dà lo stesso hash; un file mancante dà errore. WARC/WACZ, firme e marcature temporali non sono ancora scritti.

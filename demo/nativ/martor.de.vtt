@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.649
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Eine kleine HTML-Datei steht für eine erfasste Seite.
+
+00:00:13.351 --> 00:00:21.402
+Der Befehl sha256 gibt den Hash der Datei aus: der erste Baustein einer überprüfbaren Erfassung.
+
+00:00:25.444 --> 00:00:35.736
+Das Systemwerkzeug liefert denselben Hash; eine fehlende Datei führt zu einem Fehler. WARC/WACZ, Signaturen und Zeitstempel sind noch nicht geschrieben.

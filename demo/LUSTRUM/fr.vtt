@@ -6,19 +6,19 @@ Reprenez la main sur votre téléphone : il trouve les fichiers inutiles, les do
 
 2
 00:00:04.300 --> 00:00:22.599
-Captures réelles d'un émulateur Android avec des fichiers d'exemple. Analyse : stockage par type, fichiers inutiles et état de l'appareil.
+Captures réelles d'un émulateur Android avec des fichiers d'exemple. Scan (analyse) : stockage par type, fichiers inutiles et état de l'appareil.
 
 3
 00:00:23.099 --> 00:00:49.543
-Doublons : fichiers identiques, photos similaires et vidéos similaires, regroupés pour vérification.
+Duplicates (doublons) : fichiers identiques, photos similaires et vidéos similaires, regroupés pour vérification.
 
 4
 00:00:50.043 --> 00:01:06.124
-Balayage : les photos une par une, de la plus ancienne à la plus récente ; rien n'est supprimé avant votre confirmation à la fin.
+Swipe (balayage) : les photos une par une, de la plus ancienne à la plus récente ; rien n'est supprimé avant votre confirmation à la fin.
 
 5
 00:01:06.624 --> 00:01:15.060
-Planification : des nettoyages réguliers à l'heure de votre choix. Aucune permission INTERNET, donc rien ne peut quitter le téléphone.
+Schedule (planification) : des nettoyages réguliers à l'heure de votre choix. Aucune permission INTERNET, donc rien ne peut quitter le téléphone.
 
 6
 00:01:15.560 --> 00:01:18.560

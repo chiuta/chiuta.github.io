@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "«Tema seguinte» percorre os esquemas de cores: branco sobre preto, amarelo sobre preto, preto sobre branco; a página muda de imediato.",
-   "A+ e A− aumentam ou reduzem o texto; o separador Texto acrescenta tipos de letra, espaçamento e um guia de leitura.",
-   "A leitura em voz alta usa as vozes instaladas no navegador; o separador Leitura tem uma régua e uma máscara.",
-   "O separador Ferramentas verifica a página segundo as WCAG e lista o que há a corrigir.",
-   "Os perfis agrupam definições para baixa visão, dislexia ou daltonismo. Sem telemetria, sem rede, sem conta."
+   "«Next theme» percorre os esquemas de cores: branco sobre preto, amarelo sobre preto, preto sobre branco; a página muda de imediato.",
+   "A+ e A− aumentam ou reduzem o texto; o separador Text acrescenta tipos de letra e espaçamento.",
+   "A leitura em voz alta usa as vozes instaladas no navegador; o separador Reading tem uma régua e uma máscara.",
+   "O separador Tools verifica a página segundo as WCAG e lista o que há a corrigir.",
+   "Os Profiles (perfis) agrupam definições para baixa visão, dislexia ou daltonismo. Sem telemetria, sem rede, sem conta."
   ],
   "LUSTRUM": [
-   "Capturas reais de um emulador Android com ficheiros de exemplo. Análise: armazenamento por tipo, ficheiros inúteis e estado do dispositivo.",
+   "Capturas reais de um emulador Android com ficheiros de exemplo. Scan: armazenamento por tipo, ficheiros inúteis e estado do dispositivo.",
    "Duplicados: ficheiros idênticos, fotografias semelhantes e vídeos semelhantes, agrupados para revisão.",
-   "Deslizar: as fotografias uma a uma, da mais antiga em diante; nada é eliminado até confirmar no fim.",
-   "Agendamento: limpezas regulares à hora que escolher. Sem permissão INTERNET, por isso nada pode sair do telemóvel."
+   "Swipe: as fotografias uma a uma, das mais antigas em diante; nada é eliminado até confirmar no fim.",
+   "Schedule: limpezas regulares à hora que escolher. Sem permissão INTERNET, por isso nada pode sair do telemóvel."
   ],
   "CUPLAJ": [
    "Ilustrações dos ecrãs da aplicação, não capturas de um telemóvel. A linha partilhada: vários telemóveis numa só linha, como nos telefones fixos dos anos 80; o telemóvel de controlo pode intervir.",
@@ -68,10 +68,10 @@
  "extra": {
   "STRAJA": [
    "Lista as apps com acesso a notificações, serviços de acessibilidade, função de assistente e permissões de multimédia/SMS, com uma pontuação de risco por app e para todo o telemóvel.",
-   "Uma verificação periódica compara o telemóvel com uma referência e avisa-o de cada novo acesso. Nada sai do telemóvel.",
+   "Uma verificação periódica compara o telemóvel com uma referência e avisa-te de cada novo acesso. Nada sai do telemóvel.",
    "Abre a página exata das definições do sistema para revogar um acesso; nunca altera nada em silêncio.",
-   "Dê acesso para uma tarefa e receba um lembrete para o retirar passados 15 minutos, 1 hora, 4 horas ou um dia.",
-   "Uma lista de 12 itens do artigo, lembrete semanal, proteção de ecrã do Signal e uma mensagem para os seus contactos."
+   "Dá acesso para uma tarefa e recebe um lembrete para o retirar passados 15 minutos, 1 hora, 4 horas ou um dia.",
+   "Uma lista de 12 itens do artigo, lembrete semanal, proteção de ecrã do Signal e uma mensagem para os teus contactos."
   ],
   "CADENTA": [
    "Melodias na proporção 1:1 · 1:6 · 1:12, com frequências «benéficas» opcionais."

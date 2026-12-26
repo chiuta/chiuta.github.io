@@ -56,14 +56,14 @@
   "Ingyenes és nyílt forráskódú — chiuta.ro"
  ],
  "bg": [
-  "В разработка: роден редактор на спектрограми на Rust с приставки за намаляване на шума и засичане на звуци.",
+  "В разработка: нативен редактор на спектрограми на Rust с приставки за намаляване на шума и засичане на глас.",
   "Цялата програма засега: шумова врата, приложена към един кадър от три стойности; зареждането на WAV файл и STFT са отбелязани като „good first issue“.",
   "При изпълнение стойностите под прага се заглушават.",
   "Форматът на приставките е кратко описание в JSON; приносите са добре дошли.",
   "Безплатно и с отворен код — chiuta.ro"
  ],
  "crh": [
-  "Devam etken iş: şuv azaltuv ve ses añlav plaginli yerli Rust spektrogramma redaktorı.",
+  "Devam etken iş: şavqun azaltuv ve ses añlav plaginli yerli Rust spektrogramma redaktorı.",
   "Şimdilik bütün programma: üç qıymetli tek bir kadrğa qullanılğan şavqun qapısı; WAV faylını yüklev ve STFT “good first issue” olaraq işaretlengen.",
   "Çalıştırılğanda: sıñırdan aşağıdaki qıymetler susturıla.",
   "Plagin formatı kiçik bir JSON tarifidir; isse qoşuvlar hoş körüle.",
@@ -77,7 +77,7 @@
   "Zdarma a open source — chiuta.ro"
  ],
  "el": [
-  "Υπό ανάπτυξη: εγγενής επεξεργαστής φασματογραφημάτων σε Rust με πρόσθετα μείωσης θορύβου και ανίχνευσης ήχων.",
+  "Υπό ανάπτυξη: εγγενής επεξεργαστής φασματογραφημάτων σε Rust με πρόσθετα μείωσης θορύβου και ανίχνευσης φωνής.",
   "Όλο το πρόγραμμα ως τώρα: μια πύλη θορύβου σε ένα καρέ τριών τιμών· η φόρτωση αρχείου WAV και ο STFT έχουν σημειωθεί ως «good first issue».",
   "Κατά την εκτέλεση, οι τιμές κάτω από το κατώφλι σιγάζονται.",
   "Η μορφή των πρόσθετων είναι μια μικρή περιγραφή JSON· οι συνεισφορές είναι ευπρόσδεκτες.",
@@ -86,26 +86,26 @@
  "eo": [
   "Laboro en progreso: denaska Rust-spektrograma redaktilo kun kromaĵoj por bruoredukto kaj detekto de voĉo.",
   "La tuta programo ĝis nun: brupordego aplikata al unu kadro kun tri valoroj; la ŝargado de WAV-dosiero kaj la STFT estas markitaj kiel „good first issue”.",
-  "Ĉe la rulado, la valoroj sub la sojlo estas silentigitaj.",
+  "Rulante ĝin: la valoroj sub la sojlo estas silentigitaj.",
   "La kromprograma formato estas malgranda JSON-priskribo; kontribuoj estas bonvenaj.",
   "Libera kaj malfermitkoda — chiuta.ro"
  ],
  "hr": [
-  "U izradi: izvorni Rust uređivač spektrograma s dodacima za smanjenje šuma i otkrivanje zvukova.",
+  "U izradi: izvorni Rust uređivač spektrograma s dodacima za smanjenje šuma i otkrivanje glasa.",
   "Cijeli program zasad: vrata šuma primijenjena na jedan okvir od tri vrijednosti; učitavanje WAV datoteke i STFT označeni su kao „good first issue”.",
   "Pri pokretanju se vrijednosti ispod praga utišavaju.",
   "Format dodatka mali je JSON opis; doprinosi su dobrodošli.",
   "Besplatno i otvorenog koda — chiuta.ro"
  ],
  "hy": [
-  "Մշակման մեջ է․ Rust-ով բնօրինակ սպեկտրոգրամների խմբագրիչ՝ աղմուկի նվազեցման և ձայների հայտնաբերման հավելումներով։ Կան կոդի կմախք և հավելումների ձևաչափ, բայց դեռ պատրաստի գործառույթներ չկան։",
+  "Մշակման մեջ է․ Rust-ով նատիվ սպեկտրոգրամների խմբագրիչ՝ աղմուկի նվազեցման և խոսքի հայտնաբերման հավելումներով։",
   "Առայժմ ամբողջ ծրագիրն այսքանն է՝ աղմուկի շեմային զտիչ՝ կիրառված երեք արժեքից բաղկացած մեկ կադրի վրա․ WAV ֆայլի բեռնումը և STFT-ն նշված են որպես «good first issue»։",
   "Գործարկելիս շեմից ցածր արժեքները լռեցվում են։",
   "Փլագինի ձևաչափը փոքր JSON նկարագրություն է․ ներդրումները ողջունելի են։",
   "Անվճար և բաց կոդով — chiuta.ro"
  ],
  "ja": [
-  "開発中：ノイズ低減と音声検出のプラグインを備えた、Rust製ネイティブのスペクトログラム編集ツールです。コードの骨組みとプラグイン形式はありますが、完成した機能はまだありません。",
+  "開発中：ノイズ低減と音声検出のプラグインを備えた、Rust製ネイティブのスペクトログラム編集ツールです。",
   "現時点のプログラムはこれで全部です。3つの値からなる1フレームにノイズゲートをかけます。WAV ファイルの読み込みと STFT は「good first issue」に指定されています。",
   "実行すると、しきい値未満の値は無音になります。",
   "プラグイン形式は小さな JSON 記述です。コントリビューションを歓迎します。",
@@ -119,35 +119,35 @@
   "무료 오픈 소스 — chiuta.ro"
  ],
  "la": [
-  "Opus in progressu: editor spectrogrammatis nativus in Rust cum plugins ad reductionem strepitus et detectionem vocis.",
+  "Opus in progressu: editor spectrogrammatis nativus in Rust cum additamentis ad reductionem strepitus et detectionem vocis.",
   "Totum programma adhuc: porta strepitus uni quadro trium valorum applicata; lectio fasciculi WAV et STFT ut „good first issue” notantur.",
   "Cum curritur, valores infra limen ad silentium rediguntur.",
   "Forma additamenti est brevis descriptio JSON; collationes gratae sunt.",
   "Liberum et apertum — chiuta.ro"
  ],
  "mk": [
-  "Во изработка: нативен уредувач на спектрограми во Rust со приклучоци за намалување на шум и откривање звуци.",
+  "Во изработка: нативен уредувач на спектрограми во Rust со приклучоци за намалување на шум и откривање глас.",
   "Целата програма засега: праг за шум применет на една рамка со три вредности; вчитувањето WAV датотека и STFT се означени како „good first issue“.",
   "При извршување, вредностите под прагот се стишуваат.",
   "Форматот за приклучоци е мал JSON опис; придонесите се добредојдени.",
   "Бесплатно и со отворен код — chiuta.ro"
  ],
  "pl": [
-  "W budowie: natywny edytor spektrogramów w Ruście z wtyczkami redukcji szumu i wykrywania dźwięków.",
+  "W budowie: natywny edytor spektrogramów w Ruście z wtyczkami redukcji szumu i wykrywania głosu.",
   "Cały program na tę chwilę: bramka szumów zastosowana do jednej ramki z trzema wartościami; wczytywanie pliku WAV i STFT oznaczono jako „good first issue”.",
   "Po uruchomieniu wartości poniżej progu są wyciszane.",
   "Format wtyczki to mały opis w JSON; wkład w projekt mile widziany.",
   "Darmowe i open source — chiuta.ro"
  ],
  "rmy": [
-  "Buči ande bući: jek nativo Rust editori e spektrogramaqoro e plugin vaš redukcia e zgomotosqiri thaj detekcia e glasosqiri.",
+  "Buči ande buči: jek nativo Rust editori e spektrogramaqoro e plugin vaš redukcia e zgomotosqiri thaj detekcia e glasosqiri.",
   "Sa o programo dži akana: jek porta vaš o zgomoto thodi pe jek korkoro kadro e trine valorenqo; o ladipe jekhe WAV file-osko thaj o STFT si markime sar „good first issue”.",
   "Kana trades les: e valore telal o pragos ačhen čhitime.",
   "O plugin formato si jek cikni JSON deskripcia; o ažutipe si mište avilo.",
   "Bi love thaj putardo kodo — chiuta.ro"
  ],
  "ru": [
-  "В разработке: нативный редактор спектрограмм на Rust с плагинами шумоподавления и обнаружения звуков.",
+  "В разработке: нативный редактор спектрограмм на Rust с плагинами шумоподавления и обнаружения голоса.",
   "Вся программа на данный момент: шумовой гейт, применённый к одному кадру из трёх значений; загрузка WAV-файла и STFT помечены как «good first issue».",
   "При запуске значения ниже порога заглушаются.",
   "Формат плагина — это небольшое описание в JSON; вклад в проект приветствуется.",
@@ -161,22 +161,22 @@
   "Беспланно і з отвореным кодом — chiuta.ro"
  ],
  "sk": [
-  "Vo vývoji: natívny editor spektrogramov v Ruste s pluginmi na redukciu šumu a detekciu zvukov.",
+  "Vo vývoji: natívny editor spektrogramov v Ruste s pluginmi na redukciu šumu a detekciu hlasu.",
   "Zatiaľ celý program: šumová brána použitá na jeden rámec s tromi hodnotami; načítanie súboru WAV a STFT sú označené ako „good first issue“.",
   "Po spustení sa hodnoty pod prahom stíšia.",
   "Formát pluginu je malý opis v JSON; príspevky sú vítané.",
   "Zadarmo a open source — chiuta.ro"
  ],
  "sq": [
-  "Në zhvillim: redaktues spektrogramesh natyral në Rust me shtojca për zvogëlim zhurme dhe zbulim tingujsh.",
+  "Në zhvillim: redaktues spektrogramesh native në Rust me shtojca për zvogëlim zhurme dhe zbulim zëri.",
   "I gjithë programi deri tani: një portë zhurme e zbatuar mbi një kuadër të vetëm me tri vlera; ngarkimi i një skedari WAV dhe STFT janë shënuar si „good first issue“.",
   "Gjatë ekzekutimit: vlerat nën prag heshtohen.",
   "Formati i shtojcave është një përshkrim i vogël JSON; kontributet janë të mirëpritura.",
   "Falas dhe me kod të hapur — chiuta.ro"
  ],
  "sr": [
-  "У изради: изворни Rust уређивач спектрограма са прикључцима за смањење шума и откривање звукова.",
-  "Цео програм засад: шумна капија примењена на један оквир од три вредности; учитавање WAV датотеке и STFT означени су као „good first issue“.",
+  "У изради: изворни Rust уређивач спектрограма са додацима за смањење шума и откривање гласа.",
+  "Цео програм засад: капија за шум (noise gate) примењена на један оквир од три вредности; учитавање WAV датотеке и STFT означени су као „good first issue“.",
   "При покретању се вредности испод прага утишавају.",
   "Формат додатка је мали JSON опис; доприноси су добродошли.",
   "Бесплатно и отвореног кода — chiuta.ro"
@@ -196,14 +196,14 @@
   "Вільний і відкритий код — chiuta.ro"
  ],
  "yi": [
-  "אין אַנטוויקלונג: אָריגינעלער ספּעקטראָגראַם־רעדאַקטאָר אין Rust מיט פּלאַגינס פֿאַר רעש־רעדוצירונג און דעטעקציע פֿון קולות.",
+  "אין אַנטוויקלונג: נאַטיווער ספּעקטראָגראַם־רעדאַקטאָר אין Rust מיט פּלאַגינס פֿאַר רעש־רעדוצירונג און דעטעקציע פֿון קולות.",
   "די גאַנצע פּראָגראַם דערווײַל: אַ רעש־טויער אָנגעווענדט אויף איין ראַם פֿון דרײַ ווערטן; לאָדן אַ WAV־טעקע און די STFT זענען אָנגעצייכנט ווי „good first issue“.",
   "בײַם לויפֿן ווערן די ווערטן אונטערן שוועל פֿאַרשטילט.",
   "דער צוגאָב־פֿאָרמאַט איז אַ קליינע JSON־באַשרײַבונג; בײַשטײַערונגען זענען וויליקום.",
   "פֿרײַ און אָפֿן — chiuta.ro"
  ],
  "zh": [
-  "开发中：原生 Rust 频谱图编辑器，带降噪和语音检测插件。已有代码框架和插件格式，但尚无任何完成的功能。",
+  "开发中：原生 Rust 频谱图编辑器，带降噪和语音检测插件。",
   "目前的完整程序就是这些：对一个含三个数值的帧应用噪声门；WAV 文件加载和 STFT 已标记为“good first issue”。",
   "运行结果：低于阈值的数值被静音。",
   "插件格式是一段简短的 JSON 描述；欢迎贡献代码。",

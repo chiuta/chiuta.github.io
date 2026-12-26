@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.969
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando perft cuenta las secuencias de jugadas del tres en raya hasta una profundidad dada.
+
+00:00:18.470 --> 00:00:25.744
+A profundidad 9 recorre las 255.168 partidas completas.
+
+00:00:28.595 --> 00:00:38.524
+El comando outcomes cuenta las partidas terminadas: victorias de cada bando y empates. El lenguaje declarativo de reglas aún no está escrito.

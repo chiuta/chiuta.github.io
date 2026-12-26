@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "«Tema siguiente» recorre los esquemas de color: blanco sobre negro, amarillo sobre negro, negro sobre blanco; la página cambia al instante.",
-   "A+ y A− cambian el tamaño del texto; la pestaña Texto añade fuentes, espaciado y una guía de lectura.",
-   "La lectura en voz alta usa las voces instaladas en el navegador; la pestaña Lectura tiene una regla y una máscara.",
-   "La pestaña Herramientas comprueba la página según las WCAG y enumera lo que hay que corregir.",
-   "Los perfiles agrupan ajustes para baja visión, dislexia o daltonismo. Sin telemetría, sin red, sin cuenta."
+   "«Next theme» (tema siguiente) recorre los esquemas de color: blanco sobre negro, amarillo sobre negro, negro sobre blanco; la página cambia al instante.",
+   "A+ y A− cambian el tamaño del texto; la pestaña Text (texto) añade fuentes y espaciado.",
+   "La lectura en voz alta usa las voces instaladas en el navegador; la pestaña Reading (lectura) tiene una regla y una máscara.",
+   "La pestaña Tools (herramientas) comprueba la página según las WCAG y enumera lo que hay que corregir.",
+   "Profiles (perfiles) agrupa ajustes para baja visión, dislexia o daltonismo. Sin telemetría, sin red, sin cuenta."
   ],
   "LUSTRUM": [
-   "Capturas reales de un emulador Android con archivos de ejemplo. Análisis: almacenamiento por tipo, archivos basura y estado del dispositivo.",
+   "Capturas reales de un emulador Android con archivos de ejemplo. Scan (análisis):almacenamiento por tipo, archivos basura y estado del dispositivo.",
    "Duplicados: archivos idénticos, fotos similares y vídeos similares, agrupados para revisarlos.",
-   "Deslizar: las fotos una a una, de la más antigua en adelante; no se borra nada hasta que confirmes al final.",
-   "Programación: limpiezas periódicas a la hora que elijas. Sin permiso INTERNET, así que nada puede salir del teléfono."
+   "Swipe (deslizar): las fotos una a una, empezando por la más antigua; no se borra nada hasta que confirmes al final.",
+   "Schedule (programar): limpiezas periódicas a la hora que elijas. Sin permiso INTERNET, así que nada puede salir del teléfono."
   ],
   "CUPLAJ": [
    "Ilustraciones de las pantallas de la aplicación, no capturas de un teléfono. La línea compartida: varios teléfonos en una sola línea, como en los teléfonos fijos de los años 80; el teléfono de control puede intervenir.",
@@ -71,7 +71,7 @@
    "Una comprobación periódica compara el teléfono con una referencia y te avisa de cada acceso nuevo. Nada sale del teléfono.",
    "Abre la página exacta de ajustes del sistema para retirar un acceso; nunca cambia nada en silencio.",
    "Concede acceso para una tarea y recibe un recordatorio para retirarlo a los 15 minutos, 1 hora, 4 horas o un día.",
-   "Una lista de 12 puntos del artículo, recordatorio semanal, seguridad de pantalla de Signal y un mensaje para tus contactos."
+   "Una lista de 12 puntos del artículo, recordatorio de revisión semanal, seguridad de pantalla de Signal y un mensaje para tus contactos."
   ],
   "CADENTA": [
    "Melodías en la proporción 1:1 · 1:6 · 1:12, con frecuencias «benéficas» opcionales."

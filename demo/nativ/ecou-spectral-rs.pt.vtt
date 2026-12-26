@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.524
+O programa inteiro até agora: um noise gate aplicado a uma trama de três valores; o carregamento de um ficheiro WAV e a STFT estão marcados como «good first issue».
+
+00:00:20.360 --> 00:00:24.679
+Ao executar, os valores abaixo do limiar são silenciados.
+
+00:00:27.802 --> 00:00:34.289
+O formato dos plugins é uma pequena descrição JSON; as contribuições são bem-vindas.

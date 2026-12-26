@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:07.089
+00:00:00.300 --> 00:00:07.179
 Në zhvillim: motor ngjarjesh qiellore në Rust të pastër (shkallë kohore, eklipse, lindje dhe perëndime, kalendarë).
 
 2
-00:00:07.589 --> 00:00:11.639
+00:00:07.679 --> 00:00:16.741
 Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda jd e shndërron një datë kalendarike në ditë juliane; J2000.0 është 2451545.0.
 
 3
-00:00:12.139 --> 00:00:18.659
+00:00:17.241 --> 00:00:23.653
 Pranohet çdo datë, me ditë dhjetore: sot ose nisja e Voyager 1.
 
 4
-00:00:19.159 --> 00:00:23.800
+00:00:24.153 --> 00:00:34.600
 Rreth reformës së vitit 1582 kalendari ndryshon, prandaj 15 tetori vjen menjëherë pas 4 tetorit. Eklipset, lindja dhe perëndimi nuk janë shkruar ende.
 
 5
-00:00:24.300 --> 00:00:27.300
+00:00:35.100 --> 00:00:38.100
 Falas dhe me kod të hapur — chiuta.ro

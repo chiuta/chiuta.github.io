@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.800
+00:00:00.300 --> 00:00:08.263
 Készülő projekt: kriminalisztikai webrögzítés WARC/WACZ formátumban, hash-ekkel, aláírásokkal és megbízható időbélyegekkel, offline ellenőrizhető.
 
 2
-00:00:07.300 --> 00:00:10.920
+00:00:08.763 --> 00:00:15.890
 Pre-alfa váz: egyelőre csak az létezik, amit itt lát. Egy kis HTML-fájl helyettesíti a rögzített oldalt.
 
 3
-00:00:11.420 --> 00:00:15.469
-A sha256 parancs kiírja a fájl hash értékét: ez az ellenőrizhető rögzítés első építőköve.
+00:00:16.390 --> 00:00:22.995
+A sha256 parancs kiírja a fájl hash-értékét: ez az ellenőrizhető rögzítés első építőköve.
 
 4
-00:00:15.969 --> 00:00:20.400
-A rendszereszköz ugyanazt a hash értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el.
+00:00:23.495 --> 00:00:33.600
+A rendszereszköz ugyanazt a hash-értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el.
 
 5
-00:00:20.900 --> 00:00:23.900
+00:00:34.100 --> 00:00:37.100
 Ingyenes és nyílt forráskódú — chiuta.ro
 

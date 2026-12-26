@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.861
-U izradi: univerzalni mehanizam pravila za igre na ploči, kartama, kockama i zagonetke, s deklarativnim jezikom pravila.
+00:00:00.300 --> 00:00:08.101
+U izradi: univerzalni mehanizam pravila za igre na ploči, kartaške igre, igre s kockama i zagonetke, s deklarativnim jezikom pravila.
 
 2
-00:00:07.361 --> 00:00:15.145
+00:00:08.601 --> 00:00:17.542
 Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba perft broji nizove poteza u igri križić-kružić do zadane dubine.
 
 3
-00:00:15.645 --> 00:00:19.242
+00:00:18.042 --> 00:00:21.589
 Na dubini 9 prolazi kroz svih 255.168 potpunih partija.
 
 4
-00:00:19.742 --> 00:00:21.400
+00:00:22.089 --> 00:00:32.200
 Naredba outcomes broji završene partije: pobjede svake strane i neriješene. Deklarativni jezik pravila još nije napisan.
 
 5
-00:00:21.900 --> 00:00:24.900
+00:00:32.700 --> 00:00:35.700
 Besplatno i otvorenog koda — chiuta.ro

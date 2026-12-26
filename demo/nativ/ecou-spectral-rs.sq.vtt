@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.081
+I gjithë programi deri tani: një portë zhurme e zbatuar mbi një kuadër të vetëm me tri vlera; ngarkimi i një skedari WAV dhe STFT janë shënuar si „good first issue“.
+
+00:00:20.360 --> 00:00:24.140
+Gjatë ekzekutimit: vlerat nën prag heshtohen.
+
+00:00:27.802 --> 00:00:34.048
+Formati i shtojcave është një përshkrim i vogël JSON; kontributet janë të mirëpritura.

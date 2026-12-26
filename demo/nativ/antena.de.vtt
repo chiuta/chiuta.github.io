@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.635
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl dipole liefert die Länge eines Halbwellendipols für eine Frequenz in MHz.
+
+00:00:15.054 --> 00:00:20.605
+Der Befehl gw liest eine NEC-2-GW-Karte: Drahtlänge und Segmentlänge.
+
+00:00:26.786 --> 00:00:34.524
+Eine fehlerhafte Karte wird mit klarer Fehlermeldung abgelehnt; der Löser nach der Momentenmethode ist noch nicht geschrieben.

@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "« Thème suivant » fait défiler les jeux de couleurs : blanc sur noir, jaune sur noir, noir sur blanc ; la page change aussitôt.",
-   "A+ et A− agrandissent ou réduisent le texte ; l'onglet Texte ajoute polices, espacement et guide de lecture.",
-   "La lecture à voix haute utilise les voix installées dans le navigateur ; l'onglet Lecture propose une règle et un masque.",
-   "L'onglet Outils vérifie la page selon les WCAG et liste les points à corriger.",
-   "Les profils regroupent des réglages pour la malvoyance, la dyslexie ou le daltonisme. Sans télémétrie, sans réseau, sans compte."
+   "« Next theme » fait défiler les jeux de couleurs : blanc sur noir, jaune sur noir, noir sur blanc ; la page change aussitôt.",
+   "A+ et A− agrandissent ou réduisent le texte ; l'onglet Text ajoute polices et espacement.",
+   "« Read aloud » (lecture à voix haute) utilise les voix du navigateur ; l'onglet Reading propose une règle et un masque.",
+   "L'onglet Tools vérifie la page selon les WCAG et liste les points à corriger.",
+   "Les Profiles (profils) regroupent des réglages pour la malvoyance, la dyslexie ou le daltonisme. Sans télémétrie, réseau ni compte."
   ],
   "LUSTRUM": [
-   "Captures réelles d'un émulateur Android avec des fichiers d'exemple. Analyse : stockage par type, fichiers inutiles et état de l'appareil.",
-   "Doublons : fichiers identiques, photos similaires et vidéos similaires, regroupés pour vérification.",
-   "Balayage : les photos une par une, de la plus ancienne à la plus récente ; rien n'est supprimé avant votre confirmation à la fin.",
-   "Planification : des nettoyages réguliers à l'heure de votre choix. Aucune permission INTERNET, donc rien ne peut quitter le téléphone."
+   "Captures réelles d'un émulateur Android avec des fichiers d'exemple. Scan (analyse) : stockage par type, fichiers inutiles et état de l'appareil.",
+   "Duplicates (doublons) : fichiers identiques, photos similaires et vidéos similaires, regroupés pour vérification.",
+   "Swipe (balayage) : les photos une par une, de la plus ancienne à la plus récente ; rien n'est supprimé avant votre confirmation à la fin.",
+   "Schedule (planification) : des nettoyages réguliers à l'heure de votre choix. Aucune permission INTERNET, donc rien ne peut quitter le téléphone."
   ],
   "CUPLAJ": [
    "Illustrations des écrans de l'application, pas des captures d'un téléphone. La ligne partagée : plusieurs téléphones sur une même ligne, comme avec les postes fixes des années 1980 ; le téléphone de contrôle peut intervenir.",
@@ -71,7 +71,7 @@
    "Un contrôle périodique compare le téléphone à une référence et vous avertit de chaque nouvel accès. Rien ne quitte le téléphone.",
    "Ouvre la page exacte des réglages système pour retirer un accès ; ne modifie jamais rien en silence.",
    "Accordez un accès pour une tâche et recevez un rappel pour le retirer après 15 minutes, 1 heure, 4 heures ou un jour.",
-   "Une liste de 12 points tirée de l'article, un rappel hebdomadaire, la sécurité d'écran de Signal et un message à envoyer à vos contacts."
+   "Une liste de 12 points tirée de l'article, un rappel de révision hebdomadaire, la sécurité d'écran de Signal et un message à envoyer à vos contacts."
   ],
   "CADENTA": [
    "Mélodies dans le rapport 1:1 · 1:6 · 1:12, avec des fréquences « bénéfiques » facultatives."

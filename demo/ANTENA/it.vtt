@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.820
+00:00:00.300 --> 00:00:07.200
 Progetto in corso: un solver di antenne filari compatibile NEC-2 (metodo dei momenti), con interfaccia nel browser.
 
 2
-00:00:07.320 --> 00:00:13.226
+00:00:07.700 --> 00:00:16.684
 Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando dipole dà la lunghezza del dipolo a mezz'onda per una frequenza in MHz.
 
 3
-00:00:13.726 --> 00:00:18.942
+00:00:17.184 --> 00:00:22.306
 Il comando gw legge una scheda GW di NEC-2: lunghezza del filo e del segmento.
 
 4
-00:00:19.442 --> 00:00:22.600
+00:00:22.806 --> 00:00:31.000
 Una scheda errata viene rifiutata con un errore chiaro; il solutore con il metodo dei momenti non è ancora scritto.
 
 5
-00:00:23.100 --> 00:00:26.100
+00:00:31.500 --> 00:00:34.500
 Gratuito e open source — chiuta.ro
 

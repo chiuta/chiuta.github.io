@@ -2,7 +2,8 @@
 """Filmuleț de terminal pentru hub (demo/<Slug>/video.mp4 + poster.jpg + preview.webp + marks.json), din comenzi RULATE REAL.
 
 Rulare: python3 -I tools/native-demos/terminal-clip.py SCENES.json OUT_DIR
-SCENES.json: {"title": "...", "cwd": "/dir/de/lucru", "path": "/dir/cu/binare", "scenes": [["cmd1", "cmd2"], ["cmd3"], ...]}
+SCENES.json: {"title": "...", "cwd": "/dir/de/lucru", "path": "/dir/cu/binare", "scenes": [["cmd1", "cmd2"], ["cmd3"], ...], "min": [s, ...] (opțional: durata minimă a fiecărei scene, cât se citește subtitrarea)}
+Mărimea literei se alege cât mai mare (19–26 px) în care fiecare scenă încape pe ecran; caracterele braille se desenează cu FreeMono (DejaVu Sans Mono nu le are).
 Fiecare scenă = comenzile tastate (ritmul e montat: ~35 ms pe caracter, pauză după ieșire); textul de pe ecran e ieșirea REALĂ
 (stdout+stderr, bash, în cwd). Calea absolută a cwd e înlocuită cu /home/demo. marks.json: granițele scenelor, pentru subtitrări.
 Format identic cu demo-web/make.mjs: 1280×720, H.264 (fără sunet), 10 cadre/s, poster 640×360, preview.webp (5 cadre, 400×225)."""
@@ -11,19 +12,27 @@ from PIL import Image, ImageDraw, ImageFont
 
 spec = json.load(open(sys.argv[1], encoding='utf8')); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 W, H, FPS = 1280, 720, 10
-FONT = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 19)
-FONT_B = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 19)
-CW, LH = FONT.getbbox('M')[2], 27          # lățimea unui caracter, înălțimea rândului
 PAD_X, PAD_Y, TITLE_H = 28, 56, 36
-COLS, ROWS = (W - 2 * PAD_X) // CW, (H - PAD_Y - 24) // LH
+def metrics(size):
+    f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', size)
+    cw, lh = f.getbbox('M')[2], round(size * 1.42)
+    return f, ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', size), cw, lh, (W - 2 * PAD_X) // cw, (H - PAD_Y - 24) // lh
 BG, FG, ACC, MUT, ERR = (13, 11, 26), (230, 227, 245), (94, 234, 212), (168, 164, 200), (255, 123, 123)
 ANSI = re.compile(r'\x1b\[[0-9;?]*[A-Za-z]')
-cwd = spec['cwd']; env = dict(os.environ, PATH=spec.get('path', '') + ':' + os.environ['PATH'], LANG='C.UTF-8', COLUMNS=str(COLS), TERM='dumb')
+cwd = spec['cwd']; env = dict(os.environ, PATH=spec.get('path', '') + ':' + os.environ['PATH'], LANG='C.UTF-8', COLUMNS=str(metrics(19)[4]), TERM='dumb')
 
 def run(cmd):
     r = subprocess.run(['bash', '-c', cmd], cwd=cwd, env=env, capture_output=True, text=True, errors='replace', timeout=120)
     txt = ANSI.sub('', (r.stdout + r.stderr)).replace(cwd, '/home/demo').rstrip('\n')
     return txt, r.returncode
+
+results = [[(c, *run(c)) for c in scene] for scene in spec['scenes']]
+def fits(size):
+    cols, rows = metrics(size)[4:]
+    return all(sum(1 + sum(max(1, -(-len(l.expandtabs(8)) // cols)) for l in txt.split('\n') if txt) for _, txt, _ in scene) <= rows - 2 for scene in results)
+SIZE = next((z for z in (26, 24, 22, 21, 20) if fits(z)), 19)
+FONT, FONT_B, CW, LH, COLS, ROWS = metrics(SIZE)
+BRAILLE = ImageFont.truetype('/usr/share/fonts/truetype/freefont/FreeMono.ttf', SIZE)
 
 lines = []   # (text, kind) kind: cmd | out | err
 def wrap(s):
@@ -44,7 +53,11 @@ def draw(cursor_cmd=None):
     y = PAD_Y
     for txt, kind in vis:
         if kind == 'cmd': d.text((PAD_X, y), '$ ', font=FONT_B, fill=ACC); d.text((PAD_X + 2 * CW, y), txt, font=FONT_B, fill=FG)
-        else: d.text((PAD_X, y), txt, font=FONT, fill=ERR if kind == 'err' else FG)
+        else:
+            col = ERR if kind == 'err' else FG
+            if any('\u2800' <= c <= '\u28ff' for c in txt):
+                for i, c in enumerate(txt): d.text((PAD_X + i * CW, y), c, font=BRAILLE if '\u2800' <= c <= '\u28ff' else FONT, fill=col)
+            else: d.text((PAD_X, y), txt, font=FONT, fill=col)
         y += LH
     if cursor_cmd is not None:
         d.text((PAD_X, y), '$ ', font=FONT_B, fill=ACC); d.text((PAD_X + 2 * CW, y), cursor_cmd, font=FONT_B, fill=FG)
@@ -55,17 +68,17 @@ def emit(im, dur):
     f = tmp / f'f{len(frames):05d}.jpg'; im.save(f, quality=80); frames.append((f, dur)); t += dur
 
 emit(draw(''), 1.2)
-for scene in spec['scenes']:
-    for cmd in scene:
+for n, scene in enumerate(results):
+    for k, (cmd, txt, code) in enumerate(scene):
         typed = ''
         for ch in cmd:
             typed += ch; emit(draw(typed), 0.035 if ch != ' ' else 0.09)
         emit(draw(typed), 0.45)
         lines.append((cmd, 'cmd'))
-        txt, code = run(cmd)
         if txt:
             for l in wrap(txt): lines.append((l, 'err' if code not in (0, None) and not l.strip().startswith(('usage',)) and code == 2 else 'out'))
-        emit(draw(''), 0.9 if cmd is not scene[-1] else 2.8)
+        need = spec.get('min', [])
+        emit(draw(''), 0.9 if k < len(scene) - 1 else max(2.8, (need[n] if n < len(need) else 0) - (t - marks[-1])))
     marks.append(round(t, 3))
 emit(draw(''), 1.5); marks[-1] = round(t, 3)
 

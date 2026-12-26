@@ -19481,8 +19481,8 @@
    "status": "stable",
    "video": "LAURI/video.mp4",
    "poster": "LAURI/poster.jpg",
-   "duration": 42,
-   "size": 673251,
+   "duration": 31.8,
+   "size": 413604,
    "vtt": {
     "en": "LAURI/en.vtt",
     "ro": "LAURI/ro.vtt",
@@ -19520,44 +19520,44 @@
     "ro": {
      "video": "LAURI/loc/ro/video.mp4",
      "vtt": "LAURI/loc/ro/ro.vtt",
-     "duration": 42.1,
-     "size": 655850
+     "duration": 38.4,
+     "size": 633741
     },
     "fr": {
      "video": "LAURI/loc/fr/video.mp4",
      "vtt": "LAURI/loc/fr/fr.vtt",
-     "duration": 41.9,
-     "size": 702055
+     "duration": 38.7,
+     "size": 691886
     },
     "it": {
      "video": "LAURI/loc/it/video.mp4",
      "vtt": "LAURI/loc/it/it.vtt",
-     "duration": 41.8,
-     "size": 732756
+     "duration": 38.4,
+     "size": 673140
     },
     "es": {
      "video": "LAURI/loc/es/video.mp4",
      "vtt": "LAURI/loc/es/es.vtt",
-     "duration": 50.6,
-     "size": 800287
+     "duration": 38.4,
+     "size": 661300
     },
     "pt": {
      "video": "LAURI/loc/pt/video.mp4",
      "vtt": "LAURI/loc/pt/pt.vtt",
-     "duration": 42.3,
-     "size": 799731
+     "duration": 38.5,
+     "size": 664822
     },
     "de": {
      "video": "LAURI/loc/de/video.mp4",
      "vtt": "LAURI/loc/de/de.vtt",
-     "duration": 41.9,
-     "size": 796478
+     "duration": 38.8,
+     "size": 773156
     },
     "hu": {
      "video": "LAURI/loc/hu/video.mp4",
      "vtt": "LAURI/loc/hu/hu.vtt",
-     "duration": 41.9,
-     "size": 770490
+     "duration": 38.8,
+     "size": 678513
     }
    }
   },
@@ -19601,14 +19601,13 @@
     "de": "Melodien im Verhältnis 1:1 · 1:6 · 1:12, mit optionalen „wohltuenden“ Frequenzen. Drei Oberflächenstufen, Synchronisierung zwischen Telefonen, WAV- und MIDI-Export. Eine einzige Datei, ohne Konto, ohne Werbung.",
     "hu": "Dallamok 1:1 · 1:6 · 1:12 arányban, opcionális „jótékony” frekvenciákkal. Három felületi szint, szinkronizálás telefonok között, WAV- és MIDI-export. Egyetlen fájl, fiók és reklám nélkül."
    },
-   "url": "https://cadenta.chiuta.ro/",
    "readme": "https://github.com/chiuta/CADENTA#readme",
    "off": "no",
    "status": "experimental",
    "video": "CADENTA/video.mp4",
    "poster": "CADENTA/poster.jpg",
-   "duration": 34.8,
-   "size": 553290,
+   "duration": 28.9,
+   "size": 363761,
    "vtt": {
     "en": "CADENTA/en.vtt",
     "ro": "CADENTA/ro.vtt",
@@ -19646,10 +19645,11 @@
     "ro": {
      "video": "CADENTA/loc/ro/video.mp4",
      "vtt": "CADENTA/loc/ro/ro.vtt",
-     "duration": 34.9,
-     "size": 555793
+     "duration": 37.9,
+     "size": 584356
     }
-   }
+   },
+   "url": "https://cadenta.chiuta.ro/"
   },
   {
    "slug": "COMANDOR",
@@ -19699,14 +19699,13 @@
     "de": "Ein Rollenspielabend für einen ganzen Saal, in einer einzigen HTML-Datei, offline. Er beginnt in einer dunklen Zelle und öffnet sich Schritt für Schritt. Alpha: Die Balance stammt aus automatischem Spiel, nicht von echten Tischen.",
     "hu": "Szerepjátékest egy egész teremnek, egyetlen HTML-fájlban, offline. Egy sötét cellában kezdődik, és lépésről lépésre nyílik meg. Alfa: az egyensúly gépi játékból származik, nem valódi asztaloktól."
    },
-   "url": "https://chiuta.ro/COMANDOR/",
    "readme": "https://github.com/chiuta/COMANDOR#readme",
    "off": "full",
    "status": "alpha",
    "video": "COMANDOR/video.mp4",
    "poster": "COMANDOR/poster.jpg",
-   "duration": 37.5,
-   "size": 306465,
+   "duration": 26.1,
+   "size": 257103,
    "vtt": {
     "en": "COMANDOR/en.vtt",
     "ro": "COMANDOR/ro.vtt",
@@ -19744,46 +19743,47 @@
     "ro": {
      "video": "COMANDOR/loc/ro/video.mp4",
      "vtt": "COMANDOR/loc/ro/ro.vtt",
-     "duration": 43.7,
-     "size": 336633
+     "duration": 40.3,
+     "size": 379772
     },
     "fr": {
      "video": "COMANDOR/loc/fr/video.mp4",
      "vtt": "COMANDOR/loc/fr/fr.vtt",
-     "duration": 37.6,
-     "size": 329088
+     "duration": 40.4,
+     "size": 384523
     },
     "it": {
      "video": "COMANDOR/loc/it/video.mp4",
      "vtt": "COMANDOR/loc/it/it.vtt",
-     "duration": 37.4,
-     "size": 330363
+     "duration": 40.4,
+     "size": 391580
     },
     "es": {
      "video": "COMANDOR/loc/es/video.mp4",
      "vtt": "COMANDOR/loc/es/es.vtt",
-     "duration": 37.5,
-     "size": 323155
+     "duration": 40.5,
+     "size": 377754
     },
     "pt": {
      "video": "COMANDOR/loc/pt/video.mp4",
      "vtt": "COMANDOR/loc/pt/pt.vtt",
-     "duration": 43.6,
-     "size": 338435
+     "duration": 40.4,
+     "size": 390041
     },
     "de": {
      "video": "COMANDOR/loc/de/video.mp4",
      "vtt": "COMANDOR/loc/de/de.vtt",
-     "duration": 43.7,
-     "size": 359007
+     "duration": 40.4,
+     "size": 402598
     },
     "hu": {
      "video": "COMANDOR/loc/hu/video.mp4",
      "vtt": "COMANDOR/loc/hu/hu.vtt",
-     "duration": 37.4,
-     "size": 335778
+     "duration": 40.4,
+     "size": 386986
     }
-   }
+   },
+   "url": "https://chiuta.ro/COMANDOR/"
   },
   {
    "slug": "VERTIJ",
@@ -19825,14 +19825,13 @@
     "de": "Eine Runde von 13 Kilometern durch einen Raum, den allein die Mathematik zeichnet, direkt im Browser. Eine einzige Datei, ohne Installation, ohne Konto, ohne Werbung.",
     "hu": "Körönként 13 kilométer egy olyan térben, amelyet teljes egészében a matematika rajzol, közvetlenül a böngészőben. Egyetlen fájl, telepítés, fiók és reklám nélkül."
    },
-   "url": "https://vertij.chiuta.ro/",
    "readme": "https://github.com/chiuta/VERTIJ#readme",
    "off": "part",
    "status": "experimental",
    "video": "VERTIJ/video.mp4",
    "poster": "VERTIJ/poster.jpg",
-   "duration": 56.1,
-   "size": 4408083,
+   "duration": 22.8,
+   "size": 349058,
    "vtt": {
     "en": "VERTIJ/en.vtt",
     "ro": "VERTIJ/ro.vtt",
@@ -19870,46 +19869,47 @@
     "ro": {
      "video": "VERTIJ/loc/ro/video.mp4",
      "vtt": "VERTIJ/loc/ro/ro.vtt",
-     "duration": 56.1,
-     "size": 4405113
+     "duration": 49.2,
+     "size": 5267889
     },
     "fr": {
      "video": "VERTIJ/loc/fr/video.mp4",
      "vtt": "VERTIJ/loc/fr/fr.vtt",
-     "duration": 56.1,
-     "size": 4405521
+     "duration": 49.2,
+     "size": 5300854
     },
     "it": {
      "video": "VERTIJ/loc/it/video.mp4",
      "vtt": "VERTIJ/loc/it/it.vtt",
-     "duration": 56.1,
-     "size": 4372606
+     "duration": 49.2,
+     "size": 5247315
     },
     "es": {
      "video": "VERTIJ/loc/es/video.mp4",
      "vtt": "VERTIJ/loc/es/es.vtt",
-     "duration": 56.1,
-     "size": 4409506
+     "duration": 49.2,
+     "size": 5269441
     },
     "pt": {
      "video": "VERTIJ/loc/pt/video.mp4",
      "vtt": "VERTIJ/loc/pt/pt.vtt",
-     "duration": 56.1,
-     "size": 4404918
+     "duration": 49.2,
+     "size": 5257172
     },
     "de": {
      "video": "VERTIJ/loc/de/video.mp4",
      "vtt": "VERTIJ/loc/de/de.vtt",
-     "duration": 56.1,
-     "size": 4408518
+     "duration": 49.2,
+     "size": 5272371
     },
     "hu": {
      "video": "VERTIJ/loc/hu/video.mp4",
      "vtt": "VERTIJ/loc/hu/hu.vtt",
-     "duration": 56.1,
-     "size": 4397786
+     "duration": 49.2,
+     "size": 5254853
     }
-   }
+   },
+   "url": "https://vertij.chiuta.ro/"
   },
   {
    "slug": "STENOGRAMA",
@@ -19959,14 +19959,13 @@
     "de": "Lange Audiodateien direkt im Browser transkribieren, mit lokalem Whisper: eine einzige HTML-Datei, ohne Konto, ohne Server, ohne Wasserzeichen. Deine Audiodatei verlässt das Gerät nicht; nur das Whisper-Modell wird einmalig heruntergeladen.",
     "hu": "Hosszú hangfelvételek átírása közvetlenül a böngészőben, helyi Whisperrel: egyetlen HTML-fájl, fiók, szerver és vízjel nélkül. A hangfájl nem hagyja el az eszközt; csak a Whisper-modell töltődik le egyszer."
    },
-   "url": "https://stenograma.chiuta.ro/",
    "readme": "https://github.com/chiuta/STENOGRAMA#readme",
    "off": "part",
    "status": "experimental",
    "video": "STENOGRAMA/video.mp4",
    "poster": "STENOGRAMA/poster.jpg",
-   "duration": 26.8,
-   "size": 234952,
+   "duration": 23.7,
+   "size": 149128,
    "vtt": {
     "en": "STENOGRAMA/en.vtt",
     "ro": "STENOGRAMA/ro.vtt",
@@ -20004,46 +20003,47 @@
     "ro": {
      "video": "STENOGRAMA/loc/ro/video.mp4",
      "vtt": "STENOGRAMA/loc/ro/ro.vtt",
-     "duration": 26.8,
-     "size": 237047
+     "duration": 27.8,
+     "size": 272885
     },
     "fr": {
      "video": "STENOGRAMA/loc/fr/video.mp4",
      "vtt": "STENOGRAMA/loc/fr/fr.vtt",
-     "duration": 26.8,
-     "size": 273059
+     "duration": 27.9,
+     "size": 310012
     },
     "it": {
      "video": "STENOGRAMA/loc/it/video.mp4",
      "vtt": "STENOGRAMA/loc/it/it.vtt",
-     "duration": 32.9,
-     "size": 280645
+     "duration": 27.9,
+     "size": 293136
     },
     "es": {
      "video": "STENOGRAMA/loc/es/video.mp4",
      "vtt": "STENOGRAMA/loc/es/es.vtt",
-     "duration": 32.9,
-     "size": 283276
+     "duration": 27.9,
+     "size": 298442
     },
     "pt": {
      "video": "STENOGRAMA/loc/pt/video.mp4",
      "vtt": "STENOGRAMA/loc/pt/pt.vtt",
-     "duration": 32.9,
-     "size": 285785
+     "duration": 27.9,
+     "size": 300721
     },
     "de": {
      "video": "STENOGRAMA/loc/de/video.mp4",
      "vtt": "STENOGRAMA/loc/de/de.vtt",
-     "duration": 26.7,
-     "size": 267744
+     "duration": 27.9,
+     "size": 305128
     },
     "hu": {
      "video": "STENOGRAMA/loc/hu/video.mp4",
      "vtt": "STENOGRAMA/loc/hu/hu.vtt",
-     "duration": 26.7,
-     "size": 264682
+     "duration": 27.9,
+     "size": 300044
     }
-   }
+   },
+   "url": "https://stenograma.chiuta.ro/"
   },
   {
    "slug": "ODISEEA",
@@ -20093,14 +20093,13 @@
     "de": "Ein Dokumentarfilm von etwa 4,5 Minuten über Voyager 1 und 2 in einer einzigen HTML-Datei: auf der Grafikkarte erzeugte Szenen, 2D- und 3D-Export für VR-Brillen, in 8 Sprachen.",
     "hu": "Mintegy 4,5 perces dokumentumfilm a Voyager–1-ről és a Voyager–2-ről egyetlen HTML-fájlban: a videokártyán generált jelenetek, 2D és 3D export VR-szemüvegekhez, 8 nyelven."
    },
-   "url": "https://odiseea.chiuta.ro/",
    "readme": "https://github.com/chiuta/ODISEEA#readme",
    "off": "no",
    "status": "stable",
    "video": "ODISEEA/video.mp4",
    "poster": "ODISEEA/poster.jpg",
-   "duration": 38.8,
-   "size": 420751,
+   "duration": 28.3,
+   "size": 510459,
    "vtt": {
     "en": "ODISEEA/en.vtt",
     "ro": "ODISEEA/ro.vtt",
@@ -20138,46 +20137,47 @@
     "ro": {
      "video": "ODISEEA/loc/ro/video.mp4",
      "vtt": "ODISEEA/loc/ro/ro.vtt",
-     "duration": 44.7,
-     "size": 459009
+     "duration": 37.8,
+     "size": 473461
     },
     "fr": {
      "video": "ODISEEA/loc/fr/video.mp4",
      "vtt": "ODISEEA/loc/fr/fr.vtt",
-     "duration": 39,
-     "size": 449861
+     "duration": 37.7,
+     "size": 495791
     },
     "it": {
      "video": "ODISEEA/loc/it/video.mp4",
      "vtt": "ODISEEA/loc/it/it.vtt",
-     "duration": 45.1,
-     "size": 461808
+     "duration": 37.8,
+     "size": 484943
     },
     "es": {
      "video": "ODISEEA/loc/es/video.mp4",
      "vtt": "ODISEEA/loc/es/es.vtt",
-     "duration": 38.7,
-     "size": 440501
+     "duration": 37.7,
+     "size": 491969
     },
     "pt": {
      "video": "ODISEEA/loc/pt/video.mp4",
      "vtt": "ODISEEA/loc/pt/pt.vtt",
-     "duration": 44.7,
-     "size": 449365
+     "duration": 36.9,
+     "size": 515410
     },
     "de": {
      "video": "ODISEEA/loc/de/video.mp4",
      "vtt": "ODISEEA/loc/de/de.vtt",
-     "duration": 52.9,
-     "size": 550264
+     "duration": 37.2,
+     "size": 511333
     },
     "hu": {
      "video": "ODISEEA/loc/hu/video.mp4",
      "vtt": "ODISEEA/loc/hu/hu.vtt",
-     "duration": 44.2,
-     "size": 460461
+     "duration": 37.2,
+     "size": 511650
     }
-   }
+   },
+   "url": "https://odiseea.chiuta.ro/"
   },
   {
    "slug": "GENEZA",
@@ -20227,14 +20227,13 @@
     "de": "Ein Sonnensystem, gewachsen aus einem Spiel des Lebens: ein zellulärer 3D-Automat, in dem eine Wolke aus Zellen eine Sonne entzündet und ihre Planeten hervorbringt. Ein symbolisches Modell, keine physikalische Simulation.",
     "hu": "Egy Életjátékból nőtt naprendszer: 3D sejtautomata, amelyben egy sejtfelhő napot gyújt, és megszüli a bolygóit. Jelképes modell, nem fizikai szimuláció."
    },
-   "url": "https://geneza.chiuta.ro/",
    "readme": "https://github.com/chiuta/GENEZA#readme",
    "off": "no",
    "status": "alpha",
    "video": "GENEZA/video.mp4",
    "poster": "GENEZA/poster.jpg",
-   "duration": 45,
-   "size": 3075355,
+   "duration": 31.6,
+   "size": 3023956,
    "vtt": {
     "en": "GENEZA/en.vtt",
     "ro": "GENEZA/ro.vtt",
@@ -20272,46 +20271,47 @@
     "ro": {
      "video": "GENEZA/loc/ro/video.mp4",
      "vtt": "GENEZA/loc/ro/ro.vtt",
-     "duration": 45,
-     "size": 3053833
+     "duration": 40.4,
+     "size": 1635153
     },
     "fr": {
      "video": "GENEZA/loc/fr/video.mp4",
      "vtt": "GENEZA/loc/fr/fr.vtt",
-     "duration": 45,
-     "size": 3070201
+     "duration": 40.4,
+     "size": 1695575
     },
     "it": {
      "video": "GENEZA/loc/it/video.mp4",
      "vtt": "GENEZA/loc/it/it.vtt",
-     "duration": 45,
-     "size": 3138708
+     "duration": 40.4,
+     "size": 1723484
     },
     "es": {
      "video": "GENEZA/loc/es/video.mp4",
      "vtt": "GENEZA/loc/es/es.vtt",
-     "duration": 45,
-     "size": 3153011
+     "duration": 40.4,
+     "size": 1673268
     },
     "pt": {
      "video": "GENEZA/loc/pt/video.mp4",
      "vtt": "GENEZA/loc/pt/pt.vtt",
-     "duration": 45,
-     "size": 3086946
+     "duration": 40.4,
+     "size": 1691304
     },
     "de": {
      "video": "GENEZA/loc/de/video.mp4",
      "vtt": "GENEZA/loc/de/de.vtt",
-     "duration": 45,
-     "size": 3139881
+     "duration": 40.4,
+     "size": 1691351
     },
     "hu": {
      "video": "GENEZA/loc/hu/video.mp4",
      "vtt": "GENEZA/loc/hu/hu.vtt",
-     "duration": 45,
-     "size": 3137315
+     "duration": 40.4,
+     "size": 1691432
     }
-   }
+   },
+   "url": "https://geneza.chiuta.ro/"
   },
   {
    "slug": "TURNIR",
@@ -20375,8 +20375,8 @@
    "status": "alpha",
    "video": "TURNIR/video.mp4",
    "poster": "TURNIR/poster.jpg",
-   "duration": 49.6,
-   "size": 285363,
+   "duration": 47.4,
+   "size": 278505,
    "vtt": {
     "en": "TURNIR/en.vtt",
     "ro": "TURNIR/ro.vtt",
@@ -20414,44 +20414,44 @@
     "ro": {
      "video": "TURNIR/loc/ro/video.mp4",
      "vtt": "TURNIR/loc/ro/ro.vtt",
-     "duration": 49.5,
-     "size": 274986
+     "duration": 47.4,
+     "size": 284399
     },
     "fr": {
      "video": "TURNIR/loc/fr/video.mp4",
      "vtt": "TURNIR/loc/fr/fr.vtt",
-     "duration": 55.8,
-     "size": 295674
+     "duration": 47.4,
+     "size": 289169
     },
     "it": {
      "video": "TURNIR/loc/it/video.mp4",
      "vtt": "TURNIR/loc/it/it.vtt",
-     "duration": 55.8,
-     "size": 307986
+     "duration": 47.4,
+     "size": 291301
     },
     "es": {
      "video": "TURNIR/loc/es/video.mp4",
      "vtt": "TURNIR/loc/es/es.vtt",
-     "duration": 55.7,
-     "size": 303727
+     "duration": 47.5,
+     "size": 292234
     },
     "pt": {
      "video": "TURNIR/loc/pt/video.mp4",
      "vtt": "TURNIR/loc/pt/pt.vtt",
-     "duration": 55.8,
-     "size": 305351
+     "duration": 47.4,
+     "size": 287086
     },
     "de": {
      "video": "TURNIR/loc/de/video.mp4",
      "vtt": "TURNIR/loc/de/de.vtt",
-     "duration": 49.6,
-     "size": 276342
+     "duration": 47.4,
+     "size": 290262
     },
     "hu": {
      "video": "TURNIR/loc/hu/video.mp4",
      "vtt": "TURNIR/loc/hu/hu.vtt",
-     "duration": 49.6,
-     "size": 283891
+     "duration": 47.4,
+     "size": 299696
     }
    }
   },
@@ -20509,8 +20509,8 @@
    "status": "alpha",
    "video": "PolyArcade/video.mp4",
    "poster": "PolyArcade/poster.jpg",
-   "duration": 46.9,
-   "size": 479907,
+   "duration": 44,
+   "size": 383578,
    "vtt": {
     "en": "PolyArcade/en.vtt",
     "ro": "PolyArcade/ro.vtt",
@@ -20548,44 +20548,44 @@
     "ro": {
      "video": "PolyArcade/loc/ro/video.mp4",
      "vtt": "PolyArcade/loc/ro/ro.vtt",
-     "duration": 46.9,
-     "size": 469699
+     "duration": 44,
+     "size": 385033
     },
     "fr": {
      "video": "PolyArcade/loc/fr/video.mp4",
      "vtt": "PolyArcade/loc/fr/fr.vtt",
-     "duration": 46.9,
-     "size": 486170
+     "duration": 44,
+     "size": 380226
     },
     "it": {
      "video": "PolyArcade/loc/it/video.mp4",
      "vtt": "PolyArcade/loc/it/it.vtt",
-     "duration": 46.9,
-     "size": 480860
+     "duration": 44,
+     "size": 389088
     },
     "es": {
      "video": "PolyArcade/loc/es/video.mp4",
      "vtt": "PolyArcade/loc/es/es.vtt",
-     "duration": 46.9,
-     "size": 484141
+     "duration": 44,
+     "size": 379189
     },
     "pt": {
      "video": "PolyArcade/loc/pt/video.mp4",
      "vtt": "PolyArcade/loc/pt/pt.vtt",
-     "duration": 46.9,
-     "size": 468411
+     "duration": 44,
+     "size": 391727
     },
     "de": {
      "video": "PolyArcade/loc/de/video.mp4",
      "vtt": "PolyArcade/loc/de/de.vtt",
-     "duration": 46.9,
-     "size": 478295
+     "duration": 44,
+     "size": 391518
     },
     "hu": {
      "video": "PolyArcade/loc/hu/video.mp4",
      "vtt": "PolyArcade/loc/hu/hu.vtt",
-     "duration": 46.9,
-     "size": 494085
+     "duration": 44,
+     "size": 386565
     }
    }
   },
@@ -20643,8 +20643,8 @@
    "status": "stable",
    "video": "STRAJA/video.mp4",
    "poster": "STRAJA/poster.jpg",
-   "duration": 61.2,
-   "size": 595463,
+   "duration": 49.3,
+   "size": 482756,
    "vtt": {
     "en": "STRAJA/en.vtt",
     "ro": "STRAJA/ro.vtt",
@@ -20682,44 +20682,44 @@
     "ro": {
      "video": "STRAJA/loc/ro/video.mp4",
      "vtt": "STRAJA/loc/ro/ro.vtt",
-     "duration": 60.6,
-     "size": 638905
+     "duration": 48.7,
+     "size": 494195
     },
     "fr": {
      "video": "STRAJA/loc/fr/video.mp4",
      "vtt": "STRAJA/loc/fr/fr.vtt",
-     "duration": 59,
-     "size": 672325
+     "duration": 47,
+     "size": 563981
     },
     "it": {
      "video": "STRAJA/loc/it/video.mp4",
      "vtt": "STRAJA/loc/it/it.vtt",
-     "duration": 58.8,
-     "size": 609333
+     "duration": 46.9,
+     "size": 488291
     },
     "es": {
      "video": "STRAJA/loc/es/video.mp4",
      "vtt": "STRAJA/loc/es/es.vtt",
-     "duration": 58.6,
-     "size": 627543
+     "duration": 46.6,
+     "size": 475937
     },
     "pt": {
      "video": "STRAJA/loc/pt/video.mp4",
      "vtt": "STRAJA/loc/pt/pt.vtt",
-     "duration": 57.6,
-     "size": 622395
+     "duration": 45.7,
+     "size": 471120
     },
     "de": {
      "video": "STRAJA/loc/de/video.mp4",
      "vtt": "STRAJA/loc/de/de.vtt",
-     "duration": 61,
-     "size": 639623
+     "duration": 49.1,
+     "size": 500888
     },
     "hu": {
      "video": "STRAJA/loc/hu/video.mp4",
      "vtt": "STRAJA/loc/hu/hu.vtt",
-     "duration": 60.7,
-     "size": 638109
+     "duration": 48.8,
+     "size": 530056
     }
    }
   },
@@ -20778,7 +20778,7 @@
    "video": "LUSTRUM/video.mp4",
    "poster": "LUSTRUM/poster.jpg",
    "duration": 78.8,
-   "size": 306367,
+   "size": 290060,
    "vtt": {
     "en": "LUSTRUM/en.vtt",
     "ro": "LUSTRUM/ro.vtt",
@@ -20869,7 +20869,7 @@
    "video": "CUPLAJ/video.mp4",
    "poster": "CUPLAJ/poster.jpg",
    "duration": 58,
-   "size": 275818,
+   "size": 250224,
    "vtt": {
     "en": "CUPLAJ/en.vtt",
     "ro": "CUPLAJ/ro.vtt",
@@ -20959,8 +20959,8 @@
    "status": "alpha",
    "video": "PELICULA/video.mp4",
    "poster": "PELICULA/poster.jpg",
-   "duration": 30.2,
-   "size": 578125,
+   "duration": 29.8,
+   "size": 587365,
    "vtt": {
     "en": "PELICULA/en.vtt",
     "ro": "PELICULA/ro.vtt",
@@ -20998,158 +20998,158 @@
     "ro": {
      "video": "PELICULA/loc/ro/video.mp4",
      "vtt": "PELICULA/loc/ro/ro.vtt",
-     "duration": 31.5,
-     "size": 584544
+     "duration": 30.1,
+     "size": 609225
     },
     "fr": {
      "video": "PELICULA/loc/fr/video.mp4",
      "vtt": "PELICULA/loc/fr/fr.vtt",
-     "duration": 31.4,
-     "size": 636573
+     "duration": 30.1,
+     "size": 638900
     },
     "it": {
      "video": "PELICULA/loc/it/video.mp4",
      "vtt": "PELICULA/loc/it/it.vtt",
-     "duration": 31.1,
-     "size": 600846
+     "duration": 30.1,
+     "size": 597597
     },
     "es": {
      "video": "PELICULA/loc/es/video.mp4",
      "vtt": "PELICULA/loc/es/es.vtt",
-     "duration": 30.9,
-     "size": 570219
+     "duration": 30,
+     "size": 554316
     },
     "pt": {
      "video": "PELICULA/loc/pt/video.mp4",
      "vtt": "PELICULA/loc/pt/pt.vtt",
-     "duration": 31.2,
-     "size": 622556
+     "duration": 30.2,
+     "size": 635890
     },
     "de": {
      "video": "PELICULA/loc/de/video.mp4",
      "vtt": "PELICULA/loc/de/de.vtt",
-     "duration": 31.1,
-     "size": 600741
+     "duration": 30.3,
+     "size": 605003
     },
     "hu": {
      "video": "PELICULA/loc/hu/video.mp4",
      "vtt": "PELICULA/loc/hu/hu.vtt",
-     "duration": 30.3,
-     "size": 608028
+     "duration": 29.9,
+     "size": 614976
     },
     "uk": {
      "video": "PELICULA/loc/uk/video.mp4",
      "vtt": "PELICULA/loc/uk/uk.vtt",
-     "duration": 30.9,
-     "size": 632527
+     "duration": 30.3,
+     "size": 617771
     },
     "rmy": {
      "video": "PELICULA/loc/rmy/video.mp4",
      "vtt": "PELICULA/loc/rmy/rmy.vtt",
-     "duration": 30.9,
-     "size": 541603
+     "duration": 30,
+     "size": 563706
     },
     "tr": {
      "video": "PELICULA/loc/tr/video.mp4",
      "vtt": "PELICULA/loc/tr/tr.vtt",
-     "duration": 32,
-     "size": 564656
+     "duration": 30.4,
+     "size": 573734
     },
     "crh": {
      "video": "PELICULA/loc/crh/video.mp4",
      "vtt": "PELICULA/loc/crh/crh.vtt",
-     "duration": 31.5,
-     "size": 570495
+     "duration": 30.4,
+     "size": 562763
     },
     "ru": {
      "video": "PELICULA/loc/ru/video.mp4",
      "vtt": "PELICULA/loc/ru/ru.vtt",
-     "duration": 32,
-     "size": 638827
+     "duration": 30.2,
+     "size": 633829
     },
     "sr": {
      "video": "PELICULA/loc/sr/video.mp4",
      "vtt": "PELICULA/loc/sr/sr.vtt",
-     "duration": 31,
-     "size": 618663
+     "duration": 30,
+     "size": 625506
     },
     "sk": {
      "video": "PELICULA/loc/sk/video.mp4",
      "vtt": "PELICULA/loc/sk/sk.vtt",
-     "duration": 31.6,
-     "size": 609799
+     "duration": 30.3,
+     "size": 626095
     },
     "bg": {
      "video": "PELICULA/loc/bg/video.mp4",
      "vtt": "PELICULA/loc/bg/bg.vtt",
-     "duration": 30.9,
-     "size": 620052
+     "duration": 30,
+     "size": 612146
     },
     "hr": {
      "video": "PELICULA/loc/hr/video.mp4",
      "vtt": "PELICULA/loc/hr/hr.vtt",
-     "duration": 30.3,
-     "size": 648667
+     "duration": 29.8,
+     "size": 650251
     },
     "el": {
      "video": "PELICULA/loc/el/video.mp4",
      "vtt": "PELICULA/loc/el/el.vtt",
-     "duration": 30.2,
-     "size": 673954
+     "duration": 29.8,
+     "size": 671247
     },
     "yi": {
      "video": "PELICULA/loc/yi/video.mp4",
      "vtt": "PELICULA/loc/yi/yi.vtt",
-     "duration": 30.5,
-     "size": 609281
+     "duration": 30.1,
+     "size": 598142
     },
     "cs": {
      "video": "PELICULA/loc/cs/video.mp4",
      "vtt": "PELICULA/loc/cs/cs.vtt",
-     "duration": 32.2,
-     "size": 590904
+     "duration": 30.4,
+     "size": 615532
     },
     "pl": {
      "video": "PELICULA/loc/pl/video.mp4",
      "vtt": "PELICULA/loc/pl/pl.vtt",
-     "duration": 31.6,
-     "size": 636915
+     "duration": 30.4,
+     "size": 640535
     },
     "hy": {
      "video": "PELICULA/loc/hy/video.mp4",
      "vtt": "PELICULA/loc/hy/hy.vtt",
-     "duration": 31.4,
-     "size": 607802
+     "duration": 30.2,
+     "size": 610354
     },
     "rue": {
      "video": "PELICULA/loc/rue/video.mp4",
      "vtt": "PELICULA/loc/rue/rue.vtt",
-     "duration": 30.6,
-     "size": 606097
+     "duration": 30,
+     "size": 650854
     },
     "sq": {
      "video": "PELICULA/loc/sq/video.mp4",
      "vtt": "PELICULA/loc/sq/sq.vtt",
-     "duration": 31,
-     "size": 629075
+     "duration": 29.8,
+     "size": 638660
     },
     "mk": {
      "video": "PELICULA/loc/mk/video.mp4",
      "vtt": "PELICULA/loc/mk/mk.vtt",
-     "duration": 31.8,
-     "size": 633641
+     "duration": 30.3,
+     "size": 621102
     },
     "eo": {
      "video": "PELICULA/loc/eo/video.mp4",
      "vtt": "PELICULA/loc/eo/eo.vtt",
-     "duration": 31,
-     "size": 580336
+     "duration": 30.2,
+     "size": 588130
     },
     "la": {
      "video": "PELICULA/loc/la/video.mp4",
      "vtt": "PELICULA/loc/la/la.vtt",
-     "duration": 30.4,
-     "size": 597723
+     "duration": 29.8,
+     "size": 597090
     }
    }
   },
@@ -21207,8 +21207,8 @@
    "status": "alpha",
    "video": "colibri-companion/video.mp4",
    "poster": "colibri-companion/poster.jpg",
-   "duration": 27,
-   "size": 151744,
+   "duration": 20,
+   "size": 114863,
    "vtt": {
     "en": "colibri-companion/en.vtt",
     "ro": "colibri-companion/ro.vtt",
@@ -21298,8 +21298,8 @@
    "status": "stable",
    "video": "Claritas/video.mp4",
    "poster": "Claritas/poster.jpg",
-   "duration": 35.5,
-   "size": 469835,
+   "duration": 42.3,
+   "size": 644194,
    "vtt": {
     "en": "Claritas/en.vtt",
     "ro": "Claritas/ro.vtt",
@@ -21389,8 +21389,8 @@
    "status": "alpha",
    "video": "ANTENA/video.mp4",
    "poster": "ANTENA/poster.jpg",
-   "duration": 26.3,
-   "size": 67232,
+   "duration": 34.7,
+   "size": 91141,
    "vtt": {
     "en": "ANTENA/en.vtt",
     "ro": "ANTENA/ro.vtt",
@@ -21480,8 +21480,8 @@
    "status": "alpha",
    "video": "ARBITRU/video.mp4",
    "poster": "ARBITRU/poster.jpg",
-   "duration": 25.1,
-   "size": 51764,
+   "duration": 35.9,
+   "size": 84435,
    "vtt": {
     "en": "ARBITRU/en.vtt",
     "ro": "ARBITRU/ro.vtt",
@@ -21571,8 +21571,8 @@
    "status": "alpha",
    "video": "ASTROLABIU/video.mp4",
    "poster": "ASTROLABIU/poster.jpg",
-   "duration": 27.5,
-   "size": 73320,
+   "duration": 38.3,
+   "size": 97335,
    "vtt": {
     "en": "ASTROLABIU/en.vtt",
     "ro": "ASTROLABIU/ro.vtt",
@@ -21662,8 +21662,8 @@
    "status": "alpha",
    "video": "ECOGRAMA/video.mp4",
    "poster": "ECOGRAMA/poster.jpg",
-   "duration": 25,
-   "size": 41378,
+   "duration": 36.4,
+   "size": 94471,
    "vtt": {
     "en": "ECOGRAMA/en.vtt",
     "ro": "ECOGRAMA/ro.vtt",
@@ -21753,8 +21753,8 @@
    "status": "alpha",
    "video": "MARTOR/video.mp4",
    "poster": "MARTOR/poster.jpg",
-   "duration": 24.1,
-   "size": 55844,
+   "duration": 37.3,
+   "size": 129564,
    "vtt": {
     "en": "MARTOR/en.vtt",
     "ro": "MARTOR/ro.vtt",
@@ -21844,8 +21844,8 @@
    "status": "alpha",
    "video": "NEAMURI/video.mp4",
    "poster": "NEAMURI/poster.jpg",
-   "duration": 33.2,
-   "size": 83754,
+   "duration": 41,
+   "size": 118111,
    "vtt": {
     "en": "NEAMURI/en.vtt",
     "ro": "NEAMURI/ro.vtt",
@@ -21935,8 +21935,8 @@
    "status": "alpha",
    "video": "TACTIL/video.mp4",
    "poster": "TACTIL/poster.jpg",
-   "duration": 25.4,
-   "size": 59754,
+   "duration": 38.1,
+   "size": 81346,
    "vtt": {
     "en": "TACTIL/en.vtt",
     "ro": "TACTIL/ro.vtt",
@@ -22026,8 +22026,8 @@
    "status": "alpha",
    "video": "EXIF-CURAT/video.mp4",
    "poster": "EXIF-CURAT/poster.jpg",
-   "duration": 27,
-   "size": 83936,
+   "duration": 40,
+   "size": 111129,
    "vtt": {
     "en": "EXIF-CURAT/en.vtt",
     "ro": "EXIF-CURAT/ro.vtt",
@@ -22117,8 +22117,8 @@
    "status": "alpha",
    "video": "ecou-spectral-rs/video.mp4",
    "poster": "ecou-spectral-rs/poster.jpg",
-   "duration": 21.4,
-   "size": 157951,
+   "duration": 32.5,
+   "size": 162151,
    "vtt": {
     "en": "ecou-spectral-rs/en.vtt",
     "ro": "ecou-spectral-rs/ro.vtt",
@@ -22349,8 +22349,8 @@
   "stiinta": {
    "video": "reels/stiinta.mp4",
    "poster": "reels/stiinta.jpg",
-   "duration": 100,
-   "size": 1766900,
+   "duration": 121,
+   "size": 2604759,
    "vtt": {
     "en": "reels/stiinta.en.vtt",
     "ro": "reels/stiinta.ro.vtt",
@@ -22425,8 +22425,8 @@
   "sunet": {
    "video": "reels/sunet.mp4",
    "poster": "reels/sunet.jpg",
-   "duration": 70,
-   "size": 1188917,
+   "duration": 80,
+   "size": 1319880,
    "vtt": {
     "en": "reels/sunet.en.vtt",
     "ro": "reels/sunet.ro.vtt",
@@ -22501,8 +22501,8 @@
   "jocuri": {
    "video": "reels/jocuri.mp4",
    "poster": "reels/jocuri.jpg",
-   "duration": 100,
-   "size": 2310964,
+   "duration": 114,
+   "size": 2574949,
    "vtt": {
     "en": "reels/jocuri.en.vtt",
     "ro": "reels/jocuri.ro.vtt",
@@ -22577,8 +22577,8 @@
   "utilitare": {
    "video": "reels/utilitare.mp4",
    "poster": "reels/utilitare.jpg",
-   "duration": 60,
-   "size": 1310326,
+   "duration": 70,
+   "size": 1411936,
    "vtt": {
     "en": "reels/utilitare.en.vtt",
     "ro": "reels/utilitare.ro.vtt",
@@ -22653,8 +22653,8 @@
   "rust": {
    "video": "reels/rust.mp4",
    "poster": "reels/rust.jpg",
-   "duration": 40,
-   "size": 403583,
+   "duration": 70,
+   "size": 593168,
    "vtt": {
     "en": "reels/rust.en.vtt",
     "ro": "reels/rust.ro.vtt",
@@ -22686,6 +22686,120 @@
     "ja": "reels/rust.ja.vtt",
     "ko": "reels/rust.ko.vtt",
     "zh": "reels/rust.zh.vtt"
+   }
+  },
+  "rust-jocuri": {
+   "video": "reels/rust-jocuri.mp4",
+   "poster": "reels/rust-jocuri.jpg",
+   "duration": 30,
+   "size": 204311,
+   "vtt": {
+    "en": "reels/rust-jocuri.en.vtt",
+    "ro": "reels/rust-jocuri.ro.vtt",
+    "fr": "reels/rust-jocuri.fr.vtt",
+    "it": "reels/rust-jocuri.it.vtt",
+    "es": "reels/rust-jocuri.es.vtt",
+    "pt": "reels/rust-jocuri.pt.vtt",
+    "de": "reels/rust-jocuri.de.vtt",
+    "hu": "reels/rust-jocuri.hu.vtt",
+    "bg": "reels/rust-jocuri.bg.vtt",
+    "crh": "reels/rust-jocuri.crh.vtt",
+    "cs": "reels/rust-jocuri.cs.vtt",
+    "el": "reels/rust-jocuri.el.vtt",
+    "eo": "reels/rust-jocuri.eo.vtt",
+    "hr": "reels/rust-jocuri.hr.vtt",
+    "hy": "reels/rust-jocuri.hy.vtt",
+    "la": "reels/rust-jocuri.la.vtt",
+    "mk": "reels/rust-jocuri.mk.vtt",
+    "pl": "reels/rust-jocuri.pl.vtt",
+    "rmy": "reels/rust-jocuri.rmy.vtt",
+    "ru": "reels/rust-jocuri.ru.vtt",
+    "rue": "reels/rust-jocuri.rue.vtt",
+    "sk": "reels/rust-jocuri.sk.vtt",
+    "sq": "reels/rust-jocuri.sq.vtt",
+    "sr": "reels/rust-jocuri.sr.vtt",
+    "tr": "reels/rust-jocuri.tr.vtt",
+    "uk": "reels/rust-jocuri.uk.vtt",
+    "yi": "reels/rust-jocuri.yi.vtt",
+    "ja": "reels/rust-jocuri.ja.vtt",
+    "ko": "reels/rust-jocuri.ko.vtt",
+    "zh": "reels/rust-jocuri.zh.vtt"
+   }
+  },
+  "mobil": {
+   "video": "reels/mobil.mp4",
+   "poster": "reels/mobil.jpg",
+   "duration": 34,
+   "size": 236394,
+   "vtt": {
+    "en": "reels/mobil.en.vtt",
+    "ro": "reels/mobil.ro.vtt",
+    "fr": "reels/mobil.fr.vtt",
+    "it": "reels/mobil.it.vtt",
+    "es": "reels/mobil.es.vtt",
+    "pt": "reels/mobil.pt.vtt",
+    "de": "reels/mobil.de.vtt",
+    "hu": "reels/mobil.hu.vtt",
+    "bg": "reels/mobil.bg.vtt",
+    "crh": "reels/mobil.crh.vtt",
+    "cs": "reels/mobil.cs.vtt",
+    "el": "reels/mobil.el.vtt",
+    "eo": "reels/mobil.eo.vtt",
+    "hr": "reels/mobil.hr.vtt",
+    "hy": "reels/mobil.hy.vtt",
+    "la": "reels/mobil.la.vtt",
+    "mk": "reels/mobil.mk.vtt",
+    "pl": "reels/mobil.pl.vtt",
+    "rmy": "reels/mobil.rmy.vtt",
+    "ru": "reels/mobil.ru.vtt",
+    "rue": "reels/mobil.rue.vtt",
+    "sk": "reels/mobil.sk.vtt",
+    "sq": "reels/mobil.sq.vtt",
+    "sr": "reels/mobil.sr.vtt",
+    "tr": "reels/mobil.tr.vtt",
+    "uk": "reels/mobil.uk.vtt",
+    "yi": "reels/mobil.yi.vtt",
+    "ja": "reels/mobil.ja.vtt",
+    "ko": "reels/mobil.ko.vtt",
+    "zh": "reels/mobil.zh.vtt"
+   }
+  },
+  "rust-stiinta": {
+   "video": "reels/rust-stiinta.mp4",
+   "poster": "reels/rust-stiinta.jpg",
+   "duration": 60,
+   "size": 279454,
+   "vtt": {
+    "en": "reels/rust-stiinta.en.vtt",
+    "ro": "reels/rust-stiinta.ro.vtt",
+    "fr": "reels/rust-stiinta.fr.vtt",
+    "it": "reels/rust-stiinta.it.vtt",
+    "es": "reels/rust-stiinta.es.vtt",
+    "pt": "reels/rust-stiinta.pt.vtt",
+    "de": "reels/rust-stiinta.de.vtt",
+    "hu": "reels/rust-stiinta.hu.vtt",
+    "bg": "reels/rust-stiinta.bg.vtt",
+    "crh": "reels/rust-stiinta.crh.vtt",
+    "cs": "reels/rust-stiinta.cs.vtt",
+    "el": "reels/rust-stiinta.el.vtt",
+    "eo": "reels/rust-stiinta.eo.vtt",
+    "hr": "reels/rust-stiinta.hr.vtt",
+    "hy": "reels/rust-stiinta.hy.vtt",
+    "la": "reels/rust-stiinta.la.vtt",
+    "mk": "reels/rust-stiinta.mk.vtt",
+    "pl": "reels/rust-stiinta.pl.vtt",
+    "rmy": "reels/rust-stiinta.rmy.vtt",
+    "ru": "reels/rust-stiinta.ru.vtt",
+    "rue": "reels/rust-stiinta.rue.vtt",
+    "sk": "reels/rust-stiinta.sk.vtt",
+    "sq": "reels/rust-stiinta.sq.vtt",
+    "sr": "reels/rust-stiinta.sr.vtt",
+    "tr": "reels/rust-stiinta.tr.vtt",
+    "uk": "reels/rust-stiinta.uk.vtt",
+    "yi": "reels/rust-stiinta.yi.vtt",
+    "ja": "reels/rust-stiinta.ja.vtt",
+    "ko": "reels/rust-stiinta.ko.vtt",
+    "zh": "reels/rust-stiinta.zh.vtt"
    }
   }
  },

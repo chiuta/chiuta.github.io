@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:07.105
+00:00:00.300 --> 00:00:10.588
 Projet en cours : un outil pour voir et supprimer les données cachées dans les fichiers (images, PDF, Office, vidéo : EXIF, GPS, XMP), avec des analyseurs sûrs en mémoire, écrit en Rust.
 
 2
-00:00:07.605 --> 00:00:13.686
+00:00:11.088 --> 00:00:20.754
 Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande scan liste les segments de métadonnées d'un JPEG : ici un bloc Exif de 228 octets.
 
 3
-00:00:14.186 --> 00:00:20.732
+00:00:21.254 --> 00:00:27.663
 La commande strip écrit une copie sans eux ; le fichier devient plus petit.
 
 4
-00:00:21.232 --> 00:00:23.300
+00:00:28.163 --> 00:00:36.300
 La copie ne contient plus aucun segment de métadonnées. Les autres formats, XMP et un audit complet ne sont pas encore écrits.
 
 5
-00:00:23.800 --> 00:00:26.800
+00:00:36.800 --> 00:00:39.800
 Gratuit et open source — chiuta.ro
 

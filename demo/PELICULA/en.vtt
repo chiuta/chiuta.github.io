@@ -1,30 +1,30 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.300
+00:00:00.300 --> 00:00:07.000
 A screen recorder that cuts pauses, covers sensitive data, zooms at every click and writes step-by-step guides from what you recorded, all locally.
 
 2
-00:00:06.800 --> 00:00:09.900
+00:00:07.500 --> 00:00:10.600
 Arrows, blur and a spotlight; clicks and shortcuts shown in the clip.
 
 3
-00:00:10.400 --> 00:00:13.500
+00:00:11.100 --> 00:00:14.200
 A link to your own computer, with a password and an expiry date.
 
 4
-00:00:14.000 --> 00:00:17.100
+00:00:14.700 --> 00:00:17.800
 Viewers watch in the browser. You see who watched; nothing leaves your machine.
 
 5
-00:00:17.600 --> 00:00:21.300
+00:00:18.300 --> 00:00:22.000
 The Record tab of PELICULA
 
 6
-00:00:21.800 --> 00:00:25.500
+00:00:22.500 --> 00:00:26.200
 The Settings tab of PELICULA
 
 7
-00:00:26.000 --> 00:00:30.000
+00:00:26.700 --> 00:00:29.640
 PELICULA is a screen recorder written in Rust with self-hosted sharing: no account, no cloud and no tracking.
 

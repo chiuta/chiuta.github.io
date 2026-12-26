@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "“Nevbetteki mevzu” renk shemalarını almaştıra: qara üstünde beyaz, qara üstünde sarı, beyaz üstünde qara; saife deral deñişe.",
-   "A+ ve A− metinni büyülte ve kiçirte; “Metin” qıstırması şriftler, aralıqlar ve oquv yolbaşçısı qoşa.",
-   "“Sesnen oqu” brauzerde qurulğan seslerni qullana; “Oquv” qıstırmasında sızğıç ve maska bar.",
-   "“Aletler” qıstırması saifeni WCAG boyunca teşkere ve neni tüzetmek kerekligini sıralay.",
-   "Profiller zayıf körüv, disleksiya ya da daltonizm içün sazlamalarnı birleştire. Telemetriyasız, ağsız, esapsız."
+   "“Next theme” renk shemalarını almaştıra: qara üstünde beyaz, qara üstünde sarı, beyaz üstünde qara; saife deral deñişe.",
+   "A+ ve A− metinni büyülte ve kiçirte; “Text” qıstırması şriftler ve aralıqlar qoşa.",
+   "“Read aloud” brauzerde qurulğan seslerni qullana; “Reading” qıstırmasında sızğıç ve maska bar.",
+   "“Tools” qıstırması saifeni WCAG boyunca teşkere ve neni tüzetmek kerekligini sıralay.",
+   "“Profiles” zayıf körüv, disleksiya ya da daltonizm içün sazlamalarnı birleştire. Telemetriyasız, ağsız, esapsız."
   ],
   "LUSTRUM": [
-   "Android emulâtorından, sınav fayllarınen alınğan aqiqiy körünişler. Skanerlev: türlerine köre yer, kereksiz fayllar ve cihaznıñ alı.",
-   "Tekrarlar: aynı fayllar, beñzeş fotoresimler ve beñzeş videolar, közden keçirmek içün gruppalanğan.",
-   "Saifelev: fotoresimler birer-birer, eñ eskisinden başlap; soñunda tasdıqlamağance iç bir şey silinmey.",
-   "Plan: siz saylağan vaqıtta muntazam temizlev. INTERNET ruhsetı yoq, onıñ içün telefondan iç bir şey çıqıp olamaz."
+   "Android emulâtorından, sınav fayllarınen alınğan aqiqiy körünişler. Scan (skanerlev): türlerine köre yer, kereksiz fayllar ve cihaznıñ alı.",
+   "Duplicates (tekrarlar): aynı fayllar, beñzeş fotoresimler ve beñzeş videolar, közden keçirmek içün gruppalanğan.",
+   "Swipe (saifelev):fotoresimler birer-birer, eñ eskisinden başlap; soñunda tasdıqlamağance iç bir şey silinmey.",
+   "Schedule (plan): siz saylağan vaqıtta muntazam temizlev. INTERNET ruhsetı yoq, onıñ içün telefondan iç bir şey çıqıp olamaz."
   ],
   "CUPLAJ": [
    "Bular ilâve ekranlarınıñ resimleridir, telefondan alınğan körünişler degil. Umumiy hat: bir qaç telefon bir hatnı paylaşa, 1980-inci yıllarnıñ sabit telefonlarındaki kibi; idare telefonı qoşulıp ola.",
@@ -41,7 +41,7 @@
   ],
   "MARTOR": [
    "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. Kiçik bir HTML faylı tutıp alınğan saifeniñ yerini tuta.",
-   "sha256 emri faylnıñ heşini çıqara: teşkerilip olğan saqlavnıñ birinci temel taşı.",
+   "sha256 emri faylnıñ heşini çıqara: teşkerile bilgen saqlavnıñ birinci temel taşı.",
    "Sistema aleti aynı heşni bere; olmağan fayl hata bere. WARC/WACZ, imzalar ve vaqıt damğaları daa yazılmadı."
   ],
   "NEAMURI": [

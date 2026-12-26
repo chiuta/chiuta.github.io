@@ -1,25 +1,26 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:04.591
+00:00:00.300 --> 00:00:08.443
 Sveobuhvatno proširenje preglednika za pristupačnost: ispravak kontrasta, način čitanja, čitanje naglas i WCAG provjera.
 
 2
-00:00:05.091 --> 00:00:12.822
-„Sljedeća tema” izmjenjuje sheme boja: bijelo na crnom, žuto na crnom, crno na bijelom; stranica se odmah mijenja.
+00:00:08.943 --> 00:00:17.308
+„Next theme” izmjenjuje sheme boja: bijelo na crnom, žuto na crnom, crno na bijelom; stranica se odmah mijenja.
 
 3
-00:00:13.322 --> 00:00:18.187
-A+ i A− povećavaju i smanjuju tekst; kartica Tekst dodaje fontove, razmake i vodič za čitanje.
+00:00:17.808 --> 00:00:23.649
+A+ i A− povećavaju i smanjuju tekst; kartica Text dodaje fontove i razmake.
 
 4
-00:00:18.687 --> 00:00:23.331
-Čitanje naglas koristi glasove instalirane u pregledniku; na kartici Čitanje nalaze se ravnalo i maska.
+00:00:24.149 --> 00:00:29.140
+Read aloud (čitanje naglas) koristi glasove iz preglednika; na kartici Reading su ravnalo i maska.
 
 5
-00:00:23.831 --> 00:00:28.538
-Kartica Alati provjerava stranicu prema WCAG-u i navodi što treba popraviti.
+00:00:29.640 --> 00:00:34.877
+Kartica Tools provjerava stranicu prema WCAG-u i navodi što treba popraviti.
 
 6
-00:00:29.038 --> 00:00:35.333
-Profili objedinjuju postavke za slabovidnost, disleksiju ili daltonizam. Bez telemetrije, bez mreže, bez računa.
+00:00:35.377 --> 00:00:42.133
+Profiles (profili) objedinjuju postavke za slabovidnost, disleksiju ili daltonizam. Bez telemetrije, bez mreže, bez računa.
+

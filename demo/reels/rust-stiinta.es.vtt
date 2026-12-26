@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando dipole da la longitud del dipolo de media onda para una frecuencia en MHz.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando jd convierte una fecha del calendario en día juliano; J2000.0 es 2451545.0.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando selftest construye una sinusoide con ventana y localiza su pico en el espectro.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. Una ruta de pasos (progenitor, hijo, hermano, cónyuge) se convierte en el término de parentesco, aquí en rumano e inglés.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando brf convierte el braille ASCII (BRF) en celdas braille Unicode.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+Todo el programa hasta ahora: una puerta de ruido aplicada a una trama de tres valores; la carga de un archivo WAV y la STFT están marcadas como «good first issue».
+

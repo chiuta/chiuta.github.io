@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.753
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda scan listează segmentele de metadate ale unui JPEG: aici un bloc Exif de 228 de octeți.
+
+00:00:19.029 --> 00:00:24.098
+Comanda strip scrie o copie fără ele; fișierul devine mai mic.
+
+00:00:26.078 --> 00:00:34.135
+Copia nu mai are niciun segment de metadate. Alte formate, XMP și un audit complet nu sunt scrise încă.

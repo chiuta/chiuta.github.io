@@ -1,22 +1,22 @@
 {
  "cues": {
   "Claritas": [
-   "Sonraki tema, renk düzenleri arasında geçiş yapar: siyah üzerine beyaz, siyah üzerine sarı, beyaz üzerine siyah; sayfa hemen değişir.",
-   "A+ ve A− metni ölçekler; Metin sekmesi yazı tipleri, boşluklar ve bir okuma kılavuzu ekler.",
-   "Sesli oku, tarayıcıda yüklü sesleri kullanır; Okuma sekmesinde bir cetvel ve bir maske vardır.",
-   "Araçlar sekmesi sayfayı WCAG'ye göre denetler ve düzeltilmesi gerekenleri listeler.",
-   "Profiller az görme, disleksi veya renk körlüğü için ayarları bir araya getirir. Telemetri yok, ağ yok, hesap yok."
+   "“Next theme” renk düzenleri arasında geçiş yapar: siyah üzerine beyaz, siyah üzerine sarı, beyaz üzerine siyah; sayfa hemen değişir.",
+   "A+ ve A− metni ölçekler; “Text” (Metin) sekmesi yazı tipleri ve boşluklar ekler.",
+   "“Read aloud”, tarayıcıda yüklü sesleri kullanır; “Reading” (Okuma) sekmesinde bir cetvel ve bir maske vardır.",
+   "“Tools” (Araçlar) sekmesi sayfayı WCAG'ye göre denetler ve düzeltilmesi gerekenleri listeler.",
+   "“Profiles” az görme, disleksi veya renk körlüğü için ayarları bir araya getirir. Telemetri yok, ağ yok, hesap yok."
   ],
   "LUSTRUM": [
-   "Örnek dosyalarla bir Android emülatöründen gerçek ekran görüntüleri. Tarama: türe göre depolama, gereksiz dosyalar ve cihaz durumu.",
-   "Yinelenenler: aynı dosyalar, benzer fotoğraflar ve benzer videolar, incelemeniz için gruplanır.",
-   "Kaydırma: fotoğraflar en eskisinden başlayarak teker teker; sonunda onaylamadan hiçbir şey silinmez.",
-   "Zamanlama: seçtiğiniz saatte düzenli temizlik. INTERNET izni yoktur, bu yüzden telefondan hiçbir şey çıkamaz."
+   "Örnek dosyalarla bir Android emülatöründen gerçek ekran görüntüleri. “Scan” (Tarama): türe göre depolama, gereksiz dosyalar ve cihaz durumu.",
+   "“Duplicates” (Yinelenenler): aynı dosyalar, benzer fotoğraflar ve benzer videolar, incelemeniz için gruplanır.",
+   "“Swipe” (Kaydırma): fotoğraflar en eskisinden başlayarak teker teker; sonunda onaylamadan hiçbir şey silinmez.",
+   "“Schedule” (Zamanlama): seçtiğiniz saatte düzenli temizlik. INTERNET izni yoktur, bu yüzden telefondan hiçbir şey çıkamaz."
   ],
   "CUPLAJ": [
    "Uygulama ekranlarının çizimleri, telefondan alınmış görüntüler değil. Ortak hat: 1980'lerin sabit telefonlarındaki gibi birkaç telefon tek hattı paylaşır; kontrol telefonu araya girebilir.",
    "İşaretler: zil, fısıltı (tek bir telefon bir sır alır), karartma ve ses, seçilen telefonlara gönderilir.",
-   "CUPLAJ-AIR, hiçbir ağ olmadan: ışık, duyulmayan ses veya titreşim işareti her telefona taşır.",
+   "CUPLAJ-AIR, hiçbir ağ olmadan: işareti her telefona ışık, duyulmayan ses veya titreşim taşır.",
    "Anket: seyirciler telefonlarından oy verir ve kontrol telefonu sonucu canlı görür."
   ],
   "ANTENA": [
@@ -25,7 +25,7 @@
    "Hatalı kart, açık bir hata iletisiyle reddedilir; momentler yöntemi çözücüsü henüz yazılmadı."
   ],
   "ARBITRU": [
-   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. perft komutu, üç taş (XOX) oyununun hamle dizilerini verilen derinliğe kadar sayar.",
+   "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. perft komutu, XOX oyununun hamle dizilerini verilen derinliğe kadar sayar.",
    "9 derinliğinde 255.168 tam oyunun tümünü dolaşır.",
    "outcomes komutu biten oyunları sayar: her tarafın galibiyetleri ve beraberlikler. Bildirimsel kural dili henüz yazılmadı."
   ],
@@ -47,7 +47,7 @@
   "NEAMURI": [
    "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Adımlardan oluşan bir yol (ebeveyn, çocuk, kardeş, eş) akrabalık terimine dönüşür; burada Rumence ve İngilizce.",
    "Ebeveyn, kardeş, çocuk: dişil biçimiyle bir kuzen.",
-   "Evlilik yoluyla akrabalıklar da çalışır; henüz kapsanmayan bir yol bunu belirtir. GEDCOM girişi ve başka diller henüz yazılmadı."
+   "Evlilik yoluyla akrabalıklar da çalışır; henüz kapsanmayan bir yolda ise bu belirtilir. GEDCOM girişi ve başka diller henüz yazılmadı."
   ],
   "TACTIL": [
    "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. brf komutu ASCII Braille'i (BRF) Unicode Braille hücrelerine dönüştürür.",

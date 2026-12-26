@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie dipole podaje długość dipola półfalowego dla częstotliwości w MHz.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie jd zamienia datę kalendarzową na dzień juliański; J2000.0 to 2451545.0.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie selftest tworzy sinusoidę z oknem i znajduje jej szczyt w widmie.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Ścieżka kroków (rodzic, dziecko, rodzeństwo, małżonek) staje się nazwą pokrewieństwa, tu po rumuńsku i angielsku.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie brf zamienia brajl ASCII (BRF) na komórki brajlowskie Unicode.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+Cały program na tę chwilę: bramka szumów zastosowana do jednej ramki z trzema wartościami; wczytywanie pliku WAV i STFT oznaczono jako „good first issue”.
+

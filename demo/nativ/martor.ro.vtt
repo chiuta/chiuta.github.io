@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.324
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Un fișier HTML mic ține locul unei pagini capturate.
+
+00:00:13.351 --> 00:00:21.705
+Comanda sha256 afișează hash-ul fișierului: prima cărămidă a unei capturi verificabile.
+
+00:00:25.444 --> 00:00:35.476
+Unealta de sistem dă același hash; un fișier lipsă dă eroare. WARC/WACZ, semnăturile și marcajele de timp nu sunt scrise încă.

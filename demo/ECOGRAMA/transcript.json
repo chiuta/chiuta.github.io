@@ -91,28 +91,28 @@
   "Libera kaj malfermitkoda — chiuta.ro"
  ],
  "hr": [
-  "U izradi: uređivač spektrograma i restauracija zvuka: birajte na spektrogramu, popravljajte, izvozite.",
+  "U izradi: uređivač spektrograma i restauracija zvuka: označite na spektrogramu, popravite, izvezite.",
   "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba selftest stvara sinusoidu s vremenskim prozorom i pronalazi njezin vrh u spektru.",
   "Druge veličine i frekvencije: vrh je ondje gdje se očekuje.",
   "Prazan signal se odbija. Uređivač spektrograma i alati za popravak još nisu napisani.",
   "Besplatno i otvorenog koda — chiuta.ro"
  ],
  "hy": [
-  "Մշակման մեջ է․ սպեկտրոգրամների խմբագրիչ և ձայնի վերականգնում․ ընտրեք սպեկտրոգրամի վրա, ուղղեք, արտահանեք։ Առայժմ միայն նախա-ալֆա կմախք։",
+  "Մշակման մեջ է․ սպեկտրոգրամների խմբագրիչ և ձայնի վերականգնում․ ընտրեք սպեկտրոգրամի վրա, ուղղեք, արտահանեք։",
   "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ selftest հրամանը կառուցում է պատուհանավորված սինուսոիդ և սպեկտրում գտնում դրա գագաթը։",
   "Այլ չափեր և հաճախականություններ․ գագաթը հայտնվում է սպասված տեղում։",
   "Դատարկ ազդանշանը մերժվում է։ Սպեկտրոգրամի խմբագրիչը և վերականգնման գործիքները դեռ գրված չեն։",
   "Անվճար և բաց կոդով — chiuta.ro"
  ],
  "ja": [
-  "開発中：スペクトログラム編集と音声修復のツールです。スペクトログラム上で選択し、修復して書き出します。現時点ではプレアルファの骨組みのみです。",
+  "開発中：スペクトログラム編集と音声修復のツールです。スペクトログラム上で選択し、修復して書き出します。",
   "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。selftest コマンドは、窓関数をかけた正弦波を作り、スペクトル内のピークのビンを見つけます。",
   "ほかのサイズや周波数でも、ピークは期待どおりの位置に現れます。",
   "空の信号は拒否されます。スペクトログラム編集と修復ツールはまだ実装されていません。",
   "無料のオープンソース — chiuta.ro"
  ],
  "ko": [
-  "개발 중: 스펙트로그램 편집기 겸 오디오 복원 도구입니다.",
+  "개발 중: 스펙트로그램 편집기 겸 오디오 복원 도구로, 스펙트로그램에서 선택하고 복원해 내보냅니다.",
   "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. selftest 명령은 창 함수를 적용한 사인파를 만들고 스펙트럼에서 피크 빈을 찾습니다.",
   "다른 크기와 주파수에서도 피크는 예상한 위치에 나타납니다.",
   "빈 신호는 거부됩니다. 스펙트로그램 편집기와 복원 도구는 아직 작성되지 않았습니다.",
@@ -140,7 +140,7 @@
   "Darmowe i open source — chiuta.ro"
  ],
  "rmy": [
-  "Buči ande bući: jek editori e spektrogramaqoro thaj restaurarea e audiosqiri: alos pe spektrograma, thov šukar, eksportin.",
+  "Buči ande buči: jek editori e spektrogramaqoro thaj restaurarea e audiosqiri: alos pe spektrograma, thov šukar, eksportin.",
   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda selftest kerel jek sinusoida e feljastrasa thaj arakhel lako vârfo ando spektro.",
   "Aver barimata thaj frekvence: o vârfo perel kote trubul.",
   "Jek čučo semnalo na lel pes. O editori e spektrogramako thaj e lačharimaske instrumenturi inke naj ramome.",
@@ -176,7 +176,7 @@
  ],
  "sr": [
   "У изради: уређивач спектрограма и рестаурација звука: бирајте на спектрограму, поправљајте, извозите.",
-  "Пре-алфа костур: засад постоји само оно што овде видите. Команда selftest прави синусоиду са прозором и проналази њен врх у спектру.",
+  "Преалфа костур: засад постоји само оно што овде видите. Команда selftest прави синусоиду са прозором и проналази њен врх у спектру.",
   "Друге величине и фреквенције: врх је тамо где се очекује.",
   "Празан сигнал се одбија. Уређивач спектрограма и алати за поправку још нису написани.",
   "Бесплатно и отвореног кода — chiuta.ro"
@@ -196,14 +196,14 @@
   "Вільний і відкритий код — chiuta.ro"
  ],
  "yi": [
-  "אין אַנטוויקלונג: רעדאַקטאָר פֿון ספּעקטראָגראַמען און קלאַנג־רעסטאַוואַציע: קלײַבט אויפֿן ספּעקטראָגראַם, פֿאַרריכט, עקספּאָרטירט.",
+  "אין אַנטוויקלונג: רעדאַקטאָר פֿון ספּעקטראָגראַמען און קלאַנג־רעסטאַווראַציע: קלײַבט אויפֿן ספּעקטראָגראַם, פֿאַרריכט, עקספּאָרטירט.",
   "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל selftest בויט אַ סינוסאָיִד מיט אַ פֿענצטער און געפֿינט איר שפּיץ אין ספּעקטער.",
   "אַנדערע גרייסן און פֿרעקווענצן: דער שפּיץ פֿאַלט וווּ מע ריכט זיך.",
   "אַ ליידיקער סיגנאַל ווערט אָפּגעוואָרפֿן. דער ספּעקטראָגראַם־רעדאַקטאָר און די פֿאַרריכט־געצײַגן זענען נאָך נישט געשריבן.",
   "פֿרײַ און אָפֿן — chiuta.ro"
  ],
  "zh": [
-  "开发中：频谱图编辑与音频修复工具：在频谱图上选取、修复、导出。目前只是 pre-alpha 框架。",
+  "开发中：频谱图编辑与音频修复工具：在频谱图上选取、修复、导出。",
   "Pre-alpha 骨架版：目前只有这里展示的内容。selftest 命令生成一段加窗正弦波，并在频谱中找出峰值频点。",
   "换用其他长度和频率：峰值仍出现在预期位置。",
   "空信号会被拒绝。频谱图编辑器和修复工具尚未编写。",

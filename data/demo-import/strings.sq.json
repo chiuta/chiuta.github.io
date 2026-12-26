@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "„Tema tjetër“ kalon nëpër skemat e ngjyrave: e bardhë mbi të zezë, e verdhë mbi të zezë, e zezë mbi të bardhë; faqja ndryshon menjëherë.",
-   "A+ dhe A− e zmadhojnë dhe e zvogëlojnë tekstin; skeda „Teksti“ shton fonte, hapësira dhe një udhëzues leximi.",
-   "„Lexo me zë“ përdor zërat e instaluar në shfletues; skeda „Leximi“ ka një vizore dhe një maskë.",
-   "Skeda „Mjetet“ e kontrollon faqen sipas WCAG dhe rendit çfarë duhet rregulluar.",
-   "Profilet grupojnë cilësime për shikim të dobët, disleksi ose daltonizëm. Pa telemetri, pa rrjet, pa llogari."
+   "„Next theme“ kalon nëpër skemat e ngjyrave: e bardhë mbi të zezë, e verdhë mbi të zezë, e zezë mbi të bardhë; faqja ndryshon menjëherë.",
+   "A+ dhe A− e zmadhojnë dhe e zvogëlojnë tekstin; skeda „Text“ shton fonte dhe hapësira.",
+   "„Read aloud“ përdor zërat e instaluar në shfletues; skeda „Reading“ ka një vizore dhe një maskë.",
+   "Skeda „Tools“ e kontrollon faqen sipas WCAG dhe rendit çfarë duhet rregulluar.",
+   "„Profiles“ grupon cilësime për shikim të dobët, disleksi ose daltonizëm. Pa telemetri, pa rrjet, pa llogari."
   ],
   "LUSTRUM": [
-   "Pamje reale nga një emulator Android me skedarë prove. Skanimi: hapësira sipas llojit, skedarë të panevojshëm dhe gjendja e pajisjes.",
-   "Dublikatat: skedarë identikë, foto të ngjashme dhe video të ngjashme, të grupuara për shqyrtim.",
-   "Shfletimi: fotot një nga një, duke filluar nga më e vjetra; asgjë nuk fshihet derisa ta konfirmoni në fund.",
-   "Planifikimi: pastrime të rregullta në orën që zgjidhni. Pa lejen INTERNET, kështu që asgjë nuk mund të dalë nga telefoni."
+   "Pamje reale nga një emulator Android me skedarë prove. Scan: hapësira sipas llojit, skedarë të panevojshëm dhe gjendja e pajisjes.",
+   "Duplicates: skedarë identikë, foto të ngjashme dhe video të ngjashme, të grupuara për shqyrtim.",
+   "Swipe: fotot një nga një, duke filluar nga më e vjetra; asgjë nuk fshihet derisa ta konfirmoni në fund.",
+   "Schedule: pastrime të rregullta në orën që zgjidhni. Pa lejen INTERNET, kështu që asgjë nuk mund të dalë nga telefoni."
   ],
   "CUPLAJ": [
    "Ilustrime të ekraneve të aplikacionit, jo pamje nga një telefon. Linja e përbashkët: disa telefona ndajnë një linjë, si te telefonat fiksë të viteve 1980; telefoni i kontrollit mund të ndërhyjë.",

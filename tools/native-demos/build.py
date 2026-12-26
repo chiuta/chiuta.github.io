@@ -28,8 +28,8 @@ for _l in CORE:
 TR_MARK = 'traducere: ' + ' '.join(f"{l}=" + (f"revizuit:{REVIEWS[l]['by'].replace(' ', '_')}:{REVIEWS[l]['date']}" if l in REVIEWS else 'automat') for l in MT)
 
 COLS, ROWS = 100, 26
-SLUGS = ['tezaur', 'veriga', 'legatorocr', 'osatura', 'porumbel', 'cuantor', 'germen', 'polytabletop', 'cartacolibri']
-REPO = {'tezaur': 'TEZAUR', 'veriga': 'VERIGA', 'legatorocr': 'LegatorOCR', 'osatura': 'osatura', 'porumbel': 'PORUMBEL', 'cuantor': 'CUANTOR', 'germen': 'GERMEN', 'polytabletop': 'PolyTabletop', 'cartacolibri': 'CartaColibri'}
+SLUGS = ['tezaur', 'veriga', 'legatorocr', 'osatura', 'porumbel', 'cuantor', 'germen', 'polytabletop', 'cartacolibri', 'antena', 'arbitru', 'astrolabiu', 'ecograma', 'martor', 'neamuri', 'tactil', 'exif-curat', 'ecou-spectral-rs']
+REPO = {'tezaur': 'TEZAUR', 'veriga': 'VERIGA', 'legatorocr': 'LegatorOCR', 'osatura': 'osatura', 'porumbel': 'PORUMBEL', 'cuantor': 'CUANTOR', 'germen': 'GERMEN', 'polytabletop': 'PolyTabletop', 'cartacolibri': 'CartaColibri', 'antena': 'ANTENA', 'arbitru': 'ARBITRU', 'astrolabiu': 'ASTROLABIU', 'ecograma': 'ECOGRAMA', 'martor': 'MARTOR', 'neamuri': 'NEAMURI', 'tactil': 'TACTIL', 'exif-curat': 'EXIF-CURAT', 'ecou-spectral-rs': 'ecou-spectral-rs'}
 ESPEAK = {'ro': 'ro', 'en': 'en-us', 'fr': 'fr', 'it': 'it', 'es': 'es', 'pt': 'pt', 'de': 'de', 'hu': 'hu', 'ru': 'ru', 'uk': 'uk', 'pl': 'pl', 'cs': 'cs', 'sk': 'sk', 'hr': 'hr', 'tr': 'tr', 'bg': 'bg', 'mk': 'mk', 'sq': 'sq', 'sr': 'sr', 'el': 'el', 'hy': 'hy', 'eo': 'eo', 'la': 'la'}
 # fără voce în espeak-ng (yi, rue, rmy, crh): doar subtitrări; durata de citire se estimează din lungimea textului
 SILENT = [l for l in LANGS if l not in ESPEAK]
@@ -198,6 +198,7 @@ def render_video(p):
     fr = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 18)
     fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 18)
     ft = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 15)
+    br = ImageFont.truetype('/usr/share/fonts/truetype/freefont/FreeMono.ttf', 18)   # braille: DejaVu Sans Mono nu îl are
     W, H, CW, CH, X0, Y0 = 1280, 720, 11, 24, 90, 64
     fps = 10; n = int(p['dur'] * fps) + 1
     ev = p['events']; scr = Screen(); i = 0; last_key = None; last_bytes = None
@@ -215,7 +216,7 @@ def render_video(p):
             for k, col in enumerate(((255, 95, 86), (255, 189, 46), (39, 201, 63))): d.ellipse((X0 - 6 + k * 22, Y0 - 32, X0 + 8 + k * 22, Y0 - 18), fill=col)
             d.text((X0 + 80, Y0 - 36), f"{p['name']}  {p['version']}", font=ft, fill=(154, 149, 184))
             for y, row in enumerate(scr.rows):
-                for x, (ch, fg, b) in row.items(): d.text((X0 + x * CW, Y0 + y * CH), ch, font=fb if b else fr, fill=PAL.get(fg, PAL['0']))
+                for x, (ch, fg, b) in row.items(): d.text((X0 + x * CW, Y0 + y * CH), ch, font=br if '\u2800' <= ch <= '\u28ff' else fb if b else fr, fill=PAL.get(fg, PAL['0']))
             if cur: d.rectangle((X0 + scr.c * CW, Y0 + scr.r * CH + 2, X0 + scr.c * CW + CW - 1, Y0 + scr.r * CH + CH - 3), fill=(157, 139, 255))
             last_bytes = im.tobytes(); last_key = key
             if poster is None and t >= p['scenes'][min(1, len(p['scenes']) - 1)]['t0'] + 4: poster = im.copy()

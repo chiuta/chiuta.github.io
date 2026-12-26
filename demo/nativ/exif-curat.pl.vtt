@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.244
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie scan wymienia segmenty metadanych pliku JPEG: tutaj blok Exif o rozmiarze 228 bajtów.
+
+00:00:19.029 --> 00:00:24.187
+Polecenie strip zapisuje kopię bez nich; plik staje się mniejszy.
+
+00:00:26.078 --> 00:00:34.444
+W kopii nie zostaje żaden segment metadanych. Inne formaty, XMP i pełny audyt nie są jeszcze napisane.

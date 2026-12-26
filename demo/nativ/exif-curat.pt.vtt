@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.199
+Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando scan lista os segmentos de metadados de um JPEG: aqui um bloco Exif de 228 bytes.
+
+00:00:19.029 --> 00:00:24.326
+O comando strip escreve uma cópia sem eles; o ficheiro fica mais pequeno.
+
+00:00:26.078 --> 00:00:34.901
+A cópia já não tem segmentos de metadados. Outros formatos, XMP e uma auditoria completa ainda não estão escritos.

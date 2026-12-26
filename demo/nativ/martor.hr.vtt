@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.447
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Mala HTML datoteka zamjenjuje snimljenu stranicu.
+
+00:00:13.351 --> 00:00:20.408
+Naredba sha256 ispisuje hash datoteke: prvi gradivni element provjerljive snimke.
+
+00:00:25.444 --> 00:00:35.132
+Sistemski alat daje isti hash; datoteka koja nedostaje daje pogrešku. WARC/WACZ, potpisi i vremenski žigovi još nisu napisani.

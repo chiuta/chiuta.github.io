@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "A Következő téma a színsémák között vált: fehér feketén, sárga feketén, fekete fehéren; az oldal azonnal átalakul.",
-   "Az A+ és az A− a szöveg méretét állítja; a Szöveg lap betűtípusokat, térközöket és olvasási segédvonalat ad hozzá.",
-   "A Felolvasás a böngészőbe telepített hangokat használja; az Olvasás lapon vonalzó és maszk található.",
-   "Az Eszközök lap a WCAG szerint ellenőrzi az oldalt, és felsorolja a javítandókat.",
-   "A profilok gyengénlátáshoz, diszlexiához vagy színtévesztéshez fogják össze a beállításokat. Nincs telemetria, hálózat vagy fiók."
+   "A Next theme a színsémák között vált: fehér feketén, sárga feketén, fekete fehéren; az oldal azonnal átalakul.",
+   "Az A+ és az A− a szöveg méretét állítja; a Text lap betűtípusokat és térközöket ad hozzá.",
+   "A Read aloud (felolvasás) a böngészőbe telepített hangokat használja; a Reading lapon vonalzó és maszk található.",
+   "A Tools lap a WCAG szerint ellenőrzi az oldalt, és felsorolja a javítandókat.",
+   "A Profiles (profilok) lapon gyengénlátáshoz, diszlexiához vagy színtévesztéshez való beállításcsomagok vannak. Nincs telemetria, hálózat vagy fiók."
   ],
   "LUSTRUM": [
-   "Valódi képernyőképek egy Android-emulátorról, mintafájlokkal. Vizsgálat: tárhely típusonként, fölösleges fájlok és az eszköz állapota.",
-   "Duplikátumok: azonos fájlok, hasonló fotók és hasonló videók, csoportosítva az átnézéshez.",
-   "Lapozás: a fotók egyenként, a legrégebbitől kezdve; semmi nem törlődik, amíg a végén meg nem erősíti.",
-   "Ütemezés: rendszeres tisztítás az Ön által választott időben. Nincs INTERNET-engedély, így semmi nem hagyhatja el a telefont."
+   "Valódi képernyőképek egy Android-emulátorról, mintafájlokkal. Scan: tárhely típusonként, fölösleges fájlok és az eszköz állapota.",
+   "Duplicates (duplikátumok): azonos fájlok, hasonló fotók és videók, csoportosítva az átnézéshez.",
+   "Swipe: a fotók egyenként, a legrégebbitől kezdve; semmi nem törlődik, amíg a végén meg nem erősíti.",
+   "Schedule: rendszeres tisztítás az Ön által választott időben. Nincs INTERNET-engedély, így semmi nem hagyhatja el a telefont."
   ],
   "CUPLAJ": [
    "Illusztrációk az alkalmazás képernyőiről, nem telefonon készült képek. Ikervonal: több telefon osztozik egy vonalon, mint az 1980-as évek vezetékes telefonjainál; a vezérlőtelefon közbeszólhat.",
@@ -30,9 +30,9 @@
    "Az outcomes parancs a befejezett játszmákat számolja: a két fél győzelmeit és a döntetleneket. A deklaratív szabálynyelv még nem készült el."
   ],
   "ASTROLABIU": [
-   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A jd parancs a naptári dátumot Julián-dátummá alakítja; a J2000.0 értéke 2451545.0.",
+   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A jd parancs a naptári dátumot julián dátummá alakítja; a J2000.0 értéke 2451545.0.",
    "Bármely dátum működik, tizedes napokkal is: a mai nap vagy a Voyager 1 indítása.",
-   "Az 1582-es reform körül a naptár megváltozik, így október 4. után rögtön október 15. következik. A fogyatkozások, a kelés és a nyugvás még nem készült el."
+   "Az 1582-es reform körül a naptár megváltozik, így október 4. után rögtön október 15. következik. A fogyatkozások, a kelés és a nyugvás számítása még nem készült el."
   ],
   "ECOGRAMA": [
    "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A selftest parancs ablakozott szinuszjelet állít elő, és megkeresi a csúcsát a spektrumban.",
@@ -41,8 +41,8 @@
   ],
   "MARTOR": [
    "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. Egy kis HTML-fájl helyettesíti a rögzített oldalt.",
-   "A sha256 parancs kiírja a fájl hash értékét: ez az ellenőrizhető rögzítés első építőköve.",
-   "A rendszereszköz ugyanazt a hash értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el."
+   "A sha256 parancs kiírja a fájl hash-értékét: ez az ellenőrizhető rögzítés első építőköve.",
+   "A rendszereszköz ugyanazt a hash-értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el."
   ],
   "NEAMURI": [
    "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A lépések útvonalából (szülő, gyerek, testvér, házastárs) rokonsági elnevezés lesz, itt románul és angolul.",
@@ -51,7 +51,7 @@
   ],
   "TACTIL": [
    "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A brf parancs az ASCII Braille-t (BRF) Unicode Braille-cellákká alakítja.",
-   "Betűk, számjegyek és írásjelek, ahogy egy BRF-fájlban.",
+   "Betűk, számjegyek és írásjelek, mint egy BRF-fájlban.",
    "A kimenet egyszerű UTF-8, amely kijelzőre vagy Braille-nyomtatóra küldhető. A formátumok, a kijelzők és a rezgés még nem készültek el."
   ],
   "EXIF-CURAT": [
@@ -68,10 +68,10 @@
  "extra": {
   "STRAJA": [
    "Kilistázza az értesítésekhez, kisegítő szolgáltatásokhoz, asszisztensi szerepkörhöz és média/SMS-engedélyekhez hozzáférő appokat, appenkénti és az egész telefonra vonatkozó kockázati pontszámmal.",
-   "Időszakos ellenőrzés hasonlítja össze a telefont egy alappal, és minden új hozzáférésről értesíti. Semmi nem hagyja el a telefont.",
+   "Időszakos ellenőrzés hasonlítja össze a telefont egy kiindulási állapottal, és minden új hozzáférésről értesít. Semmi nem hagyja el a telefont.",
    "Megnyitja a rendszerbeállítások pontos oldalát a hozzáférés visszavonásához; soha nem változtat semmit titokban.",
-   "Adjon hozzáférést egy feladatra, és 15 perc, 1 óra, 4 óra vagy egy nap múlva emlékeztetőt kap a visszavonásra.",
-   "12 pontos ellenőrzőlista a cikkből, heti emlékeztető, a Signal képernyővédelme és egy üzenet az ismerőseinek."
+   "Adj hozzáférést egy feladatra, és 15 perc, 1 óra, 4 óra vagy egy nap múlva emlékeztetőt kapsz a visszavonásra.",
+   "12 pontos ellenőrzőlista a cikkből, heti emlékeztető, a Signal képernyővédelme és egy üzenet az ismerőseidnek."
   ],
   "CADENTA": [
    "Dallamok 1:1 · 1:6 · 1:12 arányban, opcionális „jótékony” frekvenciákkal."

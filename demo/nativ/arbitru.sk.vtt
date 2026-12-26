@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.301
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz perft spočíta postupnosti ťahov v piškvôrkach 3×3 do zadanej hĺbky.
+
+00:00:18.470 --> 00:00:24.430
+V hĺbke 9 prejde všetkých 255 168 úplných hier.
+
+00:00:28.595 --> 00:00:37.876
+Príkaz outcomes spočíta dokončené hry: výhry každej strany a remízy. Deklaratívny jazyk pravidiel zatiaľ nie je napísaný.

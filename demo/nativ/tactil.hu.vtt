@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.363
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A brf parancs az ASCII Braille-t (BRF) Unicode Braille-cellákká alakítja.
+
+00:00:16.108 --> 00:00:20.927
+Betűk, számjegyek és írásjelek, mint egy BRF-fájlban.
+
+00:00:23.686 --> 00:00:34.865
+A kimenet egyszerű UTF-8, amely kijelzőre vagy Braille-nyomtatóra küldhető. A formátumok, a kijelzők és a rezgés még nem készültek el.

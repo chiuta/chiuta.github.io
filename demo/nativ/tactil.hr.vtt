@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.098
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba brf pretvara ASCII brajicu (BRF) u Unicode brajične ćelije.
+
+00:00:16.108 --> 00:00:20.628
+Slova, znamenke i interpunkcija, kao u datoteci BRF.
+
+00:00:23.686 --> 00:00:33.318
+Izlaz je običan UTF-8, spreman za brajični redak ili brajični pisač. Formati, brajični redci i vibracija još nisu napisani.

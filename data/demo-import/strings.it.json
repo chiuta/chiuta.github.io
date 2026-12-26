@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "«Tema successivo» scorre gli schemi di colore: bianco su nero, giallo su nero, nero su bianco; la pagina cambia subito.",
-   "A+ e A− ridimensionano il testo; la scheda Testo aggiunge caratteri, spaziatura e una guida di lettura.",
-   "La lettura ad alta voce usa le voci installate nel browser; la scheda Lettura ha un righello e una maschera.",
-   "La scheda Strumenti controlla la pagina secondo le WCAG ed elenca cosa correggere.",
-   "I profili raggruppano impostazioni per ipovisione, dislessia o daltonismo. Niente telemetria, niente rete, nessun account."
+   "«Next theme» scorre gli schemi di colore: bianco su nero, giallo su nero, nero su bianco; la pagina cambia subito.",
+   "A+ e A− ridimensionano il testo; la scheda Text aggiunge caratteri e spaziatura.",
+   "La lettura ad alta voce usa le voci installate nel browser; la scheda Reading ha un righello e una maschera.",
+   "La scheda Tools controlla la pagina secondo le WCAG ed elenca cosa correggere.",
+   "I Profiles raggruppano impostazioni per ipovisione, dislessia o daltonismo. Niente telemetria, niente rete, nessun account."
   ],
   "LUSTRUM": [
-   "Catture reali da un emulatore Android con file di esempio. Scansione: spazio per tipo, file inutili e stato del dispositivo.",
+   "Catture reali da un emulatore Android con file di esempio. Scan: spazio per tipo, file inutili e stato del dispositivo.",
    "Duplicati: file identici, foto simili e video simili, raggruppati per il controllo.",
-   "Scorrimento: le foto una alla volta, dalla più vecchia; nulla viene eliminato finché non confermi alla fine.",
-   "Pianificazione: pulizie regolari all'ora che scegli. Nessun permesso INTERNET, quindi nulla può uscire dal telefono."
+   "Swipe: le foto una alla volta, dalla più vecchia; nulla viene eliminato finché non confermi alla fine.",
+   "Schedule: pulizie regolari all'ora che scegli. Nessun permesso INTERNET, quindi nulla può uscire dal telefono."
   ],
   "CUPLAJ": [
    "Illustrazioni delle schermate dell'app, non catture da un telefono. La linea condivisa: più telefoni su una sola linea, come con i telefoni fissi degli anni ’80; il telefono di controllo può intervenire.",
@@ -71,7 +71,7 @@
    "Un controllo periodico confronta il telefono con una base di riferimento e ti avvisa a ogni nuovo accesso. Nulla esce dal telefono.",
    "Apre la pagina esatta delle impostazioni di sistema per revocare un accesso; non cambia mai nulla di nascosto.",
    "Dai accesso per un compito e ricevi un promemoria per revocarlo dopo 15 minuti, 1 ora, 4 ore o un giorno.",
-   "Una lista di 12 punti tratta dall'articolo, promemoria settimanale, sicurezza dello schermo di Signal e un messaggio per i tuoi contatti."
+   "Una lista di 12 punti tratta dall'articolo, promemoria di controllo settimanale, sicurezza dello schermo di Signal e un messaggio per i tuoi contatti."
   ],
   "CADENTA": [
    "Melodie nel rapporto 1:1 · 1:6 · 1:12, con frequenze «benefiche» facoltative."

@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.747
-Devam etken iş: şuv azaltuv ve ses añlav plaginli yerli Rust spektrogramma redaktorı.
+00:00:00.300 --> 00:00:07.300
+Devam etken iş: şavqun azaltuv ve ses añlav plaginli yerli Rust spektrogramma redaktorı.
 
 2
-00:00:07.247 --> 00:00:10.860
+00:00:07.800 --> 00:00:17.196
 Şimdilik bütün programma: üç qıymetli tek bir kadrğa qullanılğan şavqun qapısı; WAV faylını yüklev ve STFT “good first issue” olaraq işaretlengen.
 
 3
-00:00:11.360 --> 00:00:14.951
+00:00:17.696 --> 00:00:21.571
 Çalıştırılğanda: sıñırdan aşağıdaki qıymetler susturıla.
 
 4
-00:00:15.451 --> 00:00:17.700
+00:00:22.071 --> 00:00:28.800
 Plagin formatı kiçik bir JSON tarifidir; isse qoşuvlar hoş körüle.
 
 5
-00:00:18.200 --> 00:00:21.200
+00:00:29.300 --> 00:00:32.300
 Meccanen ve açıq kodlı — chiuta.ro

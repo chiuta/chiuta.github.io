@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.243
+Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Malý soubor HTML tu zastupuje zachycenou stránku.
+
+00:00:13.351 --> 00:00:20.977
+Příkaz sha256 vypíše hash souboru: první stavební kámen ověřitelného zachycení.
+
+00:00:25.444 --> 00:00:35.803
+Systémový nástroj dá stejný hash; chybějící soubor vyvolá chybu. WARC/WACZ, podpisy a časová razítka zatím nejsou napsány.

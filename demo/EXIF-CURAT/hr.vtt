@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:07.105
+00:00:00.300 --> 00:00:10.588
 U izradi: alat u Rustu s memorijski sigurnim parserima za pregled i čišćenje skrivenih podataka u datotekama (slike, PDF, Office, video: EXIF, GPS, XMP).
 
 2
-00:00:07.605 --> 00:00:13.686
+00:00:11.088 --> 00:00:20.754
 Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba scan navodi segmente metapodataka u JPEG datoteci: ovdje blok Exif od 228 bajtova.
 
 3
-00:00:14.186 --> 00:00:20.732
+00:00:21.254 --> 00:00:27.663
 Naredba strip zapisuje kopiju bez njih; datoteka se smanjuje.
 
 4
-00:00:21.232 --> 00:00:23.300
+00:00:28.163 --> 00:00:36.300
 U kopiji više nema segmenata metapodataka. Drugi formati, XMP i potpuna revizija još nisu napisani.
 
 5
-00:00:23.800 --> 00:00:26.800
+00:00:36.800 --> 00:00:39.800
 Besplatno i otvorenog koda — chiuta.ro

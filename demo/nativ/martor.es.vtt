@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.632
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. Un pequeño archivo HTML hace de página capturada.
+
+00:00:13.351 --> 00:00:20.964
+El comando sha256 muestra el hash del archivo: el primer pilar de una captura verificable.
+
+00:00:25.444 --> 00:00:35.470
+La herramienta del sistema da el mismo hash; un archivo inexistente da error. WARC/WACZ, firmas y sellos de tiempo aún no están escritos.

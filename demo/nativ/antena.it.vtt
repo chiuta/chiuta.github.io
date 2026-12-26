@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.664
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando dipole dà la lunghezza del dipolo a mezz'onda per una frequenza in MHz.
+
+00:00:15.054 --> 00:00:21.763
+Il comando gw legge una scheda GW di NEC-2: lunghezza del filo e del segmento.
+
+00:00:26.786 --> 00:00:34.031
+Una scheda errata viene rifiutata con un errore chiaro; il solutore con il metodo dei momenti non è ancora scritto.

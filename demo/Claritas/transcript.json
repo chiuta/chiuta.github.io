@@ -2,7 +2,7 @@
  "en": [
   "An all-in-one accessibility browser extension: contrast fix, reader mode, read aloud and a WCAG audit.",
   "Next theme cycles the colour schemes: white on black, yellow on black, black on white; the page changes at once.",
-  "A+ and A− scale the text; the Text tab adds fonts, spacing and a reading guide.",
+  "A+ and A− scale the text; the Text tab adds fonts and spacing.",
   "Read aloud uses the voices installed in the browser; the Reading tab has a ruler and a mask.",
   "The Tools tab checks the page against WCAG and lists what to fix.",
   "Profiles bundle settings for low vision, dyslexia or colour blindness. No telemetry, no network, no account."
@@ -10,233 +10,233 @@
  "ro": [
   "Extensie de browser pentru accesibilitate, tot-în-unul: corecție de contrast, mod de citire, citire cu voce tare și audit WCAG.",
   "„Tema următoare” trece prin schemele de culori: alb pe negru, galben pe negru, negru pe alb; pagina se schimbă pe loc.",
-  "A+ și A− măresc sau micșorează textul; fila Text adaugă fonturi, spațiere și un ghid de citire.",
+  "A+ și A− măresc sau micșorează textul; fila Text adaugă fonturi și spațiere.",
   "Citirea cu voce tare folosește vocile instalate în browser; fila Citire are o riglă și o mască.",
   "Fila Unelte verifică pagina după WCAG și listează ce e de reparat.",
   "Profilurile grupează setări pentru vedere slabă, dislexie sau daltonism. Fără telemetrie, fără rețea, fără cont."
  ],
  "fr": [
   "Une extension d’accessibilité tout-en-un : correction du contraste, mode lecture, lecture à voix haute et audit WCAG.",
-  "« Thème suivant » fait défiler les jeux de couleurs : blanc sur noir, jaune sur noir, noir sur blanc ; la page change aussitôt.",
-  "A+ et A− agrandissent ou réduisent le texte ; l'onglet Texte ajoute polices, espacement et guide de lecture.",
-  "La lecture à voix haute utilise les voix installées dans le navigateur ; l'onglet Lecture propose une règle et un masque.",
-  "L'onglet Outils vérifie la page selon les WCAG et liste les points à corriger.",
-  "Les profils regroupent des réglages pour la malvoyance, la dyslexie ou le daltonisme. Sans télémétrie, sans réseau, sans compte."
+  "« Next theme » fait défiler les jeux de couleurs : blanc sur noir, jaune sur noir, noir sur blanc ; la page change aussitôt.",
+  "A+ et A− agrandissent ou réduisent le texte ; l'onglet Text ajoute polices et espacement.",
+  "« Read aloud » (lecture à voix haute) utilise les voix du navigateur ; l'onglet Reading propose une règle et un masque.",
+  "L'onglet Tools vérifie la page selon les WCAG et liste les points à corriger.",
+  "Les Profiles (profils) regroupent des réglages pour la malvoyance, la dyslexie ou le daltonisme. Sans télémétrie, réseau ni compte."
  ],
  "it": [
   "Un’estensione di accessibilità tutto-in-uno: correzione del contrasto, modalità lettura, lettura ad alta voce e audit WCAG.",
-  "«Tema successivo» scorre gli schemi di colore: bianco su nero, giallo su nero, nero su bianco; la pagina cambia subito.",
-  "A+ e A− ridimensionano il testo; la scheda Testo aggiunge caratteri, spaziatura e una guida di lettura.",
-  "La lettura ad alta voce usa le voci installate nel browser; la scheda Lettura ha un righello e una maschera.",
-  "La scheda Strumenti controlla la pagina secondo le WCAG ed elenca cosa correggere.",
-  "I profili raggruppano impostazioni per ipovisione, dislessia o daltonismo. Niente telemetria, niente rete, nessun account."
+  "«Next theme» scorre gli schemi di colore: bianco su nero, giallo su nero, nero su bianco; la pagina cambia subito.",
+  "A+ e A− ridimensionano il testo; la scheda Text aggiunge caratteri e spaziatura.",
+  "La lettura ad alta voce usa le voci installate nel browser; la scheda Reading ha un righello e una maschera.",
+  "La scheda Tools controlla la pagina secondo le WCAG ed elenca cosa correggere.",
+  "I Profiles raggruppano impostazioni per ipovisione, dislessia o daltonismo. Niente telemetria, niente rete, nessun account."
  ],
  "es": [
   "Una extensión de accesibilidad todo en uno: corrección de contraste, modo lectura, lectura en voz alta y auditoría WCAG.",
-  "«Tema siguiente» recorre los esquemas de color: blanco sobre negro, amarillo sobre negro, negro sobre blanco; la página cambia al instante.",
-  "A+ y A− cambian el tamaño del texto; la pestaña Texto añade fuentes, espaciado y una guía de lectura.",
-  "La lectura en voz alta usa las voces instaladas en el navegador; la pestaña Lectura tiene una regla y una máscara.",
-  "La pestaña Herramientas comprueba la página según las WCAG y enumera lo que hay que corregir.",
-  "Los perfiles agrupan ajustes para baja visión, dislexia o daltonismo. Sin telemetría, sin red, sin cuenta."
+  "«Next theme» (tema siguiente) recorre los esquemas de color: blanco sobre negro, amarillo sobre negro, negro sobre blanco; la página cambia al instante.",
+  "A+ y A− cambian el tamaño del texto; la pestaña Text (texto) añade fuentes y espaciado.",
+  "La lectura en voz alta usa las voces instaladas en el navegador; la pestaña Reading (lectura) tiene una regla y una máscara.",
+  "La pestaña Tools (herramientas) comprueba la página según las WCAG y enumera lo que hay que corregir.",
+  "Profiles (perfiles) agrupa ajustes para baja visión, dislexia o daltonismo. Sin telemetría, sin red, sin cuenta."
  ],
  "pt": [
   "Uma extensão de acessibilidade tudo-em-um: correção de contraste, modo de leitura, leitura em voz alta e auditoria WCAG.",
-  "«Tema seguinte» percorre os esquemas de cores: branco sobre preto, amarelo sobre preto, preto sobre branco; a página muda de imediato.",
-  "A+ e A− aumentam ou reduzem o texto; o separador Texto acrescenta tipos de letra, espaçamento e um guia de leitura.",
-  "A leitura em voz alta usa as vozes instaladas no navegador; o separador Leitura tem uma régua e uma máscara.",
-  "O separador Ferramentas verifica a página segundo as WCAG e lista o que há a corrigir.",
-  "Os perfis agrupam definições para baixa visão, dislexia ou daltonismo. Sem telemetria, sem rede, sem conta."
+  "«Next theme» percorre os esquemas de cores: branco sobre preto, amarelo sobre preto, preto sobre branco; a página muda de imediato.",
+  "A+ e A− aumentam ou reduzem o texto; o separador Text acrescenta tipos de letra e espaçamento.",
+  "A leitura em voz alta usa as vozes instaladas no navegador; o separador Reading tem uma régua e uma máscara.",
+  "O separador Tools verifica a página segundo as WCAG e lista o que há a corrigir.",
+  "Os Profiles (perfis) agrupam definições para baixa visão, dislexia ou daltonismo. Sem telemetria, sem rede, sem conta."
  ],
  "de": [
   "Eine Barrierefreiheits-Erweiterung für den Browser, alles in einem: Kontrastkorrektur, Lesemodus, Vorlesen und WCAG-Prüfung.",
-  "„Nächstes Design“ wechselt durch die Farbschemata: Weiß auf Schwarz, Gelb auf Schwarz, Schwarz auf Weiß; die Seite ändert sich sofort.",
-  "A+ und A− skalieren den Text; der Tab „Text“ ergänzt Schriftarten, Abstände und eine Lesehilfe.",
-  "„Vorlesen“ nutzt die im Browser installierten Stimmen; der Tab „Lesen“ bietet ein Lineal und eine Maske.",
-  "Der Tab „Werkzeuge“ prüft die Seite nach WCAG und listet auf, was zu beheben ist.",
-  "Profile bündeln Einstellungen für Sehschwäche, Legasthenie oder Farbenblindheit. Keine Telemetrie, kein Netzwerk, kein Konto."
+  "„Next theme“ (nächstes Design) wechselt durch die Farbschemata: Weiß auf Schwarz, Gelb auf Schwarz, Schwarz auf Weiß; die Seite ändert sich sofort.",
+  "A+ und A− skalieren den Text; der Tab „Text“ ergänzt Schriftarten und Abstände.",
+  "„Read aloud“ (Vorlesen) nutzt die im Browser installierten Stimmen; der Tab „Reading“ (Lesen) bietet ein Lineal und eine Maske.",
+  "Der Tab „Tools“ (Werkzeuge) prüft die Seite nach WCAG und listet auf, was zu beheben ist.",
+  "„Profiles“ (Profile) bündeln Einstellungen für Sehschwäche, Legasthenie oder Farbenblindheit. Keine Telemetrie, kein Netzwerk, kein Konto."
  ],
  "hu": [
   "Mindent egyben akadálymentesítő böngészőbővítmény: kontrasztjavítás, olvasó mód, felolvasás és WCAG-ellenőrzés.",
-  "A Következő téma a színsémák között vált: fehér feketén, sárga feketén, fekete fehéren; az oldal azonnal átalakul.",
-  "Az A+ és az A− a szöveg méretét állítja; a Szöveg lap betűtípusokat, térközöket és olvasási segédvonalat ad hozzá.",
-  "A Felolvasás a böngészőbe telepített hangokat használja; az Olvasás lapon vonalzó és maszk található.",
-  "Az Eszközök lap a WCAG szerint ellenőrzi az oldalt, és felsorolja a javítandókat.",
-  "A profilok gyengénlátáshoz, diszlexiához vagy színtévesztéshez fogják össze a beállításokat. Nincs telemetria, hálózat vagy fiók."
+  "A Next theme a színsémák között vált: fehér feketén, sárga feketén, fekete fehéren; az oldal azonnal átalakul.",
+  "Az A+ és az A− a szöveg méretét állítja; a Text lap betűtípusokat és térközöket ad hozzá.",
+  "A Read aloud (felolvasás) a böngészőbe telepített hangokat használja; a Reading lapon vonalzó és maszk található.",
+  "A Tools lap a WCAG szerint ellenőrzi az oldalt, és felsorolja a javítandókat.",
+  "A Profiles (profilok) lapon gyengénlátáshoz, diszlexiához vagy színtévesztéshez való beállításcsomagok vannak. Nincs telemetria, hálózat vagy fiók."
  ],
  "bg": [
-  "Универсално разширение за браузър за достъпност: корекция на контраста, режим за четене, четене на глас и проверка по WCAG.",
-  "„Следваща тема“ сменя цветовите схеми: бяло върху черно, жълто върху черно, черно върху бяло; страницата се променя веднага.",
-  "A+ и A− увеличават и намаляват текста; разделът „Текст“ добавя шрифтове, разредка и водач за четене.",
-  "„Прочети на глас“ използва гласовете, инсталирани в браузъра; разделът „Четене“ има линийка и маска.",
-  "Разделът „Инструменти“ проверява страницата спрямо WCAG и изброява какво да се поправи.",
-  "Профилите обединяват настройки за слабо зрение, дислексия или цветна слепота. Без телеметрия, без мрежа, без акаунт."
+  "Разширение за браузър за достъпност „всичко в едно“: корекция на контраста, режим за четене, четене на глас и проверка по WCAG.",
+  "„Next theme“ сменя цветовите схеми: бяло върху черно, жълто върху черно, черно върху бяло; страницата се променя веднага.",
+  "A+ и A− увеличават и намаляват текста; разделът „Text“ добавя шрифтове и разредка.",
+  "„Read aloud“ използва гласовете, инсталирани в браузъра; разделът „Reading“ има линийка и маска.",
+  "Разделът „Tools“ проверява страницата спрямо WCAG и изброява какво да се поправи.",
+  "„Profiles“ обединява настройки за слабо зрение, дислексия или цветна слепота. Без телеметрия, без мрежа, без акаунт."
  ],
  "crh": [
   "Hepsi bir yerde erişilebilirlik brauzer eklentisi: kontrast tüzetüvi, oquv rejimi, yüksek sesle oquv ve WCAG audit.",
-  "“Nevbetteki mevzu” renk shemalarını almaştıra: qara üstünde beyaz, qara üstünde sarı, beyaz üstünde qara; saife deral deñişe.",
-  "A+ ve A− metinni büyülte ve kiçirte; “Metin” qıstırması şriftler, aralıqlar ve oquv yolbaşçısı qoşa.",
-  "“Sesnen oqu” brauzerde qurulğan seslerni qullana; “Oquv” qıstırmasında sızğıç ve maska bar.",
-  "“Aletler” qıstırması saifeni WCAG boyunca teşkere ve neni tüzetmek kerekligini sıralay.",
-  "Profiller zayıf körüv, disleksiya ya da daltonizm içün sazlamalarnı birleştire. Telemetriyasız, ağsız, esapsız."
+  "“Next theme” renk shemalarını almaştıra: qara üstünde beyaz, qara üstünde sarı, beyaz üstünde qara; saife deral deñişe.",
+  "A+ ve A− metinni büyülte ve kiçirte; “Text” qıstırması şriftler ve aralıqlar qoşa.",
+  "“Read aloud” brauzerde qurulğan seslerni qullana; “Reading” qıstırmasında sızğıç ve maska bar.",
+  "“Tools” qıstırması saifeni WCAG boyunca teşkere ve neni tüzetmek kerekligini sıralay.",
+  "“Profiles” zayıf körüv, disleksiya ya da daltonizm içün sazlamalarnı birleştire. Telemetriyasız, ağsız, esapsız."
  ],
  "cs": [
   "Univerzální rozšíření prohlížeče pro přístupnost: oprava kontrastu, režim čtení, čtení nahlas a kontrola WCAG.",
-  "„Další motiv“ přepíná barevná schémata: bílá na černé, žlutá na černé, černá na bílé; stránka se změní hned.",
-  "A+ a A− zvětšují a zmenšují text; karta Text přidává písma, mezery a čtecí vodítko.",
-  "Čtení nahlas používá hlasy nainstalované v prohlížeči; na kartě Čtení je pravítko a maska.",
-  "Karta Nástroje zkontroluje stránku podle WCAG a vypíše, co opravit.",
-  "Profily sdružují nastavení pro slabozrakost, dyslexii nebo barvoslepost. Žádná telemetrie, žádná síť, žádný účet."
+  "Next theme (další motiv) přepíná barevná schémata: bílá na černé, žlutá na černé, černá na bílé; stránka se změní hned.",
+  "A+ a A− zvětšují a zmenšují text; karta Text přidává písma a mezery.",
+  "Read aloud (čtení nahlas) používá hlasy nainstalované v prohlížeči; na kartě Reading je pravítko a maska.",
+  "Karta Tools (nástroje) zkontroluje stránku podle WCAG a vypíše, co opravit.",
+  "Profiles (profily) sdružují nastavení pro slabozrakost, dyslexii nebo barvoslepost. Žádná telemetrie, žádná síť, žádný účet."
  ],
  "el": [
   "Ολοκληρωμένη επέκταση περιηγητή για προσβασιμότητα: διόρθωση αντίθεσης, λειτουργία ανάγνωσης, ανάγνωση φωναχτά και έλεγχος WCAG.",
-  "Το «Επόμενο θέμα» εναλλάσσει τους χρωματικούς συνδυασμούς: λευκό σε μαύρο, κίτρινο σε μαύρο, μαύρο σε λευκό· η σελίδα αλλάζει αμέσως.",
-  "Τα A+ και A− μεγεθύνουν και μικραίνουν το κείμενο· η καρτέλα «Κείμενο» προσθέτει γραμματοσειρές, διάστιχα και οδηγό ανάγνωσης.",
-  "Η «Ανάγνωση φωναχτά» χρησιμοποιεί τις φωνές του προγράμματος περιήγησης· η καρτέλα «Ανάγνωση» έχει χάρακα και μάσκα.",
-  "Η καρτέλα «Εργαλεία» ελέγχει τη σελίδα βάσει του WCAG και παραθέτει τι χρειάζεται διόρθωση.",
-  "Τα προφίλ ομαδοποιούν ρυθμίσεις για χαμηλή όραση, δυσλεξία ή αχρωματοψία. Χωρίς τηλεμετρία, χωρίς δίκτυο, χωρίς λογαριασμό."
+  "Το «Next theme» εναλλάσσει τους χρωματικούς συνδυασμούς: λευκό σε μαύρο, κίτρινο σε μαύρο, μαύρο σε λευκό· η σελίδα αλλάζει αμέσως.",
+  "Τα A+ και A− μεγεθύνουν και μικραίνουν το κείμενο· η καρτέλα «Text» προσθέτει γραμματοσειρές και διάστιχα.",
+  "Το «Read aloud» χρησιμοποιεί τις φωνές του προγράμματος περιήγησης· η καρτέλα «Reading» έχει χάρακα και μάσκα.",
+  "Η καρτέλα «Tools» ελέγχει τη σελίδα βάσει του WCAG και παραθέτει τι χρειάζεται διόρθωση.",
+  "Τα «Profiles» (προφίλ) ομαδοποιούν ρυθμίσεις για χαμηλή όραση, δυσλεξία ή αχρωματοψία. Χωρίς τηλεμετρία, χωρίς δίκτυο, χωρίς λογαριασμό."
  ],
  "eo": [
   "Ĉio-en-unu alirebleca retumila etendaĵo: korekto de kontrasto, legreĝimo, voĉlegado kaj WCAG-kontrolo.",
-  "„Sekva temo” trairas la kolorskemojn: blanka sur nigro, flava sur nigro, nigra sur blanko; la paĝo tuj ŝanĝiĝas.",
-  "A+ kaj A− skalas la tekston; la langeto „Teksto” aldonas tiparojn, interspacigon kaj legogvidilon.",
-  "„Voĉlegi” uzas la voĉojn instalitajn en la retumilo; la langeto „Legado” havas liniilon kaj maskon.",
-  "La langeto „Iloj” kontrolas la paĝon laŭ WCAG kaj listigas tion, kion necesas ripari.",
-  "Profiloj kunigas agordojn por malforta vidkapablo, disleksio aŭ kolorblindeco. Sen telemetrio, sen reto, sen konto."
+  "„Next theme” rondiras tra la kolorskemoj: blanka sur nigro, flava sur nigro, nigra sur blanko; la paĝo tuj ŝanĝiĝas.",
+  "A+ kaj A− ŝanĝas la tekstograndon; la langeto „Text” aldonas tiparojn kaj interspacigon.",
+  "„Read aloud” uzas la voĉojn instalitajn en la retumilo; la langeto „Reading” havas liniilon kaj maskon.",
+  "La langeto „Tools” kontrolas la paĝon laŭ WCAG kaj listigas tion, kion necesas ripari.",
+  "„Profiles” (profiloj) kunigas agordojn por malforta vidkapablo, disleksio aŭ kolorblindeco. Sen telemetrio, sen reto, sen konto."
  ],
  "hr": [
   "Sveobuhvatno proširenje preglednika za pristupačnost: ispravak kontrasta, način čitanja, čitanje naglas i WCAG provjera.",
-  "„Sljedeća tema” izmjenjuje sheme boja: bijelo na crnom, žuto na crnom, crno na bijelom; stranica se odmah mijenja.",
-  "A+ i A− povećavaju i smanjuju tekst; kartica Tekst dodaje fontove, razmake i vodič za čitanje.",
-  "Čitanje naglas koristi glasove instalirane u pregledniku; na kartici Čitanje nalaze se ravnalo i maska.",
-  "Kartica Alati provjerava stranicu prema WCAG-u i navodi što treba popraviti.",
-  "Profili objedinjuju postavke za slabovidnost, disleksiju ili daltonizam. Bez telemetrije, bez mreže, bez računa."
+  "„Next theme” izmjenjuje sheme boja: bijelo na crnom, žuto na crnom, crno na bijelom; stranica se odmah mijenja.",
+  "A+ i A− povećavaju i smanjuju tekst; kartica Text dodaje fontove i razmake.",
+  "Read aloud (čitanje naglas) koristi glasove iz preglednika; na kartici Reading su ravnalo i maska.",
+  "Kartica Tools provjerava stranicu prema WCAG-u i navodi što treba popraviti.",
+  "Profiles (profili) objedinjuju postavke za slabovidnost, disleksiju ili daltonizam. Bez telemetrije, bez mreže, bez računa."
  ],
  "hy": [
-  "Համապարփակ դիտարկիչի ընդլայնում հասանելիության համար․ կոնտրաստի ուղղում, ընթերցման ռեժիմ, բարձրաձայն ընթերցում և WCAG ստուգում։ Առանց հեռաչափության, առանց ցանցի, առանց հաշվի։",
-  "«Հաջորդ թեման» հերթով փոխում է գունային սխեմաները՝ սպիտակը սևի վրա, դեղինը սևի վրա, սևը սպիտակի վրա․ էջը փոխվում է անմիջապես։",
-  "A+ և A− կոճակները մեծացնում և փոքրացնում են տեքստը․ «Տեքստ» ներդիրն ավելացնում է տառատեսակներ, միջակայքեր և ընթերցման ուղեցույց։",
-  "«Բարձրաձայն կարդալ» գործառույթն օգտագործում է դիտարկիչում տեղադրված ձայները․ «Ընթերցում» ներդիրն ունի քանոն և դիմակ։",
-  "«Գործիքներ» ներդիրը ստուգում է էջը WCAG-ի համաձայն և թվարկում, թե ինչ պետք է ուղղել։",
-  "Պրոֆիլները միավորում են կարգավորումներ թույլ տեսողության, դիսլեքսիայի կամ դալտոնիզմի համար։ Առանց հեռաչափության, առանց ցանցի, առանց հաշվի։"
+  "Համապարփակ դիտարկիչի ընդլայնում հասանելիության համար․ կոնտրաստի ուղղում, ընթերցման ռեժիմ, բարձրաձայն ընթերցում և WCAG ստուգում։",
+  "«Next theme»-ը հերթով փոխում է գունային սխեմաները՝ սպիտակը սևի վրա, դեղինը սևի վրա, սևը սպիտակի վրա․ էջը փոխվում է անմիջապես։",
+  "A+ և A− կոճակները մեծացնում և փոքրացնում են տեքստը․ «Text» ներդիրն ավելացնում է տառատեսակներ և միջակայքեր։",
+  "«Read aloud» գործառույթն օգտագործում է դիտարկիչում տեղադրված ձայները․ «Reading» ներդիրն ունի քանոն և դիմակ։",
+  "«Tools» ներդիրը ստուգում է էջը WCAG-ի համաձայն և թվարկում, թե ինչ պետք է ուղղել։",
+  "«Profiles»-ը միավորում է կարգավորումներ թույլ տեսողության, դիսլեքսիայի կամ դալտոնիզմի համար։ Առանց հեռաչափության, առանց ցանցի, առանց հաշվի։"
  ],
  "ja": [
-  "オールインワンのアクセシビリティ拡張機能です。コントラスト修正、リーダーモード、読み上げ、WCAG監査に対応。テレメトリーも通信もアカウントもありません。",
-  "「次のテーマ」で配色が順に切り替わります。黒地に白、黒地に黄、白地に黒で、ページはすぐに変わります。",
-  "A+ と A− で文字の大きさを変更します。「テキスト」タブには、フォント、間隔、読書ガイドがあります。",
-  "「読み上げ」はブラウザーにインストールされた音声を使います。「読書」タブには定規とマスクがあります。",
-  "「ツール」タブはページを WCAG に照らして確認し、修正すべき点を一覧表示します。",
-  "「プロファイル」は、弱視、ディスレクシア、色覚の違いに合わせた設定をまとめたものです。テレメトリなし、通信なし、アカウント不要。"
+  "オールインワンのアクセシビリティ拡張機能です。コントラスト修正、リーダーモード、読み上げ、WCAG監査に対応。",
+  "「Next theme」で配色が順に切り替わります。黒地に白、黒地に黄、白地に黒で、ページはすぐに変わります。",
+  "A+ と A− で文字の大きさを変更します。「Text」タブには、フォントと間隔があります。",
+  "「Read aloud」はブラウザーにインストールされた音声を使います。「Reading」タブには定規とマスクがあります。",
+  "「Tools」タブはページを WCAG に照らして確認し、修正すべき点を一覧表示します。",
+  "「Profiles」は、弱視、ディスレクシア、色覚の違いに合わせた設定をまとめたものです。テレメトリなし、通信なし、アカウント不要。"
  ],
  "ko": [
   "올인원 접근성 브라우저 확장 프로그램: 대비 보정, 읽기 모드, 소리 내어 읽기, WCAG 감사.",
-  "‘다음 테마’를 누르면 색 구성이 차례로 바뀝니다. 검은 바탕에 흰색, 검은 바탕에 노란색, 흰 바탕에 검은색이며 페이지에 바로 적용됩니다.",
-  "A+와 A−로 글자 크기를 조절합니다. ‘텍스트’ 탭에는 글꼴, 간격, 읽기 안내선이 있습니다.",
-  "‘소리 내어 읽기’는 브라우저에 설치된 음성을 사용합니다. ‘읽기’ 탭에는 자와 가림막이 있습니다.",
-  "‘도구’ 탭은 페이지를 WCAG 기준으로 검사하고 고칠 항목을 보여 줍니다.",
-  "‘프로필’은 저시력, 난독증, 색각 이상에 맞춘 설정 묶음입니다. 원격 측정도, 네트워크 연결도, 계정도 없습니다."
+  "‘Next theme’(다음 테마)를 누르면 색 구성이 차례로 바뀝니다. 검은 바탕에 흰색, 검은 바탕에 노란색, 흰 바탕에 검은색이며 페이지에 바로 적용됩니다.",
+  "A+와 A−로 글자 크기를 조절합니다. ‘Text’(텍스트) 탭에는 글꼴과 간격이 있습니다.",
+  "‘Read aloud’(소리 내어 읽기)는 브라우저에 설치된 음성을 사용합니다. ‘Reading’(읽기) 탭에는 자와 가림막이 있습니다.",
+  "‘Tools’(도구) 탭은 페이지를 WCAG 기준으로 검사하고 고칠 항목을 보여 줍니다.",
+  "‘Profiles’(프로필)는 저시력, 난독증, 색각 이상에 맞춘 설정 묶음입니다. 원격 측정도, 네트워크 연결도, 계정도 없습니다."
  ],
  "la": [
   "Extensio navigatri omnia-in-una ad accessibilitatem: correctio contrastus, modus lectoris, lectio recitata et recensio WCAG.",
-  "„Thema proximum” schemata colorum percurrit: album in nigro, flavum in nigro, nigrum in albo; pagina statim mutatur.",
-  "A+ et A− textum augent vel minuunt; scheda „Textus” fontes, spatia et ducem legendi addit.",
-  "„Recita” vocibus in navigatro institutis utitur; scheda „Lectio” regulam et larvam habet.",
-  "Scheda „Instrumenta” paginam secundum WCAG inspicit et corrigenda enumerat.",
-  "Profila optiones componunt pro visu debili, dyslexia vel caecitate colorum. Sine telemetria, sine reti, sine ratione."
+  "„Next theme” schemata colorum percurrit: album in nigro, flavum in nigro, nigrum in albo; pagina statim mutatur.",
+  "A+ et A− textum augent vel minuunt; scheda „Text” fontes et spatia addit.",
+  "„Read aloud” vocibus in navigatro institutis utitur; scheda „Reading” regulam et larvam habet.",
+  "Scheda „Tools” paginam secundum WCAG inspicit et corrigenda enumerat.",
+  "„Profiles” optiones componunt pro visu debili, dyslexia vel caecitate colorum. Sine telemetria, sine reti, sine ratione."
  ],
  "mk": [
   "Сеопфатно проширување за прелистувач за пристапност: корекција на контраст, режим за читање, читање на глас и WCAG проверка.",
-  "„Следна тема“ ги менува шемите на бои: бело на црно, жолто на црно, црно на бело; страницата се менува веднаш.",
-  "A+ и A− го зголемуваат и намалуваат текстот; картичката „Текст“ додава фонтови, проред и водич за читање.",
-  "„Читај на глас“ ги користи гласовите инсталирани во прелистувачот; картичката „Читање“ има линијар и маска.",
-  "Картичката „Алатки“ ја проверува страницата според WCAG и наведува што треба да се поправи.",
-  "Профилите групираат поставки за слаб вид, дислексија или далтонизам. Без телеметрија, без мрежа, без сметка."
+  "„Next theme“ ги менува шемите на бои: бело на црно, жолто на црно, црно на бело; страницата се менува веднаш.",
+  "A+ и A− го зголемуваат и намалуваат текстот; картичката „Text“ додава фонтови и проред.",
+  "„Read aloud“ ги користи гласовите инсталирани во прелистувачот; картичката „Reading“ има линијар и маска.",
+  "Картичката „Tools“ ја проверува страницата според WCAG и наведува што треба да се поправи.",
+  "„Profiles“ групираат поставки за слаб вид, дислексија или далтонизам. Без телеметрија, без мрежа, без сметка."
  ],
  "pl": [
-  "Wszechstronne rozszerzenie przeglądarki dla dostępności: korekta kontrastu, tryb czytania, czytanie na głos i kontrola WCAG.",
-  "„Następny motyw” przełącza schematy kolorów: biały na czarnym, żółty na czarnym, czarny na białym; strona zmienia się od razu.",
-  "A+ i A− skalują tekst; karta Tekst dodaje czcionki, odstępy i prowadnicę do czytania.",
-  "„Czytaj na głos” korzysta z głosów zainstalowanych w przeglądarce; karta Czytanie ma linijkę i maskę.",
-  "Karta Narzędzia sprawdza stronę pod kątem WCAG i wymienia, co należy poprawić.",
-  "Profile łączą ustawienia dla słabowzroczności, dysleksji lub daltonizmu. Bez telemetrii, bez sieci, bez konta."
+  "Wszechstronne rozszerzenie przeglądarki dla dostępności: korekta kontrastu, tryb czytania, czytanie na głos i audyt WCAG.",
+  "„Next theme” (następny motyw) przełącza schematy kolorów: biały na czarnym, żółty na czarnym, czarny na białym; strona zmienia się od razu.",
+  "A+ i A− skalują tekst; karta Text dodaje czcionki i odstępy.",
+  "„Read aloud” (czytaj na głos) korzysta z głosów zainstalowanych w przeglądarce; karta Reading ma linijkę i maskę.",
+  "Karta Tools sprawdza stronę pod kątem WCAG i wymienia, co należy poprawić.",
+  "Profiles (profile) łączą ustawienia dla słabowzroczności, dysleksji lub daltonizmu. Bez telemetrii, bez sieci, bez konta."
  ],
  "rmy": [
-  "Jek sa-ande-jek extensija e browserosqi vaš pristupačnost: ladžo e kontrastosko, modo vaš genipe, genipe pe zorales thaj jek WCAG audit.",
+  "Jek sa-ande-jek extensija e browserosqi vaš pristupačnost: lačharipe e kontrastosko, modo vaš genipe, genipe pe zorales thaj jek WCAG audit.",
   "„Aver tema” paruvel e farbenqe skeme: parno pe kalo, galbeno pe kalo, kalo pe parno; e patrin paruvel pes strazo.",
-  "A+ thaj A− baren vaj cikňaren o teksto; e karta „Teksto” thovel fonturi, than maškar e litere thaj jek drom vaš o genipe.",
+  "A+ thaj A− baren vaj cikňaren o teksto; e karta „Teksto” thovel fonturi thaj than maškar e litere.",
   "„Gen zorales” labărel e glasura instalime ando browseri; e karta „Genipe” si la linia thaj maska.",
   "E karta „Instrumenturi” dikhel e patrin pala WCAG thaj del lista so trubul te lačharel pes.",
-  "E profilura khedin reglajura vaš slabo dikhipe, disleksia vaj daltonismo. Bi telemetria, bi reţeaua, bi konto."
+  "E profilura khedin reglajura vaš slabo dikhipe, disleksia vaj daltonismo. Bi telemetria, bi rjeta, bi konto."
  ],
  "ru": [
   "Универсальное расширение браузера для доступности: коррекция контраста, режим чтения, озвучивание и проверка WCAG.",
-  "«Следующая тема» переключает цветовые схемы: белый на чёрном, жёлтый на чёрном, чёрный на белом; страница меняется сразу.",
-  "A+ и A− масштабируют текст; вкладка «Текст» добавляет шрифты, интервалы и направляющую для чтения.",
-  "«Читать вслух» использует голоса, установленные в браузере; на вкладке «Чтение» есть линейка и маска.",
-  "Вкладка «Инструменты» проверяет страницу на соответствие WCAG и перечисляет, что исправить.",
-  "Профили объединяют настройки для слабого зрения, дислексии или дальтонизма. Без телеметрии, сети и учётной записи."
+  "«Next theme» переключает цветовые схемы: белый на чёрном, жёлтый на чёрном, чёрный на белом; страница меняется сразу.",
+  "A+ и A− масштабируют текст; вкладка «Text» добавляет шрифты и интервалы.",
+  "«Read aloud» использует голоса, установленные в браузере; на вкладке «Reading» есть линейка и маска.",
+  "Вкладка «Tools» проверяет страницу на соответствие WCAG и перечисляет, что исправить.",
+  "«Profiles» объединяют настройки для слабого зрения, дислексии или дальтонизма. Без телеметрии, сети и учётной записи."
  ],
  "rue": [
   "Росшырїня для переглядача «все в єднім» для доступности: справа контрасту, режім чітаня, чітаня вголос і аудіт WCAG.",
-  "«Далша тема» переключує фаребны схемы: біле на чорным, жовте на чорным, чорне на білым; сторінка ся змінить нараз.",
-  "A+ і A− звекшують або зменшують текст; карта «Текст» придавать фонты, росстояня і провідника чітаня.",
-  "«Чітати голосно» хоснує голосы наіншталованы в проглядачі; на карті «Чітаня» є лінійка і маска.",
-  "Карта «Інштрументы» перевірює сторінку подля WCAG і выписує, што треба поправити.",
-  "Профілы обєднують наставлїня про слабозорых, дислексію або фарбосліпоту. Без телеметрії, без сїти, без акаунту."
+  "«Next theme» переключує фаребны схемы: біле на чорным, жовте на чорным, чорне на білым; сторінка ся змінить нараз.",
+  "A+ і A− звекшують або зменшують текст; карта «Text» придавать фонты і росстояня.",
+  "«Read aloud» хоснує голосы наіншталованы в проглядачі; на карті «Reading» є лінійка і маска.",
+  "Карта «Tools» перевірює сторінку подля WCAG і выписує, што треба поправити.",
+  "«Profiles» обєднують наставлїня про слабозорых, дислексію або фарбосліпоту. Без телеметрії, без сїти, без акаунту."
  ],
  "sk": [
   "Univerzálne rozšírenie prehliadača pre prístupnosť: oprava kontrastu, režim čítania, čítanie nahlas a kontrola WCAG.",
-  "„Ďalší motív“ prepína farebné schémy: biela na čiernej, žltá na čiernej, čierna na bielej; stránka sa zmení hneď.",
-  "A+ a A− zväčšujú a zmenšujú text; karta Text pridáva písma, medzery a pomôcku na čítanie.",
-  "Čítanie nahlas používa hlasy nainštalované v prehliadači; na karte Čítanie je pravítko a maska.",
-  "Karta Nástroje skontroluje stránku podľa WCAG a vypíše, čo treba opraviť.",
-  "Profily združujú nastavenia pre slabozrakosť, dyslexiu alebo farbosleposť. Žiadna telemetria, žiadna sieť, žiadny účet."
+  "„Next theme“ prepína farebné schémy: biela na čiernej, žltá na čiernej, čierna na bielej; stránka sa zmení hneď.",
+  "A+ a A− zväčšujú a zmenšujú text; karta Text pridáva písma a medzery.",
+  "Čítanie nahlas používa hlasy nainštalované v prehliadači; na karte Reading je pravítko a maska.",
+  "Karta Tools skontroluje stránku podľa WCAG a vypíše, čo treba opraviť.",
+  "Profiles (profily) združujú nastavenia pre slabozrakosť, dyslexiu alebo farbosleposť. Žiadna telemetria, sieť ani účet."
  ],
  "sq": [
   "Zgjerim gjithëpërfshirës i shfletuesit për aksesueshmëri: korrigjim kontrasti, mënyrë leximi, lexim me zë dhe kontroll WCAG.",
-  "„Tema tjetër“ kalon nëpër skemat e ngjyrave: e bardhë mbi të zezë, e verdhë mbi të zezë, e zezë mbi të bardhë; faqja ndryshon menjëherë.",
-  "A+ dhe A− e zmadhojnë dhe e zvogëlojnë tekstin; skeda „Teksti“ shton fonte, hapësira dhe një udhëzues leximi.",
-  "„Lexo me zë“ përdor zërat e instaluar në shfletues; skeda „Leximi“ ka një vizore dhe një maskë.",
-  "Skeda „Mjetet“ e kontrollon faqen sipas WCAG dhe rendit çfarë duhet rregulluar.",
-  "Profilet grupojnë cilësime për shikim të dobët, disleksi ose daltonizëm. Pa telemetri, pa rrjet, pa llogari."
+  "„Next theme“ kalon nëpër skemat e ngjyrave: e bardhë mbi të zezë, e verdhë mbi të zezë, e zezë mbi të bardhë; faqja ndryshon menjëherë.",
+  "A+ dhe A− e zmadhojnë dhe e zvogëlojnë tekstin; skeda „Text“ shton fonte dhe hapësira.",
+  "„Read aloud“ përdor zërat e instaluar në shfletues; skeda „Reading“ ka një vizore dhe një maskë.",
+  "Skeda „Tools“ e kontrollon faqen sipas WCAG dhe rendit çfarë duhet rregulluar.",
+  "„Profiles“ grupon cilësime për shikim të dobët, disleksi ose daltonizëm. Pa telemetri, pa rrjet, pa llogari."
  ],
  "sr": [
   "Свеобухватно проширење прегледача за приступачност: корекција контраста, режим читања, читање наглас и WCAG провера.",
-  "„Следећа тема“ смењује шеме боја: бело на црном, жуто на црном, црно на белом; страница се мења одмах.",
-  "A+ и A− повећавају и смањују текст; картица Текст додаје фонтове, размаке и водич за читање.",
-  "Читање наглас користи гласове инсталиране у прегледачу; на картици Читање су лењир и маска.",
-  "Картица Алати проверава страницу према WCAG и наводи шта треба поправити.",
-  "Профили обједињују подешавања за слабовидост, дислексију или далтонизам. Без телеметрије, без мреже, без налога."
+  "„Next theme“ смењује шеме боја: бело на црном, жуто на црном, црно на белом; страница се мења одмах.",
+  "A+ и A− повећавају и смањују текст; картица Text додаје фонтове и размаке.",
+  "Читање наглас користи гласове инсталиране у прегледачу; на картици Reading су лењир и маска.",
+  "Картица Tools проверава страницу према WCAG и наводи шта треба поправити.",
+  "Profiles (профили) обједињују подешавања за слабовидост, дислексију или далтонизам. Без телеметрије, без мреже, без налога."
  ],
  "tr": [
   "Hepsi bir arada erişilebilirlik tarayıcı uzantısı: kontrast düzeltme, okuyucu kipi, sesli okuma ve WCAG denetimi.",
-  "Sonraki tema, renk düzenleri arasında geçiş yapar: siyah üzerine beyaz, siyah üzerine sarı, beyaz üzerine siyah; sayfa hemen değişir.",
-  "A+ ve A− metni ölçekler; Metin sekmesi yazı tipleri, boşluklar ve bir okuma kılavuzu ekler.",
-  "Sesli oku, tarayıcıda yüklü sesleri kullanır; Okuma sekmesinde bir cetvel ve bir maske vardır.",
-  "Araçlar sekmesi sayfayı WCAG'ye göre denetler ve düzeltilmesi gerekenleri listeler.",
-  "Profiller az görme, disleksi veya renk körlüğü için ayarları bir araya getirir. Telemetri yok, ağ yok, hesap yok."
+  "“Next theme” renk düzenleri arasında geçiş yapar: siyah üzerine beyaz, siyah üzerine sarı, beyaz üzerine siyah; sayfa hemen değişir.",
+  "A+ ve A− metni ölçekler; “Text” (Metin) sekmesi yazı tipleri ve boşluklar ekler.",
+  "“Read aloud”, tarayıcıda yüklü sesleri kullanır; “Reading” (Okuma) sekmesinde bir cetvel ve bir maske vardır.",
+  "“Tools” (Araçlar) sekmesi sayfayı WCAG'ye göre denetler ve düzeltilmesi gerekenleri listeler.",
+  "“Profiles” az görme, disleksi veya renk körlüğü için ayarları bir araya getirir. Telemetri yok, ağ yok, hesap yok."
  ],
  "uk": [
-  "Розширення для браузера «все в одному» з доступності: виправлення контрасту, режим читання, читання вголос і аудит WCAG.",
-  "«Наступна тема» перемикає колірні схеми: білий на чорному, жовтий на чорному, чорний на білому; сторінка змінюється одразу.",
-  "A+ та A− масштабують текст; вкладка «Текст» додає шрифти, інтервали та напрямну для читання.",
-  "«Читати вголос» використовує голоси, встановлені в браузері; на вкладці «Читання» є лінійка та маска.",
-  "Вкладка «Інструменти» перевіряє сторінку на відповідність WCAG і перелічує, що виправити.",
-  "Профілі об’єднують налаштування для слабкого зору, дислексії чи дальтонізму. Без телеметрії, мережі та облікового запису."
+  "Універсальне браузерне розширення для доступності: виправлення контрасту, режим читання, читання вголос і аудит WCAG.",
+  "«Next theme» перемикає колірні схеми: білий на чорному, жовтий на чорному, чорний на білому; сторінка змінюється одразу.",
+  "A+ та A− масштабують текст; вкладка «Text» додає шрифти та інтервали.",
+  "«Read aloud» використовує голоси, встановлені в браузері; на вкладці «Reading» є лінійка та маска.",
+  "Вкладка «Tools» перевіряє сторінку на відповідність WCAG і перелічує, що виправити.",
+  "Профілі (Profiles) об’єднують налаштування для слабкого зору, дислексії чи дальтонізму. Без телеметрії, мережі та облікового запису."
  ],
  "yi": [
-  "אומפֿאַרמאָגנדיקע בראַוזער־פֿאַרברייטערונג פֿאַר צוגענגלעכקייט: קאָנטראַסט־פֿאַרריכטונג, לייען־רעזשים, הויך־לייענען און WCAG־קאָנטראָל.",
-  "„קומעדיקע טעמע“ בײַט די קאָליר־סכעמעס: ווײַס אויף שוואַרץ, געל אויף שוואַרץ, שוואַרץ אויף ווײַס; דער בלאַט ענדערט זיך באַלד.",
-  "A+ און A− פֿאַרגרעסערן אָדער פֿאַרקלענערן דעם טעקסט; די קאַרטע „טעקסט“ גיט צו שריפֿטן, אָפּשטאַנדן און אַ לייען־וועגווײַזער.",
-  "„לייענען אויף אַ קול“ ניצט די שטימעס וואָס זענען אינסטאַלירט אין בראַוזער; די קאַרטע „לייענען“ האָט אַ ליניע און אַ מאַסקע.",
-  "די קאַרטע „געצײַג“ קאָנטראָלירט דעם בלאַט לויט WCAG און רעכנט אויס וואָס מע דאַרף פֿאַרריכטן.",
-  "פּראָפֿילן זאַמלען צוזאַמען איינשטעלונגען פֿאַר שוואַכע אויגן, דיסלעקסיע אָדער קאָליר־בלינדקייט. אָן טעלעמעטריע, אָן נעץ, אָן קאָנטאָ."
+  "אַלץ־אין־איינעם בראַוזער־פֿאַרברייטערונג פֿאַר צוגענגלעכקייט: קאָנטראַסט־פֿאַרריכטונג, לייען־רעזשים, הויך־לייענען און WCAG־קאָנטראָל.",
+  "„Next theme“ בײַט די קאָליר־סכעמעס: ווײַס אויף שוואַרץ, געל אויף שוואַרץ, שוואַרץ אויף ווײַס; דער בלאַט ענדערט זיך תּיכּף.",
+  "A+ און A− פֿאַרגרעסערן אָדער פֿאַרקלענערן דעם טעקסט; די קאַרטע „Text“ גיט צו שריפֿטן און אָפּשטאַנדן.",
+  "„Read aloud“ ניצט די שטימעס וואָס זענען אינסטאַלירט אין בראַוזער; די קאַרטע „Reading“ האָט אַ ליניאַל און אַ מאַסקע.",
+  "די קאַרטע „Tools“ קאָנטראָלירט דעם בלאַט לויט WCAG און ליסטעט וואָס מע דאַרף פֿאַרריכטן.",
+  "„Profiles“ זאַמלען צוזאַמען איינשטעלונגען פֿאַר שוואַכע אויגן, דיסלעקסיע אָדער קאָליר־בלינדקייט. אָן טעלעמעטריע, אָן נעץ, אָן קאָנטאָ."
  ],
  "zh": [
-  "一体化无障碍浏览器扩展：对比度修正、阅读模式、朗读和 WCAG 审核。无遥测、无网络请求、无需账号。",
-  "“下一个主题”会轮换配色方案：黑底白字、黑底黄字、白底黑字，页面立即生效。",
-  "A+ 和 A− 用于缩放文字；“文本”标签页还提供字体、间距和阅读参考线。",
-  "“朗读”使用浏览器中已安装的语音；“阅读”标签页提供标尺和遮罩。",
-  "“工具”标签页按 WCAG 检查页面，并列出需要修复的问题。",
-  "“配置方案”为低视力、阅读障碍或色盲整合了多项设置。无遥测、无需联网、无需账户。"
+  "一体化无障碍浏览器扩展：对比度修正、阅读模式、朗读和 WCAG 审核。",
+  "“Next theme”（下一个主题）会轮换配色方案：黑底白字、黑底黄字、白底黑字，页面立即生效。",
+  "A+ 和 A− 用于缩放文字；“Text”（文本）标签页还提供字体和间距。",
+  "“Read aloud”（朗读）使用浏览器中已安装的语音；“Reading”（阅读）标签页提供标尺和遮罩。",
+  "“Tools”（工具）标签页按 WCAG 检查页面，并列出需要修复的问题。",
+  "“Profiles”（配置方案）为低视力、阅读障碍或色盲整合了多项设置。无遥测、无需联网、无需账户。"
  ]
 }

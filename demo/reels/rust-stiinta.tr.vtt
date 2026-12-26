@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. dipole komutu, MHz cinsinden bir frekans için yarım dalga dipol uzunluğunu verir.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. jd komutu bir takvim tarihini Jülyen Günü'ne dönüştürür; J2000.0, 2451545.0'dır.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. selftest komutu pencerelenmiş bir sinüs üretir ve spektrumdaki tepe noktasını bulur.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Adımlardan oluşan bir yol (ebeveyn, çocuk, kardeş, eş) akrabalık terimine dönüşür; burada Rumence ve İngilizce.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. brf komutu ASCII Braille'i (BRF) Unicode Braille hücrelerine dönüştürür.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+Şimdilik programın tamamı: üç değerlik tek bir çerçeveye uygulanan bir gürültü kapısı; WAV dosyası yükleme ve STFT “good first issue” olarak işaretlendi.
+

@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.989
+00:00:00.300 --> 00:00:07.305
 Készülő projekt: spektrogramszerkesztő és hangrestaurátor: kijelölsz a spektrogramon, javítasz, exportálsz.
 
 2
-00:00:07.489 --> 00:00:11.548
+00:00:07.805 --> 00:00:17.208
 Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A selftest parancs ablakozott szinuszjelet állít elő, és megkeresi a csúcsát a spektrumban.
 
 3
-00:00:12.048 --> 00:00:18.796
+00:00:17.708 --> 00:00:24.317
 Más méretek és frekvenciák: a csúcs a várt helyre esik.
 
 4
-00:00:19.296 --> 00:00:21.300
+00:00:24.817 --> 00:00:32.700
 Az üres jelet elutasítja. A spektrogramszerkesztő és a javítóeszközök még nem készültek el.
 
 5
-00:00:21.800 --> 00:00:24.800
+00:00:33.200 --> 00:00:36.200
 Ingyenes és nyílt forráskódú — chiuta.ro
 

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.607
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando selftest construye una sinusoide con ventana y localiza su pico en el espectro.
+
+00:00:16.903 --> 00:00:21.106
+Otros tamaños y frecuencias: el pico cae donde se espera.
+
+00:00:24.910 --> 00:00:32.450
+Una señal vacía se rechaza. El editor de espectrogramas y las herramientas de reparación aún no están escritos.

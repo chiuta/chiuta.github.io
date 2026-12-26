@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.747
+00:00:00.300 --> 00:00:07.300
 Ve vývoji: nativní editor spektrogramů v Rustu s pluginy pro redukci šumu a detekci zvuků.
 
 2
-00:00:07.247 --> 00:00:10.860
+00:00:07.800 --> 00:00:17.196
 Zatím celý program: šumová brána použitá na jeden rámec se třemi hodnotami; načítání souboru WAV a STFT jsou označeny jako „good first issue“.
 
 3
-00:00:11.360 --> 00:00:14.951
+00:00:17.696 --> 00:00:21.571
 Po spuštění se hodnoty pod prahem ztiší.
 
 4
-00:00:15.451 --> 00:00:17.700
+00:00:22.071 --> 00:00:28.800
 Formát pluginu je malý popis v JSON; příspěvky jsou vítány.
 
 5
-00:00:18.200 --> 00:00:21.200
+00:00:29.300 --> 00:00:32.300
 Zdarma a open source — chiuta.ro

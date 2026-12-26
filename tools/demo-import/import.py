@@ -32,24 +32,21 @@ man = json.load(open(HUB / 'demo/manifest.json', encoding='utf8'))
 
 def first(s): m = re.match(r'^.*?[.!?](?=\s|$)', s); return m.group(0) if m else s
 def ts(t): h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60; return f'{h:02d}:{m:02d}:{s:06.3f}'
-def vtt(lines, marks):
+def vtt(lines, marks, lang=''):
     o = 'WEBVTT\n\n'
+    if lang == 'yi': lines = [('\u200f' + t if re.match(r'[A-Za-z]', t) else t) for t in lines]   # altfel playerul așază fraza de la stânga
     for i, t in enumerate(lines): o += f'{i + 1}\n{ts(marks[i] + 0.3)} --> {ts(marks[i + 1] - 0.2)}\n{t}\n\n'
     return o
 def probe(p): return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)], capture_output=True, text=True).stdout.strip())
 def run(cmd): subprocess.run(cmd, check=True)
 def poster_preview(mp4, out, dur):
-    run(['ffmpeg', '-y', '-v', 'error', '-ss', str(min(6, dur / 3)), '-i', str(mp4), '-frames:v', '1', '-vf', 'scale=640:360', '-q:v', '4', str(out / 'poster.jpg')])
-    fr = []
-    for i in range(5):
-        f = out / f'.p{i}.png'; run(['ffmpeg', '-y', '-v', 'error', '-ss', str(dur * (0.1 + i * 0.17)), '-i', str(mp4), '-frames:v', '1', '-vf', 'scale=400:225', str(f)]); fr.append(Image.open(f).convert('RGB'))
-    fr[0].save(out / 'preview.webp', save_all=True, append_images=fr[1:], duration=700, loop=0, quality=70, method=6)
-    for i in range(5): (out / f'.p{i}.png').unlink()
+    run(['python3', '-I', str(HUB / 'tools/demo-web/preview.py'), str(mp4), str(out / 'poster.jpg'), str(min(6, dur / 3)), str(out / 'preview.webp')] + [str(dur * (0.1 + i * 0.17)) for i in range(5)])
 def concat(clips, out_mp4):
-    """clips: [(path, trim_seconds|None)] → un singur mp4 1280×720 (clipuri de telefon centrate pe fundal închis); întoarce granițele."""
+    """clips: [(path, trim_seconds|None[, skip_seconds])] → un singur mp4 1280×720 (clipuri de telefon centrate pe fundal închis); întoarce granițele."""
     args = ['ffmpeg', '-y', '-v', 'error']; filt = ''; marks = [0.0]; t = 0.0
-    for i, (p, trim) in enumerate(clips):
-        d = probe(p); d = min(d, trim) if trim else d
+    for i, (p, trim, *skip) in enumerate(clips):
+        skip = skip[0] if skip else 0; d = probe(p) - skip; d = min(d, trim) if trim else d
+        if skip: args += ['-ss', str(skip)]
         if trim: args += ['-t', str(trim)]
         args += ['-i', str(p)]
         filt += f'[{i}:v]scale=-2:720:flags=lanczos,pad=1280:720:(ow-iw)/2:0:color={BG},fps=25,setsar=1,format=yuv420p[v{i}];'
@@ -58,6 +55,11 @@ def concat(clips, out_mp4):
     run(args + ['-filter_complex', filt, '-map', '[v]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out_mp4)])
     dur = probe(out_mp4); k = dur / t; marks = [round(m * k, 3) for m in marks]; marks[-1] = round(dur, 3)
     return marks
+
+def refilter(mp4, vf, pre=()):
+    """reaplică un filtru video pe loc (aceleași setări ca la concat)"""
+    tmp = mp4.with_suffix('.tmp.mp4')
+    run(['ffmpeg', '-y', '-v', 'error', *pre, '-i', str(mp4), '-vf', vf, '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(tmp)]); tmp.replace(mp4)
 
 def card_attrs(slug):
     ti = html.index(f'data-c="apps|{slug}|title"'); cs = html.rindex('<div class="app-card', 0, ti); head = html[cs:html.index('>', cs)]
@@ -86,7 +88,7 @@ def write_subs(slug, out, marks_by_lang, cues_by_lang, loc_langs=()):
     for l in LANGS:
         lines = cues_by_lang(l); mk = marks_by_lang(l)
         assert len(lines) == len(mk) - 1, (slug, l, len(lines), len(mk))
-        (out / f'{l}.vtt').write_text(vtt(lines, mk), encoding='utf8'); vt[l] = f'{slug}/{l}.vtt'; tr[l] = lines
+        (out / f'{l}.vtt').write_text(vtt(lines, marks_by_lang('en')), encoding='utf8'); vt[l] = f'{slug}/{l}.vtt'; tr[l] = lines
         if l in loc_langs and l != 'en': (out / 'loc' / l).mkdir(parents=True, exist_ok=True); (out / 'loc' / l / f'{l}.vtt').write_text(vtt(lines, mk), encoding='utf8')
     return vt, tr
 
@@ -101,7 +103,7 @@ def do_straja():
     marks = {}; videos = {}
     for l in LANGS:
         dst = out if l == 'en' else out / 'loc' / l; dst.mkdir(parents=True, exist_ok=True)
-        mk = concat([(src / f'clip-{c}-{l}.mp4', None) for c in order], dst / 'video.mp4')
+        mk = concat([(src / f'clip-{c}-{l}.mp4', None, {'audit': 0, 'guide': 1.5}.get(c, 3.5)) for c in order], dst / 'video.mp4')
         mk.insert(1, 4.0)                     # prima replică (fișa) pe primele 4 s ale clipului 1
         marks[l] = split_last(mk)
         if l != 'en': videos[l] = {'video': f'{slug}/loc/{l}/video.mp4', 'vtt': f'{slug}/loc/{l}/{l}.vtt', 'duration': round(mk[-1], 1), 'size': (dst / 'video.mp4').stat().st_size}
@@ -116,6 +118,7 @@ def do_lustrum():
     slug = 'LUSTRUM'; out = HUB / 'demo' / slug; out.mkdir(exist_ok=True); src = ROOT / 'LUSTRUM/media'
     mk = concat([(src / 'scan.mp4', 22), (src / 'dupes.mp4', 26), (src / 'swiper.mp4', 16), (src / 'schedule.mp4', 12)], out / 'video.mp4')
     mk.insert(1, 4.0); mk = split_last(mk)
+    refilter(out / 'video.mp4', 'tpad=stop_mode=clone:stop_duration=3.5', ['-ss', '3.5'])   # aceeași durată, imaginea cu 3,5 s mai devreme
     vt, tr = write_subs(slug, out, lambda l: mk, lambda l: standard_cues(slug, l, STR[l]['cues'][slug]))
     poster_preview(out / 'video.mp4', out, mk[-1]); write_item(slug, mk[-1], (out / 'video.mp4').stat().st_size, vt, {}, tr, out)
 
@@ -123,6 +126,7 @@ def do_lustrum():
 def do_cuplaj():
     slug = 'CUPLAJ'; out = HUB / 'demo' / slug; out.mkdir(exist_ok=True); src = ROOT / 'CUPLAJ/docs/media'
     mk = concat([(src / f'clip-{c}.mp4', None) for c in ['party', 'cues', 'air', 'poll']], out / 'video.mp4')
+    refilter(out / 'video.mp4', 'delogo=x=440:y=668:w=400:h=48')
     mk.insert(1, 4.0); mk = split_last(mk)
     vt, tr = write_subs(slug, out, lambda l: mk, lambda l: standard_cues(slug, l, STR[l]['cues'][slug]))
     poster_preview(out / 'video.mp4', out, mk[-1]); write_item(slug, mk[-1], (out / 'video.mp4').stat().st_size, vt, {}, tr, out)
@@ -144,6 +148,14 @@ def do_terminal(slug, rec):
     write_item(slug, m['dur'], (out / 'video.mp4').stat().st_size, vt, {}, tr, out)
 
 # ------------------------------------------------------------------ PELICULA: filmul site-ului în 27 de limbi, replici din textele site-ului
+def lead(mp4):
+    """cât ține pagina web de la începutul filmului (bara de navigare din colțul de sus dispare la apariția titlului)"""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-t', '4', '-i', str(mp4), '-vf', 'fps=20,crop=1280:70:0:0,scale=160:9,format=gray', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout
+    frames = [raw[i:i + 1440] for i in range(0, len(raw), 1440)]
+    for i, f in enumerate(frames):
+        if sum(abs(x - y) for x, y in zip(f, frames[0])) / 1440 > 6: return i / 20 + 0.3   # plus estomparea spre cartonul de titlu
+    return 0.0
+
 def do_pelicula():
     slug = 'PELICULA'; out = HUB / 'demo' / slug; out.mkdir(exist_ok=True); site = ROOT / 'PELICULA/site'
     # cronologia din site/film.py (mp4 = înregistrarea de la 0,7 s): titlu 3,6 s; 4 pași × 3,6 s; captură 1: 4,2 s; captură 2: 4,2 s; final 3,8 s
@@ -155,11 +167,11 @@ def do_pelicula():
         line = CONTENT[l]['apps'][slug]['line'] if l in LANGS else hub_apps[l][slug]['line']
         lines = [first(line), d['stage2'], d['stage3'], d['stage4'], d['shot_record'], d['shot_settings'], d['hero_sub']]   # fișa acoperă titlul + pasul 1 (textul lui e pe ecran)
         dst = out if l == 'en' else out / 'loc' / l; dst.mkdir(parents=True, exist_ok=True)
-        shutil.copy(site / 'film' / f'{l}.mp4', dst / 'video.mp4'); dur = probe(dst / 'video.mp4')
-        mk = [0, 6.5, 10.1, 13.7, 17.3, 21.5, 25.7, round(dur, 3)]
-        (out / f'{l}.vtt').write_text(vtt(lines, mk), encoding='utf8'); vt[l] = f'{slug}/{l}.vtt'; tr[l] = lines
+        shutil.copy(site / 'film' / f'{l}.mp4', dst / 'video.mp4'); refilter(dst / 'video.mp4', 'null', ['-ss', f'{lead(site / "film" / f"{l}.mp4"):.2f}']); dur = probe(dst / 'video.mp4')
+        mk = [0, 7.2, 10.8, 14.4, 18.0, 22.2, 26.4, round(dur, 3)]
+        (out / f'{l}.vtt').write_text(vtt(lines, mk, l), encoding='utf8'); vt[l] = f'{slug}/{l}.vtt'; tr[l] = lines
         if l != 'en':
-            (dst / f'{l}.vtt').write_text(vtt(lines, mk), encoding='utf8')
+            (dst / f'{l}.vtt').write_text(vtt(lines, mk, l), encoding='utf8')
             videos[l] = {'video': f'{slug}/loc/{l}/video.mp4', 'vtt': f'{slug}/loc/{l}/{l}.vtt', 'duration': round(dur, 1), 'size': (dst / 'video.mp4').stat().st_size}
             poster_preview(dst / 'video.mp4', dst, dur); (dst / 'poster.jpg').unlink()
     dur = probe(out / 'video.mp4'); poster_preview(out / 'video.mp4', out, dur)
@@ -168,12 +180,14 @@ def do_pelicula():
 # ------------------------------------------------------------------ colibri-companion: tutorialul 1 cu subtitrările lui (27 de limbi)
 def do_colibri():
     slug = 'colibri-companion'; out = HUB / 'demo' / slug; out.mkdir(exist_ok=True); src = ROOT / 'colibri-companion/assets'
-    run(['ffmpeg', '-y', '-v', 'error', '-i', str(src / 'videos/tutorial-1.mp4'), '-vf', f'scale=-2:720:flags=lanczos,pad=1280:720:(ow-iw)/2:0:color={BG},setsar=1', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out / 'video.mp4')])
+    run(['ffmpeg', '-y', '-v', 'error', '-t', '20', '-i', str(src / 'videos/tutorial-1.mp4'), '-vf', f"scale=-2:720:flags=lanczos,pad=1280:720:(ow-iw)/2:0:color={BG},setsar=1,delogo=x=700:y=403:w=28:h=28:enable='lt(t,4)'", '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out / 'video.mp4')])
     dur = probe(out / 'video.mp4'); vt, tr = {}, {}
+    CUE1 = json.load(open(HUB / 'data/demo-import/colibri-cue1.json', encoding='utf8'))
     for l in ALL:
         f = src / 'subs' / f"tutorial-1.{'rom' if l == 'rmy' else l}.vtt"
         if not f.exists(): continue   # tutorialul are 27 de limbi
-        txt = f.read_text(encoding='utf8')
+        txt = f.read_text(encoding='utf8').replace('--> 00:00:26.800', '--> 00:00:19.800')
+        if l in CUE1: b = txt.split('\n\n'); h = b[1].split('\n', 2); b[1] = '\n'.join([h[0], h[1], CUE1[l]]); txt = '\n\n'.join(b)
         (out / f'{l}.vtt').write_text(txt, encoding='utf8'); vt[l] = f'{slug}/{l}.vtt'
         tr[l] = [b.split('\n', 2)[2].replace('\n', ' ') for b in txt.strip().split('\n\n') if '-->' in b]
     assert len({len(v) for v in tr.values()}) == 1, 'subtitrări cu număr diferit de replici'

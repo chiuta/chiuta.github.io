@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.747
+00:00:00.300 --> 00:00:07.300
 Projeto em curso: um editor de espectrogramas nativo em Rust, com plugins de redução de ruído e deteção de voz.
 
 2
-00:00:07.247 --> 00:00:10.860
+00:00:07.800 --> 00:00:17.196
 O programa inteiro até agora: um noise gate aplicado a uma trama de três valores; o carregamento de um ficheiro WAV e a STFT estão marcados como «good first issue».
 
 3
-00:00:11.360 --> 00:00:14.951
+00:00:17.696 --> 00:00:21.571
 Ao executar, os valores abaixo do limiar são silenciados.
 
 4
-00:00:15.451 --> 00:00:17.700
+00:00:22.071 --> 00:00:28.800
 O formato dos plugins é uma pequena descrição JSON; as contribuições são bem-vindas.
 
 5
-00:00:18.200 --> 00:00:21.200
+00:00:29.300 --> 00:00:32.300
 Grátis e de código aberto — chiuta.ro
 

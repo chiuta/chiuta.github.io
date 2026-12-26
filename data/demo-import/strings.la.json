@@ -1,20 +1,20 @@
 {
  "cues": {
   "Claritas": [
-   "„Thema proximum” schemata colorum percurrit: album in nigro, flavum in nigro, nigrum in albo; pagina statim mutatur.",
-   "A+ et A− textum augent vel minuunt; scheda „Textus” fontes, spatia et ducem legendi addit.",
-   "„Recita” vocibus in navigatro institutis utitur; scheda „Lectio” regulam et larvam habet.",
-   "Scheda „Instrumenta” paginam secundum WCAG inspicit et corrigenda enumerat.",
-   "Profila optiones componunt pro visu debili, dyslexia vel caecitate colorum. Sine telemetria, sine reti, sine ratione."
+   "„Next theme” schemata colorum percurrit: album in nigro, flavum in nigro, nigrum in albo; pagina statim mutatur.",
+   "A+ et A− textum augent vel minuunt; scheda „Text” fontes et spatia addit.",
+   "„Read aloud” vocibus in navigatro institutis utitur; scheda „Reading” regulam et larvam habet.",
+   "Scheda „Tools” paginam secundum WCAG inspicit et corrigenda enumerat.",
+   "„Profiles” optiones componunt pro visu debili, dyslexia vel caecitate colorum. Sine telemetria, sine reti, sine ratione."
   ],
   "LUSTRUM": [
-   "Imagines verae ex emulatore Android cum fasciculis exemplaribus. Perscrutatio: memoria per genera, fasciculi inutiles et status instrumenti.",
-   "Duplicata: fasciculi iidem, photographiae similes et pelliculae similes, ad recognoscendum in greges digestae.",
-   "Tractus digiti: photographiae singillatim, vetustissimae primae; nihil deletur donec in fine confirmes.",
-   "Horarium: purgationes regulares tempore a te electo. Sine permissione INTERNET, ergo nihil e telephono exire potest."
+   "Imagines verae ex emulatore Android cum fasciculis exemplaribus. „Scan”: memoria per genera, fasciculi inutiles et status instrumenti.",
+   "„Duplicates”: fasciculi iidem, photographiae similes et pelliculae similes, ad recognoscendum in greges digestae.",
+   "„Swipe”: photographiae singillatim, vetustissimae primae; nihil deletur donec in fine confirmes.",
+   "„Schedule”:purgationes regulares tempore a te electo. Sine permissione INTERNET, ergo nihil e telephono exire potest."
   ],
   "CUPLAJ": [
-   "Picturae scrinorum applicationis, non imagines e telephono captae. Linea communis: plura telephona unam lineam participant, ut in telephonis fixis annorum 1980; telephonum moderans interpellare potest.",
+   "Picturae scriniorum applicationis, non imagines e telephono captae. Linea communis: plura telephona unam lineam participant, ut in telephonis fixis annorum 1980; telephonum moderans interpellare potest.",
    "Signa: tinnitus, susurrus (unum telephonum secretum accipit), obscuratio et sonus, ad telephona electa missa.",
    "CUPLAJ-AIR, sine ullo reti: lux, sonus inauditus vel vibratio signum ad omne telephonum ferunt.",
    "Suffragium: spectatores e telephonis suis suffragantur et telephonum moderans eventum statim videt."

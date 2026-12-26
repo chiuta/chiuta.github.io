@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.807
+00:00:00.300 --> 00:00:07.364
 Work in progress: a kinship engine, from a family-tree path to the right relative term in many languages.
 
 2
-00:00:07.307 --> 00:00:14.689
+00:00:07.864 --> 00:00:18.554
 Pre-alpha skeleton: only what you see here exists so far. A path of steps (parent, child, sibling, spouse) becomes the kinship term, here in Romanian and English.
 
 3
-00:00:15.189 --> 00:00:23.345
+00:00:19.054 --> 00:00:27.123
 Parent, sibling, child: a cousin, with the feminine form.
 
 4
-00:00:23.845 --> 00:00:29.500
+00:00:27.623 --> 00:00:37.300
 In-laws work too, and a path not covered yet says so. GEDCOM input and more languages are not written yet.
 
 5
-00:00:30.000 --> 00:00:33.000
+00:00:37.800 --> 00:00:40.800
 Free and open source — chiuta.ro
 

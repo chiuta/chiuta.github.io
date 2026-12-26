@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A dipole parancs megadja a félhullámú dipól hosszát egy MHz-ben megadott frekvenciához.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A jd parancs a naptári dátumot julián dátummá alakítja; a J2000.0 értéke 2451545.0.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A selftest parancs ablakozott szinuszjelet állít elő, és megkeresi a csúcsát a spektrumban.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A lépések útvonalából (szülő, gyerek, testvér, házastárs) rokonsági elnevezés lesz, itt románul és angolul.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A brf parancs az ASCII Braille-t (BRF) Unicode Braille-cellákká alakítja.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+A teljes program egyelőre: egy zajkapu egyetlen, három értékből álló keretre alkalmazva; a WAV-fájl betöltése és az STFT „good first issue” jelölést kapott.
+

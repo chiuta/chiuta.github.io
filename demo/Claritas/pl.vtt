@@ -1,25 +1,26 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:04.591
-Wszechstronne rozszerzenie przeglądarki dla dostępności: korekta kontrastu, tryb czytania, czytanie na głos i kontrola WCAG.
+00:00:00.300 --> 00:00:08.443
+Wszechstronne rozszerzenie przeglądarki dla dostępności: korekta kontrastu, tryb czytania, czytanie na głos i audyt WCAG.
 
 2
-00:00:05.091 --> 00:00:12.822
-„Następny motyw” przełącza schematy kolorów: biały na czarnym, żółty na czarnym, czarny na białym; strona zmienia się od razu.
+00:00:08.943 --> 00:00:17.308
+„Next theme” (następny motyw) przełącza schematy kolorów: biały na czarnym, żółty na czarnym, czarny na białym; strona zmienia się od razu.
 
 3
-00:00:13.322 --> 00:00:18.187
-A+ i A− skalują tekst; karta Tekst dodaje czcionki, odstępy i prowadnicę do czytania.
+00:00:17.808 --> 00:00:23.649
+A+ i A− skalują tekst; karta Text dodaje czcionki i odstępy.
 
 4
-00:00:18.687 --> 00:00:23.331
-„Czytaj na głos” korzysta z głosów zainstalowanych w przeglądarce; karta Czytanie ma linijkę i maskę.
+00:00:24.149 --> 00:00:29.140
+„Read aloud” (czytaj na głos) korzysta z głosów zainstalowanych w przeglądarce; karta Reading ma linijkę i maskę.
 
 5
-00:00:23.831 --> 00:00:28.538
-Karta Narzędzia sprawdza stronę pod kątem WCAG i wymienia, co należy poprawić.
+00:00:29.640 --> 00:00:34.877
+Karta Tools sprawdza stronę pod kątem WCAG i wymienia, co należy poprawić.
 
 6
-00:00:29.038 --> 00:00:35.333
-Profile łączą ustawienia dla słabowzroczności, dysleksji lub daltonizmu. Bez telemetrii, bez sieci, bez konta.
+00:00:35.377 --> 00:00:42.133
+Profiles (profile) łączą ustawienia dla słabowzroczności, dysleksji lub daltonizmu. Bez telemetrii, bez sieci, bez konta.
+

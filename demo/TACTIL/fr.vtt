@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.817
+00:00:00.300 --> 00:00:08.426
 Projet en cours : une couche de sortie tactile : formats braille (BRF, Unicode), afficheurs, embosseuses et vibration de l’écran tactile.
 
 2
-00:00:07.317 --> 00:00:11.044
+00:00:08.926 --> 00:00:17.364
 Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande brf convertit le braille ASCII (BRF) en cellules braille Unicode.
 
 3
-00:00:11.544 --> 00:00:18.310
+00:00:17.864 --> 00:00:24.493
 Lettres, chiffres et ponctuation, comme dans un fichier BRF.
 
 4
-00:00:18.810 --> 00:00:21.700
+00:00:24.993 --> 00:00:34.400
 La sortie est en UTF-8 simple, prête pour un afficheur ou une embosseuse. Les formats, les afficheurs et la vibration ne sont pas encore écrits.
 
 5
-00:00:22.200 --> 00:00:25.200
+00:00:34.900 --> 00:00:37.900
 Gratuit et open source — chiuta.ro
 

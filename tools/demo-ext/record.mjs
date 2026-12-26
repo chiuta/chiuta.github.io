@@ -11,11 +11,12 @@ fs.mkdirSync(outDir, { recursive: true });
 const tmp = fs.mkdtempSync('/tmp/ext-' + scen + '-'); const prof = fs.mkdtempSync('/tmp/extprof-');
 const ctx = await chromium.launchPersistentContext(prof, { executablePath: process.env.CHROMIUM_PATH || undefined, headless: false, viewport: { width: 1280, height: 720 }, args: [`--disable-extensions-except=${ext}`, `--load-extension=${ext}`, '--no-sandbox'] });
 const page = ctx.pages()[0] || await ctx.newPage();
+const root = path.dirname(new URL(import.meta.url).pathname); if (S.setup) await S.setup(page, { sleep, root }); // pregătire în afara filmării
 const frames = []; let rec = true; const t0 = Date.now(); const T = () => (Date.now() - t0) / 1000;
 const loop = (async () => { let i = 0; while (rec) { const f = path.join(tmp, 'f' + String(i++).padStart(5, '0') + '.jpg'); const t = T(); try { await page.screenshot({ path: f, type: 'jpeg', quality: 70 }); frames.push({ f, t }); } catch {} await sleep(40); } })();
 await sleep(500);
 const marks = [];
-await S.run(page, { sleep, mark: () => marks.push(T()), root: path.dirname(new URL(import.meta.url).pathname) });
+await S.run(page, { sleep, mark: () => marks.push(T()), root });
 await sleep(1500); marks.push(T());
 const total = T(); rec = false; await loop; await ctx.close();
 const list = frames.map((x, i) => `file '${x.f}'\nduration ${((i + 1 < frames.length ? frames[i + 1].t : total) - x.t).toFixed(3)}`).join('\n') + `\nfile '${frames[frames.length - 1].f}'\n`;

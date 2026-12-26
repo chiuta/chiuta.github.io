@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.800
-W budowie: sądowe przechwytywanie stron internetowych do WARC/WACZ z hashami, podpisami i zaufanymi znacznikami czasu, weryfikowalne offline.
+00:00:00.300 --> 00:00:08.263
+W budowie: dowodowe przechwytywanie stron internetowych do WARC/WACZ z hashami, podpisami i zaufanymi znacznikami czasu, weryfikowalne offline.
 
 2
-00:00:07.300 --> 00:00:10.920
+00:00:08.763 --> 00:00:15.890
 Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Mały plik HTML zastępuje przechwyconą stronę.
 
 3
-00:00:11.420 --> 00:00:15.469
+00:00:16.390 --> 00:00:22.995
 Polecenie sha256 wypisuje skrót (hash) pliku: to pierwsza cegiełka weryfikowalnego przechwycenia.
 
 4
-00:00:15.969 --> 00:00:20.400
+00:00:23.495 --> 00:00:33.600
 Narzędzie systemowe daje ten sam skrót; brakujący plik daje błąd. WARC/WACZ, podpisy i znaczniki czasu nie są jeszcze napisane.
 
 5
-00:00:20.900 --> 00:00:23.900
+00:00:34.100 --> 00:00:37.100
 Darmowe i open source — chiuta.ro

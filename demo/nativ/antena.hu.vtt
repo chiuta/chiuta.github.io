@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.069
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A dipole parancs megadja a félhullámú dipól hosszát egy MHz-ben megadott frekvenciához.
+
+00:00:15.054 --> 00:00:23.012
+A gw parancs egy NEC-2 GW kártyát értelmez: a huzal hossza és a szegmens hossza.
+
+00:00:26.786 --> 00:00:34.881
+A hibás kártyát egyértelmű hibaüzenettel utasítja el; a momentummódszeres megoldó még nem készült el.

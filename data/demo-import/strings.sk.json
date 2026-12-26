@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "„Ďalší motív“ prepína farebné schémy: biela na čiernej, žltá na čiernej, čierna na bielej; stránka sa zmení hneď.",
-   "A+ a A− zväčšujú a zmenšujú text; karta Text pridáva písma, medzery a pomôcku na čítanie.",
-   "Čítanie nahlas používa hlasy nainštalované v prehliadači; na karte Čítanie je pravítko a maska.",
-   "Karta Nástroje skontroluje stránku podľa WCAG a vypíše, čo treba opraviť.",
-   "Profily združujú nastavenia pre slabozrakosť, dyslexiu alebo farbosleposť. Žiadna telemetria, žiadna sieť, žiadny účet."
+   "„Next theme“ prepína farebné schémy: biela na čiernej, žltá na čiernej, čierna na bielej; stránka sa zmení hneď.",
+   "A+ a A− zväčšujú a zmenšujú text; karta Text pridáva písma a medzery.",
+   "Čítanie nahlas používa hlasy nainštalované v prehliadači; na karte Reading je pravítko a maska.",
+   "Karta Tools skontroluje stránku podľa WCAG a vypíše, čo treba opraviť.",
+   "Profiles (profily) združujú nastavenia pre slabozrakosť, dyslexiu alebo farbosleposť. Žiadna telemetria, sieť ani účet."
   ],
   "LUSTRUM": [
-   "Skutočné zábery z emulátora Android s ukážkovými súbormi. Skenovanie: úložisko podľa typu, nepotrebné súbory a stav zariadenia.",
+   "Skutočné zábery z emulátora Android s ukážkovými súbormi. Scan (skenovanie): úložisko podľa typu, nepotrebné súbory a stav zariadenia.",
    "Duplikáty: rovnaké súbory, podobné fotky a podobné videá, zoskupené na kontrolu.",
-   "Prechádzanie: fotky jedna po druhej, od najstaršej; nič sa nevymaže, kým to na konci nepotvrdíte.",
-   "Plán: pravidelné upratovanie v čase, ktorý si zvolíte. Bez povolenia INTERNET, takže z telefónu nemôže nič odísť."
+   "Swipe (prechádzanie): fotky jedna po druhej, od najstaršej; nič sa nevymaže, kým to na konci nepotvrdíte.",
+   "Schedule (plán): pravidelné upratovanie v čase, ktorý si zvolíte. Bez povolenia INTERNET, takže z telefónu nemôže nič odísť."
   ],
   "CUPLAJ": [
    "Ilustrácie obrazoviek aplikácie, nie zábery z telefónu. Spoločná linka: niekoľko telefónov zdieľa jednu linku ako pri pevných telefónoch v 80. rokoch; riadiaci telefón môže vstúpiť do hovoru.",
@@ -32,7 +32,7 @@
   "ASTROLABIU": [
    "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz jd prevedie kalendárny dátum na juliánsky dátum; J2000.0 je 2451545.0.",
    "Funguje akýkoľvek dátum, aj s desatinnými dňami: dnešok alebo štart Voyageru 1.",
-   "V okolí reformy z roku 1582 sa kalendár mení, takže 15. október nasleduje hneď po 4. októbri. Zatmenia, východy a západy zatiaľ nie sú napísané."
+   "V okolí reformy z roku 1582 sa kalendár mení, takže 15. október nasleduje hneď po 4. októbri. Výpočet zatmení, východov a západov zatiaľ nie je napísaný."
   ],
   "ECOGRAMA": [
    "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz selftest vytvorí sínusoidu s oknom a nájde v spektre jej vrchol.",
@@ -42,22 +42,22 @@
   "MARTOR": [
    "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Malý súbor HTML tu zastupuje zachytenú stránku.",
    "Príkaz sha256 vypíše hash súboru: prvý stavebný kameň overiteľného zachytenia.",
-   "Systémový nástroj dá rovnaký hash; chýbajúci súbor vyvolá chybu. WARC/WACZ, podpisy a časové pečiatky zatiaľ nie sú napísané."
+   "Systémový nástroj dá rovnaký hash; chýbajúci súbor vyvolá chybu. WARC/WACZ, podpisy a časové pečiatky zatiaľ nie sú implementované."
   ],
   "NEAMURI": [
    "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Cesta z krokov (rodič, dieťa, súrodenec, manžel) sa zmení na príbuzenský výraz, tu v rumunčine a angličtine.",
    "Rodič, súrodenec, dieťa: sesternica, v ženskom tvare.",
-   "Fungujú aj zošvagrení príbuzní a zatiaľ nepokrytá cesta to oznámi. Vstup GEDCOM a ďalšie jazyky zatiaľ nie sú napísané."
+   "Fungujú aj vzťahy cez manželstvo a pri zatiaľ nepokrytej ceste to nástroj oznámi. Vstup GEDCOM a ďalšie jazyky zatiaľ chýbajú."
   ],
   "TACTIL": [
    "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz brf prevedie Braillovo písmo v ASCII (BRF) na Braillove znaky Unicode.",
    "Písmená, číslice a interpunkcia ako v súbore BRF.",
-   "Výstupom je obyčajné UTF-8, pripravené pre displej alebo braillovskú tlačiareň. Formáty, displeje a vibrácie zatiaľ nie sú napísané."
+   "Výstupom je obyčajné UTF-8, pripravené pre displej alebo braillovskú tlačiareň. Podpora formátov, displejov a vibrácií zatiaľ nie je napísaná."
   ],
   "EXIF-CURAT": [
    "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz scan vypíše segmenty metadát v súbore JPEG: tu blok Exif s veľkosťou 228 bajtov.",
    "Príkaz strip zapíše kópiu bez nich; súbor sa zmenší.",
-   "V kópii nezostali žiadne segmenty metadát. Ďalšie formáty, XMP a úplný audit zatiaľ nie sú napísané."
+   "V kópii nezostali žiadne segmenty metadát. Ďalšie formáty, XMP a úplný audit zatiaľ chýbajú."
   ],
   "ecou-spectral-rs": [
    "Zatiaľ celý program: šumová brána použitá na jeden rámec s tromi hodnotami; načítanie súboru WAV a STFT sú označené ako „good first issue“.",

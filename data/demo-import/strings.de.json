@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "„Nächstes Design“ wechselt durch die Farbschemata: Weiß auf Schwarz, Gelb auf Schwarz, Schwarz auf Weiß; die Seite ändert sich sofort.",
-   "A+ und A− skalieren den Text; der Tab „Text“ ergänzt Schriftarten, Abstände und eine Lesehilfe.",
-   "„Vorlesen“ nutzt die im Browser installierten Stimmen; der Tab „Lesen“ bietet ein Lineal und eine Maske.",
-   "Der Tab „Werkzeuge“ prüft die Seite nach WCAG und listet auf, was zu beheben ist.",
-   "Profile bündeln Einstellungen für Sehschwäche, Legasthenie oder Farbenblindheit. Keine Telemetrie, kein Netzwerk, kein Konto."
+   "„Next theme“ (nächstes Design) wechselt durch die Farbschemata: Weiß auf Schwarz, Gelb auf Schwarz, Schwarz auf Weiß; die Seite ändert sich sofort.",
+   "A+ und A− skalieren den Text; der Tab „Text“ ergänzt Schriftarten und Abstände.",
+   "„Read aloud“ (Vorlesen) nutzt die im Browser installierten Stimmen; der Tab „Reading“ (Lesen) bietet ein Lineal und eine Maske.",
+   "Der Tab „Tools“ (Werkzeuge) prüft die Seite nach WCAG und listet auf, was zu beheben ist.",
+   "„Profiles“ (Profile) bündeln Einstellungen für Sehschwäche, Legasthenie oder Farbenblindheit. Keine Telemetrie, kein Netzwerk, kein Konto."
   ],
   "LUSTRUM": [
    "Echte Aufnahmen aus einem Android-Emulator mit Beispieldateien. Scan: Speicher nach Typ, unnötige Dateien und Gerätestatus.",
-   "Duplikate: identische Dateien, ähnliche Fotos und ähnliche Videos, zur Prüfung gruppiert.",
-   "Wischen: Fotos einzeln, die ältesten zuerst; nichts wird gelöscht, bevor Sie am Ende bestätigen.",
-   "Zeitplan: regelmäßige Bereinigung zur gewählten Zeit. Keine INTERNET-Berechtigung, daher kann nichts das Telefon verlassen."
+   "Duplicates (Duplikate): identische Dateien, ähnliche Fotos und ähnliche Videos, zur Prüfung gruppiert.",
+   "Swipe (Wischen): Fotos einzeln, die ältesten zuerst; nichts wird gelöscht, bevor Sie am Ende bestätigen.",
+   "Schedule (Zeitplan): regelmäßige Bereinigung zur gewählten Zeit. Keine INTERNET-Berechtigung, daher kann nichts das Telefon verlassen."
   ],
   "CUPLAJ": [
    "Illustrationen der App-Bildschirme, keine Aufnahmen von einem Telefon. Die gemeinsame Leitung: Mehrere Telefone teilen sich eine Leitung, wie bei den Festnetztelefonen der 1980er; das Steuertelefon kann sich einschalten.",
@@ -46,7 +46,7 @@
   ],
   "NEAMURI": [
    "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Ein Pfad aus Schritten (Elternteil, Kind, Geschwister, Ehepartner) wird zur Verwandtschaftsbezeichnung, hier auf Rumänisch und Englisch.",
-   "Elternteil, Geschwister, Kind: ein Cousin, in der weiblichen Form.",
+   "Elternteil, Geschwister, Kind: eine Cousine, also die weibliche Form.",
    "Angeheiratete funktionieren auch, und ein noch nicht abgedeckter Pfad wird gemeldet. GEDCOM-Import und weitere Sprachen sind noch nicht geschrieben."
   ],
   "TACTIL": [
@@ -67,11 +67,11 @@
  },
  "extra": {
   "STRAJA": [
-   "Listet Apps mit Zugriff auf Benachrichtigungen, Bedienungshilfen-Diensten, Assistentenrolle und Medien-/SMS-Berechtigungen, mit Risikowert pro App und für das ganze Handy.",
+   "Listet Apps mit Benachrichtigungszugriff, Bedienungshilfen-Diensten, Assistentenrolle und Medien-/SMS-Berechtigungen auf, mit Risikowert pro App und für das ganze Handy.",
    "Eine regelmäßige Prüfung vergleicht das Handy mit einer Referenz und meldet jeden neuen Zugriff. Nichts verlässt das Handy.",
-   "Öffnet genau die Systemeinstellung, in der Sie einen Zugriff entziehen; ändert nie etwas heimlich.",
-   "Geben Sie Zugriff für eine Aufgabe und erhalten Sie nach 15 Minuten, 1 Stunde, 4 Stunden oder einem Tag eine Erinnerung zum Entziehen.",
-   "Eine Checkliste mit 12 Punkten aus dem Artikel, wöchentliche Erinnerung, Signal-Bildschirmschutz und eine Nachricht für Ihre Kontakte."
+   "Öffnet genau die Systemeinstellung, in der du einen Zugriff entziehst; ändert nie etwas heimlich.",
+   "Gib Zugriff für eine Aufgabe und erhalte nach 15 Minuten, 1 Stunde, 4 Stunden oder einem Tag eine Erinnerung zum Entziehen.",
+   "Eine Checkliste mit 12 Punkten aus dem Artikel, wöchentliche Erinnerung, Signal-Bildschirmschutz und eine Nachricht für deine Kontakte."
   ],
   "CADENTA": [
    "Melodien im Verhältnis 1:1 · 1:6 · 1:12, mit optionalen „wohltuenden“ Frequenzen."

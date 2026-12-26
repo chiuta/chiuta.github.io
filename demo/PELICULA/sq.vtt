@@ -1,30 +1,30 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.300
+00:00:00.300 --> 00:00:07.000
 Regjistrues ekrani që pret pauzat, mbulon të dhënat e ndjeshme, zmadhon në çdo klikim dhe shkruan udhëzues hap pas hapi nga ajo që regjistrove, gjithçka lokalisht.
 
 2
-00:00:06.800 --> 00:00:09.900
+00:00:07.500 --> 00:00:10.600
 Shigjeta, turbullim dhe reflektor; klikimet dhe shkurtoret shfaqen në klip.
 
 3
-00:00:10.400 --> 00:00:13.500
+00:00:11.100 --> 00:00:14.200
 Një link drejt kompjuterit tënd, me fjalëkalim dhe datë skadimi.
 
 4
-00:00:14.000 --> 00:00:17.100
+00:00:14.700 --> 00:00:17.800
 Shikuesit ndjekin në shfletues. Ti sheh kush ka parë; asgjë nuk del nga kompjuteri yt.
 
 5
-00:00:17.600 --> 00:00:21.300
+00:00:18.300 --> 00:00:22.000
 Skeda Regjistrim e PELICULA-s
 
 6
-00:00:21.800 --> 00:00:25.500
+00:00:22.500 --> 00:00:26.200
 Skeda Cilësime e PELICULA-s
 
 7
-00:00:26.000 --> 00:00:30.800
+00:00:26.700 --> 00:00:29.600
 PELICULA është një regjistrues ekrani i shkruar në Rust me ndarje të vetëstrehuar: pa llogari, pa re kompjuterike dhe pa gjurmim.
 

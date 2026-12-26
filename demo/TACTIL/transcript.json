@@ -51,12 +51,12 @@
  "hu": [
   "Készülő projekt: tapintható kimeneti réteg: braille formátumok (BRF, Unicode), kijelzők, nyomtatók és érintőképernyő-rezgés.",
   "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A brf parancs az ASCII Braille-t (BRF) Unicode Braille-cellákká alakítja.",
-  "Betűk, számjegyek és írásjelek, ahogy egy BRF-fájlban.",
+  "Betűk, számjegyek és írásjelek, mint egy BRF-fájlban.",
   "A kimenet egyszerű UTF-8, amely kijelzőre vagy Braille-nyomtatóra küldhető. A formátumok, a kijelzők és a rezgés még nem készültek el.",
   "Ingyenes és nyílt forráskódú — chiuta.ro"
  ],
  "bg": [
-  "В разработка: слой за осезаем изход: формати на Брайл (BRF, Unicode), дисплеи, релефни принтери и вибрация на сензорния екран.",
+  "В разработка: слой за осезаем изход: брайлови формати (BRF, Unicode), дисплеи, брайлови принтери и вибрация на сензорния екран.",
   "Пре-алфа скелет: засега съществува само това, което виждате тук. Командата brf превръща ASCII брайл (BRF) в Unicode брайлови клетки.",
   "Букви, цифри и пунктуация, както в BRF файл.",
   "Изходът е обикновен UTF-8, готов за брайлов дисплей или брайлов принтер. Форматите, дисплеите и вибрацията още не са написани.",
@@ -77,35 +77,35 @@
   "Zdarma a open source — chiuta.ro"
  ],
  "el": [
-  "Υπό ανάπτυξη: επίπεδο απτικής εξόδου: μορφές Μπράιγ (BRF, Unicode), οθόνες, εκτυπωτές ανάγλυφων και δόνηση οθόνης αφής.",
+  "Υπό ανάπτυξη: επίπεδο απτικής εξόδου: μορφές braille (BRF, Unicode), οθόνες, εκτυπωτές braille και δόνηση οθόνης αφής.",
   "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Η εντολή brf μετατρέπει το ASCII braille (BRF) σε κελιά braille Unicode.",
   "Γράμματα, ψηφία και στίξη, όπως σε ένα αρχείο BRF.",
   "Η έξοδος είναι απλό UTF-8, έτοιμη για οθόνη braille ή εκτυπωτή braille. Μορφές, οθόνες και δόνηση δεν έχουν γραφτεί ακόμη.",
   "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
  ],
  "eo": [
-  "Laboro en progreso: tuŝebla eliga tavolo: brajlaj formatoj (BRF, Unicode), ekranoj, embosiloj kaj vibro de tuŝekrano.",
+  "Laboro en progreso: tuŝebla eliga tavolo: brajlaj formatoj (BRF, Unicode), ekranoj, reliefpresiloj kaj vibro de tuŝekrano.",
   "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando brf konvertas ASCII-brajlon (BRF) al Unikodaj brajlaj ĉeloj.",
   "Literoj, ciferoj kaj interpunkcio, kiel en BRF-dosiero.",
   "La eligo estas simpla UTF-8, preta por brajla ekrano aŭ reliefpresilo. Formatoj, ekranoj kaj vibrado ankoraŭ ne estas verkitaj.",
   "Libera kaj malfermitkoda — chiuta.ro"
  ],
  "hr": [
-  "U izradi: sloj taktilnog izlaza: formati Brailleova pisma (BRF, Unicode), zasloni, pisači u reljefu i vibracija dodirnog zaslona.",
+  "U izradi: sloj taktilnog izlaza: brajični formati (BRF, Unicode), brajični redci, brajični pisači i vibracija dodirnog zaslona.",
   "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba brf pretvara ASCII brajicu (BRF) u Unicode brajične ćelije.",
   "Slova, znamenke i interpunkcija, kao u datoteci BRF.",
-  "Izlaz je običan UTF-8, spreman za brajični redak ili brajični pisač. Formati, zasloni i vibracija još nisu napisani.",
+  "Izlaz je običan UTF-8, spreman za brajični redak ili brajični pisač. Formati, brajični redci i vibracija još nisu napisani.",
   "Besplatno i otvorenog koda — chiuta.ro"
  ],
  "hy": [
-  "Մշակման մեջ է․ շոշափելի ելքի շերտ․ Բրայլի ձևաչափեր (BRF, Unicode), էկրաններ, ռելիեֆային տպիչներ և հպումային էկրանի թրթռում։ Առայժմ միայն նախա-ալֆա կմախք։",
+  "Մշակման մեջ է․ շոշափելի ելքի շերտ․ Բրայլի ձևաչափեր (BRF, Unicode), էկրաններ, ռելիեֆային տպիչներ և հպազգայուն էկրանի թրթռում։",
   "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ brf հրամանը ASCII բրայլը (BRF) վերածում է Unicode բրայլյան վանդակների։",
   "Տառեր, թվանշաններ և կետադրական նշաններ, ինչպես BRF ֆայլում։",
   "Ելքը սովորական UTF-8 է՝ պատրաստ բրայլյան էկրանի կամ տպիչի համար։ Ձևաչափերը, էկրանները և թրթռոցը դեռ գրված չեն։",
   "Անվճար և բաց կոդով — chiuta.ro"
  ],
  "ja": [
-  "開発中：触覚出力レイヤーです。点字形式（BRF、Unicode）、点字ディスプレイ、点字プリンター、タッチ画面の振動を扱います。現時点ではプレアルファの骨組みのみです。",
+  "開発中：触覚出力レイヤーです。点字形式（BRF、Unicode）、点字ディスプレイ、点字プリンター、タッチ画面の振動を扱います。",
   "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。brf コマンドは、ASCII 点字（BRF）を Unicode の点字セルに変換します。",
   "BRF ファイルと同じように、文字、数字、記号を扱います。",
   "出力はプレーンな UTF-8 で、点字ディスプレイや点字プリンターにそのまま使えます。各種形式、ディスプレイ対応、振動はまだ実装されていません。",
@@ -126,21 +126,21 @@
   "Liberum et apertum — chiuta.ro"
  ],
  "mk": [
-  "Во изработка: слој за тактилен излез: формати на Брајово писмо (BRF, Unicode), екрани, печатачи во релјеф и вибрација на екранот на допир.",
+  "Во изработка: слој за тактилен излез: формати на Брајово писмо (BRF, Unicode), брајови дисплеи и печатачи и вибрација на екранот на допир.",
   "Пре-алфа скелет: засега постои само она што го гледате овде. Командата brf претвора ASCII брајово писмо (BRF) во Unicode брајови ќелии.",
   "Букви, цифри и интерпункција, како во BRF датотека.",
   "Излезот е обичен UTF-8, подготвен за брајов дисплеј или брајов печатач. Форматите, дисплеите и вибрациите сè уште не се напишани.",
   "Бесплатно и со отворен код — chiuta.ro"
  ],
  "pl": [
-  "W budowie: warstwa wyjścia dotykowego: formaty Braille'a (BRF, Unicode), wyświetlacze, drukarki reliefowe i wibracje ekranu dotykowego.",
-  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie brf zamienia brajla ASCII (BRF) na komórki brajlowskie Unicode.",
+  "W budowie: warstwa wyjścia dotykowego: formaty brajlowskie (BRF, Unicode), monitory, drukarki brajlowskie i wibracje ekranu dotykowego.",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie brf zamienia brajl ASCII (BRF) na komórki brajlowskie Unicode.",
   "Litery, cyfry i interpunkcja, jak w pliku BRF.",
   "Wynik to zwykły UTF-8, gotowy na monitor brajlowski lub drukarkę brajlowską. Formaty, monitory i wibracje nie są jeszcze napisane.",
   "Darmowe i open source — chiuta.ro"
  ],
  "rmy": [
-  "Buči ande bući: jek tactilo kotor e ankhipaskoro: braille formaturi (BRF, Unicode), displeji, embosseri thaj vibracia pe touchscreen.",
+  "Buči ande buči: jek tactilo kotor e ankhipaskoro: braille formaturi (BRF, Unicode), displeji, embosseri thaj vibracia pe touchscreen.",
   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda brf paruvel ASCII braille (BRF) ande Unicode braille celule.",
   "Litere, cifre thaj punktuacia, sar ande jek BRF file.",
   "O rezultato si sasto UTF-8, gata vaš jek braille ekrano vaj braille imprimanta. E formatura, e ekranura thaj e vibracia inke naj ramome.",
@@ -150,33 +150,33 @@
   "В разработке: слой тактильного вывода: форматы Брайля (BRF, Unicode), дисплеи, рельефные принтеры и вибрация сенсорного экрана.",
   "Преальфа-каркас: пока существует только то, что вы здесь видите. Команда brf преобразует ASCII-брайль (BRF) в брайлевские ячейки Unicode.",
   "Буквы, цифры и знаки препинания, как в файле BRF.",
-  "На выходе обычный UTF-8, готовый для дисплея или брайлевского принтера. Форматы, дисплеи и вибрация ещё не написаны.",
+  "На выходе обычный UTF-8, готовый для дисплея или брайлевского принтера. Поддержка форматов, дисплеев и вибрации ещё не реализована.",
   "Бесплатно и с открытым кодом — chiuta.ro"
  ],
  "rue": [
-  "Робота ся проваджать: шар дотыковых выходів: формат Браля (BRF, Unicode), дісплеї, ембосеры і вібрація сенсорного екрана.",
+  "Робота ся проваджать: шар дотыковых выходів: форматы брайлю (BRF, Unicode), дісплеї, ембосеры і вібрація сенсорного екрана.",
   "Пре-алфа скелет: покы што є лем тото, што ту видите. Команда brf перемінить ASCII брайль (BRF) на брайлёвскы клїткы Unicode.",
   "Буквы, чісла і інтерпункція, як у файлї BRF.",
   "Выступ є чістый UTF-8, приправленый про дісплей або брайлёвску друкарню. Форматы, дісплеї і вібрація іщі не суть написаны.",
   "Беспланно і з отвореным кодом — chiuta.ro"
  ],
  "sk": [
-  "Vo vývoji: vrstva hmatového výstupu: formáty Braillovho písma (BRF, Unicode), displeje, reliéfne tlačiarne a vibrácie dotykovej obrazovky.",
+  "Vo vývoji: vrstva hmatového výstupu: formáty Braillovho písma (BRF, Unicode), displeje, braillovské tlačiarne a vibrácie dotykovej obrazovky.",
   "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz brf prevedie Braillovo písmo v ASCII (BRF) na Braillove znaky Unicode.",
   "Písmená, číslice a interpunkcia ako v súbore BRF.",
-  "Výstupom je obyčajné UTF-8, pripravené pre displej alebo braillovskú tlačiareň. Formáty, displeje a vibrácie zatiaľ nie sú napísané.",
+  "Výstupom je obyčajné UTF-8, pripravené pre displej alebo braillovskú tlačiareň. Podpora formátov, displejov a vibrácií zatiaľ nie je napísaná.",
   "Zadarmo a open source — chiuta.ro"
  ],
  "sq": [
-  "Në zhvillim: shtresë dalje me prekje: formate Braile (BRF, Unicode), ekrane, printerë me reliev dhe dridhje e ekranit me prekje.",
+  "Në zhvillim: shtresë daljeje prekëse: formate braile (BRF, Unicode), ekrane, printerë me reliev dhe dridhje e ekranit me prekje.",
   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda brf e shndërron brailin ASCII (BRF) në qeliza braile Unicode.",
   "Shkronja, shifra dhe shenja pikësimi, si në një skedar BRF.",
   "Rezultati është UTF-8 i thjeshtë, gati për një ekran braile ose një printer braile. Formatet, ekranet dhe dridhja nuk janë shkruar ende.",
   "Falas dhe me kod të hapur — chiuta.ro"
  ],
  "sr": [
-  "У изради: слој тактилног излаза: Брајеви формати (BRF, Unicode), дисплеји, штампачи у рељефу и вибрација екрана на додир.",
-  "Пре-алфа костур: засад постоји само оно што овде видите. Команда brf претвара ASCII брајицу (BRF) у Unicode брајеве ћелије.",
+  "У изради: слој тактилног излаза: брајеви формати (BRF, Unicode), дисплеји, штампачи у рељефу и вибрација екрана на додир.",
+  "Преалфа костур: засад постоји само оно што овде видите. Команда brf претвара ASCII брајицу (BRF) у Unicode брајеве ћелије.",
   "Слова, цифре и интерпункција, као у BRF датотеци.",
   "Излаз је обичан UTF-8, спреман за брајев дисплеј или брајев штампач. Формати, дисплеји и вибрација још нису написани.",
   "Бесплатно и отвореног кода — chiuta.ro"
@@ -196,14 +196,14 @@
   "Вільний і відкритий код — chiuta.ro"
  ],
  "yi": [
-  "אין אַנטוויקלונג: שיכט פֿאַר טאַקטילער אויסגאַבע: בריִיל־פֿאָרמאַטן (BRF, Unicode), עקראַנען, רעליעף־דרוקערס און טאַטש־עקראַן־וויבראַציע.",
+  "אין אַנטוויקלונג: שיכט פֿאַר טאַקטילער אויסגאַבע: בריִל־פֿאָרמאַטן (BRF, Unicode), דיספּלייען, רעליעף־דרוקערס און טאַטש־עקראַן־וויבראַציע.",
   "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל brf פֿאַרוואַנדלט ASCII־בריִל (BRF) אין Unicode־בריִל־צעלן.",
   "אותיות, ציפֿערן און פּונקטואַציע, ווי אין אַ BRF־טעקע.",
   "דער אַרויסגאָב איז פּשוטער UTF-8, גרייט פֿאַר אַ בריִל־דיספּליי אָדער אַ רעליעף־דרוקער. פֿאָרמאַטן, דיספּלייען און ווײַבראַציע זענען נאָך נישט געשריבן.",
   "פֿרײַ און אָפֿן — chiuta.ro"
  ],
  "zh": [
-  "开发中：触觉输出层：盲文格式（BRF、Unicode）、点显器、盲文刻印机和触摸屏振动。目前只是 pre-alpha 框架。",
+  "开发中：触觉输出层：盲文格式（BRF、Unicode）、点显器、盲文刻印机和触摸屏振动。",
   "Pre-alpha 骨架版：目前只有这里展示的内容。brf 命令把 ASCII 盲文（BRF）转换为 Unicode 盲文点符。",
   "字母、数字和标点，与 BRF 文件中一致。",
   "输出为纯 UTF-8 文本，可直接用于盲文点显器或盲文打印机。文件格式、点显器支持和振动功能尚未编写。",

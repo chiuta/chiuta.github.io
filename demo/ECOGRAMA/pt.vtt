@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.989
+00:00:00.300 --> 00:00:07.305
 Projeto em curso: um editor de espectrogramas e restauro de áudio: seleciona no espectrograma, repara, exporta.
 
 2
-00:00:07.489 --> 00:00:11.548
+00:00:07.805 --> 00:00:17.208
 Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando selftest constrói uma sinusoide com janela e encontra o seu pico no espetro.
 
 3
-00:00:12.048 --> 00:00:18.796
+00:00:17.708 --> 00:00:24.317
 Outros tamanhos e frequências: o pico surge onde se espera.
 
 4
-00:00:19.296 --> 00:00:21.300
+00:00:24.817 --> 00:00:32.700
 Um sinal vazio é recusado. O editor de espetrogramas e as ferramentas de reparação ainda não estão escritos.
 
 5
-00:00:21.800 --> 00:00:24.800
+00:00:33.200 --> 00:00:36.200
 Grátis e de código aberto — chiuta.ro
 

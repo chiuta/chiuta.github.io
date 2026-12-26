@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:07.089
+00:00:00.300 --> 00:00:07.179
 Ve vývoji: engine nebeských událostí v čistém Rustu (časové škály, zatmění, východy a západy, kalendáře).
 
 2
-00:00:07.589 --> 00:00:11.639
+00:00:07.679 --> 00:00:16.741
 Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz jd převede kalendářní datum na juliánské datum; J2000.0 je 2451545.0.
 
 3
-00:00:12.139 --> 00:00:18.659
+00:00:17.241 --> 00:00:23.653
 Funguje jakékoli datum, i s desetinnými dny: dnešek nebo start Voyageru 1.
 
 4
-00:00:19.159 --> 00:00:23.800
+00:00:24.153 --> 00:00:34.600
 V okolí reformy z roku 1582 se kalendář mění, takže 15. října následuje hned po 4. říjnu. Zatmění, východy a západy zatím nejsou napsány.
 
 5
-00:00:24.300 --> 00:00:27.300
+00:00:35.100 --> 00:00:38.100
 Zdarma a open source — chiuta.ro

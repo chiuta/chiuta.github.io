@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz dipole udá dĺžku polvlnového dipólu pre frekvenciu v MHz.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz jd prevedie kalendárny dátum na juliánsky dátum; J2000.0 je 2451545.0.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz selftest vytvorí sínusoidu s oknom a nájde v spektre jej vrchol.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Cesta z krokov (rodič, dieťa, súrodenec, manžel) sa zmení na príbuzenský výraz, tu v rumunčine a angličtine.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz brf prevedie Braillovo písmo v ASCII (BRF) na Braillove znaky Unicode.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+Zatiaľ celý program: šumová brána použitá na jeden rámec s tromi hodnotami; načítanie súboru WAV a STFT sú označené ako „good first issue“.
+

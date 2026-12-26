@@ -269,7 +269,7 @@
  "Grant access for one task and get a reminder to take it back after 15 minutes, 1 hour, 4 hours or a day.": "Udělte přístup na jeden úkol a za 15 minut, 1 hodinu, 4 hodiny nebo den dostanete připomínku, abyste ho odebrali.",
  "A 12-item checklist from the article, a weekly review reminder, Signal screen security, and a message to send to your contacts.": "Kontrolní seznam o 12 bodech z článku, týdenní připomínka kontroly, zabezpečení obrazovky v aplikaci Signal a zpráva pro vaše kontakty.",
  "Next theme cycles the colour schemes: white on black, yellow on black, black on white; the page changes at once.": "„Další motiv“ přepíná barevná schémata: bílá na černé, žlutá na černé, černá na bílé; stránka se změní hned.",
- "A+ and A− scale the text; the Text tab adds fonts, spacing and a reading guide.": "A+ a A− zvětšují a zmenšují text; karta Text přidává písma, mezery a čtecí vodítko.",
+ "A+ and A− scale the text; the Text tab adds fonts and spacing.": "A+ a A− zvětšují a zmenšují text; karta Text přidává písma a mezery.",
  "Read aloud uses the voices installed in the browser; the Reading tab has a ruler and a mask.": "Čtení nahlas používá hlasy nainstalované v prohlížeči; na kartě Čtení je pravítko a maska.",
  "The Tools tab checks the page against WCAG and lists what to fix.": "Karta Nástroje zkontroluje stránku podle WCAG a vypíše, co opravit.",
  "Profiles bundle settings for low vision, dyslexia or colour blindness. No telemetry, no network, no account.": "Profily sdružují nastavení pro slabozrakost, dyslexii nebo barvoslepost. Žádná telemetrie, žádná síť, žádný účet.",
@@ -307,5 +307,7 @@
  "The copy has no metadata segments left. Other formats, XMP and a full audit are not written yet.": "V kopii nezůstaly žádné segmenty metadat. Další formáty, XMP a úplný audit zatím nejsou napsány.",
  "The whole program so far: a noise gate applied to one frame of three values; loading a WAV file and the STFT are marked as good first issues.": "Zatím celý program: šumová brána použitá na jeden rámec se třemi hodnotami; načítání souboru WAV a STFT jsou označeny jako „good first issue“.",
  "Running it: the values below the threshold are silenced.": "Po spuštění se hodnoty pod prahem ztiší.",
- "The plugin format is a small JSON description; contributions are welcome.": "Formát pluginu je malý popis v JSON; příspěvky jsou vítány."
+ "The plugin format is a small JSON description; contributions are welcome.": "Formát pluginu je malý popis v JSON; příspěvky jsou vítány.",
+ "Try it yourself.": "Vyzkoušejte si to sami.",
+ "The app measures your computer and recommends a model for it.": "Aplikace změří váš počítač a doporučí pro něj model."
 }

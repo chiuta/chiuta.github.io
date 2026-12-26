@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.800
-Vo vývoji: súdne zachytávanie webu do WARC/WACZ s hashmi, podpismi a dôveryhodnými časovými pečiatkami, overiteľné offline.
+00:00:00.300 --> 00:00:08.263
+Vo vývoji: forenzné zachytávanie webu do WARC/WACZ s hashmi, podpismi a dôveryhodnými časovými pečiatkami, overiteľné offline.
 
 2
-00:00:07.300 --> 00:00:10.920
+00:00:08.763 --> 00:00:15.890
 Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Malý súbor HTML tu zastupuje zachytenú stránku.
 
 3
-00:00:11.420 --> 00:00:15.469
+00:00:16.390 --> 00:00:22.995
 Príkaz sha256 vypíše hash súboru: prvý stavebný kameň overiteľného zachytenia.
 
 4
-00:00:15.969 --> 00:00:20.400
-Systémový nástroj dá rovnaký hash; chýbajúci súbor vyvolá chybu. WARC/WACZ, podpisy a časové pečiatky zatiaľ nie sú napísané.
+00:00:23.495 --> 00:00:33.600
+Systémový nástroj dá rovnaký hash; chýbajúci súbor vyvolá chybu. WARC/WACZ, podpisy a časové pečiatky zatiaľ nie sú implementované.
 
 5
-00:00:20.900 --> 00:00:23.900
+00:00:34.100 --> 00:00:37.100
 Zadarmo a open source — chiuta.ro

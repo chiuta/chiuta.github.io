@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.820
+00:00:00.300 --> 00:00:07.200
 Proyecto en curso: un solucionador de antenas de hilo compatible con NEC-2 (método de momentos), con interfaz en el navegador.
 
 2
-00:00:07.320 --> 00:00:13.226
+00:00:07.700 --> 00:00:16.684
 Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando dipole da la longitud del dipolo de media onda para una frecuencia en MHz.
 
 3
-00:00:13.726 --> 00:00:18.942
+00:00:17.184 --> 00:00:22.306
 El comando gw lee una tarjeta GW de NEC-2: longitud del hilo y del segmento.
 
 4
-00:00:19.442 --> 00:00:22.600
+00:00:22.806 --> 00:00:31.000
 Una tarjeta errónea se rechaza con un error claro; el solucionador por el método de los momentos aún no está escrito.
 
 5
-00:00:23.100 --> 00:00:26.100
+00:00:31.500 --> 00:00:34.500
 Gratis y de código abierto — chiuta.ro
 

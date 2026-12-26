@@ -1,17 +1,17 @@
 {
  "cues": {
   "Claritas": [
-   "„Sljedeća tema” izmjenjuje sheme boja: bijelo na crnom, žuto na crnom, crno na bijelom; stranica se odmah mijenja.",
-   "A+ i A− povećavaju i smanjuju tekst; kartica Tekst dodaje fontove, razmake i vodič za čitanje.",
-   "Čitanje naglas koristi glasove instalirane u pregledniku; na kartici Čitanje nalaze se ravnalo i maska.",
-   "Kartica Alati provjerava stranicu prema WCAG-u i navodi što treba popraviti.",
-   "Profili objedinjuju postavke za slabovidnost, disleksiju ili daltonizam. Bez telemetrije, bez mreže, bez računa."
+   "„Next theme” izmjenjuje sheme boja: bijelo na crnom, žuto na crnom, crno na bijelom; stranica se odmah mijenja.",
+   "A+ i A− povećavaju i smanjuju tekst; kartica Text dodaje fontove i razmake.",
+   "Read aloud (čitanje naglas) koristi glasove iz preglednika; na kartici Reading su ravnalo i maska.",
+   "Kartica Tools provjerava stranicu prema WCAG-u i navodi što treba popraviti.",
+   "Profiles (profili) objedinjuju postavke za slabovidnost, disleksiju ili daltonizam. Bez telemetrije, bez mreže, bez računa."
   ],
   "LUSTRUM": [
-   "Stvarne snimke iz emulatora za Android s oglednim datotekama. Skeniranje: pohrana po vrstama, nepotrebne datoteke i stanje uređaja.",
+   "Stvarne snimke iz emulatora za Android s oglednim datotekama. Scan: pohrana po vrstama, nepotrebne datoteke i stanje uređaja.",
    "Duplikati: identične datoteke, slične fotografije i slični videozapisi, grupirani za pregled.",
-   "Listanje: fotografije jedna po jedna, od najstarije; ništa se ne briše dok na kraju ne potvrdite.",
-   "Raspored: redovito čišćenje u vrijeme koje odaberete. Nema dopuštenja INTERNET, pa ništa ne može napustiti telefon."
+   "Swipe (listanje): fotografije jedna po jedna, od najstarije; ništa se ne briše dok na kraju ne potvrdite.",
+   "Schedule (raspored): redovito čišćenje u vrijeme koje odaberete. Nema dopuštenja INTERNET, pa ništa ne može napustiti telefon."
   ],
   "CUPLAJ": [
    "Ilustracije zaslona aplikacije, ne snimke s telefona. Zajednička linija: više telefona dijeli jednu liniju, kao na fiksnim telefonima iz 1980-ih; upravljački telefon može se uključiti.",
@@ -45,14 +45,14 @@
    "Sistemski alat daje isti hash; datoteka koja nedostaje daje pogrešku. WARC/WACZ, potpisi i vremenski žigovi još nisu napisani."
   ],
   "NEAMURI": [
-   "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Put od koraka (roditelj, dijete, brat ili sestra, supružnik) postaje naziv srodstva, ovdje na rumunjskom i engleskom.",
+   "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Niz koraka (roditelj, dijete, brat ili sestra, supružnik) postaje naziv srodstva, ovdje na rumunjskom i engleskom.",
    "Roditelj, brat ili sestra, dijete: sestrična, u ženskom obliku.",
    "Rade i srodstva po tazbini, a put koji još nije pokriven to i javi. Unos GEDCOM i više jezika još nisu napisani."
   ],
   "TACTIL": [
    "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba brf pretvara ASCII brajicu (BRF) u Unicode brajične ćelije.",
    "Slova, znamenke i interpunkcija, kao u datoteci BRF.",
-   "Izlaz je običan UTF-8, spreman za brajični redak ili brajični pisač. Formati, zasloni i vibracija još nisu napisani."
+   "Izlaz je običan UTF-8, spreman za brajični redak ili brajični pisač. Formati, brajični redci i vibracija još nisu napisani."
   ],
   "EXIF-CURAT": [
    "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba scan navodi segmente metapodataka u JPEG datoteci: ovdje blok Exif od 228 bajtova.",

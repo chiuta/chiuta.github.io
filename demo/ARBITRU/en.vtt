@@ -1,22 +1,22 @@
 WEBVTT
 
 1
-00:00:00.300 --> 00:00:06.861
+00:00:00.300 --> 00:00:08.101
 Work in progress: a universal rules engine for board, card, dice and puzzle games, with a declarative rule language.
 
 2
-00:00:07.361 --> 00:00:15.145
+00:00:08.601 --> 00:00:17.542
 Pre-alpha skeleton: only what you see here exists so far. The perft command counts the move sequences of tic-tac-toe to a given depth.
 
 3
-00:00:15.645 --> 00:00:19.242
+00:00:18.042 --> 00:00:21.589
 At depth 9 it walks all 255,168 complete games.
 
 4
-00:00:19.742 --> 00:00:21.400
+00:00:22.089 --> 00:00:32.200
 The outcomes command counts the finished games: wins for each side and draws. The declarative rule language is not written yet.
 
 5
-00:00:21.900 --> 00:00:24.900
+00:00:32.700 --> 00:00:35.700
 Free and open source — chiuta.ro
 

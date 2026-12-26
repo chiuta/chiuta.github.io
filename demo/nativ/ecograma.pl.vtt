@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.938
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie selftest tworzy sinusoidę z oknem i znajduje jej szczyt w widmie.
+
+00:00:16.903 --> 00:00:22.328
+Inne rozmiary i częstotliwości: szczyt trafia tam, gdzie powinien.
+
+00:00:24.910 --> 00:00:32.379
+Pusty sygnał jest odrzucany. Edytor spektrogramów i narzędzia naprawcze nie są jeszcze napisane.

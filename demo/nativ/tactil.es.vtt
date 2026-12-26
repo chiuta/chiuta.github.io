@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.400
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando brf convierte el braille ASCII (BRF) en celdas braille Unicode.
+
+00:00:16.108 --> 00:00:20.351
+Letras, cifras y puntuación, como en un archivo BRF.
+
+00:00:23.686 --> 00:00:34.002
+La salida es UTF-8 simple, lista para una línea braille o una impresora braille. Los formatos, las líneas braille y la vibración aún no están escritos.

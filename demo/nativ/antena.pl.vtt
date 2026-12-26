@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.658
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie dipole podaje długość dipola półfalowego dla częstotliwości w MHz.
+
+00:00:15.054 --> 00:00:22.514
+Polecenie gw odczytuje kartę GW formatu NEC-2: długość przewodu i długość segmentu.
+
+00:00:26.786 --> 00:00:34.495
+Błędna karta jest odrzucana z jasnym komunikatem; solver metody momentów nie jest jeszcze napisany.

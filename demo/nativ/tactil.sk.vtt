@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.281
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz brf prevedie Braillovo písmo v ASCII (BRF) na Braillove znaky Unicode.
+
+00:00:16.108 --> 00:00:20.668
+Písmená, číslice a interpunkcia ako v súbore BRF.
+
+00:00:23.686 --> 00:00:34.767
+Výstupom je obyčajné UTF-8, pripravené pre displej alebo braillovskú tlačiareň. Podpora formátov, displejov a vibrácií zatiaľ nie je napísaná.
