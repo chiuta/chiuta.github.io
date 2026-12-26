@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
-import {applyKit, keepSlug, checkKit, runInfo, kitVersion, ORDER} from '../build.mjs';
+import {applyKit, keepSlug, checkKit, runInfo, kitVersion, htmlHash, setHtmlHash, ORDER} from '../build.mjs';
 import {recomputeCspHashes} from './csp.mjs';
 
 const BLOCK_RE = /\n<!--fff:kit:start[^>]*-->[\s\S]*?<!--fff:kit:end-->/;
@@ -204,8 +204,8 @@ function syncSource(src, name, page, oldV, newV, oldDate, newDate) {
   if (kit) t = t.replace(BLOCK_RE, () => kit[0]);
   const info = page.match(INFO_RE);
   if (info) t = INFO_RE.test(t) ? t.replace(INFO_RE, () => info[0]) : t.replace(BLOCK_RE, (m) => m + info[0]);
-  const hash = (page.match(/<html\b[^>]*\sdata-fff-hash="([0-9a-f]{64})"/) || [])[1];
-  if (hash) t = /<html\b[^>]*\sdata-fff-hash="/.test(t) ? t.replace(/(<html\b[^>]*\sdata-fff-hash=")[0-9a-f]*"/, (m0, a) => `${a}${hash}"`) : t.replace(/<html\b([^>]*)>/, (m0, at) => `<html${at} data-fff-hash="${hash}">`);
+  const hash = htmlHash(page);
+  if (/^[0-9a-f]{64}$/.test(hash)) t = setHtmlHash(t, hash);
   return t;
 }
 

@@ -28,6 +28,7 @@ jobs:
       - name: Verificări fără browser (catalog, transparență, domenii, plic)
         run: |
           set -euo pipefail
+          node tests/kit-html-hash.test.mjs
           node tools/make-fixtures.mjs --check
           node tools/sync-catalog.mjs --check --root tests/fixtures/apps
           node tools/transparenta.mjs --check

@@ -93,18 +93,51 @@
     }
     return null;
   }
-  /** Generator asincron de evenimente SSE (obiecte JSON) dintr-un Response: linii `data:`, `[DONE]` încheie, JSON stricat se ignoră. */
-  async function* sse(resp, o) {
-    o = o || {}; var rd = resp.body.getReader(), dec = new TextDecoder(), buf = '';
-    try {
+  /* Generatoarele asincrone și `for await` sunt ES2018, peste pragul de compatibilitate (ES2017): `sse` și `stream` întorc un iterator asincron scris de mână,
+   * cu aceleași reguli: nimic nu pornește înainte de primul next(); next/return/throw se execută pe rând, în ordinea cererii; la final, la eroare, la return()
+   * sau la throw() curățenia (`close`) rulează o singură dată și doar dacă execuția pornise. */
+  var ASYNC_ITERATOR = Symbol.asyncIterator || Symbol.for('Symbol.asyncIterator');   // aceeași rezervă ca în codul coborât de esbuild, ca `for await` coborât să găsească iteratorul
+  function noop() { /* */ }
+  function end() { return { value: undefined, done: true }; }
+  function iterator(step, close) {
+    var started = false, finished = false, pending = null;
+    function inTurn(fn) {
+      var p = pending ? pending.then(fn) : fn();   // liber → pornește pe loc (ca un generator); ocupat → după apelul anterior
+      var free = function () { if (pending === tail) pending = null; };
+      var tail = p.then(free, free); pending = tail;
+      return p;
+    }
+    async function finish() { var run = started && !finished; finished = true; if (run) await close(); }
+    var it = {
+      next: function () {
+        return inTurn(async function () {
+          if (finished) return end();
+          started = true;
+          try { var r = await step(); if (r.done) await finish(); return r; }
+          catch (e) { await finish(); throw e; }
+        });
+      },
+      return: function (value) { return inTurn(async function () { await finish(); return { value: await value, done: true }; }); },
+      throw: function (err) { return inTurn(async function () { await finish(); throw err; }); }
+    };
+    it[ASYNC_ITERATOR] = function () { return it; };
+    return it;
+  }
+  /** Iterator asincron de evenimente SSE (obiecte JSON) dintr-un Response: linii `data:`, `[DONE]` încheie, JSON stricat se ignoră. */
+  function sse(resp, o) {
+    o = o || {}; var rd, dec, buf = '', flushed = false;
+    return iterator(async function () {
+      if (!rd) { rd = resp.body.getReader(); dec = new TextDecoder(); }
       for (;;) {
-        if (o.signal && o.signal.aborted && o.silentAbort) return;
-        var r = await rd.read(); if (r.done) break; if (o.touch) o.touch();
-        buf += dec.decode(r.value, { stream: true }); var i;
-        while ((i = buf.indexOf('\n')) >= 0) { var ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1); var ev = line(ln); if (ev === DONE) return; if (ev !== undefined) yield ev; }
+        var i;
+        while ((i = buf.indexOf('\n')) >= 0) { var ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1); var ev = line(ln); if (ev === DONE) return end(); if (ev !== undefined) return { value: ev, done: false }; }
+        if (flushed || (o.signal && o.signal.aborted && o.silentAbort)) return end();
+        var r = await rd.read();
+        if (r.done) { buf += dec.decode(); flushed = true; var last = line(buf.trim()); return last !== undefined && last !== DONE ? { value: last, done: false } : end(); }
+        if (o.touch) o.touch();
+        buf += dec.decode(r.value, { stream: true });
       }
-      buf += dec.decode(); var last = line(buf.trim()); if (last !== undefined && last !== DONE) yield last;
-    } finally { try { rd.cancel().catch(function () { /* */ }); } catch (e) { /* */ } }
+    }, function () { try { rd.cancel().catch(noop); } catch (e) { /* */ } });
   }
   var DONE = {};
   function line(ln) {
@@ -124,21 +157,36 @@
     if (o.touch) o.touch();
     return resp;
   }
-  /** Generator asincron de fragmente de text (delta-uri). Google (fără streaming) dă un singur fragment. */
-  async function* stream(kind, o) {
-    var resp = await open(kind, o); if (!resp) return;
-    if (kind === 'google') {
-      var data = await resp.json(), cand = data.candidates && data.candidates[0], parts = (cand && cand.content && cand.content.parts) || [], text = parts.map(function (p) { return p.text || ''; }).join('');
-      if (data.error) throw AIError('stream', (o.errPrefix || '') + (o.redact || redact)(data.error.message || 'error', o.apiKey));
-      if (!text && cand && cand.finishReason && cand.finishReason !== 'STOP') throw AIError('blocked', o.blocked ? o.blocked(cand.finishReason) : 'blocat: ' + cand.finishReason);
-      yield text; return;
-    }
-    for await (var ev of sse(resp, o)) { var d = deltaOf(kind, ev, o); if (d) yield d; }
+  /** Iterator asincron de fragmente de text (delta-uri). Google (fără streaming) dă un singur fragment. */
+  function stream(kind, o) {
+    var opened = false, events = null;
+    return iterator(async function () {
+      if (!opened) {
+        opened = true;
+        var resp = await open(kind, o); if (!resp) return end();
+        if (kind === 'google') {
+          var data = await resp.json(), cand = data.candidates && data.candidates[0], parts = (cand && cand.content && cand.content.parts) || [], text = parts.map(function (p) { return p.text || ''; }).join('');
+          if (data.error) throw AIError('stream', (o.errPrefix || '') + (o.redact || redact)(data.error.message || 'error', o.apiKey));
+          if (!text && cand && cand.finishReason && cand.finishReason !== 'STOP') throw AIError('blocked', o.blocked ? o.blocked(cand.finishReason) : 'blocat: ' + cand.finishReason);
+          return { value: text, done: false };
+        }
+        events = sse(resp, o);
+      }
+      if (!events) return end();   // Google: unicul fragment a fost deja livrat
+      for (;;) {
+        var ev = await events.next(); if (ev.done) return end();
+        var d = deltaOf(kind, ev.value, o); if (d) return { value: d, done: false };
+      }
+    }, function () { return events && events.return(); });
   }
   /** Variantă cu cârlige: onDelta(delta, textCumulat), touch(). Întoarce {text}. */
   async function run(kind, o) {
-    var full = '';
-    for await (var d of stream(kind, o)) { full += d; if (o.onDelta) o.onDelta(d, full); }
+    var full = '', it = stream(kind, o), r;
+    while (!(r = await it.next()).done) {
+      full += r.value;
+      try { if (o.onDelta) o.onDelta(r.value, full); }
+      catch (e) { await it.return(); throw e; }   // ca `for await`: o eroare în cârlig închide și fluxul
+    }
     return { text: full };
   }
   /** Aceeași întrebare către mai multe modele în paralel (fața ARENA). models = [{id, kind, ...opțiuni}]; întoarce [{id, text, error, ms}] în aceeași ordine; un model care cade nu le oprește pe celelalte. */
