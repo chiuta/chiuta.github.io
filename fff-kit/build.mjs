@@ -85,6 +85,64 @@ function insertionIndex(html) {
   return 0;
 }
 
+/* ---- eticheta reală <html> ---- */
+// Textul «<html» apare și în comentarii, <style> sau <script> (inclusiv în CSS-ul kitului, aflat adesea înaintea etichetei reale):
+// data-fff-hash se citește și se scrie numai pe eticheta din marcaj, cea din care îl ia browserul (documentElement).
+const RAW_TEXT_RE = /^(?:script|style|textarea|title|xmp|iframe|noembed|noframes|noscript)$/;
+/** Indexul de după «>»-ul care închide eticheta (ghilimelele contează numai la începutul unei valori de atribut). */
+function tagEnd(html, from) {
+  const re = /=\s*(["'])|>/g;
+  re.lastIndex = from;
+  for (let m; (m = re.exec(html));) {
+    if (!m[1]) return m.index + 1;
+    const close = html.indexOf(m[1], re.lastIndex);
+    if (close < 0) break;
+    re.lastIndex = close + 1;
+  }
+  return html.length;
+}
+/** Prima etichetă <html …> din marcaj (nu din comentarii, text brut, <template> sau valori de atribut): {start, end} ori null. */
+function findHtmlTag(html) {
+  const re = /<(?:!--|(\/?)([a-z][^\s/>]*)|[!?/])/gi;
+  let tpl = 0;
+  for (let m; (m = re.exec(html));) {
+    if (m[0] === '<!--') {
+      const close = /--!?>/g; close.lastIndex = m.index + 2;
+      re.lastIndex = close.exec(html) ? close.lastIndex : html.length;
+      continue;
+    }
+    const name = (m[2] || '').toLowerCase();
+    if (!name) { const j = html.indexOf('>', m.index + 2); re.lastIndex = j < 0 ? html.length : j + 1; continue; }
+    const end = tagEnd(html, re.lastIndex);
+    re.lastIndex = end;
+    if (m[1]) { if (name === 'template' && tpl) tpl--; }
+    else if (name === 'template') tpl++;
+    else if (name === 'html' && !tpl) return {start: m.index, end};
+    else if (RAW_TEXT_RE.test(name)) {
+      const close = new RegExp(`</${name}(?=[\\s/>])`, 'gi'); close.lastIndex = end;
+      const c = close.exec(html);
+      re.lastIndex = c ? c.index : html.length;
+    }
+  }
+  return null;
+}
+/** data-fff-hash de pe eticheta reală <html> ('' dacă lipsește). */
+function htmlHash(html) {
+  const t = findHtmlTag(html);
+  return t ? (html.slice(t.start, t.end).match(/\sdata-fff-hash="([0-9a-f]*)"/i) || [])[1] || '' : '';
+}
+/** Scrie data-fff-hash numai pe eticheta reală <html>; o pagină fără ea primește una, imediat după doctype. */
+function setHtmlHash(html, v) {
+  const t = findHtmlTag(html);
+  if (!t) {
+    const i = html.match(/^\uFEFF?(?:(?:\s|<!--[\s\S]*?-->)*<!doctype[^>]*>(?:\r?\n)?)?/i)[0].length;
+    return `${html.slice(0, i)}<html data-fff-hash="${v}">\n${html.slice(i)}`;
+  }
+  const tag = html.slice(t.start, t.end), has = /(\sdata-fff-hash=)(?:"[^"]*"|'[^']*'|[^\s>]*)/i;
+  const next = has.test(tag) ? tag.replace(has, (m0, a) => `${a}"${v}"`) : tag.replace(/\s*\/?>$/, () => ` data-fff-hash="${v}">`);
+  return html.slice(0, t.start) + next + html.slice(t.end);
+}
+
 /* ---- CSP: directive helpers ---- */
 function cspParts(html) {
   const meta = cspMeta(html); if (!meta) return null;
@@ -213,7 +271,8 @@ function removeKit(dirArg) {
   const hadBlock = BLOCK_RE.test(html);
   html = dropStyleHash(html);
   html = html.replace(BLOCK_RE, '').replace(INFO_RE, '');
-  html = html.replace(/(<html\b[^>]*?)\s+data-fff-hash="[0-9a-f]*"/i, '$1');
+  const t = findHtmlTag(html);
+  if (t) html = html.slice(0, t.start) + html.slice(t.start, t.end).replace(/\s+data-fff-hash="[0-9a-f]*"/i, '') + html.slice(t.end);
   html = recomputeCspHashes(html).html;
   writeIfChanged(file, html);
   return {file, removed: hadBlock};
@@ -288,7 +347,7 @@ function kitDrift(html, mods) {
   const slug = metaContent(html, 'fff-app'), disable = metaContent(html, 'fff-disable');
   let exp;
   try { exp = buildBlock(slug, mods, {disable}).text; } catch { return []; }
-  // paginile fără etichetă <html> înaintea blocului primesc atributul data-fff-hash în primul «<html» întâlnit (un comentariu din CSS-ul kitului): nu e derivă
+  // paginile publicate cu un kit mai vechi pot avea data-fff-hash într-un comentariu din CSS-ul kitului (info îl scoate): nu e derivă
   const noHash = (t) => t.replace(/ data-fff-hash="[0-9a-f]*"/g, '');
   if (noHash(cur[0]) === exp) return [];
   const parts = (t) => { const o = {}; const re = /\/\* ---- fff-kit\/([a-z0-9-]+) ---- \*\/\n([\s\S]*?)(?=\/\* ---- fff-kit\/|<\/script>)/g; let m; while ((m = re.exec(t))) o[m[1]] = m[2]; const st = t.match(/<style id="fff-style">([\s\S]*?)<\/style>/); o.__css = st ? st[1] : ''; const i18 = t.match(/id="fff-i18n">([\s\S]*?)<\/script>/); o.__i18n = i18 ? i18[1] : ''; return o; };
@@ -352,7 +411,7 @@ function checkKit(dirArg, opt = {}) {
   if (!metaContent(html, 'last-updated')) add(true, 'lipsește <meta name="last-updated">');
   if (!/\bid=["']?app-version\b/.test(html)) add(true, 'lipsește elementul #app-version');
   if (INFO_RE.test(html)) {
-    const declared = (html.match(/<html\b[^>]*\bdata-fff-hash="([0-9a-f]*)"/i) || [])[1] || '';
+    const declared = htmlHash(html);
     const calc = sha256hex(Buffer.from(canonicalize(html), 'utf8'));
     if (declared !== calc) errors.push(`SHA-256 din fff-info învechit (declarat ${declared.slice(0, 12) || '∅'}…, calculat ${calc.slice(0, 12)}…): rulează info`);
     const im = html.match(/<script type="application\/json" id="fff-info">([\s\S]*?)<\/script>/);
@@ -580,13 +639,11 @@ function runInfo(dirArg, opt = {}, extra = {}) {
   let html = readHtml(file).replace(INFO_RE, '');
   const slug = (keepSlug(opt.slug, metaContent(html, 'fff-app')) || readConfig(dir).slug || path.basename(dir).toLowerCase()).trim();
   const info = computeInfo(html, dir, slug, extra);
-  // atributul data-fff-hash pe <html>
-  const hm = html.match(/<html\b([^>]*)>/i);
-  if (!hm) throw new Error('lipsește <html>');
-  const setHash = (h, v) => h.replace(/<html\b([^>]*)>/i, (m0, a) => /\bdata-fff-hash=/.test(a)
-    ? m0.replace(/data-fff-hash="[0-9a-f]*"/, `data-fff-hash="${v}"`)
-    : `<html${a.replace(/\s*\/$/, '')} data-fff-hash="${v}">`);
-  html = setHash(html, '');
+  // kit mai vechi: atributul ajuns în comentariul din CSS-ul kitului (în locul etichetei reale) se scoate, cu tot cu hash-ul CSP al stilului
+  const strip = (h) => h.replace(BLOCK_RE, (b) => b.replace(/<html data-fff-hash="[0-9a-f]*">/g, '<html>'));
+  if (strip(html) !== html) html = addStyleHash(strip(dropStyleHash(html)));
+  // atributul data-fff-hash, numai pe eticheta reală <html>
+  html = setHtmlHash(html, '');
   const place = (h, infoObj) => {
     const block = `\n<!--fff:info:start-->\n<script type="application/json" id="fff-info">${escJsonForHtml(JSON.stringify(infoObj))}</script>\n<!--fff:info:end-->`;
     const m = h.match(/<!--fff:kit:end-->/);
@@ -606,7 +663,7 @@ function runInfo(dirArg, opt = {}, extra = {}) {
   if (!canon) throw new Error('sizeBytes nu converge');
   hash = sha256hex(Buffer.from(canonicalize(canon), 'utf8'));
   info.sha256 = hash;
-  const final = place(setHash(html, hash), info);
+  const final = place(setHtmlHash(html, hash), info);
   if (Buffer.byteLength(final, 'utf8') !== info.sizeBytes) throw new Error('inconsecvență sizeBytes');
   if (sha256hex(Buffer.from(canonicalize(final), 'utf8')) !== hash) throw new Error('inconsecvență hash (canonicalizare)');
   writeIfChanged(file, final);
@@ -627,7 +684,7 @@ function usage() {
   node build.mjs release-all <rootdir> [--dry-run] [--only a,b] [--skip a,b] [--bump ...] [--lax] [--report f.json] [--json]   (apply kit + bump + fixcsp + info + check pe toate depozitele)
 Module: ${ORDER.join(', ')}`);
 }
-export {applyKit, removeKit, checkKit, codeRuleIssues, appSource, cspPolicyIssues, parseCspExceptions, sensitiveWithoutRedactor, kitDrift, SENSITIVE_RE, runInfo, validateInfo, detectLangs, isValidHost, canonicalize, sha256hex, ORDER, kitVersion};
+export {applyKit, removeKit, checkKit, codeRuleIssues, appSource, cspPolicyIssues, parseCspExceptions, sensitiveWithoutRedactor, kitDrift, SENSITIVE_RE, runInfo, validateInfo, detectLangs, isValidHost, canonicalize, sha256hex, findHtmlTag, htmlHash, setHtmlHash, ORDER, kitVersion};
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const {pos, opt} = parseArgs(process.argv.slice(2));
