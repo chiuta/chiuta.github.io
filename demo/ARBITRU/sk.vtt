@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.101
+Vo vývoji: univerzálny engine pravidiel pre stolové, kartové, kockové a logické hry s deklaratívnym jazykom pravidiel.
+
+2
+00:00:08.601 --> 00:00:17.542
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz perft spočíta postupnosti ťahov v piškvôrkach 3×3 do zadanej hĺbky.
+
+3
+00:00:18.042 --> 00:00:21.589
+V hĺbke 9 prejde všetkých 255 168 úplných hier.
+
+4
+00:00:22.089 --> 00:00:32.200
+Príkaz outcomes spočíta dokončené hry: výhry každej strany a remízy. Deklaratívny jazyk pravidiel zatiaľ nie je napísaný.
+
+5
+00:00:32.700 --> 00:00:35.700
+Zadarmo a open source — chiuta.ro

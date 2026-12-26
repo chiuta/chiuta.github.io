@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.364
+Projet en cours : un moteur de parenté, du chemin dans l’arbre généalogique au bon terme de parenté, en plusieurs langues.
+
+2
+00:00:07.864 --> 00:00:18.554
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. Un chemin d'étapes (parent, enfant, frère ou sœur, conjoint) devient le terme de parenté, ici en roumain et en anglais.
+
+3
+00:00:19.054 --> 00:00:27.123
+Parent, frère ou sœur, enfant : un cousin, à la forme féminine.
+
+4
+00:00:27.623 --> 00:00:37.300
+La belle-famille fonctionne aussi, et un chemin pas encore couvert est signalé. L'import GEDCOM et d'autres langues ne sont pas encore écrits.
+
+5
+00:00:37.800 --> 00:00:40.800
+Gratuit et open source — chiuta.ro
+

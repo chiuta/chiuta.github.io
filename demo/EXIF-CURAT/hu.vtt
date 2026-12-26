@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Készülő projekt: eszköz a fájlokban rejtett adatok (képek, PDF, Office, videó: EXIF, GPS, XMP) megjelenítésére és törlésére, memóriabiztos elemzőkkel, Rustban írva.
+
+2
+00:00:11.088 --> 00:00:20.754
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A scan parancs felsorolja egy JPEG metaadat-szegmenseit: itt egy 228 bájtos Exif-blokkot.
+
+3
+00:00:21.254 --> 00:00:27.663
+A strip parancs ezek nélkül ír másolatot; a fájl kisebb lesz.
+
+4
+00:00:28.163 --> 00:00:36.300
+A másolatban nem marad metaadat-szegmens. Más formátumok, az XMP és a teljes körű vizsgálat még nem készült el.
+
+5
+00:00:36.800 --> 00:00:39.800
+Ingyenes és nyílt forráskódú — chiuta.ro
+

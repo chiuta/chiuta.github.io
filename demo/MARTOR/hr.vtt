@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.263
+U izradi: forenzičko snimanje weba u WARC/WACZ s hashevima, potpisima i pouzdanim vremenskim žigovima, provjerljivo izvan mreže.
+
+2
+00:00:08.763 --> 00:00:15.890
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Mala HTML datoteka zamjenjuje snimljenu stranicu.
+
+3
+00:00:16.390 --> 00:00:22.995
+Naredba sha256 ispisuje hash datoteke: prvi gradivni element provjerljive snimke.
+
+4
+00:00:23.495 --> 00:00:33.600
+Sistemski alat daje isti hash; datoteka koja nedostaje daje pogrešku. WARC/WACZ, potpisi i vremenski žigovi još nisu napisani.
+
+5
+00:00:34.100 --> 00:00:37.100
+Besplatno i otvorenog koda — chiuta.ro

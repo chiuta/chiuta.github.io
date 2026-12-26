@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.179
+Proiect în lucru: motor de evenimente cerești (scări de timp, eclipse, răsărit și apus, calendare), în Rust pur.
+
+2
+00:00:07.679 --> 00:00:16.741
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda jd transformă o dată calendaristică în zi iuliană; J2000.0 este 2451545.0.
+
+3
+00:00:17.241 --> 00:00:23.653
+Merge orice dată, cu zile zecimale: azi, sau lansarea lui Voyager 1.
+
+4
+00:00:24.153 --> 00:00:34.600
+În jurul reformei din 1582 calendarul se schimbă, așa că 15 octombrie vine imediat după 4 octombrie. Eclipsele, răsăritul și apusul nu sunt scrise încă.
+
+5
+00:00:35.100 --> 00:00:38.100
+Gratuit și open source — chiuta.ro
+

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.300
+Vo vývoji: natívny editor spektrogramov v Ruste s pluginmi na redukciu šumu a detekciu hlasu.
+
+2
+00:00:07.800 --> 00:00:17.196
+Zatiaľ celý program: šumová brána použitá na jeden rámec s tromi hodnotami; načítanie súboru WAV a STFT sú označené ako „good first issue“.
+
+3
+00:00:17.696 --> 00:00:21.571
+Po spustení sa hodnoty pod prahom stíšia.
+
+4
+00:00:22.071 --> 00:00:28.800
+Formát pluginu je malý opis v JSON; príspevky sú vítané.
+
+5
+00:00:29.300 --> 00:00:32.300
+Zadarmo a open source — chiuta.ro

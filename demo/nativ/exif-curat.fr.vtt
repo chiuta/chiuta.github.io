@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.891
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande scan liste les segments de métadonnées d'un JPEG : ici un bloc Exif de 228 octets.
+
+00:00:19.029 --> 00:00:23.365
+La commande strip écrit une copie sans eux ; le fichier devient plus petit.
+
+00:00:26.078 --> 00:00:33.316
+La copie ne contient plus aucun segment de métadonnées. Les autres formats, XMP et un audit complet ne sont pas encore écrits.

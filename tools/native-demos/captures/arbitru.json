@@ -1,0 +1,42 @@
+{
+ "slug": "arbitru",
+ "version": "arbitru 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "arbitru --version",
+    "out": "arbitru 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "arbitru perft 1",
+    "out": "9\n",
+    "code": 0
+   },
+   {
+    "cmd": "arbitru perft 2",
+    "out": "72\n",
+    "code": 0
+   },
+   {
+    "cmd": "arbitru perft 3",
+    "out": "504\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "arbitru perft 9",
+    "out": "255168\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "arbitru outcomes",
+    "out": "first wins 131184, second wins 77904, draws 46080\n",
+    "code": 0
+   }
+  ]
+ ]
+}

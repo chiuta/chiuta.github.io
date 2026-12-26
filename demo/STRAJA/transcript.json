@@ -1,0 +1,272 @@
+{
+ "en": [
+  "A shield against AI agents that read your phone: it shows which apps can read your notifications, screen, photos and SMS, warns you when a new one gets access and walks you to the settings screen where you revoke it.",
+  "Lists the apps with notification access, accessibility services, assistant role and media/SMS permissions, with a risk score per app and for the whole phone.",
+  "Opens the exact system settings page to revoke an access; it never silently changes anything.",
+  "A periodic check compares the phone with a baseline and notifies you about every new access. Nothing leaves the phone.",
+  "Grant access for one task and get a reminder to take it back after 15 minutes, 1 hour, 4 hours or a day.",
+  "A 12-item checklist from the article, a weekly review reminder, Signal screen security, and a message to send to your contacts.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Scut împotriva agenților IA care citesc telefonul: arată ce aplicații pot citi notificările, ecranul, pozele și SMS-urile, te avertizează la un acces nou și te duce la ecranul de setări unde îl retragi.",
+  "Listează aplicațiile cu acces la notificări, servicii de accesibilitate, rol de asistent și permisiuni media/SMS, cu un scor de risc pentru fiecare și pentru tot telefonul.",
+  "Deschide exact pagina de setări de sistem unde retragi un acces; nu schimbă nimic pe ascuns.",
+  "O verificare periodică compară telefonul cu o stare de referință și te anunță la fiecare acces nou. Nimic nu iese din telefon.",
+  "Dai acces pentru o sarcină și primești un memento să-l retragi după 15 minute, 1 oră, 4 ore sau o zi.",
+  "O listă de 12 puncte din articol, memento săptămânal, protecția ecranului în Signal și un mesaj pentru contactele tale.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Un bouclier contre les agents IA qui lisent votre téléphone : il montre quelles applications peuvent lire vos notifications, votre écran, vos photos et vos SMS, vous prévient quand une nouvelle y accède et vous mène à l’écran de réglages où retirer l’accès.",
+  "Liste les applications ayant accès aux notifications, services d'accessibilité, rôle d'assistant et permissions médias/SMS, avec un score de risque par application et pour tout le téléphone.",
+  "Ouvre la page exacte des réglages système pour retirer un accès ; ne modifie jamais rien en silence.",
+  "Un contrôle périodique compare le téléphone à une référence et vous avertit de chaque nouvel accès. Rien ne quitte le téléphone.",
+  "Accordez un accès pour une tâche et recevez un rappel pour le retirer après 15 minutes, 1 heure, 4 heures ou un jour.",
+  "Une liste de 12 points tirée de l'article, un rappel de révision hebdomadaire, la sécurité d'écran de Signal et un message à envoyer à vos contacts.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Uno scudo contro gli agenti IA che leggono il telefono: mostra quali app possono leggere notifiche, schermo, foto e SMS, ti avvisa quando una nuova ottiene l’accesso e ti porta alla schermata delle impostazioni dove revocarlo.",
+  "Elenca le app con accesso alle notifiche, servizi di accessibilità, ruolo di assistente e permessi media/SMS, con un punteggio di rischio per app e per l'intero telefono.",
+  "Apre la pagina esatta delle impostazioni di sistema per revocare un accesso; non cambia mai nulla di nascosto.",
+  "Un controllo periodico confronta il telefono con una base di riferimento e ti avvisa a ogni nuovo accesso. Nulla esce dal telefono.",
+  "Dai accesso per un compito e ricevi un promemoria per revocarlo dopo 15 minuti, 1 ora, 4 ore o un giorno.",
+  "Una lista di 12 punti tratta dall'articolo, promemoria di controllo settimanale, sicurezza dello schermo di Signal e un messaggio per i tuoi contatti.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Un escudo contra los agentes de IA que leen tu teléfono: muestra qué aplicaciones pueden leer tus notificaciones, pantalla, fotos y SMS, te avisa cuando una nueva obtiene acceso y te lleva a la pantalla de ajustes donde retirarlo.",
+  "Lista las apps con acceso a notificaciones, servicios de accesibilidad, rol de asistente y permisos de medios/SMS, con una puntuación de riesgo por app y para todo el teléfono.",
+  "Abre la página exacta de ajustes del sistema para retirar un acceso; nunca cambia nada en silencio.",
+  "Una comprobación periódica compara el teléfono con una referencia y te avisa de cada acceso nuevo. Nada sale del teléfono.",
+  "Concede acceso para una tarea y recibe un recordatorio para retirarlo a los 15 minutos, 1 hora, 4 horas o un día.",
+  "Una lista de 12 puntos del artículo, recordatorio de revisión semanal, seguridad de pantalla de Signal y un mensaje para tus contactos.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Um escudo contra os agentes de IA que leem o teu telemóvel: mostra que aplicações podem ler as notificações, o ecrã, as fotografias e os SMS, avisa-te quando uma nova obtém acesso e leva-te ao ecrã de definições onde o retiras.",
+  "Lista as apps com acesso a notificações, serviços de acessibilidade, função de assistente e permissões de multimédia/SMS, com uma pontuação de risco por app e para todo o telemóvel.",
+  "Abre a página exata das definições do sistema para revogar um acesso; nunca altera nada em silêncio.",
+  "Uma verificação periódica compara o telemóvel com uma referência e avisa-te de cada novo acesso. Nada sai do telemóvel.",
+  "Dá acesso para uma tarefa e recebe um lembrete para o retirar passados 15 minutos, 1 hora, 4 horas ou um dia.",
+  "Uma lista de 12 itens do artigo, lembrete semanal, proteção de ecrã do Signal e uma mensagem para os teus contactos.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "Ein Schutzschild gegen KI-Agenten, die dein Smartphone lesen: Es zeigt, welche Apps Benachrichtigungen, Bildschirm, Fotos und SMS lesen können, warnt dich bei einem neuen Zugriff und führt dich zur Einstellungsseite, auf der du ihn entziehst.",
+  "Listet Apps mit Benachrichtigungszugriff, Bedienungshilfen-Diensten, Assistentenrolle und Medien-/SMS-Berechtigungen auf, mit Risikowert pro App und für das ganze Handy.",
+  "Öffnet genau die Systemeinstellung, in der du einen Zugriff entziehst; ändert nie etwas heimlich.",
+  "Eine regelmäßige Prüfung vergleicht das Handy mit einer Referenz und meldet jeden neuen Zugriff. Nichts verlässt das Handy.",
+  "Gib Zugriff für eine Aufgabe und erhalte nach 15 Minuten, 1 Stunde, 4 Stunden oder einem Tag eine Erinnerung zum Entziehen.",
+  "Eine Checkliste mit 12 Punkten aus dem Artikel, wöchentliche Erinnerung, Signal-Bildschirmschutz und eine Nachricht für deine Kontakte.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Pajzs a telefonodat olvasó MI-ügynökök ellen: megmutatja, mely alkalmazások olvashatják az értesítéseidet, a képernyődet, a fotóidat és az SMS-eidet, figyelmeztet, ha újabb kap hozzáférést, és elvezet a beállítások azon oldalára, ahol visszavonhatod.",
+  "Kilistázza az értesítésekhez, kisegítő szolgáltatásokhoz, asszisztensi szerepkörhöz és média/SMS-engedélyekhez hozzáférő appokat, appenkénti és az egész telefonra vonatkozó kockázati pontszámmal.",
+  "Megnyitja a rendszerbeállítások pontos oldalát a hozzáférés visszavonásához; soha nem változtat semmit titokban.",
+  "Időszakos ellenőrzés hasonlítja össze a telefont egy kiindulási állapottal, és minden új hozzáférésről értesít. Semmi nem hagyja el a telefont.",
+  "Adj hozzáférést egy feladatra, és 15 perc, 1 óra, 4 óra vagy egy nap múlva emlékeztetőt kapsz a visszavonásra.",
+  "12 pontos ellenőrzőlista a cikkből, heti emlékeztető, a Signal képernyővédelme és egy üzenet az ismerőseidnek.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "Щит срещу агенти с ИИ, които четат телефона ви: показва кои приложения могат да четат известията, екрана, снимките и SMS-ите ви, предупреждава, когато ново получи достъп, и ви води до настройката, където отнемате разрешението.",
+  "Изброява приложенията с достъп до известията, услугите за достъпност, ролята на асистент и разрешенията за мултимедия и SMS, с оценка на риска за всяко и за целия телефон.",
+  "Отваря точно страницата в системните настройки, където се отнема достъпът; никога не променя нищо скрито.",
+  "Периодична проверка сравнява телефона с изходно състояние и ви уведомява за всеки нов достъп. Нищо не напуска телефона.",
+  "Дайте достъп за една задача и ще получите напомняне да го отнемете след 15 минути, 1 час, 4 часа или един ден.",
+  "Списък с 12 точки от статията, седмично напомняне за преглед, защита на екрана в Signal и съобщение до вашите контакти.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Telefonıñıznı oqığan AI agentlerine qarşı qalqan: qaysı ilovalar bildirüvleriñizni, ekranıñıznı, suretleriñizni ve SMS'leriñizni oqup bilgenini köstere, yañı biri ruhset alğanda ihtar bere ve ruhsetni geri aldığıñız ayarlar ekranına alıp bara.",
+  "Bildirüvlerge irişim, qolaylıq hızmetleri, yardımcı vazifesi ve media/SMS ruhsetleri olğan ilâvelerni sıralay; er ilâve ve bütün telefon içün havf bahası bere.",
+  "İrişimni keri almaq içün sistema sazlamalarınıñ tam kerekli saifesini aça; iç bir vaqıt iç bir şeyni gizliden deñiştirmey.",
+  "Vaqıt-vaqıt teşkeriv telefonnı başlanğıç alınen teñeştire ve er yañı irişim aqqında haber bere. Telefondan iç bir şey çıqmay.",
+  "Bir vazife içün irişim beriñiz ve onı 15 daqqa, 1 saat, 4 saat ya da bir künden soñ keri almaq içün hatırlatma alıñız.",
+  "Maqaleden 12 maddelik cedvel, aftalıq közden keçirüv hatırlatması, Signal ekran qorçalavı ve temaslarıñızğa yollamaq içün bir mesaj.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Štít proti agentům UI čtoucím váš telefon: ukáže, které aplikace mohou číst vaše notifikace, obrazovku, fotografie a SMS, upozorní, když nová získá přístup, a zavede vás do nastavení, kde oprávnění odvoláte.",
+  "Vypíše aplikace s přístupem k oznámením, službami přístupnosti, rolí asistenta a oprávněními k médiím a SMS, se skóre rizika pro každou aplikaci i pro celý telefon.",
+  "Otevře přesně tu stránku systémového nastavení, kde přístup odeberete; nikdy nic nemění potají.",
+  "Pravidelná kontrola porovná telefon s výchozím stavem a upozorní vás na každý nový přístup. Nic neopouští telefon.",
+  "Udělte přístup na jeden úkol a za 15 minut, 1 hodinu, 4 hodiny nebo den dostanete připomínku, abyste ho odebrali.",
+  "Kontrolní seznam o 12 bodech z článku, týdenní připomínka kontroly, zabezpečení obrazovky v aplikaci Signal a zpráva pro vaše kontakty.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Ασπίδα ενάντια σε πράκτορες ΤΝ που διαβάζουν το τηλέφωνό σας: δείχνει ποιες εφαρμογές μπορούν να διαβάζουν τις ειδοποιήσεις, την οθόνη, τις φωτογραφίες και τα SMS σας, προειδοποιεί όταν μια νέα αποκτά πρόσβαση και σας οδηγεί στη ρύθμιση όπου ανακαλείτε την άδεια.",
+  "Παραθέτει τις εφαρμογές με πρόσβαση στις ειδοποιήσεις, υπηρεσίες προσβασιμότητας, ρόλο βοηθού και άδειες πολυμέσων/SMS, με βαθμολογία κινδύνου ανά εφαρμογή και για όλο το τηλέφωνο.",
+  "Ανοίγει την ακριβή σελίδα ρυθμίσεων του συστήματος για την ανάκληση μιας πρόσβασης· δεν αλλάζει ποτέ τίποτα κρυφά.",
+  "Ένας περιοδικός έλεγχος συγκρίνει το τηλέφωνο με μια κατάσταση αναφοράς και σας ειδοποιεί για κάθε νέα πρόσβαση. Τίποτα δεν φεύγει από το τηλέφωνο.",
+  "Δώστε πρόσβαση για μία εργασία και λάβετε υπενθύμιση να την πάρετε πίσω μετά από 15 λεπτά, 1 ώρα, 4 ώρες ή μία ημέρα.",
+  "Λίστα ελέγχου 12 σημείων από το άρθρο, εβδομαδιαία υπενθύμιση ελέγχου, προστασία οθόνης του Signal και ένα μήνυμα προς τις επαφές σας.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Ŝildo kontraŭ AI-agentoj, kiuj legas vian telefonon: ĝi montras kiuj aplikaĵoj povas legi viajn sciigojn, ekranon, fotojn kaj SMS, avertas vin kiam nova ricevas aliron kaj kondukas vin al la agorda ekrano, kie vi revokas ĝin.",
+  "Listigas la aplikaĵojn kun aliro al sciigoj, alireblecaj servoj, rolo de asistanto kaj permesoj por aŭdvidaĵoj/SMS, kun riska poentaro por ĉiu aplikaĵo kaj por la tuta telefono.",
+  "Malfermas la ĝustan paĝon de la sistemaj agordoj por nuligi aliron; ĝi neniam ŝanĝas ion kaŝe.",
+  "Perioda kontrolo komparas la telefonon kun referenca stato kaj sciigas vin pri ĉiu nova aliro. Nenio forlasas la telefonon.",
+  "Donu aliron por unu tasko kaj ricevu memorigon repreni ĝin post 15 minutoj, 1 horo, 4 horoj aŭ unu tago.",
+  "Kontrollisto de 12 punktoj el la artikolo, ĉiusemajna memorigo pri revizio, ekrana sekureco de Signal kaj mesaĝo sendota al viaj kontaktoj.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "Štit protiv AI agenata koji čitaju vaš telefon: pokazuje koje aplikacije mogu čitati vaše obavijesti, zaslon, fotografije i SMS-ove, upozorava kad nova dobije pristup i vodi vas do postavke gdje opozivate dopuštenje.",
+  "Navodi aplikacije s pristupom obavijestima, usluge pristupačnosti, ulogu asistenta i dopuštenja za medije i SMS, uz ocjenu rizika za svaku aplikaciju i za cijeli telefon.",
+  "Otvara točno onu stranicu postavki sustava na kojoj se pristup opoziva; nikad ništa ne mijenja potajno.",
+  "Povremena provjera uspoređuje telefon s početnim stanjem i obavještava vas o svakom novom pristupu. Ništa ne napušta telefon.",
+  "Odobrite pristup za jedan zadatak i dobit ćete podsjetnik da ga opozovete nakon 15 minuta, 1 sata, 4 sata ili jednog dana.",
+  "Kontrolni popis od 12 stavki iz članka, tjedni podsjetnik za pregled, sigurnost zaslona u Signalu i poruka za vaše kontakte.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Վահան ԱԲ գործակալների դեմ, որոնք կարդում են ձեր հեռախոսը․ ցույց է տալիս՝ որ հավելվածները կարող են կարդալ ձեր ծանուցումները, էկրանը, լուսանկարները և SMS-ները, զգուշացնում է, երբ նորը ստանում է հասանելիություն, և տանում է կարգավորումների էջ, որտեղ կարող եք չեղարկել թույլտվությունը։",
+  "Թվարկում է ծանուցումների հասանելիություն, հատուկ հնարավորությունների ծառայություններ, օգնականի դեր և մեդիա/SMS թույլտվություններ ունեցող հավելվածները՝ ռիսկի գնահատականով յուրաքանչյուրի և ամբողջ հեռախոսի համար։",
+  "Բացում է համակարգի կարգավորումների հենց այն էջը, որտեղ կարելի է չեղարկել հասանելիությունը․ երբեք ոչինչ աննկատ չի փոխում։",
+  "Պարբերական ստուգումը հեռախոսը համեմատում է ելակետային վիճակի հետ և տեղեկացնում յուրաքանչյուր նոր հասանելիության մասին։ Ոչինչ դուրս չի գալիս հեռախոսից։",
+  "Տվեք հասանելիություն մեկ առաջադրանքի համար և ստացեք հիշեցում՝ այն հետ վերցնելու 15 րոպեից, 1 ժամից, 4 ժամից կամ մեկ օրից։",
+  "Հոդվածից վերցված 12 կետանոց ստուգացանկ, շաբաթական վերանայման հիշեցում, Signal-ի էկրանի պաշտպանություն և հաղորդագրություն՝ ձեր կոնտակտներին ուղարկելու համար։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "スマホを読み取るAIエージェントに対する盾です。通知、画面、写真、SMSを読めるアプリを表示し、新たにアクセス権を得たアプリを警告し、権限を取り消す設定画面へ案内します。",
+  "通知へのアクセス、ユーザー補助サービス、アシスタントの役割、メディアや SMS の権限を持つアプリを一覧表示し、アプリごとと端末全体のリスクスコアを示します。",
+  "アクセスを取り消すためのシステム設定画面を直接開きます。勝手に何かを変更することはありません。",
+  "定期チェックで端末を基準の状態と比較し、新しいアクセスがあるたびに通知します。端末の外には何も送られません。",
+  "1つの作業のためにアクセスを許可し、15分後、1時間後、4時間後、または1日後に取り消すリマインダーを受け取れます。",
+  "記事に基づく12項目のチェックリスト、週次の見直しリマインダー、Signal の画面セキュリティ、連絡先に送るメッセージ。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "휴대전화를 읽는 AI 에이전트를 막는 방패: 알림, 화면, 사진, SMS를 읽을 수 있는 앱을 보여 주고, 새 앱이 접근 권한을 얻으면 경고하며, 권한을 취소하는 설정 화면까지 안내해요.",
+  "알림 접근, 접근성 서비스, 어시스턴트 역할, 미디어/SMS 권한을 가진 앱을 나열하고, 앱별 위험 점수와 휴대전화 전체의 위험 점수를 보여 줍니다.",
+  "접근 권한을 해제할 수 있는 시스템 설정 화면을 정확히 열어 줍니다. 몰래 바꾸는 일은 절대 없습니다.",
+  "정기 점검이 휴대전화를 기준 상태와 비교해 새로운 접근이 생길 때마다 알려 줍니다. 아무것도 휴대전화 밖으로 나가지 않습니다.",
+  "작업 하나를 위해 접근을 허용하고, 15분, 1시간, 4시간 또는 하루 뒤에 회수하라는 알림을 받습니다.",
+  "기사에서 가져온 12개 항목의 점검 목록, 주간 검토 알림, Signal 화면 보안, 연락처에 보낼 메시지.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Scutum contra agentes AI qui telephonum tuum legunt: ostendit quae applicationes notificationes, ecranum, photographias et SMS tua legere possint, te monet cum nova aditum accipit et te ad paginam optionum ducit ubi eum revocas.",
+  "Enumerat applicationes quae accessum ad nuntios monitorios, officia accessibilitatis, munus adiutoris et permissiones mediorum/SMS habent, cum gradu periculi pro singulis et pro toto telephono.",
+  "Ipsam paginam optionum systematis aperit ubi accessus revocetur; numquam quicquam clam mutat.",
+  "Inspectio periodica telephonum cum statu primario comparat et te de omni novo accessu certiorem facit. Nihil e telephono exit.",
+  "Accessum ad unum opus concede et monitum accipe ut eum revoces post 15 minuta, 1 horam, 4 horas vel unum diem.",
+  "Index 12 rerum ex commentario, monitum recensionis hebdomadale, tutela scrinii Signal et nuntius ad necessarios tuos mittendus.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Штит против ВИ-агенти што го читаат вашиот телефон: покажува кои апликации можат да ги читаат вашите известувања, екран, фотографии и SMS, предупредува кога нова добива пристап и ве води до екранот со поставки каде ја одземате дозволата.",
+  "Ги наведува апликациите со пристап до известувања, услуги за пристапност, улога на асистент и дозволи за медиуми/SMS, со оцена на ризик за секоја апликација и за целиот телефон.",
+  "Ја отвора точната страница во системските поставки за одземање пристап; никогаш ништо не менува тивко.",
+  "Периодична проверка го споредува телефонот со почетна состојба и ве известува за секој нов пристап. Ништо не излегува од телефонот.",
+  "Дајте пристап за една задача и добијте потсетник да го одземете по 15 минути, 1 час, 4 часа или еден ден.",
+  "Список од 12 точки од статијата, неделен потсетник за преглед, заштита на екранот во Signal и порака за испраќање до вашите контакти.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "Tarcza przed agentami AI czytającymi Twój telefon: pokazuje, które aplikacje mogą czytać Twoje powiadomienia, ekran, zdjęcia i SMS-y, ostrzega, gdy nowa uzyska dostęp, i prowadzi do ustawień, gdzie cofniesz uprawnienie.",
+  "Wyświetla aplikacje z dostępem do powiadomień, usług ułatwień dostępu, roli asystenta oraz uprawnień do multimediów i SMS, z oceną ryzyka dla każdej i dla całego telefonu.",
+  "Otwiera dokładnie tę stronę ustawień systemowych, na której można cofnąć dostęp; nigdy niczego nie zmienia po cichu.",
+  "Okresowa kontrola porównuje telefon ze stanem bazowym i powiadamia o każdym nowym dostępie. Nic nie opuszcza telefonu.",
+  "Przyznaj dostęp na jedno zadanie i otrzymaj przypomnienie, by go cofnąć po 15 minutach, 1 godzinie, 4 godzinach lub dobie.",
+  "Lista kontrolna z 12 punktami z artykułu, cotygodniowe przypomnienie o przeglądzie, ochrona ekranu w Signal i wiadomość do wysłania kontaktom.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Jek scuto kontra e AI-agenti so genen o telefono: sikavel save aplikacie šaj te genen tire notifikacie, ekrano, fotografie thaj SMS, phenel tuke kana jek nevi lel akseso thaj legarel tut ko ekrano e setingurenqoro kaj šaj les palpale o akseso.",
+  "Del lista e aplikacienqi so si len akseso ko notifikacie, akcesibiliteto servisura, asistentosko rolo thaj media/SMS permisie, e riskosko skoro vaš sako aplikacia thaj vaš sa o telefono.",
+  "Putrel strazo e patrin e sistemoske reglajurenqi kaj šaj les palpale jek akseso; nikana ni paruvel khanč garades.",
+  "Jek periodiko dikhipe mezil o telefono jekhe bazaça thaj phenel tuke sako nevo akseso. Ništo ni inklel andar o telefono.",
+  "De akseso vaš jek buči thaj les jek sama te les les palpale pala 15 minutura, 1 časo, 4 časura vaj jek dive.",
+  "Jek lista e 12 punktonqi andar o artiklo, kurkesko sama vaš o dikhipe, Signal-osko ekranosko arakhipe thaj jek mesažo te bičhaves tire kontaktenge.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "Щит от ИИ-агентов, читающих ваш телефон: показывает, какие приложения могут читать ваши уведомления, экран, фотографии и SMS, предупреждает, когда новое получает доступ, и ведёт вас к настройкам, где можно отозвать разрешение.",
+  "Перечисляет приложения с доступом к уведомлениям, службам специальных возможностей, роли ассистента и разрешениям на медиа/SMS, с оценкой риска для каждого приложения и всего телефона.",
+  "Открывает именно ту страницу системных настроек, где можно отозвать доступ; ничего не меняет без вашего ведома.",
+  "Периодическая проверка сравнивает телефон с эталонным состоянием и уведомляет о каждом новом доступе. Ничто не покидает телефон.",
+  "Дайте доступ на одну задачу и получите напоминание забрать его через 15 минут, 1 час, 4 часа или сутки.",
+  "Контрольный список из 12 пунктов из статьи, еженедельное напоминание о проверке, защита экрана в Signal и сообщение для ваших контактов.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Щыт проти аґентів ШІ, што чітають ваш телефон: показує, котры аплікації можуть чітати ваши сповіщіня, екран, фото і SMS, варує, коли новый достане доступ, і проведе вас до налаштованя, де го одкличете.",
+  "Выписує аплікації з приступом до нотіфікацій, службы приступности, ролю асістента і дозволы на медіа/SMS, з оцінков різіка про каждую аплікацію і про цїлый телефон.",
+  "Отворить точну сторінку сістемовых наставлїнь, де мож приступ одобрати; нїґда ніч не мінить потайкы.",
+  "Періодічна контрола порівнює телефон з выходзім станом і ознамить вам каждый новый приступ. З телефону ніч не одходить.",
+  "Дайте приступ на єдну задачу і дістанете припомяну, жебы сьте го взяли назад по 15 минутах, 1 годинї, 4 годинах або по дни.",
+  "Зознам 12 пунктів зо статї, тыжднёва припомяна на перегляд, охрана екрана в Signal і повідомлїня про вашы контакты.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Štít proti agentom AI čítajúcim váš telefón: ukáže, ktoré aplikácie môžu čítať vaše upozornenia, obrazovku, fotografie a SMS, upozorní, keď nová získa prístup, a zavedie vás do nastavení, kde povolenie odvoláte.",
+  "Vypíše aplikácie s prístupom k upozorneniam, službami prístupnosti, rolou asistenta a povoleniami k médiám a SMS, so skóre rizika pre každú aplikáciu aj pre celý telefón.",
+  "Otvorí presne tú stránku systémových nastavení, kde prístup odoberiete; nikdy nič nemení potajomky.",
+  "Pravidelná kontrola porovná telefón s východiskovým stavom a upozorní vás na každý nový prístup. Nič neopúšťa telefón.",
+  "Udeľte prístup na jednu úlohu a po 15 minútach, 1 hodine, 4 hodinách alebo dni dostanete pripomienku, aby ste ho odobrali.",
+  "Kontrolný zoznam s 12 bodmi z článku, týždenná pripomienka kontroly, zabezpečenie obrazovky v aplikácii Signal a správa pre vaše kontakty.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Mburojë kundër agjentëve AI që lexojnë telefonin tuaj: tregon cilat aplikacione mund të lexojnë njoftimet, ekranin, fotot dhe SMS-të tuaja, paralajmëron kur një e re merr akses dhe ju çon te cilësimi ku e revokoni lejen.",
+  "Rendit aplikacionet me qasje te njoftimet, shërbime të aksesueshmërisë, rol asistenti dhe leje për media/SMS, me një vlerësim rreziku për çdo aplikacion dhe për të gjithë telefonin.",
+  "Hap saktësisht faqen e cilësimeve të sistemit ku revokohet një qasje; nuk ndryshon kurrë asgjë fshehurazi.",
+  "Një kontroll periodik e krahason telefonin me një gjendje referencë dhe ju njofton për çdo qasje të re. Asgjë nuk del nga telefoni.",
+  "Jepni qasje për një detyrë dhe merrni një kujtesë për ta hequr pas 15 minutash, 1 ore, 4 orësh ose një dite.",
+  "Një listë me 12 pika nga artikulli, një kujtesë javore për shqyrtim, mbrojtja e ekranit në Signal dhe një mesazh për t'ua dërguar kontakteve tuaja.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "Штит од АИ агената који читају ваш телефон: показује које апликације могу да читају ваша обавештења, екран, фотографије и SMS, упозорава када нова добије приступ и води вас до подешавања где опозивате дозволу.",
+  "Наводи апликације са приступом обавештењима, услуге приступачности, улогу асистента и дозволе за медије и SMS, уз оцену ризика за сваку апликацију и за цео телефон.",
+  "Отвара тачно ону страницу системских подешавања на којој се приступ опозива; никада ништа не мења кришом.",
+  "Повремена провера пореди телефон са почетним стањем и обавештава вас о сваком новом приступу. Ништа не напушта телефон.",
+  "Одобрите приступ за један задатак и добићете подсетник да га опозовете после 15 минута, 1 сата, 4 сата или једног дана.",
+  "Контролна листа од 12 ставки из чланка, недељни подсетник за преглед, безбедност екрана у апликацији Signal и порука за ваше контакте.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Telefonunuzu okuyan YZ ajanlarına karşı bir kalkan: hangi uygulamaların bildirimlerinizi, ekranınızı, fotoğraflarınızı ve SMS'lerinizi okuyabildiğini gösterir, yenisi erişim aldığında uyarır ve sizi izni geri alacağınız ayar ekranına götürür.",
+  "Bildirim erişimi, erişilebilirlik hizmetleri, asistan rolü ve medya/SMS izinleri olan uygulamaları, her uygulama ve tüm telefon için risk puanıyla listeler.",
+  "Bir erişimi iptal etmek için sistem ayarlarının tam ilgili sayfasını açar; hiçbir şeyi asla gizlice değiştirmez.",
+  "Düzenli bir denetim telefonu bir referans durumla karşılaştırır ve her yeni erişimi size bildirir. Telefondan hiçbir şey çıkmaz.",
+  "Tek bir iş için erişim verin; 15 dakika, 1 saat, 4 saat veya bir gün sonra geri almanız için hatırlatma alın.",
+  "Makaledeki 12 maddelik kontrol listesi, haftalık gözden geçirme hatırlatıcısı, Signal ekran güvenliği ve kişilerinize gönderilecek bir mesaj.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Щит від ШІ-агентів, які читають ваш телефон: показує, які застосунки можуть читати ваші сповіщення, екран, фото і SMS, попереджає, коли доступ отримує новий, і веде до екрана налаштувань, де ви його відкликаєте.",
+  "Перелічує застосунки з доступом до сповіщень, служб доступності, ролі асистента та дозволів на медіа/SMS, з оцінкою ризику для кожного застосунку й усього телефона.",
+  "Відкриває саме ту сторінку системних налаштувань, де можна відкликати доступ; нічого не змінює потай.",
+  "Періодична перевірка порівнює телефон з еталонним станом і сповіщає про кожен новий доступ. Ніщо не покидає телефон.",
+  "Надайте доступ на одне завдання й отримайте нагадування забрати його через 15 хвилин, 1 годину, 4 години або добу.",
+  "Контрольний список із 12 пунктів зі статті, щотижневе нагадування про перевірку, захист екрана в Signal і повідомлення для ваших контактів.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אַ שילד קעגן AI־אַגענטן וואָס לייענען אײַער טעלעפֿאָן: ווײַזט וועלכע אַפּליקאַציעס קענען לייענען אײַערע נאָטיפֿיקאַציעס, עקראַן, בילדער און SMS, וואָרנט ווען אַ נײַע באַקומט צוטריט, און פֿירט צו דער אײַנשטעלונג־זײַט וווּ איר קענט צוריקרופֿן די דערלויבעניש.",
+  "ליסטעט די אַפּליקאַציעס מיט צוטריט צו מעלדונגען, צוטריטלעכקייט־סערוויסן, אַסיסטענט־ראָלע און מעדיאַ/SMS־דערלויבענישן, מיט אַ ריזיקע־ציפֿער פֿאַר יעדער אַפּליקאַציע און פֿאַרן גאַנצן טעלעפֿאָן.",
+  "עפֿנט דעם פּינקטלעכן בלאַט פֿון די סיסטעם־איינשטעלונגען צו צוריקנעמען אַ צוטריט; זי ענדערט קיינמאָל גאָרנישט בשתּיקה.",
+  "אַ פּעריאָדישע קאָנטראָל פֿאַרגלײַכט דעם טעלעפֿאָן מיט אַ גרונט־מצבֿ און מעלדט אײַך וועגן יעדן נײַעם צוטריט. גאָרנישט גייט נישט אַרויס פֿון טעלעפֿאָן.",
+  "גיט צוטריט פֿאַר איין אויפֿגאַבע און באַקומט אַ דערמאָנונג צוריקצונעמען אים נאָך 15 מינוט, 1 שעה, 4 שעה אָדער אַ טאָג.",
+  "אַ רשימה פֿון 12 פּונקטן פֿון אַרטיקל, אַ וועכנטלעכע דערמאָנונג צום איבערקוקן, עקראַן־זיכערהייט אין Signal, און אַ מעלדונג צו שיקן צו אײַערע קאָנטאַקטן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "防范读取您手机的 AI 智能体的盾牌：显示哪些应用能读取您的通知、屏幕、照片和短信，有新应用获得访问权限时提醒您，并引导您到可撤销权限的设置页面。",
+  "列出拥有通知使用权、无障碍服务、助理角色以及媒体/SMS 权限的应用，并给出每个应用和整部手机的风险评分。",
+  "直接打开撤销权限所需的系统设置页面；绝不在后台擅自更改任何内容。",
+  "定期检查会将手机与基准状态对比，每出现一项新的访问权限都会通知您。任何数据都不会离开手机。",
+  "为某项任务授予权限，并在 15 分钟、1 小时、4 小时或一天后收到收回权限的提醒。",
+  "来自文章的 12 项检查清单、每周复查提醒、Signal 屏幕安全设置，以及一条可发给联系人的消息。",
+  "免费开源 — chiuta.ro"
+ ]
+}

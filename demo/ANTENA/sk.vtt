@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.200
+Vo vývoji: riešič drôtových antén kompatibilný s NEC-2 (metóda momentov), s rozhraním v prehliadači.
+
+2
+00:00:07.700 --> 00:00:16.684
+Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz dipole udá dĺžku polvlnového dipólu pre frekvenciu v MHz.
+
+3
+00:00:17.184 --> 00:00:22.306
+Príkaz gw spracuje kartu GW formátu NEC-2: dĺžku drôtu a dĺžku segmentu.
+
+4
+00:00:22.806 --> 00:00:31.000
+Chybná karta je odmietnutá so zrozumiteľnou chybou; riešič metódou momentov zatiaľ nie je napísaný.
+
+5
+00:00:31.500 --> 00:00:34.500
+Zadarmo a open source — chiuta.ro

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.200
+W budowie: solwer anten drucianych zgodny z NEC-2 (metoda momentów), z interfejsem w przeglądarce.
+
+2
+00:00:07.700 --> 00:00:16.684
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie dipole podaje długość dipola półfalowego dla częstotliwości w MHz.
+
+3
+00:00:17.184 --> 00:00:22.306
+Polecenie gw odczytuje kartę GW formatu NEC-2: długość przewodu i długość segmentu.
+
+4
+00:00:22.806 --> 00:00:31.000
+Błędna karta jest odrzucana z jasnym komunikatem; solver metody momentów nie jest jeszcze napisany.
+
+5
+00:00:31.500 --> 00:00:34.500
+Darmowe i open source — chiuta.ro

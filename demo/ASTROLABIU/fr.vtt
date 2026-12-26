@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.179
+Projet en cours : un moteur d’événements célestes (échelles de temps, éclipses, lever et coucher, calendriers), en Rust pur.
+
+2
+00:00:07.679 --> 00:00:16.741
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande jd convertit une date du calendrier en jour julien ; J2000.0 vaut 2451545.0.
+
+3
+00:00:17.241 --> 00:00:23.653
+Toute date fonctionne, avec des jours décimaux : aujourd'hui, ou le lancement de Voyager 1.
+
+4
+00:00:24.153 --> 00:00:34.600
+Lors de la réforme de 1582, le calendrier change : le 15 octobre suit directement le 4 octobre. Les éclipses, les levers et les couchers ne sont pas encore écrits.
+
+5
+00:00:35.100 --> 00:00:38.100
+Gratuit et open source — chiuta.ro
+

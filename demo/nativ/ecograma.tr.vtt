@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.822
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. selftest komutu pencerelenmiş bir sinüs üretir ve spektrumdaki tepe noktasını bulur.
+
+00:00:16.903 --> 00:00:21.789
+Başka boyutlar ve frekanslar: tepe beklenen yere düşer.
+
+00:00:24.910 --> 00:00:31.855
+Boş sinyal reddedilir. Spektrogram düzenleyici ve onarım araçları henüz yazılmadı.

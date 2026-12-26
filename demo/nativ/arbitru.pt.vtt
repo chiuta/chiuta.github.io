@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.332
+Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando perft conta as sequências de jogadas do jogo do galo até uma dada profundidade.
+
+00:00:18.470 --> 00:00:26.610
+Na profundidade 9, percorre todas as 255 168 partidas completas.
+
+00:00:28.595 --> 00:00:38.886
+O comando outcomes conta as partidas terminadas: vitórias de cada lado e empates. A linguagem declarativa de regras ainda não está escrita.

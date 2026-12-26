@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.000
+Un grabador de pantalla que corta las pausas, tapa los datos sensibles, amplía en cada clic y escribe guías paso a paso a partir de lo que grabaste, todo en local.
+
+2
+00:00:07.500 --> 00:00:10.600
+Flechas, desenfoque y foco; los clics y atajos se muestran en el clip.
+
+3
+00:00:11.100 --> 00:00:14.200
+Un enlace a tu propio ordenador, con contraseña y fecha de caducidad.
+
+4
+00:00:14.700 --> 00:00:17.800
+Los espectadores ven en el navegador. Tú ves quién lo ha visto; nada sale de tu equipo.
+
+5
+00:00:18.300 --> 00:00:22.000
+La pestaña Grabación de PELICULA
+
+6
+00:00:22.500 --> 00:00:26.200
+La pestaña Ajustes de PELICULA
+
+7
+00:00:26.700 --> 00:00:29.800
+PELICULA es un grabador de pantalla escrito en Rust con compartición autoalojada: sin cuenta, sin nube y sin rastreo.
+

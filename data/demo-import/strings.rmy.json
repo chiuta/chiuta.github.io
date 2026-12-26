@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Aver tema” paruvel e farbenqe skeme: parno pe kalo, galbeno pe kalo, kalo pe parno; e patrin paruvel pes strazo.",
+   "A+ thaj A− baren vaj cikňaren o teksto; e karta „Teksto” thovel fonturi thaj than maškar e litere.",
+   "„Gen zorales” labărel e glasura instalime ando browseri; e karta „Genipe” si la linia thaj maska.",
+   "E karta „Instrumenturi” dikhel e patrin pala WCAG thaj del lista so trubul te lačharel pes.",
+   "E profilura khedin reglajura vaš slabo dikhipe, disleksia vaj daltonismo. Bi telemetria, bi rjeta, bi konto."
+  ],
+  "LUSTRUM": [
+   "Čače kapture katar jek Android emulatori e probake file-urenca. Skan: o than pala o tipo, bi-trubutne file-ura thaj sar si o aparato.",
+   "Duplikatura: jekhutne file-ura, fotografie so ðin jekh avreske thaj videuri so ðin jekh avreske, khedime vaš te dikhes len.",
+   "Swipe: e fotografie jekh pala jekh, anglal e maj phurane; ništo ni khosel pes dži kana ni mothos va ko agor.",
+   "Programo: redovno šužaripe ki vrama so tu alosares. Bi e permisia INTERNET, kadja ništo našti inklel andar o telefono."
+  ],
+  "CUPLAJ": [
+   "Desenura e ekranurenqe e aplikaciaqe, naj kapture katar o telefono. E ekhetani linia: but telefonura keren jek linia, sar ko fikso telefonura andar e berša 1980; o kontrolako telefono šaj del pes andre.",
+   "Semnura: soneria, šoptipe (jek telefono lel jek garadipe), blackout thaj zvuko, bičhalde ko alome telefonura.",
+   "CUPLAJ-AIR, bi nijek rjeta: e vediara, jek zvuko so ni ašunel pes vaj e vibracia ingerel o semno ko sako telefono.",
+   "Anketa: e publika alosarel katar pire telefonura thaj o kontrolako telefono dikhel o rezultato strazo."
+  ],
+  "ANTENA": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda dipole del o lungimos e dipoloske pe dopaš valo vaš jek frekvenca ande MHz.",
+   "E komanda gw genel jek GW karta andar NEC-2: o lungimos e telesko thaj e segmentosko.",
+   "Jek došali karta na lel pes, e klaro erorosa; o solveri e momentonqe metodasa inke naj ramome."
+  ],
+  "ARBITRU": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda perft ginavel e sekvence e mutărenqe katar X thaj 0 dži ko jek dino xorimos.",
+   "Ko xorimos 9 nakhel sa e 255.168 pherde khelipena.",
+   "E komanda outcomes ginavel e agorisarde khelipena: kon dobindas pe sako rig thaj e remize. E deklarativo čhib e regulenqi inke naj ramome."
+  ],
+  "ASTROLABIU": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda jd paruvel jek kalendaroski data ando Julianosko Dive; J2000.0 si 2451545.0.",
+   "Kerel buči sako data, vi e decimalo dive: avdive, vaj o dive kana teljardas o Voyager 1.",
+   "Pašal e reforma andar 1582 o kalendari paruvel pes, kadja 15 oktombro avel strazo pala 4 oktombro. E eklipse, o ankljipe thaj o perajipe inke naj ramome."
+  ],
+  "ECOGRAMA": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda selftest kerel jek sinusoida e feljastrasa thaj arakhel lako vârfo ando spektro.",
+   "Aver barimata thaj frekvence: o vârfo perel kote trubul.",
+   "Jek čučo semnalo na lel pes. O editori e spektrogramako thaj e lačharimaske instrumenturi inke naj ramome."
+  ],
+  "MARTOR": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. Jek cikno HTML file si ko than jekhe kaptume patrinako.",
+   "E komanda sha256 sikavel o hash e file-osko: e angluni cigla jekhe kapturako so šaj verifikil pes.",
+   "O sistemosko instrumento del o sasto hash; jek file so naj del eroro. WARC/WACZ, e semnatura thaj e vramaqe marke inke naj ramome."
+  ],
+  "NEAMURI": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. Jek drom e pasurenqo (dad vaj dej, čhavo, phral vaj phen, rom vaj romni) ačhel o nav e nămosko, kathe ande romanikani thaj anglikani čhib.",
+   "Dad vaj dej, phral vaj phen, čhavo: jek verišoara, e džuvljikani forma.",
+   "Keren buči vi e nămura pala o prandipe, thaj jek drom so inke naj učhardo phenel kodo. O genipe e GEDCOM-osko thaj maj but čhiba inke naj ramome."
+  ],
+  "TACTIL": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda brf paruvel ASCII braille (BRF) ande Unicode braille celule.",
+   "Litere, cifre thaj punktuacia, sar ande jek BRF file.",
+   "O rezultato si sasto UTF-8, gata vaš jek braille ekrano vaj braille imprimanta. E formatura, e ekranura thaj e vibracia inke naj ramome."
+  ],
+  "EXIF-CURAT": [
+   "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda scan del lista e segmentonqi e metadaturenqe andar jek JPEG: kathe jek Exif bloko e 228 bajtenqo.",
+   "E komanda strip ramol jek kopia bi lenqo; o file ačhel maj cikno.",
+   "E kopia naj la maj nijek segmento e metadaturenqo. Aver formatura, XMP thaj jek pherdo auditi inke naj ramome."
+  ],
+  "ecou-spectral-rs": [
+   "Sa o programo dži akana: jek porta vaš o zgomoto thodi pe jek korkoro kadro e trine valorenqo; o ladipe jekhe WAV file-osko thaj o STFT si markime sar „good first issue”.",
+   "Kana trades les: e valore telal o pragos ačhen čhitime.",
+   "O plugin formato si jek cikni JSON deskripcia; o ažutipe si mište avilo."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Del lista e aplikacienqi so si len akseso ko notifikacie, akcesibiliteto servisura, asistentosko rolo thaj media/SMS permisie, e riskosko skoro vaš sako aplikacia thaj vaš sa o telefono.",
+   "Jek periodiko dikhipe mezil o telefono jekhe bazaça thaj phenel tuke sako nevo akseso. Ništo ni inklel andar o telefono.",
+   "Putrel strazo e patrin e sistemoske reglajurenqi kaj šaj les palpale jek akseso; nikana ni paruvel khanč garades.",
+   "De akseso vaš jek buči thaj les jek sama te les les palpale pala 15 minutura, 1 časo, 4 časura vaj jek dive.",
+   "Jek lista e 12 punktonqi andar o artiklo, kurkesko sama vaš o dikhipe, Signal-osko ekranosko arakhipe thaj jek mesažo te bičhaves tire kontaktenge."
+  ],
+  "CADENTA": [
+   "Melodie ande proporcia 1:1 · 1:6 · 1:12, e „lačhe” frekvencenca so šaj alosares."
+  ]
+ }
+}

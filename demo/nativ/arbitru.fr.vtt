@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.461
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande perft compte les séquences de coups du morpion jusqu'à une profondeur donnée.
+
+00:00:18.470 --> 00:00:23.996
+À la profondeur 9, elle parcourt les 255 168 parties complètes.
+
+00:00:28.595 --> 00:00:36.603
+La commande outcomes compte les parties terminées : victoires de chaque camp et matchs nuls. Le langage déclaratif de règles n'est pas encore écrit.

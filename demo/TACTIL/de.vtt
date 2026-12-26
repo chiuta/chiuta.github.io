@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.426
+In Arbeit: eine taktile Ausgabeschicht: Braille-Formate (BRF, Unicode), Displays, Prägedrucker und Touchscreen-Vibration.
+
+2
+00:00:08.926 --> 00:00:17.364
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl brf wandelt ASCII-Braille (BRF) in Unicode-Braillezellen um.
+
+3
+00:00:17.864 --> 00:00:24.493
+Buchstaben, Ziffern und Satzzeichen, wie in einer BRF-Datei.
+
+4
+00:00:24.993 --> 00:00:34.400
+Die Ausgabe ist reines UTF-8, bereit für eine Braillezeile oder einen Brailledrucker. Formate, Braillezeilen und Vibration sind noch nicht geschrieben.
+
+5
+00:00:34.900 --> 00:00:37.900
+Kostenlos und Open Source — chiuta.ro
+

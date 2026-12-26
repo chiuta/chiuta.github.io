@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.841
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. brf komutu ASCII Braille'i (BRF) Unicode Braille hücrelerine dönüştürür.
+
+00:00:16.108 --> 00:00:22.436
+Bir BRF dosyasında olduğu gibi harfler, rakamlar ve noktalama işaretleri.
+
+00:00:23.686 --> 00:00:34.811
+Çıktı düz UTF-8'dir; bir Braille ekrana veya kabartma yazıcıya hazırdır. Biçimler, ekranlar ve titreşim henüz yazılmadı.

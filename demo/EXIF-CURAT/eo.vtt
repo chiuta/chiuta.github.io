@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Laboro en progreso: ilo por vidi kaj forigi la kaŝitajn datumojn en dosieroj (bildoj, PDF, Office, video: EXIF, GPS, XMP), kun memor-sekuraj analiziloj, skribita en Rust.
+
+2
+00:00:11.088 --> 00:00:20.754
+Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando scan listigas la metadatumajn segmentojn de JPEG-dosiero: ĉi tie Exif-bloko de 228 bajtoj.
+
+3
+00:00:21.254 --> 00:00:27.663
+La komando strip skribas kopion sen ili; la dosiero malgrandiĝas.
+
+4
+00:00:28.163 --> 00:00:36.300
+En la kopio restas neniu metadatuma segmento. Aliaj formatoj, XMP kaj kompleta revizio ankoraŭ ne estas verkitaj.
+
+5
+00:00:36.800 --> 00:00:39.800
+Libera kaj malfermitkoda — chiuta.ro

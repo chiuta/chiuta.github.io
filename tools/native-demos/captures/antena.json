@@ -1,0 +1,37 @@
+{
+ "slug": "antena",
+ "version": "antena 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "antena --version",
+    "out": "antena 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "antena dipole 14.2",
+    "out": "10.028 m\n",
+    "code": 0
+   },
+   {
+    "cmd": "antena dipole 145",
+    "out": "0.982 m\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "antena gw \"GW 1 21 0 0 -5.03 0 0 5.03 0.001\"",
+    "out": "length 10.0600 m, segment 0.4790 m\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "antena gw \"GW 1 21 0 0 x 0 0 5.03 0.001\"",
+    "out": "field 5 is not a number\n",
+    "code": 1
+   }
+  ]
+ ]
+}

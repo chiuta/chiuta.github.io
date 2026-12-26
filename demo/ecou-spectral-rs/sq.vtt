@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.300
+Në zhvillim: redaktues spektrogramesh native në Rust me shtojca për zvogëlim zhurme dhe zbulim zëri.
+
+2
+00:00:07.800 --> 00:00:17.196
+I gjithë programi deri tani: një portë zhurme e zbatuar mbi një kuadër të vetëm me tri vlera; ngarkimi i një skedari WAV dhe STFT janë shënuar si „good first issue“.
+
+3
+00:00:17.696 --> 00:00:21.571
+Gjatë ekzekutimit: vlerat nën prag heshtohen.
+
+4
+00:00:22.071 --> 00:00:28.800
+Formati i shtojcave është një përshkrim i vogël JSON; kontributet janë të mirëpritura.
+
+5
+00:00:29.300 --> 00:00:32.300
+Falas dhe me kod të hapur — chiuta.ro

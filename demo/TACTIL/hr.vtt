@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.426
+U izradi: sloj taktilnog izlaza: brajični formati (BRF, Unicode), brajični redci, brajični pisači i vibracija dodirnog zaslona.
+
+2
+00:00:08.926 --> 00:00:17.364
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba brf pretvara ASCII brajicu (BRF) u Unicode brajične ćelije.
+
+3
+00:00:17.864 --> 00:00:24.493
+Slova, znamenke i interpunkcija, kao u datoteci BRF.
+
+4
+00:00:24.993 --> 00:00:34.400
+Izlaz je običan UTF-8, spreman za brajični redak ili brajični pisač. Formati, brajični redci i vibracija još nisu napisani.
+
+5
+00:00:34.900 --> 00:00:37.900
+Besplatno i otvorenog koda — chiuta.ro

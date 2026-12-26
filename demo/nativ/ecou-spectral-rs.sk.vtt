@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.518
+Zatiaľ celý program: šumová brána použitá na jeden rámec s tromi hodnotami; načítanie súboru WAV a STFT sú označené ako „good first issue“.
+
+00:00:20.360 --> 00:00:23.374
+Po spustení sa hodnoty pod prahom stíšia.
+
+00:00:27.802 --> 00:00:32.295
+Formát pluginu je malý opis v JSON; príspevky sú vítané.

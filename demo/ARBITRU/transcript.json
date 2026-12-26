@@ -1,0 +1,212 @@
+{
+ "en": [
+  "Work in progress: a universal rules engine for board, card, dice and puzzle games, with a declarative rule language.",
+  "Pre-alpha skeleton: only what you see here exists so far. The perft command counts the move sequences of tic-tac-toe to a given depth.",
+  "At depth 9 it walks all 255,168 complete games.",
+  "The outcomes command counts the finished games: wins for each side and draws. The declarative rule language is not written yet.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Proiect în lucru: motor universal de reguli pentru jocuri de masă, de cărți, de zaruri și puzzle-uri, cu un limbaj declarativ de reguli.",
+  "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda perft numără secvențele de mutări din X și 0 până la o adâncime dată.",
+  "La adâncimea 9 parcurge toate cele 255.168 de partide complete.",
+  "Comanda outcomes numără partidele încheiate: victorii pentru fiecare parte și remize. Limbajul declarativ de reguli nu e scris încă.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Projet en cours : un moteur de règles universel pour jeux de plateau, de cartes, de dés et casse-têtes, avec un langage de règles déclaratif.",
+  "Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande perft compte les séquences de coups du morpion jusqu'à une profondeur donnée.",
+  "À la profondeur 9, elle parcourt les 255 168 parties complètes.",
+  "La commande outcomes compte les parties terminées : victoires de chaque camp et matchs nuls. Le langage déclaratif de règles n'est pas encore écrit.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Progetto in corso: un motore di regole universale per giochi da tavolo, di carte, di dadi e rompicapi, con un linguaggio di regole dichiarativo.",
+  "Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando perft conta le sequenze di mosse del tris fino a una profondità data.",
+  "Alla profondità 9 percorre tutte le 255.168 partite complete.",
+  "Il comando outcomes conta le partite concluse: vittorie di ciascuna parte e pareggi. Il linguaggio dichiarativo delle regole non è ancora scritto.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Proyecto en curso: un motor de reglas universal para juegos de mesa, de cartas, de dados y puzles, con un lenguaje de reglas declarativo.",
+  "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando perft cuenta las secuencias de jugadas del tres en raya hasta una profundidad dada.",
+  "A profundidad 9 recorre las 255.168 partidas completas.",
+  "El comando outcomes cuenta las partidas terminadas: victorias de cada bando y empates. El lenguaje declarativo de reglas aún no está escrito.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Projeto em curso: um motor de regras universal para jogos de tabuleiro, de cartas, de dados e puzzles, com uma linguagem de regras declarativa.",
+  "Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando perft conta as sequências de jogadas do jogo do galo até uma dada profundidade.",
+  "Na profundidade 9, percorre todas as 255 168 partidas completas.",
+  "O comando outcomes conta as partidas terminadas: vitórias de cada lado e empates. A linguagem declarativa de regras ainda não está escrita.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "In Arbeit: eine universelle Regel-Engine für Brett-, Karten-, Würfel- und Rätselspiele mit einer deklarativen Regelsprache.",
+  "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl perft zählt die Zugfolgen von Tic-Tac-Toe bis zu einer gegebenen Tiefe.",
+  "Bei Tiefe 9 durchläuft er alle 255.168 vollständigen Partien.",
+  "Der Befehl outcomes zählt die beendeten Partien: Siege jeder Seite und Unentschieden. Die deklarative Regelsprache ist noch nicht geschrieben.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Készülő projekt: univerzális szabálymotor tábla-, kártya-, kocka- és logikai játékokhoz, deklaratív szabálynyelvvel.",
+  "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A perft parancs megszámolja az amőba (3×3) lépéssorozatait egy adott mélységig.",
+  "A 9. mélységen mind a 255 168 teljes játszmát bejárja.",
+  "Az outcomes parancs a befejezett játszmákat számolja: a két fél győzelmeit és a döntetleneket. A deklaratív szabálynyelv még nem készült el.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "В разработка: универсален двигател за правила за настолни, картови, зарови и логически игри с декларативен език за правилата.",
+  "Пре-алфа скелет: засега съществува само това, което виждате тук. Командата perft брои поредиците от ходове в морския шах до зададена дълбочина.",
+  "На дълбочина 9 обхожда всичките 255 168 завършени партии.",
+  "Командата outcomes брои приключилите партии: победи за всяка страна и равенства. Декларативният език за правила още не е написан.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Devam etken iş: tahta, qart, zar ve bilmece oyunları içün deklarativ qaide tilli universal qaide motorı.",
+  "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. perft emri X ve O oyunındaki yürüş sıralarını berilgen derinlikke qadar saya.",
+  "9 derinlikte 255.168 tam oyunnıñ episini keçe.",
+  "outcomes emri bitken oyunlarnı saya: er tarafnıñ ğalebeleri ve beraberlikler. Qaidelerniñ deklarativ tili daa yazılmadı.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Ve vývoji: univerzální engine pravidel pro stolní, karetní, kostkové a logické hry s deklarativním jazykem pravidel.",
+  "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz perft spočítá posloupnosti tahů v piškvorkách 3×3 do zadané hloubky.",
+  "V hloubce 9 projde všech 255 168 úplných her.",
+  "Příkaz outcomes spočítá dokončené hry: výhry každé strany a remízy. Deklarativní jazyk pravidel zatím není napsán.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Υπό ανάπτυξη: καθολική μηχανή κανόνων για επιτραπέζια, χαρτιά, ζάρια και γρίφους με δηλωτική γλώσσα κανόνων.",
+  "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Η εντολή perft μετρά τις ακολουθίες κινήσεων της τρίλιζας έως ένα δεδομένο βάθος.",
+  "Σε βάθος 9 διατρέχει και τις 255.168 πλήρεις παρτίδες.",
+  "Η εντολή outcomes μετρά τις τελειωμένες παρτίδες: νίκες κάθε πλευράς και ισοπαλίες. Η δηλωτική γλώσσα κανόνων δεν έχει γραφτεί ακόμη.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Laboro en progreso: universala regulmotoro por tabulaj, kartaj, ludkubaj kaj puzlaj ludoj, kun deklara regullingvo.",
+  "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando perft kalkulas la sinsekvojn de movoj en krucoj kaj nuloj ĝis difinita profundo.",
+  "Je profundo 9 ĝi trairas ĉiujn 255 168 kompletajn partiojn.",
+  "La komando outcomes kalkulas la finitajn partiojn: venkojn de ĉiu flanko kaj remisojn. La deklara regullingvo ankoraŭ ne estas verkita.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "U izradi: univerzalni mehanizam pravila za igre na ploči, kartaške igre, igre s kockama i zagonetke, s deklarativnim jezikom pravila.",
+  "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba perft broji nizove poteza u igri križić-kružić do zadane dubine.",
+  "Na dubini 9 prolazi kroz svih 255.168 potpunih partija.",
+  "Naredba outcomes broji završene partije: pobjede svake strane i neriješene. Deklarativni jezik pravila još nije napisan.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մշակման մեջ է․ համընդհանուր կանոնների շարժիչ սեղանի, քարտային, զառային և գլուխկոտրուկ խաղերի համար՝ կանոնների դեկլարատիվ լեզվով։",
+  "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ perft հրամանը հաշվում է խաչիկ-զրոյի քայլերի հաջորդականությունները մինչև տրված խորությունը։",
+  "9 խորության դեպքում այն անցնում է բոլոր 255 168 ամբողջական պարտիաներով։",
+  "outcomes հրամանը հաշվում է ավարտված պարտիաները՝ յուրաքանչյուր կողմի հաղթանակները և ոչ-ոքիները։ Կանոնների դեկլարատիվ լեզուն դեռ գրված չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "開発中：宣言型のルール記述言語を備えた、ボード、カード、サイコロ、パズルゲーム向けの汎用ルールエンジンです。",
+  "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。perft コマンドは、三目並べの手順の数を指定の深さまで数えます。",
+  "深さ 9 では、255,168 通りの全対局をたどります。",
+  "outcomes コマンドは、終局した対局を先手・後手それぞれの勝ちと引き分けに分けて数えます。宣言型のルール言語はまだ実装されていません。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "개발 중: 선언형 규칙 언어를 갖춘 보드, 카드, 주사위, 퍼즐 게임용 범용 규칙 엔진입니다.",
+  "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. perft 명령은 틱택토의 수순을 지정한 깊이까지 셉니다.",
+  "깊이 9에서는 완결된 대국 255,168개를 모두 탐색합니다.",
+  "outcomes 명령은 끝난 대국을 각 편의 승리와 무승부로 나눠 셉니다. 선언형 규칙 언어는 아직 작성되지 않았습니다.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Opus in progressu: motor regularum universalis pro ludis tabularum, chartarum, tesserarum et aenigmatum, cum lingua regularum declarativa.",
+  "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum perft series motuum ludi crucium et circulorum usque ad datam altitudinem numerat.",
+  "Ad altitudinem 9 omnes 255.168 ludos completos percurrit.",
+  "Mandatum outcomes ludos finitos numerat: victorias utriusque partis et ludos aequos. Lingua regularum declarativa nondum scripta est.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Во изработка: универзален мотор на правила за игри на табла, карти, коцки и загатки, со декларативен јазик на правила.",
+  "Пре-алфа скелет: засега постои само она што го гледате овде. Командата perft ги брои низите од потези во икс-нула до зададена длабочина.",
+  "На длабочина 9 ги поминува сите 255.168 целосни партии.",
+  "Командата outcomes ги брои завршените партии: победи за секоја страна и нерешени. Декларативниот јазик за правила сè уште не е напишан.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "W budowie: uniwersalny silnik reguł do gier planszowych, karcianych, kościanych i łamigłówek z deklaratywnym językiem reguł.",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie perft liczy sekwencje ruchów w kółko i krzyżyk do zadanej głębokości.",
+  "Na głębokości 9 przechodzi przez wszystkie 255 168 pełnych partii.",
+  "Polecenie outcomes liczy zakończone partie: wygrane każdej ze stron i remisy. Deklaratywny język reguł nie jest jeszcze napisany.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Buči ande buči: jek univerzalo motoro e rukunengo vaš tabla, karti, zaruri thaj puzzle loko, jek deklarativo čhib e rukunengi.",
+  "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda perft ginavel e sekvence e mutărenqe katar X thaj 0 dži ko jek dino xorimos.",
+  "Ko xorimos 9 nakhel sa e 255.168 pherde khelipena.",
+  "E komanda outcomes ginavel e agorisarde khelipena: kon dobindas pe sako rig thaj e remize. E deklarativo čhib e regulenqi inke naj ramome.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "В разработке: универсальный движок правил для настольных игр, карт, костей и головоломок с декларативным языком правил.",
+  "Преальфа-каркас: пока существует только то, что вы здесь видите. Команда perft считает последовательности ходов в «крестиках-ноликах» до заданной глубины.",
+  "На глубине 9 она обходит все 255 168 полных партий.",
+  "Команда outcomes считает завершённые партии: победы каждой стороны и ничьи. Декларативный язык правил ещё не написан.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Робота ся проваджать: універсалный двигун правил для настольных, карточных, костяных і головоломных ґр, з декларатівнов мовов правил.",
+  "Пре-алфа скелет: покы што є лем тото, што ту видите. Команда perft рахує послїдовности тягів у крижиках і нуликах по заданый уровень.",
+  "На уровни 9 перейде вшыткы 255 168 повных партій.",
+  "Команда outcomes рахує докінчены партії: выгры каждой стороны і ремізы. Декларатівный язык правил іщі не є написаный.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Vo vývoji: univerzálny engine pravidiel pre stolové, kartové, kockové a logické hry s deklaratívnym jazykom pravidiel.",
+  "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz perft spočíta postupnosti ťahov v piškvôrkach 3×3 do zadanej hĺbky.",
+  "V hĺbke 9 prejde všetkých 255 168 úplných hier.",
+  "Príkaz outcomes spočíta dokončené hry: výhry každej strany a remízy. Deklaratívny jazyk pravidiel zatiaľ nie je napísaný.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Në zhvillim: motor universal rregullash për lojëra me tabelë, letra, zare dhe enigma, me gjuhë deklarative rregullash.",
+  "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda perft numëron vargjet e lëvizjeve në lojën X dhe O deri në një thellësi të dhënë.",
+  "Në thellësinë 9 përshkon të gjitha 255 168 lojërat e plota.",
+  "Komanda outcomes numëron lojërat e përfunduara: fitoret për secilën palë dhe barazimet. Gjuha deklarative e rregullave nuk është shkruar ende.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "У изради: универзални мотор правила за игре на табли, игре с картама и коцкама и загонетке, са декларативним језиком правила.",
+  "Преалфа костур: засад постоји само оно што овде видите. Команда perft броји низове потеза у игри икс-окс до задате дубине.",
+  "На дубини 9 пролази кроз свих 255.168 потпуних партија.",
+  "Команда outcomes броји завршене партије: победе сваке стране и нерешене. Декларативни језик правила још није написан.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Çalışma sürüyor: tahta, kart, zar ve bulmaca oyunları için bildirimsel bir kural diliyle evrensel bir kural motoru.",
+  "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. perft komutu, XOX oyununun hamle dizilerini verilen derinliğe kadar sayar.",
+  "9 derinliğinde 255.168 tam oyunun tümünü dolaşır.",
+  "outcomes komutu biten oyunları sayar: her tarafın galibiyetleri ve beraberlikler. Bildirimsel kural dili henüz yazılmadı.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Робота триває: універсальний рушій правил для настільних, карткових ігор, ігор у кості та головоломок, з декларативною мовою правил.",
+  "Преальфа-каркас: поки що існує лише те, що ви тут бачите. Команда perft рахує послідовності ходів у «хрестиках-нуликах» до заданої глибини.",
+  "На глибині 9 вона обходить усі 255 168 повних партій.",
+  "Команда outcomes рахує завершені партії: перемоги кожної сторони та нічиї. Декларативну мову правил ще не написано.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אין אַנטוויקלונג: אוניווערסאַלער כּללים־מאָטאָר פֿאַר טיש־, קאַרטן־, קוביה־ און רעטעניש־שפּילן מיט אַ דעקלאַראַטיווער שפּראַך פֿאַר כּללים.",
+  "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל perft ציילט די ריי־פֿאָלגן פֿון צוגן אין „עקסל און קײַלעכל“ ביז אַ געגעבענער טיף.",
+  "בײַ טיף 9 גייט ער דורך אַלע 255,168 פֿולע שפּילן.",
+  "דער באַפֿעל outcomes ציילט די פֿאַרענדיקטע שפּילן: נצחונות פֿון יעדער זײַט און ניט־אַנטשיידן. די דעקלאַראַטיווע כּללים־שפּראַך איז נאָך נישט געשריבן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "开发中：面向棋盘、纸牌、骰子和益智游戏的通用规则引擎，带声明式规则语言。",
+  "Pre-alpha 骨架版：目前只有这里展示的内容。perft 命令统计井字棋到指定深度的走法序列数。",
+  "在深度 9 时，它会遍历全部 255,168 个完整对局。",
+  "outcomes 命令统计已结束的对局：双方各自的胜局和平局。声明式规则语言尚未编写。",
+  "免费开源 — chiuta.ro"
+ ]
+}

@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Proiect în lucru: instrument pentru a vedea și a șterge datele ascunse din fișiere (imagini, PDF, Office, video: EXIF, GPS, XMP), cu parsere sigure pentru memorie, scris în Rust.
+
+2
+00:00:11.088 --> 00:00:20.754
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda scan listează segmentele de metadate ale unui JPEG: aici un bloc Exif de 228 de octeți.
+
+3
+00:00:21.254 --> 00:00:27.663
+Comanda strip scrie o copie fără ele; fișierul devine mai mic.
+
+4
+00:00:28.163 --> 00:00:36.300
+Copia nu mai are niciun segment de metadate. Alte formate, XMP și un audit complet nu sunt scrise încă.
+
+5
+00:00:36.800 --> 00:00:39.800
+Gratuit și open source — chiuta.ro
+

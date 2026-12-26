@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Ve vývoji: nástroj v Rustu s paměťově bezpečnými parsery pro zobrazení a čištění skrytých údajů v souborech (obrázky, PDF, Office, video: EXIF, GPS, XMP).
+
+2
+00:00:11.088 --> 00:00:20.754
+Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz scan vypíše segmenty metadat v souboru JPEG: zde blok Exif o velikosti 228 bajtů.
+
+3
+00:00:21.254 --> 00:00:27.663
+Příkaz strip zapíše kopii bez nich; soubor se zmenší.
+
+4
+00:00:28.163 --> 00:00:36.300
+V kopii nezůstaly žádné segmenty metadat. Další formáty, XMP a úplný audit zatím nejsou napsány.
+
+5
+00:00:36.800 --> 00:00:39.800
+Zdarma a open source — chiuta.ro

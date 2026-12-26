@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.426
+Készülő projekt: tapintható kimeneti réteg: braille formátumok (BRF, Unicode), kijelzők, nyomtatók és érintőképernyő-rezgés.
+
+2
+00:00:08.926 --> 00:00:17.364
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A brf parancs az ASCII Braille-t (BRF) Unicode Braille-cellákká alakítja.
+
+3
+00:00:17.864 --> 00:00:24.493
+Betűk, számjegyek és írásjelek, mint egy BRF-fájlban.
+
+4
+00:00:24.993 --> 00:00:34.400
+A kimenet egyszerű UTF-8, amely kijelzőre vagy Braille-nyomtatóra küldhető. A formátumok, a kijelzők és a rezgés még nem készültek el.
+
+5
+00:00:34.900 --> 00:00:37.900
+Ingyenes és nyílt forráskódú — chiuta.ro
+

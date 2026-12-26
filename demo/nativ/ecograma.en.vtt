@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.462
+Pre-alpha skeleton: only what you see here exists so far. The selftest command builds a windowed sine and finds its peak bin in the spectrum.
+
+00:00:16.903 --> 00:00:21.599
+Other sizes and frequencies: the peak lands where expected.
+
+00:00:24.910 --> 00:00:31.114
+An empty signal is refused. The spectrogram editor and the repair tools are not written yet.

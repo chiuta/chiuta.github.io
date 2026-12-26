@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.566
+Pre-alfa váz: egyelőre csak az létezik, amit itt lát. Egy kis HTML-fájl helyettesíti a rögzített oldalt.
+
+00:00:13.351 --> 00:00:22.012
+A sha256 parancs kiírja a fájl hash-értékét: ez az ellenőrizhető rögzítés első építőköve.
+
+00:00:25.444 --> 00:00:37.420
+A rendszereszköz ugyanazt a hash-értéket adja; hiányzó fájl esetén hibát jelez. A WARC/WACZ, az aláírások és az időbélyegek még nem készültek el.

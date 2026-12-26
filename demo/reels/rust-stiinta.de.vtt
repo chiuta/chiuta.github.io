@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl dipole liefert die Länge eines Halbwellendipols für eine Frequenz in MHz.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl jd wandelt ein Kalenderdatum in ein Julianisches Datum um; J2000.0 ist 2451545.0.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl selftest erzeugt einen gefensterten Sinus und findet dessen Spitze im Spektrum.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Ein Pfad aus Schritten (Elternteil, Kind, Geschwister, Ehepartner) wird zur Verwandtschaftsbezeichnung, hier auf Rumänisch und Englisch.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl brf wandelt ASCII-Braille (BRF) in Unicode-Braillezellen um.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+Das ganze Programm bisher: ein Noise Gate, angewendet auf einen Frame mit drei Werten; das Laden einer WAV-Datei und die STFT sind als „good first issue“ markiert.
+

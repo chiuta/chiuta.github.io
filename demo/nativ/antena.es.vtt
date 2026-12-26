@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.622
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando dipole da la longitud del dipolo de media onda para una frecuencia en MHz.
+
+00:00:15.054 --> 00:00:21.927
+El comando gw lee una tarjeta GW de NEC-2: longitud del hilo y del segmento.
+
+00:00:26.786 --> 00:00:34.435
+Una tarjeta errónea se rechaza con un error claro; el solucionador por el método de los momentos aún no está escrito.

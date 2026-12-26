@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.981
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda dipole dă lungimea dipolului în semiundă pentru o frecvență în MHz.
+
+00:00:15.054 --> 00:00:21.982
+Comanda gw citește un card GW din NEC-2: lungimea firului și a segmentului.
+
+00:00:26.786 --> 00:00:33.593
+Un card greșit e refuzat cu o eroare clară; solverul cu metoda momentelor nu e scris încă.

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.081
+Todo el programa hasta ahora: una puerta de ruido aplicada a una trama de tres valores; la carga de un archivo WAV y la STFT están marcadas como «good first issue».
+
+00:00:20.360 --> 00:00:24.692
+Al ejecutarlo, los valores por debajo del umbral se silencian.
+
+00:00:27.802 --> 00:00:34.791
+El formato de los plugins es una pequeña descripción JSON; las contribuciones son bienvenidas.

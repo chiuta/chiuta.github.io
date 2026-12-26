@@ -1,0 +1,37 @@
+{
+ "slug": "ecograma",
+ "version": "ecograma 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "ecograma --version",
+    "out": "ecograma 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "ecograma selftest 1024 37",
+    "out": "peak bin: Some(37)\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "ecograma selftest 4096 123.0",
+    "out": "peak bin: Some(123)\n",
+    "code": 0
+   },
+   {
+    "cmd": "ecograma selftest 256 10.5",
+    "out": "peak bin: Some(11)\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "ecograma selftest 0 1",
+    "out": "usage: ecograma selftest N BIN | --version\n",
+    "code": 2
+   }
+  ]
+ ]
+}

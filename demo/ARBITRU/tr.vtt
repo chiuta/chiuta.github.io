@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.101
+Çalışma sürüyor: tahta, kart, zar ve bulmaca oyunları için bildirimsel bir kural diliyle evrensel bir kural motoru.
+
+2
+00:00:08.601 --> 00:00:17.542
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. perft komutu, XOX oyununun hamle dizilerini verilen derinliğe kadar sayar.
+
+3
+00:00:18.042 --> 00:00:21.589
+9 derinliğinde 255.168 tam oyunun tümünü dolaşır.
+
+4
+00:00:22.089 --> 00:00:32.200
+outcomes komutu biten oyunları sayar: her tarafın galibiyetleri ve beraberlikler. Bildirimsel kural dili henüz yazılmadı.
+
+5
+00:00:32.700 --> 00:00:35.700
+Ücretsiz ve açık kaynak — chiuta.ro

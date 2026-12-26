@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Çalışma sürüyor: dosyalardaki (görüntüler, PDF, Office, video: EXIF, GPS, XMP) gizli verileri görmek ve temizlemek için bellek güvenli ayrıştırıcılarla Rust'ta yazılmış bir araç.
+
+2
+00:00:11.088 --> 00:00:20.754
+Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. scan komutu bir JPEG'in üst veri segmentlerini listeler: burada 228 baytlık bir Exif bloğu.
+
+3
+00:00:21.254 --> 00:00:27.663
+strip komutu bunlar olmadan bir kopya yazar; dosya küçülür.
+
+4
+00:00:28.163 --> 00:00:36.300
+Kopyada hiç üst veri segmenti kalmaz. Diğer biçimler, XMP ve tam bir denetim henüz yazılmadı.
+
+5
+00:00:36.800 --> 00:00:39.800
+Ücretsiz ve açık kaynak — chiuta.ro

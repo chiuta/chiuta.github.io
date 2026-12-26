@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.638
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie perft liczy sekwencje ruchów w kółko i krzyżyk do zadanej głębokości.
+
+00:00:18.470 --> 00:00:27.294
+Na głębokości 9 przechodzi przez wszystkie 255 168 pełnych partii.
+
+00:00:28.595 --> 00:00:38.645
+Polecenie outcomes liczy zakończone partie: wygrane każdej ze stron i remisy. Deklaratywny język reguł nie jest jeszcze napisany.

@@ -9,7 +9,7 @@ import json, os, shutil, subprocess, sys, tempfile, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 PAR = HERE.parents[2]  # părintele hub-ului (clonele programelor)
-BINS = {'tezaur': ('TEZAUR', 'tezaur'), 'veriga': ('VERIGA', 'veriga'), 'legatorocr': ('LegatorOCR', 'legatorocr'), 'osatura': ('osatura', 'osatura'), 'cuantor': ('CUANTOR', 'cuantor'), 'cartacolibri': ('CartaColibri', 'cartacolibri'), 'germen': ('GERMEN', 'germen'), 'polytabletop': ('PolyTabletop', 'polytabletop'), 'porumbel': ('PORUMBEL', 'porumbel')}
+BINS = {'tezaur': ('TEZAUR', 'tezaur'), 'veriga': ('VERIGA', 'veriga'), 'legatorocr': ('LegatorOCR', 'legatorocr'), 'osatura': ('osatura', 'osatura'), 'cuantor': ('CUANTOR', 'cuantor'), 'cartacolibri': ('CartaColibri', 'cartacolibri'), 'germen': ('GERMEN', 'germen'), 'polytabletop': ('PolyTabletop', 'polytabletop'), 'porumbel': ('PORUMBEL', 'porumbel'), 'antena': ('ANTENA', 'antena'), 'arbitru': ('ARBITRU', 'arbitru'), 'astrolabiu': ('ASTROLABIU', 'astrolabiu'), 'ecograma': ('ECOGRAMA', 'ecograma'), 'martor': ('MARTOR', 'martor'), 'neamuri': ('NEAMURI', 'neamuri'), 'tactil': ('TACTIL', 'tactil'), 'exif-curat': ('EXIF-CURAT', 'exif-curat'), 'ecou-spectral-rs': ('ecou-spectral-rs', 'ecou-spectral-rs')}
 
 # Fiecare scenă = comenzile afișate (rulate real, într-un shell bash) — textul narat e în narration.json
 SCENES = {
@@ -78,6 +78,19 @@ SCENES = {
  ],
 }
 
+# Cele 9 schelete pre-alfa: o scenă pentru fiecare replică din data/demo-import/cues.json
+SCENES.update({
+ 'antena': [['antena --version', 'antena dipole 14.2', 'antena dipole 145'], ['antena gw "GW 1 21 0 0 -5.03 0 0 5.03 0.001"'], ['antena gw "GW 1 21 0 0 x 0 0 5.03 0.001"']],
+ 'arbitru': [['arbitru --version', 'arbitru perft 1', 'arbitru perft 2', 'arbitru perft 3'], ['arbitru perft 9'], ['arbitru outcomes']],
+ 'astrolabiu': [['astrolabiu --version', 'astrolabiu jd 2000 1 1.5'], ['astrolabiu jd 2026 12 26', 'astrolabiu jd 1977 9 5'], ['astrolabiu jd 1582 10 15', 'astrolabiu jd 1582 10 4']],
+ 'ecograma': [['ecograma --version', 'ecograma selftest 1024 37'], ['ecograma selftest 4096 123.0', 'ecograma selftest 256 10.5'], ['ecograma selftest 0 1']],
+ 'martor': [['martor --version', 'cat evidence.html'], ['martor sha256 evidence.html'], ['sha256sum evidence.html', 'martor sha256 missing.html']],
+ 'neamuri': [['neamuri --version', 'neamuri term ro male parent parent', 'neamuri term en male parent parent'], ['neamuri term ro female parent sibling child', 'neamuri term en female parent sibling child'], ['neamuri term ro male spouse parent', 'neamuri term ro male child child child']],
+ 'tactil': [['tactil --version', 'tactil brf "HELLO"'], ['tactil brf "THE QUICK BROWN FOX"', 'tactil brf "A1B2 ,X"'], ['tactil brf "abc" | od -c | head -n 2']],
+ 'exif-curat': [['exif-curat --version', 'ls -l photo.jpg', 'exif-curat scan photo.jpg'], ['exif-curat strip photo.jpg clean.jpg', 'ls -l clean.jpg'], ['exif-curat scan clean.jpg']],
+ 'ecou-spectral-rs': [['ls src', 'wc -l src/*.rs', 'cat src/main.rs'], ['ecou-spectral-rs'], ['cat data/plugins/example.json']],
+})
+
 # Fișierele scenei PORUMBEL: phone.sh stă în locul aplicației de sincronizare de pe telefon (copiază pozele în folderul urmărit, una câte una);
 # pozele sunt JPEG-uri reale, mici (Pillow), cu nume ca în Open Camera. Totul se vede în scene (cat demo.conf, cat phone.sh).
 PORUMBEL_CONF = '''# PORUMBEL — demo settings / setări pentru demonstrație
@@ -108,7 +121,7 @@ def prep_porumbel(work):
     (work / 'demo.conf').write_text(PORUMBEL_CONF, encoding='utf8')
     (work / 'phone.sh').write_text(PORUMBEL_PHONE, encoding='utf8'); (work / 'phone.sh').chmod(0o755)
 
-VERSIONS = {'cuantor': 'cuantor 0.2.1', 'polytabletop': 'polytabletop 0.9.2'}  # CUANTOR nu are --version; versiunea e din Cargo.toml
+VERSIONS = {'cuantor': 'cuantor 0.2.1', 'polytabletop': 'polytabletop 0.9.2', 'ecou-spectral-rs': 'ecou-spectral-rs 0.1.0'}  # CUANTOR nu are --version; versiunea e din Cargo.toml
 
 def prep(slug, work):
     d = HERE / 'data'
@@ -118,6 +131,8 @@ def prep(slug, work):
         shutil.copytree(d / 'site', work / 'site')
     elif slug == 'legatorocr':
         subprocess.run([sys.executable, '-I', str(HERE / 'make_pages.py'), str(work)], check=True)
+    elif slug in ('martor', 'exif-curat', 'ecou-spectral-rs'):
+        shutil.copytree(d / slug, work, dirs_exist_ok=True)
     elif slug == 'porumbel':
         prep_porumbel(work)
     elif slug == 'cartacolibri':

@@ -20,6 +20,8 @@ Unde se editează:
 |---|---|---|
 | Demonstrații native | `tools/native-demos/narration.py` (câte un `S(ro, en, fr, it, es, pt, de, hu)` pe scenă; șirurile interfeței în `UI`) | `python3 tools/native-demos/build.py` regenerează `.vtt`, audio, video și paginile |
 | TEZAUR, tutoriale | `scripts/tutorials/tutorials.py` **și** `assets/tutorials/<id>.<limbă>.vtt` (același text în ambele) | — |
+| Subtitrările filmulețelor din `demo/` (cele 8 limbi de bază) | replicile generice: `demo/ACORDAJ/transcript.json`; replicile proprii ale demo-urilor importate sau de terminal (STRAJA, LUSTRUM, CUPLAJ, Claritas, scheletele Rust): `data/demo-import/strings.<limbă>.json` | `python3 -I tools/demo-import/import.py --root <clone>` rescrie `.vtt` + `transcript.json` |
+| Subtitrările filmulețelor din `demo/` (cele 22 de limbi suplimentare) | `data/demo-i18n/<limbă>.json` (cheie = replica engleză exactă) | `node tools/demo-web/subs-extra.mjs` regenerează `<limbă>.vtt` din `en.vtt` |
 | TEZAUR, interfața web | `tezaur.html`, dicționarul `I18N` | — |
 | README MENSURA / Fenarium | `README.<limbă>.md` din depozitul aplicației | — |
 

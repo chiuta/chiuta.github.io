@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.207
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando perft conta le sequenze di mosse del tris fino a una profondità data.
+
+00:00:18.470 --> 00:00:25.543
+Alla profondità 9 percorre tutte le 255.168 partite complete.
+
+00:00:28.595 --> 00:00:38.547
+Il comando outcomes conta le partite concluse: vittorie di ciascuna parte e pareggi. Il linguaggio dichiarativo delle regole non è ancora scritto.

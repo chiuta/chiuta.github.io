@@ -1,0 +1,42 @@
+{
+ "slug": "astrolabiu",
+ "version": "astrolabiu 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "astrolabiu --version",
+    "out": "astrolabiu 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "astrolabiu jd 2000 1 1.5",
+    "out": "2451545.00000\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "astrolabiu jd 2026 12 26",
+    "out": "2461400.50000\n",
+    "code": 0
+   },
+   {
+    "cmd": "astrolabiu jd 1977 9 5",
+    "out": "2443391.50000\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "astrolabiu jd 1582 10 15",
+    "out": "2299160.50000\n",
+    "code": 0
+   },
+   {
+    "cmd": "astrolabiu jd 1582 10 4",
+    "out": "2299159.50000\n",
+    "code": 0
+   }
+  ]
+ ]
+}

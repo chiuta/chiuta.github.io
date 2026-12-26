@@ -171,6 +171,56 @@
    "pt": "Rust: programas nativos, não ficheiros HTML",
    "de": "Rust: native Programme, keine HTML-Dateien",
    "hu": "Rust: natív programok, nem HTML-fájlok"
+  },
+  "mobil": {
+   "ro": "Aplicații mobile: Android și iPhone",
+   "en": "Mobile apps: Android and iPhone",
+   "fr": "Applications mobiles : Android et iPhone",
+   "it": "App mobili: Android e iPhone",
+   "es": "Aplicaciones móviles: Android e iPhone",
+   "pt": "Aplicações móveis: Android e iPhone",
+   "de": "Mobile Apps: Android und iPhone",
+   "hu": "Mobilalkalmazások: Android és iPhone"
+  },
+  "extensii": {
+   "ro": "Extensii de browser",
+   "en": "Browser extensions",
+   "fr": "Extensions de navigateur",
+   "it": "Estensioni del browser",
+   "es": "Extensiones de navegador",
+   "pt": "Extensões de navegador",
+   "de": "Browser-Erweiterungen",
+   "hu": "Böngészőbővítmények"
+  },
+  "rust-ai": {
+   "ro": "Rust: AI local",
+   "en": "Rust: local AI",
+   "fr": "Rust : IA locale",
+   "it": "Rust: IA locale",
+   "es": "Rust: IA local",
+   "pt": "Rust: IA local",
+   "de": "Rust: lokale KI",
+   "hu": "Rust: helyi MI"
+  },
+  "rust-jocuri": {
+   "ro": "Rust: jocuri",
+   "en": "Rust: games",
+   "fr": "Rust : jeux",
+   "it": "Rust: giochi",
+   "es": "Rust: juegos",
+   "pt": "Rust: jogos",
+   "de": "Rust: Spiele",
+   "hu": "Rust: játékok"
+  },
+  "rust-stiinta": {
+   "ro": "Rust: știință, sunet și cultură",
+   "en": "Rust: science, sound and culture",
+   "fr": "Rust : science, son et culture",
+   "it": "Rust: scienza, suono e cultura",
+   "es": "Rust: ciencia, sonido y cultura",
+   "pt": "Rust: ciência, som e cultura",
+   "de": "Rust: Wissenschaft, Klang und Kultur",
+   "hu": "Rust: tudomány, hang és kultúra"
   }
  },
  "items": [
@@ -19466,7 +19516,50 @@
     "zh": "LAURI/zh.vtt"
    },
    "transcript": "LAURI/transcript.json",
-   "videos": {}
+   "videos": {
+    "ro": {
+     "video": "LAURI/loc/ro/video.mp4",
+     "vtt": "LAURI/loc/ro/ro.vtt",
+     "duration": 38.4,
+     "size": 633741
+    },
+    "fr": {
+     "video": "LAURI/loc/fr/video.mp4",
+     "vtt": "LAURI/loc/fr/fr.vtt",
+     "duration": 38.7,
+     "size": 691886
+    },
+    "it": {
+     "video": "LAURI/loc/it/video.mp4",
+     "vtt": "LAURI/loc/it/it.vtt",
+     "duration": 38.4,
+     "size": 673140
+    },
+    "es": {
+     "video": "LAURI/loc/es/video.mp4",
+     "vtt": "LAURI/loc/es/es.vtt",
+     "duration": 38.4,
+     "size": 661300
+    },
+    "pt": {
+     "video": "LAURI/loc/pt/video.mp4",
+     "vtt": "LAURI/loc/pt/pt.vtt",
+     "duration": 38.5,
+     "size": 664822
+    },
+    "de": {
+     "video": "LAURI/loc/de/video.mp4",
+     "vtt": "LAURI/loc/de/de.vtt",
+     "duration": 38.8,
+     "size": 773156
+    },
+    "hu": {
+     "video": "LAURI/loc/hu/video.mp4",
+     "vtt": "LAURI/loc/hu/hu.vtt",
+     "duration": 38.8,
+     "size": 678513
+    }
+   }
   },
   {
    "slug": "CADENTA",
@@ -19548,7 +19641,14 @@
     "zh": "CADENTA/zh.vtt"
    },
    "transcript": "CADENTA/transcript.json",
-   "videos": {},
+   "videos": {
+    "ro": {
+     "video": "CADENTA/loc/ro/video.mp4",
+     "vtt": "CADENTA/loc/ro/ro.vtt",
+     "duration": 37.9,
+     "size": 584356
+    }
+   },
    "url": "https://cadenta.chiuta.ro/"
   },
   {
@@ -19639,7 +19739,50 @@
     "zh": "COMANDOR/zh.vtt"
    },
    "transcript": "COMANDOR/transcript.json",
-   "videos": {},
+   "videos": {
+    "ro": {
+     "video": "COMANDOR/loc/ro/video.mp4",
+     "vtt": "COMANDOR/loc/ro/ro.vtt",
+     "duration": 40.3,
+     "size": 379772
+    },
+    "fr": {
+     "video": "COMANDOR/loc/fr/video.mp4",
+     "vtt": "COMANDOR/loc/fr/fr.vtt",
+     "duration": 40.4,
+     "size": 384523
+    },
+    "it": {
+     "video": "COMANDOR/loc/it/video.mp4",
+     "vtt": "COMANDOR/loc/it/it.vtt",
+     "duration": 40.4,
+     "size": 391580
+    },
+    "es": {
+     "video": "COMANDOR/loc/es/video.mp4",
+     "vtt": "COMANDOR/loc/es/es.vtt",
+     "duration": 40.5,
+     "size": 377754
+    },
+    "pt": {
+     "video": "COMANDOR/loc/pt/video.mp4",
+     "vtt": "COMANDOR/loc/pt/pt.vtt",
+     "duration": 40.4,
+     "size": 390041
+    },
+    "de": {
+     "video": "COMANDOR/loc/de/video.mp4",
+     "vtt": "COMANDOR/loc/de/de.vtt",
+     "duration": 40.4,
+     "size": 402598
+    },
+    "hu": {
+     "video": "COMANDOR/loc/hu/video.mp4",
+     "vtt": "COMANDOR/loc/hu/hu.vtt",
+     "duration": 40.4,
+     "size": 386986
+    }
+   },
    "url": "https://chiuta.ro/COMANDOR/"
   },
   {
@@ -19722,7 +19865,50 @@
     "zh": "VERTIJ/zh.vtt"
    },
    "transcript": "VERTIJ/transcript.json",
-   "videos": {},
+   "videos": {
+    "ro": {
+     "video": "VERTIJ/loc/ro/video.mp4",
+     "vtt": "VERTIJ/loc/ro/ro.vtt",
+     "duration": 49.2,
+     "size": 5267889
+    },
+    "fr": {
+     "video": "VERTIJ/loc/fr/video.mp4",
+     "vtt": "VERTIJ/loc/fr/fr.vtt",
+     "duration": 49.2,
+     "size": 5300854
+    },
+    "it": {
+     "video": "VERTIJ/loc/it/video.mp4",
+     "vtt": "VERTIJ/loc/it/it.vtt",
+     "duration": 49.2,
+     "size": 5247315
+    },
+    "es": {
+     "video": "VERTIJ/loc/es/video.mp4",
+     "vtt": "VERTIJ/loc/es/es.vtt",
+     "duration": 49.2,
+     "size": 5269441
+    },
+    "pt": {
+     "video": "VERTIJ/loc/pt/video.mp4",
+     "vtt": "VERTIJ/loc/pt/pt.vtt",
+     "duration": 49.2,
+     "size": 5257172
+    },
+    "de": {
+     "video": "VERTIJ/loc/de/video.mp4",
+     "vtt": "VERTIJ/loc/de/de.vtt",
+     "duration": 49.2,
+     "size": 5272371
+    },
+    "hu": {
+     "video": "VERTIJ/loc/hu/video.mp4",
+     "vtt": "VERTIJ/loc/hu/hu.vtt",
+     "duration": 49.2,
+     "size": 5254853
+    }
+   },
    "url": "https://vertij.chiuta.ro/"
   },
   {
@@ -19813,7 +19999,50 @@
     "zh": "STENOGRAMA/zh.vtt"
    },
    "transcript": "STENOGRAMA/transcript.json",
-   "videos": {},
+   "videos": {
+    "ro": {
+     "video": "STENOGRAMA/loc/ro/video.mp4",
+     "vtt": "STENOGRAMA/loc/ro/ro.vtt",
+     "duration": 27.8,
+     "size": 272885
+    },
+    "fr": {
+     "video": "STENOGRAMA/loc/fr/video.mp4",
+     "vtt": "STENOGRAMA/loc/fr/fr.vtt",
+     "duration": 27.9,
+     "size": 310012
+    },
+    "it": {
+     "video": "STENOGRAMA/loc/it/video.mp4",
+     "vtt": "STENOGRAMA/loc/it/it.vtt",
+     "duration": 27.9,
+     "size": 293136
+    },
+    "es": {
+     "video": "STENOGRAMA/loc/es/video.mp4",
+     "vtt": "STENOGRAMA/loc/es/es.vtt",
+     "duration": 27.9,
+     "size": 298442
+    },
+    "pt": {
+     "video": "STENOGRAMA/loc/pt/video.mp4",
+     "vtt": "STENOGRAMA/loc/pt/pt.vtt",
+     "duration": 27.9,
+     "size": 300721
+    },
+    "de": {
+     "video": "STENOGRAMA/loc/de/video.mp4",
+     "vtt": "STENOGRAMA/loc/de/de.vtt",
+     "duration": 27.9,
+     "size": 305128
+    },
+    "hu": {
+     "video": "STENOGRAMA/loc/hu/video.mp4",
+     "vtt": "STENOGRAMA/loc/hu/hu.vtt",
+     "duration": 27.9,
+     "size": 300044
+    }
+   },
    "url": "https://stenograma.chiuta.ro/"
   },
   {
@@ -19904,7 +20133,50 @@
     "zh": "ODISEEA/zh.vtt"
    },
    "transcript": "ODISEEA/transcript.json",
-   "videos": {},
+   "videos": {
+    "ro": {
+     "video": "ODISEEA/loc/ro/video.mp4",
+     "vtt": "ODISEEA/loc/ro/ro.vtt",
+     "duration": 37.8,
+     "size": 473461
+    },
+    "fr": {
+     "video": "ODISEEA/loc/fr/video.mp4",
+     "vtt": "ODISEEA/loc/fr/fr.vtt",
+     "duration": 37.7,
+     "size": 495791
+    },
+    "it": {
+     "video": "ODISEEA/loc/it/video.mp4",
+     "vtt": "ODISEEA/loc/it/it.vtt",
+     "duration": 37.8,
+     "size": 484943
+    },
+    "es": {
+     "video": "ODISEEA/loc/es/video.mp4",
+     "vtt": "ODISEEA/loc/es/es.vtt",
+     "duration": 37.7,
+     "size": 491969
+    },
+    "pt": {
+     "video": "ODISEEA/loc/pt/video.mp4",
+     "vtt": "ODISEEA/loc/pt/pt.vtt",
+     "duration": 36.9,
+     "size": 515410
+    },
+    "de": {
+     "video": "ODISEEA/loc/de/video.mp4",
+     "vtt": "ODISEEA/loc/de/de.vtt",
+     "duration": 37.2,
+     "size": 511333
+    },
+    "hu": {
+     "video": "ODISEEA/loc/hu/video.mp4",
+     "vtt": "ODISEEA/loc/hu/hu.vtt",
+     "duration": 37.2,
+     "size": 511650
+    }
+   },
    "url": "https://odiseea.chiuta.ro/"
   },
   {
@@ -19995,8 +20267,1892 @@
     "zh": "GENEZA/zh.vtt"
    },
    "transcript": "GENEZA/transcript.json",
-   "videos": {},
+   "videos": {
+    "ro": {
+     "video": "GENEZA/loc/ro/video.mp4",
+     "vtt": "GENEZA/loc/ro/ro.vtt",
+     "duration": 40.4,
+     "size": 1635153
+    },
+    "fr": {
+     "video": "GENEZA/loc/fr/video.mp4",
+     "vtt": "GENEZA/loc/fr/fr.vtt",
+     "duration": 40.4,
+     "size": 1695575
+    },
+    "it": {
+     "video": "GENEZA/loc/it/video.mp4",
+     "vtt": "GENEZA/loc/it/it.vtt",
+     "duration": 40.4,
+     "size": 1723484
+    },
+    "es": {
+     "video": "GENEZA/loc/es/video.mp4",
+     "vtt": "GENEZA/loc/es/es.vtt",
+     "duration": 40.4,
+     "size": 1673268
+    },
+    "pt": {
+     "video": "GENEZA/loc/pt/video.mp4",
+     "vtt": "GENEZA/loc/pt/pt.vtt",
+     "duration": 40.4,
+     "size": 1691304
+    },
+    "de": {
+     "video": "GENEZA/loc/de/video.mp4",
+     "vtt": "GENEZA/loc/de/de.vtt",
+     "duration": 40.4,
+     "size": 1691351
+    },
+    "hu": {
+     "video": "GENEZA/loc/hu/video.mp4",
+     "vtt": "GENEZA/loc/hu/hu.vtt",
+     "duration": 40.4,
+     "size": 1691432
+    }
+   },
    "url": "https://geneza.chiuta.ro/"
+  },
+  {
+   "slug": "TURNIR",
+   "title": "TURNIR",
+   "section": "rust-jocuri",
+   "tags": {
+    "en": [
+     "tournaments",
+     "e-sports",
+     "game"
+    ],
+    "ro": [
+     "turnee",
+     "e-sports",
+     "joc"
+    ],
+    "fr": [
+     "tournois",
+     "e-sport",
+     "jeu"
+    ],
+    "it": [
+     "tornei",
+     "e-sport",
+     "gioco"
+    ],
+    "es": [
+     "torneos",
+     "e-sports",
+     "juego"
+    ],
+    "pt": [
+     "torneios",
+     "e-sports",
+     "jogo"
+    ],
+    "de": [
+     "Turniere",
+     "E-Sport",
+     "Spiel"
+    ],
+    "hu": [
+     "versenyek",
+     "e-sport",
+     "játék"
+    ]
+   },
+   "line": {
+    "en": "An e-sports tournament platform where nothing is taken on trust, with its own game DUEL: every score is recomputed from the replay, on any phone. Written in Rust, with only two serialization dependencies.",
+    "ro": "Platformă de turnee e-sports în care nimic nu se ia pe cuvânt, cu jocul propriu DUEL: fiecare scor se recalculează din replay, pe orice telefon. Scrisă în Rust, cu doar două dependențe de serializare.",
+    "fr": "Une plateforme de tournois d'e-sport où rien ne se croit sur parole, avec son propre jeu DUEL : chaque score est recalculé à partir du replay, sur n'importe quel téléphone. Écrite en Rust, avec seulement deux dépendances de sérialisation.",
+    "it": "Una piattaforma di tornei di e-sport in cui nulla si dà per buono sulla parola, con il gioco proprio DUEL: ogni punteggio viene ricalcolato dal replay, su qualsiasi telefono. Scritta in Rust, con sole due dipendenze di serializzazione.",
+    "es": "Una plataforma de torneos de e-sports donde nada se da por bueno sin comprobarlo, con su propio juego DUEL: cada puntuación se recalcula a partir de la repetición, en cualquier teléfono. Escrita en Rust, con solo dos dependencias de serialización.",
+    "pt": "Uma plataforma de torneios de e-sports onde nada é aceite sem prova, com o jogo próprio DUEL: cada pontuação é recalculada a partir da repetição, em qualquer telemóvel. Escrita em Rust, com apenas duas dependências de serialização.",
+    "de": "Eine E-Sport-Turnierplattform, auf der nichts auf Treu und Glauben gilt, mit dem eigenen Spiel DUEL: Jedes Ergebnis wird aus dem Replay neu berechnet, auf jedem Handy. In Rust geschrieben, mit nur zwei Serialisierungs-Abhängigkeiten.",
+    "hu": "E-sport versenyplatform, ahol semmit sem kell szó szerint elhinni, saját DUEL játékkal: minden eredményt újraszámol a visszajátszásból, bármilyen telefonon. Rustban írták, mindössze két szerializációs függőséggel."
+   },
+   "url": "https://turnir.chiuta.ro/",
+   "readme": "https://github.com/chiuta/TURNIR#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "TURNIR/video.mp4",
+   "poster": "TURNIR/poster.jpg",
+   "duration": 47.4,
+   "size": 278505,
+   "vtt": {
+    "en": "TURNIR/en.vtt",
+    "ro": "TURNIR/ro.vtt",
+    "fr": "TURNIR/fr.vtt",
+    "it": "TURNIR/it.vtt",
+    "es": "TURNIR/es.vtt",
+    "pt": "TURNIR/pt.vtt",
+    "de": "TURNIR/de.vtt",
+    "hu": "TURNIR/hu.vtt",
+    "bg": "TURNIR/bg.vtt",
+    "crh": "TURNIR/crh.vtt",
+    "cs": "TURNIR/cs.vtt",
+    "el": "TURNIR/el.vtt",
+    "eo": "TURNIR/eo.vtt",
+    "hr": "TURNIR/hr.vtt",
+    "hy": "TURNIR/hy.vtt",
+    "ja": "TURNIR/ja.vtt",
+    "ko": "TURNIR/ko.vtt",
+    "la": "TURNIR/la.vtt",
+    "mk": "TURNIR/mk.vtt",
+    "pl": "TURNIR/pl.vtt",
+    "rmy": "TURNIR/rmy.vtt",
+    "ru": "TURNIR/ru.vtt",
+    "rue": "TURNIR/rue.vtt",
+    "sk": "TURNIR/sk.vtt",
+    "sq": "TURNIR/sq.vtt",
+    "sr": "TURNIR/sr.vtt",
+    "tr": "TURNIR/tr.vtt",
+    "uk": "TURNIR/uk.vtt",
+    "yi": "TURNIR/yi.vtt",
+    "zh": "TURNIR/zh.vtt"
+   },
+   "transcript": "TURNIR/transcript.json",
+   "videos": {
+    "ro": {
+     "video": "TURNIR/loc/ro/video.mp4",
+     "vtt": "TURNIR/loc/ro/ro.vtt",
+     "duration": 47.4,
+     "size": 284399
+    },
+    "fr": {
+     "video": "TURNIR/loc/fr/video.mp4",
+     "vtt": "TURNIR/loc/fr/fr.vtt",
+     "duration": 47.4,
+     "size": 289169
+    },
+    "it": {
+     "video": "TURNIR/loc/it/video.mp4",
+     "vtt": "TURNIR/loc/it/it.vtt",
+     "duration": 47.4,
+     "size": 291301
+    },
+    "es": {
+     "video": "TURNIR/loc/es/video.mp4",
+     "vtt": "TURNIR/loc/es/es.vtt",
+     "duration": 47.5,
+     "size": 292234
+    },
+    "pt": {
+     "video": "TURNIR/loc/pt/video.mp4",
+     "vtt": "TURNIR/loc/pt/pt.vtt",
+     "duration": 47.4,
+     "size": 287086
+    },
+    "de": {
+     "video": "TURNIR/loc/de/video.mp4",
+     "vtt": "TURNIR/loc/de/de.vtt",
+     "duration": 47.4,
+     "size": 290262
+    },
+    "hu": {
+     "video": "TURNIR/loc/hu/video.mp4",
+     "vtt": "TURNIR/loc/hu/hu.vtt",
+     "duration": 47.4,
+     "size": 299696
+    }
+   }
+  },
+  {
+   "slug": "PolyArcade",
+   "title": "PolyArcade",
+   "section": "rust-jocuri",
+   "tags": {
+    "en": [
+     "arcade games",
+     "Rust"
+    ],
+    "ro": [
+     "jocuri arcade",
+     "Rust"
+    ],
+    "fr": [
+     "jeux d’arcade",
+     "Rust"
+    ],
+    "it": [
+     "giochi arcade",
+     "Rust"
+    ],
+    "es": [
+     "juegos arcade",
+     "Rust"
+    ],
+    "pt": [
+     "jogos arcade",
+     "Rust"
+    ],
+    "de": [
+     "Arcade-Spiele",
+     "Rust"
+    ],
+    "hu": [
+     "arcade játékok",
+     "Rust"
+    ]
+   },
+   "line": {
+    "en": "30 original puzzle and arcade games in 17 families, played in the browser from a single HTML page that also works without internet. Written in Rust and compiled to WebAssembly, with no external dependencies.",
+    "ro": "30 de jocuri originale de logică și arcade, în 17 familii, jucate în browser dintr-o singură pagină HTML care merge și fără internet. Scris în Rust și compilat în WebAssembly, fără dependențe externe.",
+    "fr": "30 jeux originaux de réflexion et d’arcade, en 17 familles, joués dans le navigateur depuis une seule page HTML qui fonctionne aussi sans internet. Écrit en Rust et compilé en WebAssembly, sans dépendances externes.",
+    "it": "30 giochi originali di logica e arcade, in 17 famiglie, giocati nel browser da un’unica pagina HTML che funziona anche senza internet. Scritto in Rust e compilato in WebAssembly, senza dipendenze esterne.",
+    "es": "30 juegos originales de lógica y arcade, en 17 familias, que se juegan en el navegador desde una sola página HTML que también funciona sin internet. Escrito en Rust y compilado a WebAssembly, sin dependencias externas.",
+    "pt": "30 jogos originais de lógica e arcade, em 17 famílias, jogados no navegador a partir de uma única página HTML que também funciona sem internet. Escrito em Rust e compilado para WebAssembly, sem dependências externas.",
+    "de": "30 eigene Logik- und Arcade-Spiele in 17 Familien, gespielt im Browser aus einer einzigen HTML-Seite, die auch ohne Internet läuft. In Rust geschrieben und nach WebAssembly kompiliert, ohne externe Abhängigkeiten.",
+    "hu": "30 eredeti logikai és arcade játék 17 családban, böngészőben játszható egyetlen HTML-oldalról, amely internet nélkül is működik. Rust nyelven íródott és WebAssemblyre fordul, külső függőségek nélkül."
+   },
+   "url": "https://polyarcade.chiuta.ro/",
+   "readme": "https://github.com/chiuta/PolyArcade#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "PolyArcade/video.mp4",
+   "poster": "PolyArcade/poster.jpg",
+   "duration": 44,
+   "size": 383578,
+   "vtt": {
+    "en": "PolyArcade/en.vtt",
+    "ro": "PolyArcade/ro.vtt",
+    "fr": "PolyArcade/fr.vtt",
+    "it": "PolyArcade/it.vtt",
+    "es": "PolyArcade/es.vtt",
+    "pt": "PolyArcade/pt.vtt",
+    "de": "PolyArcade/de.vtt",
+    "hu": "PolyArcade/hu.vtt",
+    "bg": "PolyArcade/bg.vtt",
+    "crh": "PolyArcade/crh.vtt",
+    "cs": "PolyArcade/cs.vtt",
+    "el": "PolyArcade/el.vtt",
+    "eo": "PolyArcade/eo.vtt",
+    "hr": "PolyArcade/hr.vtt",
+    "hy": "PolyArcade/hy.vtt",
+    "ja": "PolyArcade/ja.vtt",
+    "ko": "PolyArcade/ko.vtt",
+    "la": "PolyArcade/la.vtt",
+    "mk": "PolyArcade/mk.vtt",
+    "pl": "PolyArcade/pl.vtt",
+    "rmy": "PolyArcade/rmy.vtt",
+    "ru": "PolyArcade/ru.vtt",
+    "rue": "PolyArcade/rue.vtt",
+    "sk": "PolyArcade/sk.vtt",
+    "sq": "PolyArcade/sq.vtt",
+    "sr": "PolyArcade/sr.vtt",
+    "tr": "PolyArcade/tr.vtt",
+    "uk": "PolyArcade/uk.vtt",
+    "yi": "PolyArcade/yi.vtt",
+    "zh": "PolyArcade/zh.vtt"
+   },
+   "transcript": "PolyArcade/transcript.json",
+   "videos": {
+    "ro": {
+     "video": "PolyArcade/loc/ro/video.mp4",
+     "vtt": "PolyArcade/loc/ro/ro.vtt",
+     "duration": 44,
+     "size": 385033
+    },
+    "fr": {
+     "video": "PolyArcade/loc/fr/video.mp4",
+     "vtt": "PolyArcade/loc/fr/fr.vtt",
+     "duration": 44,
+     "size": 380226
+    },
+    "it": {
+     "video": "PolyArcade/loc/it/video.mp4",
+     "vtt": "PolyArcade/loc/it/it.vtt",
+     "duration": 44,
+     "size": 389088
+    },
+    "es": {
+     "video": "PolyArcade/loc/es/video.mp4",
+     "vtt": "PolyArcade/loc/es/es.vtt",
+     "duration": 44,
+     "size": 379189
+    },
+    "pt": {
+     "video": "PolyArcade/loc/pt/video.mp4",
+     "vtt": "PolyArcade/loc/pt/pt.vtt",
+     "duration": 44,
+     "size": 391727
+    },
+    "de": {
+     "video": "PolyArcade/loc/de/video.mp4",
+     "vtt": "PolyArcade/loc/de/de.vtt",
+     "duration": 44,
+     "size": 391518
+    },
+    "hu": {
+     "video": "PolyArcade/loc/hu/video.mp4",
+     "vtt": "PolyArcade/loc/hu/hu.vtt",
+     "duration": 44,
+     "size": 386565
+    }
+   }
+  },
+  {
+   "slug": "STRAJA",
+   "title": "STRAJA",
+   "section": "mobil",
+   "tags": {
+    "en": [
+     "privacy",
+     "phone"
+    ],
+    "ro": [
+     "confidențialitate",
+     "telefon"
+    ],
+    "fr": [
+     "confidentialité",
+     "téléphone"
+    ],
+    "it": [
+     "privacy",
+     "telefono"
+    ],
+    "es": [
+     "privacidad",
+     "teléfono"
+    ],
+    "pt": [
+     "privacidade",
+     "telemóvel"
+    ],
+    "de": [
+     "Datenschutz",
+     "Smartphone"
+    ],
+    "hu": [
+     "adatvédelem",
+     "telefon"
+    ]
+   },
+   "line": {
+    "en": "A shield against AI agents that read your phone: it shows which apps can read your notifications, screen, photos and SMS, warns you when a new one gets access and walks you to the settings screen where you revoke it. No account, no INTERNET permission.",
+    "ro": "Scut împotriva agenților IA care citesc telefonul: arată ce aplicații pot citi notificările, ecranul, pozele și SMS-urile, te avertizează la un acces nou și te duce la ecranul de setări unde îl retragi. Fără cont, fără permisiunea INTERNET.",
+    "fr": "Un bouclier contre les agents IA qui lisent votre téléphone : il montre quelles applications peuvent lire vos notifications, votre écran, vos photos et vos SMS, vous prévient quand une nouvelle y accède et vous mène à l’écran de réglages où retirer l’accès. Sans compte, sans permission INTERNET.",
+    "it": "Uno scudo contro gli agenti IA che leggono il telefono: mostra quali app possono leggere notifiche, schermo, foto e SMS, ti avvisa quando una nuova ottiene l’accesso e ti porta alla schermata delle impostazioni dove revocarlo. Senza account, senza permesso INTERNET.",
+    "es": "Un escudo contra los agentes de IA que leen tu teléfono: muestra qué aplicaciones pueden leer tus notificaciones, pantalla, fotos y SMS, te avisa cuando una nueva obtiene acceso y te lleva a la pantalla de ajustes donde retirarlo. Sin cuenta, sin permiso de INTERNET.",
+    "pt": "Um escudo contra os agentes de IA que leem o teu telemóvel: mostra que aplicações podem ler as notificações, o ecrã, as fotografias e os SMS, avisa-te quando uma nova obtém acesso e leva-te ao ecrã de definições onde o retiras. Sem conta, sem permissão de INTERNET.",
+    "de": "Ein Schutzschild gegen KI-Agenten, die dein Smartphone lesen: Es zeigt, welche Apps Benachrichtigungen, Bildschirm, Fotos und SMS lesen können, warnt dich bei einem neuen Zugriff und führt dich zur Einstellungsseite, auf der du ihn entziehst. Ohne Konto, ohne INTERNET-Berechtigung.",
+    "hu": "Pajzs a telefonodat olvasó MI-ügynökök ellen: megmutatja, mely alkalmazások olvashatják az értesítéseidet, a képernyődet, a fotóidat és az SMS-eidet, figyelmeztet, ha újabb kap hozzáférést, és elvezet a beállítások azon oldalára, ahol visszavonhatod. Fiók és INTERNET-engedély nélkül."
+   },
+   "url": "https://straja.chiuta.ro/",
+   "readme": "https://github.com/chiuta/STRAJA#readme",
+   "off": "no",
+   "status": "stable",
+   "video": "STRAJA/video.mp4",
+   "poster": "STRAJA/poster.jpg",
+   "duration": 49.3,
+   "size": 482756,
+   "vtt": {
+    "en": "STRAJA/en.vtt",
+    "ro": "STRAJA/ro.vtt",
+    "fr": "STRAJA/fr.vtt",
+    "it": "STRAJA/it.vtt",
+    "es": "STRAJA/es.vtt",
+    "pt": "STRAJA/pt.vtt",
+    "de": "STRAJA/de.vtt",
+    "hu": "STRAJA/hu.vtt",
+    "bg": "STRAJA/bg.vtt",
+    "crh": "STRAJA/crh.vtt",
+    "cs": "STRAJA/cs.vtt",
+    "el": "STRAJA/el.vtt",
+    "eo": "STRAJA/eo.vtt",
+    "hr": "STRAJA/hr.vtt",
+    "hy": "STRAJA/hy.vtt",
+    "ja": "STRAJA/ja.vtt",
+    "ko": "STRAJA/ko.vtt",
+    "la": "STRAJA/la.vtt",
+    "mk": "STRAJA/mk.vtt",
+    "pl": "STRAJA/pl.vtt",
+    "rmy": "STRAJA/rmy.vtt",
+    "ru": "STRAJA/ru.vtt",
+    "rue": "STRAJA/rue.vtt",
+    "sk": "STRAJA/sk.vtt",
+    "sq": "STRAJA/sq.vtt",
+    "sr": "STRAJA/sr.vtt",
+    "tr": "STRAJA/tr.vtt",
+    "uk": "STRAJA/uk.vtt",
+    "yi": "STRAJA/yi.vtt",
+    "zh": "STRAJA/zh.vtt"
+   },
+   "transcript": "STRAJA/transcript.json",
+   "videos": {
+    "ro": {
+     "video": "STRAJA/loc/ro/video.mp4",
+     "vtt": "STRAJA/loc/ro/ro.vtt",
+     "duration": 48.7,
+     "size": 494195
+    },
+    "fr": {
+     "video": "STRAJA/loc/fr/video.mp4",
+     "vtt": "STRAJA/loc/fr/fr.vtt",
+     "duration": 47,
+     "size": 563981
+    },
+    "it": {
+     "video": "STRAJA/loc/it/video.mp4",
+     "vtt": "STRAJA/loc/it/it.vtt",
+     "duration": 46.9,
+     "size": 488291
+    },
+    "es": {
+     "video": "STRAJA/loc/es/video.mp4",
+     "vtt": "STRAJA/loc/es/es.vtt",
+     "duration": 46.6,
+     "size": 475937
+    },
+    "pt": {
+     "video": "STRAJA/loc/pt/video.mp4",
+     "vtt": "STRAJA/loc/pt/pt.vtt",
+     "duration": 45.7,
+     "size": 471120
+    },
+    "de": {
+     "video": "STRAJA/loc/de/video.mp4",
+     "vtt": "STRAJA/loc/de/de.vtt",
+     "duration": 49.1,
+     "size": 500888
+    },
+    "hu": {
+     "video": "STRAJA/loc/hu/video.mp4",
+     "vtt": "STRAJA/loc/hu/hu.vtt",
+     "duration": 48.8,
+     "size": 530056
+    }
+   }
+  },
+  {
+   "slug": "LUSTRUM",
+   "title": "LUSTRUM",
+   "section": "mobil",
+   "tags": {
+    "en": [
+     "phone cleaner",
+     "Android"
+    ],
+    "ro": [
+     "curățare telefon",
+     "Android"
+    ],
+    "fr": [
+     "nettoyage du téléphone",
+     "Android"
+    ],
+    "it": [
+     "pulizia del telefono",
+     "Android"
+    ],
+    "es": [
+     "limpieza del teléfono",
+     "Android"
+    ],
+    "pt": [
+     "limpeza do telemóvel",
+     "Android"
+    ],
+    "de": [
+     "Handy-Reinigung",
+     "Android"
+    ],
+    "hu": [
+     "telefontisztítás",
+     "Android"
+    ]
+   },
+   "line": {
+    "en": "Reclaim your phone: it finds junk, duplicates, look-alike photos and app leftovers, and clears them only with your approval. It has no INTERNET permission, so it physically cannot send anything anywhere.",
+    "ro": "Recapătă-ți telefonul: găsește gunoaie, duplicate, poze asemănătoare și resturi de aplicații și le șterge doar cu aprobarea ta. Nu are permisiunea INTERNET, deci nu poate trimite nimic nicăieri.",
+    "fr": "Reprenez la main sur votre téléphone : il trouve les fichiers inutiles, les doublons, les photos semblables et les restes d’applications, et ne les efface qu’avec votre accord. Il n’a pas la permission INTERNET : il ne peut physiquement rien envoyer.",
+    "it": "Riprenditi il telefono: trova file inutili, duplicati, foto simili e residui di app, e li elimina solo con la tua approvazione. Non ha il permesso INTERNET, quindi fisicamente non può inviare nulla da nessuna parte.",
+    "es": "Recupera tu teléfono: encuentra archivos basura, duplicados, fotos parecidas y restos de aplicaciones, y solo los borra con tu aprobación. No tiene permiso de INTERNET, así que físicamente no puede enviar nada a ninguna parte.",
+    "pt": "Recupera o teu telemóvel: encontra lixo, duplicados, fotografias parecidas e restos de aplicações, e só os apaga com a tua aprovação. Não tem a permissão INTERNET, por isso fisicamente não pode enviar nada para lado nenhum.",
+    "de": "Hol dir dein Handy zurück: Es findet Datenmüll, Duplikate, ähnliche Fotos und App-Reste und löscht sie nur mit deiner Zustimmung. Es hat keine INTERNET-Berechtigung und kann daher physisch nichts irgendwohin senden.",
+    "hu": "Szerezd vissza a telefonodat: megtalálja a szemetet, a duplikátumokat, a hasonló fényképeket és az alkalmazások maradékait, és csak a jóváhagyásoddal törli őket. Nincs INTERNET-engedélye, ezért fizikailag nem tud semmit sehová küldeni."
+   },
+   "url": "https://lustrum.chiuta.ro/",
+   "readme": "https://github.com/chiuta/LUSTRUM#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "LUSTRUM/video.mp4",
+   "poster": "LUSTRUM/poster.jpg",
+   "duration": 78.8,
+   "size": 290060,
+   "vtt": {
+    "en": "LUSTRUM/en.vtt",
+    "ro": "LUSTRUM/ro.vtt",
+    "fr": "LUSTRUM/fr.vtt",
+    "it": "LUSTRUM/it.vtt",
+    "es": "LUSTRUM/es.vtt",
+    "pt": "LUSTRUM/pt.vtt",
+    "de": "LUSTRUM/de.vtt",
+    "hu": "LUSTRUM/hu.vtt",
+    "bg": "LUSTRUM/bg.vtt",
+    "crh": "LUSTRUM/crh.vtt",
+    "cs": "LUSTRUM/cs.vtt",
+    "el": "LUSTRUM/el.vtt",
+    "eo": "LUSTRUM/eo.vtt",
+    "hr": "LUSTRUM/hr.vtt",
+    "hy": "LUSTRUM/hy.vtt",
+    "ja": "LUSTRUM/ja.vtt",
+    "ko": "LUSTRUM/ko.vtt",
+    "la": "LUSTRUM/la.vtt",
+    "mk": "LUSTRUM/mk.vtt",
+    "pl": "LUSTRUM/pl.vtt",
+    "rmy": "LUSTRUM/rmy.vtt",
+    "ru": "LUSTRUM/ru.vtt",
+    "rue": "LUSTRUM/rue.vtt",
+    "sk": "LUSTRUM/sk.vtt",
+    "sq": "LUSTRUM/sq.vtt",
+    "sr": "LUSTRUM/sr.vtt",
+    "tr": "LUSTRUM/tr.vtt",
+    "uk": "LUSTRUM/uk.vtt",
+    "yi": "LUSTRUM/yi.vtt",
+    "zh": "LUSTRUM/zh.vtt"
+   },
+   "transcript": "LUSTRUM/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "CUPLAJ",
+   "title": "CUPLAJ",
+   "section": "mobil",
+   "tags": {
+    "en": [
+     "immersive theatre",
+     "telephony"
+    ],
+    "ro": [
+     "teatru imersiv",
+     "telefonie"
+    ],
+    "fr": [
+     "théâtre immersif",
+     "téléphonie"
+    ],
+    "it": [
+     "teatro immersivo",
+     "telefonia"
+    ],
+    "es": [
+     "teatro inmersivo",
+     "telefonía"
+    ],
+    "pt": [
+     "teatro imersivo",
+     "telefonia"
+    ],
+    "de": [
+     "immersives Theater",
+     "Telefonie"
+    ],
+    "hu": [
+     "immerzív színház",
+     "telefónia"
+    ]
+   },
+   "line": {
+    "en": "Party-line telephony for immersive theatre: a fleet of ordinary Android phones becomes a private telephone exchange over the venue’s Wi-Fi, with no cloud, no accounts, no ads. Its signature feature is the “cuplaj”: the shared party line of fixed telephones from the 1980s to about 2006.",
+    "ro": "Telefonie cu linie comună pentru teatru imersiv: o flotă de telefoane Android obișnuite devine centrală telefonică privată prin Wi-Fi-ul sălii, fără cloud, fără conturi, fără reclame. Piesa de rezistență e „cuplajul”: linia comună a telefoanelor fixe din anii ’80 până în jurul lui 2006.",
+    "fr": "Téléphonie à ligne partagée pour le théâtre immersif : une flotte de téléphones Android ordinaires devient un central téléphonique privé sur le Wi-Fi de la salle, sans cloud, sans compte, sans publicité. Sa marque de fabrique est le « cuplaj » : la ligne partagée des téléphones fixes des années 1980 à 2006 environ.",
+    "it": "Telefonia a linea condivisa per il teatro immersivo: una flotta di normali telefoni Android diventa una centrale telefonica privata sul Wi-Fi del locale, senza cloud, senza account, senza pubblicità. Il suo tratto distintivo è il «cuplaj»: la linea condivisa dei telefoni fissi dagli anni ’80 al 2006 circa.",
+    "es": "Telefonía de línea compartida para teatro inmersivo: una flota de teléfonos Android corrientes se convierte en una centralita telefónica privada sobre el Wi-Fi de la sala, sin nube, sin cuentas, sin anuncios. Su rasgo distintivo es el «cuplaj»: la línea compartida de los teléfonos fijos desde los años ochenta hasta 2006 aproximadamente.",
+    "pt": "Telefonia de linha partilhada para teatro imersivo: uma frota de telemóveis Android comuns torna-se uma central telefónica privada sobre o Wi-Fi da sala, sem nuvem, sem contas, sem anúncios. A sua marca é o «cuplaj»: a linha partilhada dos telefones fixos dos anos 80 até cerca de 2006.",
+    "de": "Gemeinschaftsanschluss-Telefonie für immersives Theater: Eine Flotte gewöhnlicher Android-Telefone wird über das WLAN des Hauses zur privaten Telefonzentrale, ohne Cloud, ohne Konten, ohne Werbung. Ihr Markenzeichen ist das „Cuplaj“: der gemeinsame Anschluss der Festnetztelefone von den 1980ern bis etwa 2006.",
+    "hu": "Közös vonalas telefónia immerzív színházhoz: hétköznapi Android-telefonok flottájából a helyszín Wi-Fi-jén privát telefonközpont lesz, felhő, fiókok és hirdetések nélkül. Védjegye a „cuplaj”: az 1980-as évektől nagyjából 2006-ig használt vezetékes telefonok közös vonala."
+   },
+   "url": "https://cuplaj.chiuta.ro/",
+   "readme": "https://github.com/chiuta/CUPLAJ#readme",
+   "off": "no",
+   "status": "experimental",
+   "video": "CUPLAJ/video.mp4",
+   "poster": "CUPLAJ/poster.jpg",
+   "duration": 58,
+   "size": 250224,
+   "vtt": {
+    "en": "CUPLAJ/en.vtt",
+    "ro": "CUPLAJ/ro.vtt",
+    "fr": "CUPLAJ/fr.vtt",
+    "it": "CUPLAJ/it.vtt",
+    "es": "CUPLAJ/es.vtt",
+    "pt": "CUPLAJ/pt.vtt",
+    "de": "CUPLAJ/de.vtt",
+    "hu": "CUPLAJ/hu.vtt",
+    "bg": "CUPLAJ/bg.vtt",
+    "crh": "CUPLAJ/crh.vtt",
+    "cs": "CUPLAJ/cs.vtt",
+    "el": "CUPLAJ/el.vtt",
+    "eo": "CUPLAJ/eo.vtt",
+    "hr": "CUPLAJ/hr.vtt",
+    "hy": "CUPLAJ/hy.vtt",
+    "ja": "CUPLAJ/ja.vtt",
+    "ko": "CUPLAJ/ko.vtt",
+    "la": "CUPLAJ/la.vtt",
+    "mk": "CUPLAJ/mk.vtt",
+    "pl": "CUPLAJ/pl.vtt",
+    "rmy": "CUPLAJ/rmy.vtt",
+    "ru": "CUPLAJ/ru.vtt",
+    "rue": "CUPLAJ/rue.vtt",
+    "sk": "CUPLAJ/sk.vtt",
+    "sq": "CUPLAJ/sq.vtt",
+    "sr": "CUPLAJ/sr.vtt",
+    "tr": "CUPLAJ/tr.vtt",
+    "uk": "CUPLAJ/uk.vtt",
+    "yi": "CUPLAJ/yi.vtt",
+    "zh": "CUPLAJ/zh.vtt"
+   },
+   "transcript": "CUPLAJ/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "PELICULA",
+   "title": "PELICULA",
+   "section": "rust",
+   "tags": {
+    "en": [
+     "screen recording",
+     "Rust"
+    ],
+    "ro": [
+     "înregistrare de ecran",
+     "Rust"
+    ],
+    "fr": [
+     "enregistrement d’écran",
+     "Rust"
+    ],
+    "it": [
+     "registrazione dello schermo",
+     "Rust"
+    ],
+    "es": [
+     "grabación de pantalla",
+     "Rust"
+    ],
+    "pt": [
+     "gravação de ecrã",
+     "Rust"
+    ],
+    "de": [
+     "Bildschirmaufnahme",
+     "Rust"
+    ],
+    "hu": [
+     "képernyőrögzítés",
+     "Rust"
+    ]
+   },
+   "line": {
+    "en": "A screen recorder that cuts pauses, covers sensitive data, zooms at every click and writes step-by-step guides from what you recorded, all locally. Written in Rust, no account, no telemetry.",
+    "ro": "Înregistrator de ecran care taie pauzele, acoperă datele sensibile, mărește la fiecare clic și scrie ghiduri pas cu pas din ce ai înregistrat, totul local. Scris în Rust, fără cont și fără telemetrie.",
+    "fr": "Un enregistreur d’écran qui coupe les silences, masque les données sensibles, zoome à chaque clic et écrit des guides pas à pas à partir de ce que vous avez enregistré, le tout en local. Écrit en Rust, sans compte ni télémétrie.",
+    "it": "Un registratore di schermo che taglia le pause, copre i dati sensibili, ingrandisce a ogni clic e scrive guide passo passo da ciò che hai registrato, tutto in locale. Scritto in Rust, senza account né telemetria.",
+    "es": "Un grabador de pantalla que corta las pausas, tapa los datos sensibles, amplía en cada clic y escribe guías paso a paso a partir de lo que grabaste, todo en local. Escrito en Rust, sin cuenta ni telemetría.",
+    "pt": "Um gravador de ecrã que corta as pausas, tapa os dados sensíveis, amplia a cada clique e escreve guias passo a passo a partir do que gravou, tudo em local. Escrito em Rust, sem conta nem telemetria.",
+    "de": "Ein Bildschirmrekorder, der Pausen schneidet, sensible Daten verdeckt, bei jedem Klick zoomt und aus der Aufnahme Schritt-für-Schritt-Anleitungen schreibt, alles lokal. In Rust geschrieben, ohne Konto und ohne Telemetrie.",
+    "hu": "Képernyőrögzítő, amely kivágja a szüneteket, eltakarja az érzékeny adatokat, minden kattintásnál nagyít, és a felvételből lépésről lépésre útmutatót ír, mindez helyben. Rustban írták, fiók és telemetria nélkül."
+   },
+   "url": "https://pelicula.chiuta.ro/",
+   "readme": "https://github.com/chiuta/PELICULA#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "PELICULA/video.mp4",
+   "poster": "PELICULA/poster.jpg",
+   "duration": 29.8,
+   "size": 587365,
+   "vtt": {
+    "en": "PELICULA/en.vtt",
+    "ro": "PELICULA/ro.vtt",
+    "fr": "PELICULA/fr.vtt",
+    "it": "PELICULA/it.vtt",
+    "es": "PELICULA/es.vtt",
+    "pt": "PELICULA/pt.vtt",
+    "de": "PELICULA/de.vtt",
+    "hu": "PELICULA/hu.vtt",
+    "uk": "PELICULA/uk.vtt",
+    "rmy": "PELICULA/rmy.vtt",
+    "tr": "PELICULA/tr.vtt",
+    "crh": "PELICULA/crh.vtt",
+    "ru": "PELICULA/ru.vtt",
+    "sr": "PELICULA/sr.vtt",
+    "sk": "PELICULA/sk.vtt",
+    "bg": "PELICULA/bg.vtt",
+    "hr": "PELICULA/hr.vtt",
+    "el": "PELICULA/el.vtt",
+    "yi": "PELICULA/yi.vtt",
+    "cs": "PELICULA/cs.vtt",
+    "pl": "PELICULA/pl.vtt",
+    "hy": "PELICULA/hy.vtt",
+    "rue": "PELICULA/rue.vtt",
+    "sq": "PELICULA/sq.vtt",
+    "mk": "PELICULA/mk.vtt",
+    "eo": "PELICULA/eo.vtt",
+    "la": "PELICULA/la.vtt",
+    "ja": "PELICULA/ja.vtt",
+    "ko": "PELICULA/ko.vtt",
+    "zh": "PELICULA/zh.vtt"
+   },
+   "transcript": "PELICULA/transcript.json",
+   "videos": {
+    "ro": {
+     "video": "PELICULA/loc/ro/video.mp4",
+     "vtt": "PELICULA/loc/ro/ro.vtt",
+     "duration": 30.1,
+     "size": 609225
+    },
+    "fr": {
+     "video": "PELICULA/loc/fr/video.mp4",
+     "vtt": "PELICULA/loc/fr/fr.vtt",
+     "duration": 30.1,
+     "size": 638900
+    },
+    "it": {
+     "video": "PELICULA/loc/it/video.mp4",
+     "vtt": "PELICULA/loc/it/it.vtt",
+     "duration": 30.1,
+     "size": 597597
+    },
+    "es": {
+     "video": "PELICULA/loc/es/video.mp4",
+     "vtt": "PELICULA/loc/es/es.vtt",
+     "duration": 30,
+     "size": 554316
+    },
+    "pt": {
+     "video": "PELICULA/loc/pt/video.mp4",
+     "vtt": "PELICULA/loc/pt/pt.vtt",
+     "duration": 30.2,
+     "size": 635890
+    },
+    "de": {
+     "video": "PELICULA/loc/de/video.mp4",
+     "vtt": "PELICULA/loc/de/de.vtt",
+     "duration": 30.3,
+     "size": 605003
+    },
+    "hu": {
+     "video": "PELICULA/loc/hu/video.mp4",
+     "vtt": "PELICULA/loc/hu/hu.vtt",
+     "duration": 29.9,
+     "size": 614976
+    },
+    "uk": {
+     "video": "PELICULA/loc/uk/video.mp4",
+     "vtt": "PELICULA/loc/uk/uk.vtt",
+     "duration": 30.3,
+     "size": 617771
+    },
+    "rmy": {
+     "video": "PELICULA/loc/rmy/video.mp4",
+     "vtt": "PELICULA/loc/rmy/rmy.vtt",
+     "duration": 30,
+     "size": 563706
+    },
+    "tr": {
+     "video": "PELICULA/loc/tr/video.mp4",
+     "vtt": "PELICULA/loc/tr/tr.vtt",
+     "duration": 30.4,
+     "size": 573734
+    },
+    "crh": {
+     "video": "PELICULA/loc/crh/video.mp4",
+     "vtt": "PELICULA/loc/crh/crh.vtt",
+     "duration": 30.4,
+     "size": 562763
+    },
+    "ru": {
+     "video": "PELICULA/loc/ru/video.mp4",
+     "vtt": "PELICULA/loc/ru/ru.vtt",
+     "duration": 30.2,
+     "size": 633829
+    },
+    "sr": {
+     "video": "PELICULA/loc/sr/video.mp4",
+     "vtt": "PELICULA/loc/sr/sr.vtt",
+     "duration": 30,
+     "size": 625506
+    },
+    "sk": {
+     "video": "PELICULA/loc/sk/video.mp4",
+     "vtt": "PELICULA/loc/sk/sk.vtt",
+     "duration": 30.3,
+     "size": 626095
+    },
+    "bg": {
+     "video": "PELICULA/loc/bg/video.mp4",
+     "vtt": "PELICULA/loc/bg/bg.vtt",
+     "duration": 30,
+     "size": 612146
+    },
+    "hr": {
+     "video": "PELICULA/loc/hr/video.mp4",
+     "vtt": "PELICULA/loc/hr/hr.vtt",
+     "duration": 29.8,
+     "size": 650251
+    },
+    "el": {
+     "video": "PELICULA/loc/el/video.mp4",
+     "vtt": "PELICULA/loc/el/el.vtt",
+     "duration": 29.8,
+     "size": 671247
+    },
+    "yi": {
+     "video": "PELICULA/loc/yi/video.mp4",
+     "vtt": "PELICULA/loc/yi/yi.vtt",
+     "duration": 30.1,
+     "size": 598142
+    },
+    "cs": {
+     "video": "PELICULA/loc/cs/video.mp4",
+     "vtt": "PELICULA/loc/cs/cs.vtt",
+     "duration": 30.4,
+     "size": 615532
+    },
+    "pl": {
+     "video": "PELICULA/loc/pl/video.mp4",
+     "vtt": "PELICULA/loc/pl/pl.vtt",
+     "duration": 30.4,
+     "size": 640535
+    },
+    "hy": {
+     "video": "PELICULA/loc/hy/video.mp4",
+     "vtt": "PELICULA/loc/hy/hy.vtt",
+     "duration": 30.2,
+     "size": 610354
+    },
+    "rue": {
+     "video": "PELICULA/loc/rue/video.mp4",
+     "vtt": "PELICULA/loc/rue/rue.vtt",
+     "duration": 30,
+     "size": 650854
+    },
+    "sq": {
+     "video": "PELICULA/loc/sq/video.mp4",
+     "vtt": "PELICULA/loc/sq/sq.vtt",
+     "duration": 29.8,
+     "size": 638660
+    },
+    "mk": {
+     "video": "PELICULA/loc/mk/video.mp4",
+     "vtt": "PELICULA/loc/mk/mk.vtt",
+     "duration": 30.3,
+     "size": 621102
+    },
+    "eo": {
+     "video": "PELICULA/loc/eo/video.mp4",
+     "vtt": "PELICULA/loc/eo/eo.vtt",
+     "duration": 30.2,
+     "size": 588130
+    },
+    "la": {
+     "video": "PELICULA/loc/la/video.mp4",
+     "vtt": "PELICULA/loc/la/la.vtt",
+     "duration": 29.8,
+     "size": 597090
+    }
+   }
+  },
+  {
+   "slug": "colibri-companion",
+   "title": "colibri-companion",
+   "section": "rust-ai",
+   "tags": {
+    "en": [
+     "local AI",
+     "desktop"
+    ],
+    "ro": [
+     "IA locală",
+     "desktop"
+    ],
+    "fr": [
+     "IA locale",
+     "bureau"
+    ],
+    "it": [
+     "IA locale",
+     "desktop"
+    ],
+    "es": [
+     "IA local",
+     "escritorio"
+    ],
+    "pt": [
+     "IA local",
+     "desktop"
+    ],
+    "de": [
+     "lokale KI",
+     "Desktop"
+    ],
+    "hu": [
+     "helyi MI",
+     "asztali"
+    ]
+   },
+   "line": {
+    "en": "A friendly desktop app for colibri, the local inference engine: pick a model that fits your computer, download it in one click and chat with it. No account, no cloud service.",
+    "ro": "Aplicație desktop prietenoasă pentru colibri, motorul local de inferență: alegi un model potrivit calculatorului, îl descarci cu un clic și discuți cu el. Fără cont, fără serviciu în cloud.",
+    "fr": "Une application de bureau conviviale pour colibri, le moteur d’inférence local : choisissez un modèle adapté à votre ordinateur, téléchargez-le en un clic et discutez avec lui. Sans compte, sans service cloud.",
+    "it": "Un’app desktop amichevole per colibri, il motore di inferenza locale: scegli un modello adatto al tuo computer, scaricalo con un clic e chiacchieraci. Senza account, senza servizi cloud.",
+    "es": "Una aplicación de escritorio amigable para colibri, el motor de inferencia local: elige un modelo adecuado a tu ordenador, descárgalo con un clic y conversa con él. Sin cuenta, sin servicio en la nube.",
+    "pt": "Uma aplicação de secretária amigável para o colibri, o motor de inferência local: escolhe um modelo adequado ao teu computador, descarrega-o com um clique e conversa com ele. Sem conta, sem serviço na nuvem.",
+    "de": "Eine freundliche Desktop-App für colibri, die lokale Inferenz-Engine: Wähle ein zu deinem Computer passendes Modell, lade es mit einem Klick herunter und unterhalte dich mit ihm. Ohne Konto, ohne Cloud-Dienst.",
+    "hu": "Barátságos asztali alkalmazás a colibrihez, a helyi következtetőmotorhoz: kiválasztasz egy a gépedhez illő modellt, egy kattintással letöltöd, és beszélgetsz vele. Fiók és felhőszolgáltatás nélkül."
+   },
+   "url": "https://colibri-companion.philosai.net/",
+   "readme": "https://github.com/chiuta/colibri-companion#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "colibri-companion/video.mp4",
+   "poster": "colibri-companion/poster.jpg",
+   "duration": 20,
+   "size": 114863,
+   "vtt": {
+    "en": "colibri-companion/en.vtt",
+    "ro": "colibri-companion/ro.vtt",
+    "fr": "colibri-companion/fr.vtt",
+    "it": "colibri-companion/it.vtt",
+    "es": "colibri-companion/es.vtt",
+    "pt": "colibri-companion/pt.vtt",
+    "de": "colibri-companion/de.vtt",
+    "hu": "colibri-companion/hu.vtt",
+    "uk": "colibri-companion/uk.vtt",
+    "rmy": "colibri-companion/rmy.vtt",
+    "tr": "colibri-companion/tr.vtt",
+    "crh": "colibri-companion/crh.vtt",
+    "ru": "colibri-companion/ru.vtt",
+    "sr": "colibri-companion/sr.vtt",
+    "sk": "colibri-companion/sk.vtt",
+    "bg": "colibri-companion/bg.vtt",
+    "hr": "colibri-companion/hr.vtt",
+    "el": "colibri-companion/el.vtt",
+    "yi": "colibri-companion/yi.vtt",
+    "cs": "colibri-companion/cs.vtt",
+    "pl": "colibri-companion/pl.vtt",
+    "hy": "colibri-companion/hy.vtt",
+    "rue": "colibri-companion/rue.vtt",
+    "sq": "colibri-companion/sq.vtt",
+    "mk": "colibri-companion/mk.vtt",
+    "eo": "colibri-companion/eo.vtt",
+    "la": "colibri-companion/la.vtt",
+    "ja": "colibri-companion/ja.vtt",
+    "ko": "colibri-companion/ko.vtt",
+    "zh": "colibri-companion/zh.vtt"
+   },
+   "transcript": "colibri-companion/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "Claritas",
+   "title": "Claritas",
+   "section": "extensii",
+   "tags": {
+    "en": [
+     "accessibility",
+     "extension"
+    ],
+    "ro": [
+     "accesibilitate",
+     "extensie"
+    ],
+    "fr": [
+     "accessibilité",
+     "extension"
+    ],
+    "it": [
+     "accessibilità",
+     "estensione"
+    ],
+    "es": [
+     "accesibilidad",
+     "extensión"
+    ],
+    "pt": [
+     "acessibilidade",
+     "extensão"
+    ],
+    "de": [
+     "Barrierefreiheit",
+     "Erweiterung"
+    ],
+    "hu": [
+     "akadálymentesség",
+     "bővítmény"
+    ]
+   },
+   "line": {
+    "en": "An all-in-one accessibility browser extension: contrast fix, reader mode, read aloud and a WCAG audit. No telemetry, no network, no account.",
+    "ro": "Extensie de browser pentru accesibilitate, tot-în-unul: corecție de contrast, mod de citire, citire cu voce tare și audit WCAG. Fără telemetrie, fără rețea, fără cont.",
+    "fr": "Une extension d’accessibilité tout-en-un : correction du contraste, mode lecture, lecture à voix haute et audit WCAG. Sans télémétrie, sans réseau, sans compte.",
+    "it": "Un’estensione di accessibilità tutto-in-uno: correzione del contrasto, modalità lettura, lettura ad alta voce e audit WCAG. Senza telemetria, senza rete, senza account.",
+    "es": "Una extensión de accesibilidad todo en uno: corrección de contraste, modo lectura, lectura en voz alta y auditoría WCAG. Sin telemetría, sin red, sin cuenta.",
+    "pt": "Uma extensão de acessibilidade tudo-em-um: correção de contraste, modo de leitura, leitura em voz alta e auditoria WCAG. Sem telemetria, sem rede, sem conta.",
+    "de": "Eine Barrierefreiheits-Erweiterung für den Browser, alles in einem: Kontrastkorrektur, Lesemodus, Vorlesen und WCAG-Prüfung. Ohne Telemetrie, ohne Netzwerk, ohne Konto.",
+    "hu": "Mindent egyben akadálymentesítő böngészőbővítmény: kontrasztjavítás, olvasó mód, felolvasás és WCAG-ellenőrzés. Telemetria, hálózat és fiók nélkül."
+   },
+   "url": "https://claritas.chiuta.ro/",
+   "readme": "https://github.com/chiuta/Claritas#readme",
+   "off": "full",
+   "status": "stable",
+   "video": "Claritas/video.mp4",
+   "poster": "Claritas/poster.jpg",
+   "duration": 42.3,
+   "size": 644194,
+   "vtt": {
+    "en": "Claritas/en.vtt",
+    "ro": "Claritas/ro.vtt",
+    "fr": "Claritas/fr.vtt",
+    "it": "Claritas/it.vtt",
+    "es": "Claritas/es.vtt",
+    "pt": "Claritas/pt.vtt",
+    "de": "Claritas/de.vtt",
+    "hu": "Claritas/hu.vtt",
+    "bg": "Claritas/bg.vtt",
+    "crh": "Claritas/crh.vtt",
+    "cs": "Claritas/cs.vtt",
+    "el": "Claritas/el.vtt",
+    "eo": "Claritas/eo.vtt",
+    "hr": "Claritas/hr.vtt",
+    "hy": "Claritas/hy.vtt",
+    "ja": "Claritas/ja.vtt",
+    "ko": "Claritas/ko.vtt",
+    "la": "Claritas/la.vtt",
+    "mk": "Claritas/mk.vtt",
+    "pl": "Claritas/pl.vtt",
+    "rmy": "Claritas/rmy.vtt",
+    "ru": "Claritas/ru.vtt",
+    "rue": "Claritas/rue.vtt",
+    "sk": "Claritas/sk.vtt",
+    "sq": "Claritas/sq.vtt",
+    "sr": "Claritas/sr.vtt",
+    "tr": "Claritas/tr.vtt",
+    "uk": "Claritas/uk.vtt",
+    "yi": "Claritas/yi.vtt",
+    "zh": "Claritas/zh.vtt"
+   },
+   "transcript": "Claritas/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "ANTENA",
+   "title": "ANTENA",
+   "section": "rust-stiinta",
+   "tags": {
+    "en": [
+     "radio",
+     "antennas"
+    ],
+    "ro": [
+     "radio",
+     "antene"
+    ],
+    "fr": [
+     "radio",
+     "antennes"
+    ],
+    "it": [
+     "radio",
+     "antenne"
+    ],
+    "es": [
+     "radio",
+     "antenas"
+    ],
+    "pt": [
+     "rádio",
+     "antenas"
+    ],
+    "de": [
+     "Funk",
+     "Antennen"
+    ],
+    "hu": [
+     "rádió",
+     "antennák"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a NEC-2-compatible wire-antenna solver (method of moments) with a browser front end. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: solver de antene filare compatibil NEC-2 (metoda momentelor), cu interfață în browser. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : un solveur d’antennes filaires compatible NEC-2 (méthode des moments), avec interface dans le navigateur. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: un solver di antenne filari compatibile NEC-2 (metodo dei momenti), con interfaccia nel browser. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: un solucionador de antenas de hilo compatible con NEC-2 (método de momentos), con interfaz en el navegador. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: um solucionador de antenas de fio compatível com NEC-2 (método dos momentos), com interface no navegador. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: ein NEC-2-kompatibler Drahtantennen-Solver (Momentenmethode) mit Browser-Oberfläche. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: NEC-2-kompatibilis huzalantenna-megoldó (momentumok módszere) böngészős felülettel. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/ANTENA/",
+   "readme": "https://github.com/chiuta/ANTENA#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "ANTENA/video.mp4",
+   "poster": "ANTENA/poster.jpg",
+   "duration": 34.7,
+   "size": 91141,
+   "vtt": {
+    "en": "ANTENA/en.vtt",
+    "ro": "ANTENA/ro.vtt",
+    "fr": "ANTENA/fr.vtt",
+    "it": "ANTENA/it.vtt",
+    "es": "ANTENA/es.vtt",
+    "pt": "ANTENA/pt.vtt",
+    "de": "ANTENA/de.vtt",
+    "hu": "ANTENA/hu.vtt",
+    "bg": "ANTENA/bg.vtt",
+    "crh": "ANTENA/crh.vtt",
+    "cs": "ANTENA/cs.vtt",
+    "el": "ANTENA/el.vtt",
+    "eo": "ANTENA/eo.vtt",
+    "hr": "ANTENA/hr.vtt",
+    "hy": "ANTENA/hy.vtt",
+    "ja": "ANTENA/ja.vtt",
+    "ko": "ANTENA/ko.vtt",
+    "la": "ANTENA/la.vtt",
+    "mk": "ANTENA/mk.vtt",
+    "pl": "ANTENA/pl.vtt",
+    "rmy": "ANTENA/rmy.vtt",
+    "ru": "ANTENA/ru.vtt",
+    "rue": "ANTENA/rue.vtt",
+    "sk": "ANTENA/sk.vtt",
+    "sq": "ANTENA/sq.vtt",
+    "sr": "ANTENA/sr.vtt",
+    "tr": "ANTENA/tr.vtt",
+    "uk": "ANTENA/uk.vtt",
+    "yi": "ANTENA/yi.vtt",
+    "zh": "ANTENA/zh.vtt"
+   },
+   "transcript": "ANTENA/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "ARBITRU",
+   "title": "ARBITRU",
+   "section": "rust-jocuri",
+   "tags": {
+    "en": [
+     "games",
+     "rules"
+    ],
+    "ro": [
+     "jocuri",
+     "reguli"
+    ],
+    "fr": [
+     "jeux",
+     "règles"
+    ],
+    "it": [
+     "giochi",
+     "regole"
+    ],
+    "es": [
+     "juegos",
+     "reglas"
+    ],
+    "pt": [
+     "jogos",
+     "regras"
+    ],
+    "de": [
+     "Spiele",
+     "Regeln"
+    ],
+    "hu": [
+     "játékok",
+     "szabályok"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a universal rules engine for board, card, dice and puzzle games, with a declarative rule language. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: motor universal de reguli pentru jocuri de masă, de cărți, de zaruri și puzzle-uri, cu un limbaj declarativ de reguli. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : un moteur de règles universel pour jeux de plateau, de cartes, de dés et casse-têtes, avec un langage de règles déclaratif. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: un motore di regole universale per giochi da tavolo, di carte, di dadi e rompicapi, con un linguaggio di regole dichiarativo. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: un motor de reglas universal para juegos de mesa, de cartas, de dados y puzles, con un lenguaje de reglas declarativo. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: um motor de regras universal para jogos de tabuleiro, de cartas, de dados e puzzles, com uma linguagem de regras declarativa. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: eine universelle Regel-Engine für Brett-, Karten-, Würfel- und Rätselspiele mit einer deklarativen Regelsprache. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: univerzális szabálymotor tábla-, kártya-, kocka- és logikai játékokhoz, deklaratív szabálynyelvvel. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/ARBITRU/",
+   "readme": "https://github.com/chiuta/ARBITRU#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "ARBITRU/video.mp4",
+   "poster": "ARBITRU/poster.jpg",
+   "duration": 35.9,
+   "size": 84435,
+   "vtt": {
+    "en": "ARBITRU/en.vtt",
+    "ro": "ARBITRU/ro.vtt",
+    "fr": "ARBITRU/fr.vtt",
+    "it": "ARBITRU/it.vtt",
+    "es": "ARBITRU/es.vtt",
+    "pt": "ARBITRU/pt.vtt",
+    "de": "ARBITRU/de.vtt",
+    "hu": "ARBITRU/hu.vtt",
+    "bg": "ARBITRU/bg.vtt",
+    "crh": "ARBITRU/crh.vtt",
+    "cs": "ARBITRU/cs.vtt",
+    "el": "ARBITRU/el.vtt",
+    "eo": "ARBITRU/eo.vtt",
+    "hr": "ARBITRU/hr.vtt",
+    "hy": "ARBITRU/hy.vtt",
+    "ja": "ARBITRU/ja.vtt",
+    "ko": "ARBITRU/ko.vtt",
+    "la": "ARBITRU/la.vtt",
+    "mk": "ARBITRU/mk.vtt",
+    "pl": "ARBITRU/pl.vtt",
+    "rmy": "ARBITRU/rmy.vtt",
+    "ru": "ARBITRU/ru.vtt",
+    "rue": "ARBITRU/rue.vtt",
+    "sk": "ARBITRU/sk.vtt",
+    "sq": "ARBITRU/sq.vtt",
+    "sr": "ARBITRU/sr.vtt",
+    "tr": "ARBITRU/tr.vtt",
+    "uk": "ARBITRU/uk.vtt",
+    "yi": "ARBITRU/yi.vtt",
+    "zh": "ARBITRU/zh.vtt"
+   },
+   "transcript": "ARBITRU/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "ASTROLABIU",
+   "title": "ASTROLABIU",
+   "section": "rust-stiinta",
+   "tags": {
+    "en": [
+     "astronomy",
+     "calendars"
+    ],
+    "ro": [
+     "astronomie",
+     "calendare"
+    ],
+    "fr": [
+     "astronomie",
+     "calendriers"
+    ],
+    "it": [
+     "astronomia",
+     "calendari"
+    ],
+    "es": [
+     "astronomía",
+     "calendarios"
+    ],
+    "pt": [
+     "astronomia",
+     "calendários"
+    ],
+    "de": [
+     "Astronomie",
+     "Kalender"
+    ],
+    "hu": [
+     "csillagászat",
+     "naptárak"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a sky-events engine (time scales, eclipses, rise and set, calendars), in pure Rust. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: motor de evenimente cerești (scări de timp, eclipse, răsărit și apus, calendare), în Rust pur. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : un moteur d’événements célestes (échelles de temps, éclipses, lever et coucher, calendriers), en Rust pur. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: un motore di eventi celesti (scale di tempo, eclissi, sorgere e tramonto, calendari), in puro Rust. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: un motor de eventos celestes (escalas de tiempo, eclipses, salida y puesta, calendarios), en Rust puro. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: um motor de eventos celestes (escalas de tempo, eclipses, nascer e pôr, calendários), em Rust puro. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: eine Himmelsereignis-Engine (Zeitskalen, Finsternisse, Auf- und Untergang, Kalender) in reinem Rust. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: égi események motorja (időskálák, fogyatkozások, kelés és nyugvás, naptárak) tiszta Rustban. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/ASTROLABIU/",
+   "readme": "https://github.com/chiuta/ASTROLABIU#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "ASTROLABIU/video.mp4",
+   "poster": "ASTROLABIU/poster.jpg",
+   "duration": 38.3,
+   "size": 97335,
+   "vtt": {
+    "en": "ASTROLABIU/en.vtt",
+    "ro": "ASTROLABIU/ro.vtt",
+    "fr": "ASTROLABIU/fr.vtt",
+    "it": "ASTROLABIU/it.vtt",
+    "es": "ASTROLABIU/es.vtt",
+    "pt": "ASTROLABIU/pt.vtt",
+    "de": "ASTROLABIU/de.vtt",
+    "hu": "ASTROLABIU/hu.vtt",
+    "bg": "ASTROLABIU/bg.vtt",
+    "crh": "ASTROLABIU/crh.vtt",
+    "cs": "ASTROLABIU/cs.vtt",
+    "el": "ASTROLABIU/el.vtt",
+    "eo": "ASTROLABIU/eo.vtt",
+    "hr": "ASTROLABIU/hr.vtt",
+    "hy": "ASTROLABIU/hy.vtt",
+    "ja": "ASTROLABIU/ja.vtt",
+    "ko": "ASTROLABIU/ko.vtt",
+    "la": "ASTROLABIU/la.vtt",
+    "mk": "ASTROLABIU/mk.vtt",
+    "pl": "ASTROLABIU/pl.vtt",
+    "rmy": "ASTROLABIU/rmy.vtt",
+    "ru": "ASTROLABIU/ru.vtt",
+    "rue": "ASTROLABIU/rue.vtt",
+    "sk": "ASTROLABIU/sk.vtt",
+    "sq": "ASTROLABIU/sq.vtt",
+    "sr": "ASTROLABIU/sr.vtt",
+    "tr": "ASTROLABIU/tr.vtt",
+    "uk": "ASTROLABIU/uk.vtt",
+    "yi": "ASTROLABIU/yi.vtt",
+    "zh": "ASTROLABIU/zh.vtt"
+   },
+   "transcript": "ASTROLABIU/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "ECOGRAMA",
+   "title": "ECOGRAMA",
+   "section": "rust-stiinta",
+   "tags": {
+    "en": [
+     "audio",
+     "restoration"
+    ],
+    "ro": [
+     "audio",
+     "restaurare"
+    ],
+    "fr": [
+     "audio",
+     "restauration"
+    ],
+    "it": [
+     "audio",
+     "restauro"
+    ],
+    "es": [
+     "audio",
+     "restauración"
+    ],
+    "pt": [
+     "áudio",
+     "restauro"
+    ],
+    "de": [
+     "Audio",
+     "Restaurierung"
+    ],
+    "hu": [
+     "hang",
+     "restaurálás"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a spectrogram editor and audio restoration: select on the spectrogram, repair, export. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: editor de spectrogramă și restaurare audio: selectezi pe spectrogramă, repari, exporți. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : un éditeur de spectrogramme et de restauration audio : sélectionner sur le spectrogramme, réparer, exporter. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: un editor di spettrogrammi e restauro audio: selezioni sullo spettrogramma, ripari, esporti. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: un editor de espectrogramas y restauración de audio: seleccionas en el espectrograma, reparas, exportas. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: um editor de espectrogramas e restauro de áudio: seleciona no espectrograma, repara, exporta. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: ein Spektrogramm-Editor mit Audiorestaurierung: im Spektrogramm auswählen, reparieren, exportieren. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: spektrogramszerkesztő és hangrestaurátor: kijelölsz a spektrogramon, javítasz, exportálsz. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/ECOGRAMA/",
+   "readme": "https://github.com/chiuta/ECOGRAMA#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "ECOGRAMA/video.mp4",
+   "poster": "ECOGRAMA/poster.jpg",
+   "duration": 36.4,
+   "size": 94471,
+   "vtt": {
+    "en": "ECOGRAMA/en.vtt",
+    "ro": "ECOGRAMA/ro.vtt",
+    "fr": "ECOGRAMA/fr.vtt",
+    "it": "ECOGRAMA/it.vtt",
+    "es": "ECOGRAMA/es.vtt",
+    "pt": "ECOGRAMA/pt.vtt",
+    "de": "ECOGRAMA/de.vtt",
+    "hu": "ECOGRAMA/hu.vtt",
+    "bg": "ECOGRAMA/bg.vtt",
+    "crh": "ECOGRAMA/crh.vtt",
+    "cs": "ECOGRAMA/cs.vtt",
+    "el": "ECOGRAMA/el.vtt",
+    "eo": "ECOGRAMA/eo.vtt",
+    "hr": "ECOGRAMA/hr.vtt",
+    "hy": "ECOGRAMA/hy.vtt",
+    "ja": "ECOGRAMA/ja.vtt",
+    "ko": "ECOGRAMA/ko.vtt",
+    "la": "ECOGRAMA/la.vtt",
+    "mk": "ECOGRAMA/mk.vtt",
+    "pl": "ECOGRAMA/pl.vtt",
+    "rmy": "ECOGRAMA/rmy.vtt",
+    "ru": "ECOGRAMA/ru.vtt",
+    "rue": "ECOGRAMA/rue.vtt",
+    "sk": "ECOGRAMA/sk.vtt",
+    "sq": "ECOGRAMA/sq.vtt",
+    "sr": "ECOGRAMA/sr.vtt",
+    "tr": "ECOGRAMA/tr.vtt",
+    "uk": "ECOGRAMA/uk.vtt",
+    "yi": "ECOGRAMA/yi.vtt",
+    "zh": "ECOGRAMA/zh.vtt"
+   },
+   "transcript": "ECOGRAMA/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "MARTOR",
+   "title": "MARTOR",
+   "section": "rust",
+   "tags": {
+    "en": [
+     "archiving",
+     "evidence"
+    ],
+    "ro": [
+     "arhivare",
+     "probe"
+    ],
+    "fr": [
+     "archivage",
+     "preuves"
+    ],
+    "it": [
+     "archiviazione",
+     "prove"
+    ],
+    "es": [
+     "archivado",
+     "pruebas"
+    ],
+    "pt": [
+     "arquivo",
+     "provas"
+    ],
+    "de": [
+     "Archivierung",
+     "Beweise"
+    ],
+    "hu": [
+     "archiválás",
+     "bizonyítékok"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: forensic web capture in WARC/WACZ with hashes, signatures and trusted timestamps, verifiable offline. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: captură web criminalistică în WARC/WACZ, cu hash-uri, semnături și marcaje de timp de încredere, verificabilă offline. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : capture web légale en WARC/WACZ avec empreintes, signatures et horodatages de confiance, vérifiable hors ligne. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: acquisizione web forense in WARC/WACZ con hash, firme e marche temporali affidabili, verificabile offline. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: captura web forense en WARC/WACZ con hashes, firmas y sellos de tiempo de confianza, verificable sin conexión. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: captura web forense em WARC/WACZ com hashes, assinaturas e selos temporais de confiança, verificável offline. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: forensische Webarchivierung in WARC/WACZ mit Hashes, Signaturen und vertrauenswürdigen Zeitstempeln, offline prüfbar. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: kriminalisztikai webrögzítés WARC/WACZ formátumban, hash-ekkel, aláírásokkal és megbízható időbélyegekkel, offline ellenőrizhető. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/MARTOR/",
+   "readme": "https://github.com/chiuta/MARTOR#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "MARTOR/video.mp4",
+   "poster": "MARTOR/poster.jpg",
+   "duration": 37.3,
+   "size": 129564,
+   "vtt": {
+    "en": "MARTOR/en.vtt",
+    "ro": "MARTOR/ro.vtt",
+    "fr": "MARTOR/fr.vtt",
+    "it": "MARTOR/it.vtt",
+    "es": "MARTOR/es.vtt",
+    "pt": "MARTOR/pt.vtt",
+    "de": "MARTOR/de.vtt",
+    "hu": "MARTOR/hu.vtt",
+    "bg": "MARTOR/bg.vtt",
+    "crh": "MARTOR/crh.vtt",
+    "cs": "MARTOR/cs.vtt",
+    "el": "MARTOR/el.vtt",
+    "eo": "MARTOR/eo.vtt",
+    "hr": "MARTOR/hr.vtt",
+    "hy": "MARTOR/hy.vtt",
+    "ja": "MARTOR/ja.vtt",
+    "ko": "MARTOR/ko.vtt",
+    "la": "MARTOR/la.vtt",
+    "mk": "MARTOR/mk.vtt",
+    "pl": "MARTOR/pl.vtt",
+    "rmy": "MARTOR/rmy.vtt",
+    "ru": "MARTOR/ru.vtt",
+    "rue": "MARTOR/rue.vtt",
+    "sk": "MARTOR/sk.vtt",
+    "sq": "MARTOR/sq.vtt",
+    "sr": "MARTOR/sr.vtt",
+    "tr": "MARTOR/tr.vtt",
+    "uk": "MARTOR/uk.vtt",
+    "yi": "MARTOR/yi.vtt",
+    "zh": "MARTOR/zh.vtt"
+   },
+   "transcript": "MARTOR/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "NEAMURI",
+   "title": "NEAMURI",
+   "section": "rust-stiinta",
+   "tags": {
+    "en": [
+     "kinship",
+     "genealogy"
+    ],
+    "ro": [
+     "rudenie",
+     "genealogie"
+    ],
+    "fr": [
+     "parenté",
+     "généalogie"
+    ],
+    "it": [
+     "parentela",
+     "genealogia"
+    ],
+    "es": [
+     "parentesco",
+     "genealogía"
+    ],
+    "pt": [
+     "parentesco",
+     "genealogia"
+    ],
+    "de": [
+     "Verwandtschaft",
+     "Genealogie"
+    ],
+    "hu": [
+     "rokonság",
+     "genealógia"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a kinship engine, from a family-tree path to the right relative term in many languages. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: motor de rudenie, de la un drum în arborele genealogic la termenul potrivit de rudenie, în mai multe limbi. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : un moteur de parenté, du chemin dans l’arbre généalogique au bon terme de parenté, en plusieurs langues. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: un motore di parentela, dal percorso nell’albero genealogico al termine di parentela giusto, in molte lingue. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: un motor de parentesco, del camino en el árbol genealógico al término de parentesco correcto, en muchos idiomas. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: um motor de parentesco, do caminho na árvore genealógica ao termo de parentesco certo, em muitas línguas. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: eine Verwandtschafts-Engine, vom Pfad im Stammbaum zur passenden Verwandtschaftsbezeichnung in vielen Sprachen. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: rokonsági motor, a családfa útvonalától a megfelelő rokonsági kifejezésig, sok nyelven. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/NEAMURI/",
+   "readme": "https://github.com/chiuta/NEAMURI#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "NEAMURI/video.mp4",
+   "poster": "NEAMURI/poster.jpg",
+   "duration": 41,
+   "size": 118111,
+   "vtt": {
+    "en": "NEAMURI/en.vtt",
+    "ro": "NEAMURI/ro.vtt",
+    "fr": "NEAMURI/fr.vtt",
+    "it": "NEAMURI/it.vtt",
+    "es": "NEAMURI/es.vtt",
+    "pt": "NEAMURI/pt.vtt",
+    "de": "NEAMURI/de.vtt",
+    "hu": "NEAMURI/hu.vtt",
+    "bg": "NEAMURI/bg.vtt",
+    "crh": "NEAMURI/crh.vtt",
+    "cs": "NEAMURI/cs.vtt",
+    "el": "NEAMURI/el.vtt",
+    "eo": "NEAMURI/eo.vtt",
+    "hr": "NEAMURI/hr.vtt",
+    "hy": "NEAMURI/hy.vtt",
+    "ja": "NEAMURI/ja.vtt",
+    "ko": "NEAMURI/ko.vtt",
+    "la": "NEAMURI/la.vtt",
+    "mk": "NEAMURI/mk.vtt",
+    "pl": "NEAMURI/pl.vtt",
+    "rmy": "NEAMURI/rmy.vtt",
+    "ru": "NEAMURI/ru.vtt",
+    "rue": "NEAMURI/rue.vtt",
+    "sk": "NEAMURI/sk.vtt",
+    "sq": "NEAMURI/sq.vtt",
+    "sr": "NEAMURI/sr.vtt",
+    "tr": "NEAMURI/tr.vtt",
+    "uk": "NEAMURI/uk.vtt",
+    "yi": "NEAMURI/yi.vtt",
+    "zh": "NEAMURI/zh.vtt"
+   },
+   "transcript": "NEAMURI/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "TACTIL",
+   "title": "TACTIL",
+   "section": "rust-stiinta",
+   "tags": {
+    "en": [
+     "braille",
+     "accessibility"
+    ],
+    "ro": [
+     "braille",
+     "accesibilitate"
+    ],
+    "fr": [
+     "braille",
+     "accessibilité"
+    ],
+    "it": [
+     "braille",
+     "accessibilità"
+    ],
+    "es": [
+     "braille",
+     "accesibilidad"
+    ],
+    "pt": [
+     "braille",
+     "acessibilidade"
+    ],
+    "de": [
+     "Braille",
+     "Barrierefreiheit"
+    ],
+    "hu": [
+     "braille",
+     "akadálymentesség"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a tactile output layer: braille formats (BRF, Unicode), displays, embossers and touch-screen vibration. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: strat de ieșire tactilă, cu formate braille (BRF, Unicode), afișaje, imprimante și vibrație pe ecranul tactil. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : une couche de sortie tactile : formats braille (BRF, Unicode), afficheurs, embosseuses et vibration de l’écran tactile. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: uno strato di output tattile: formati braille (BRF, Unicode), display, stampanti braille e vibrazione del touch screen. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: una capa de salida táctil: formatos braille (BRF, Unicode), pantallas, impresoras braille y vibración de la pantalla táctil. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: uma camada de saída tátil: formatos braille (BRF, Unicode), ecrãs, impressoras braille e vibração do ecrã tátil. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "In Arbeit: eine taktile Ausgabeschicht: Braille-Formate (BRF, Unicode), Displays, Prägedrucker und Touchscreen-Vibration. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: tapintható kimeneti réteg: braille formátumok (BRF, Unicode), kijelzők, nyomtatók és érintőképernyő-rezgés. Egyelőre csak egy pre-alfa vázszerkezet."
+   },
+   "url": "https://chiuta.github.io/TACTIL/",
+   "readme": "https://github.com/chiuta/TACTIL#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "TACTIL/video.mp4",
+   "poster": "TACTIL/poster.jpg",
+   "duration": 38.1,
+   "size": 81346,
+   "vtt": {
+    "en": "TACTIL/en.vtt",
+    "ro": "TACTIL/ro.vtt",
+    "fr": "TACTIL/fr.vtt",
+    "it": "TACTIL/it.vtt",
+    "es": "TACTIL/es.vtt",
+    "pt": "TACTIL/pt.vtt",
+    "de": "TACTIL/de.vtt",
+    "hu": "TACTIL/hu.vtt",
+    "bg": "TACTIL/bg.vtt",
+    "crh": "TACTIL/crh.vtt",
+    "cs": "TACTIL/cs.vtt",
+    "el": "TACTIL/el.vtt",
+    "eo": "TACTIL/eo.vtt",
+    "hr": "TACTIL/hr.vtt",
+    "hy": "TACTIL/hy.vtt",
+    "ja": "TACTIL/ja.vtt",
+    "ko": "TACTIL/ko.vtt",
+    "la": "TACTIL/la.vtt",
+    "mk": "TACTIL/mk.vtt",
+    "pl": "TACTIL/pl.vtt",
+    "rmy": "TACTIL/rmy.vtt",
+    "ru": "TACTIL/ru.vtt",
+    "rue": "TACTIL/rue.vtt",
+    "sk": "TACTIL/sk.vtt",
+    "sq": "TACTIL/sq.vtt",
+    "sr": "TACTIL/sr.vtt",
+    "tr": "TACTIL/tr.vtt",
+    "uk": "TACTIL/uk.vtt",
+    "yi": "TACTIL/yi.vtt",
+    "zh": "TACTIL/zh.vtt"
+   },
+   "transcript": "TACTIL/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "EXIF-CURAT",
+   "title": "EXIF-CURAT",
+   "section": "rust",
+   "tags": {
+    "en": [
+     "metadata",
+     "privacy"
+    ],
+    "ro": [
+     "metadate",
+     "confidențialitate"
+    ],
+    "fr": [
+     "métadonnées",
+     "confidentialité"
+    ],
+    "it": [
+     "metadati",
+     "privacy"
+    ],
+    "es": [
+     "metadatos",
+     "privacidad"
+    ],
+    "pt": [
+     "metadados",
+     "privacidade"
+    ],
+    "de": [
+     "Metadaten",
+     "Datenschutz"
+    ],
+    "hu": [
+     "metaadatok",
+     "adatvédelem"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a tool to see and strip the hidden data in files (images, PDF, Office, video: EXIF, GPS, XMP), with memory-safe parsers, written in Rust. For now only a pre-alpha skeleton.",
+    "ro": "Proiect în lucru: instrument pentru a vedea și a șterge datele ascunse din fișiere (imagini, PDF, Office, video: EXIF, GPS, XMP), cu parsere sigure pentru memorie, scris în Rust. Deocamdată doar un schelet pre-alfa.",
+    "fr": "Projet en cours : un outil pour voir et supprimer les données cachées dans les fichiers (images, PDF, Office, vidéo : EXIF, GPS, XMP), avec des analyseurs sûrs en mémoire, écrit en Rust. Pour l’instant, seulement un squelette pré-alpha.",
+    "it": "Progetto in corso: uno strumento per vedere e rimuovere i dati nascosti nei file (immagini, PDF, Office, video: EXIF, GPS, XMP), con parser sicuri per la memoria, scritto in Rust. Per ora solo uno scheletro pre-alpha.",
+    "es": "Proyecto en curso: una herramienta para ver y borrar los datos ocultos en los archivos (imágenes, PDF, Office, vídeo: EXIF, GPS, XMP), con analizadores seguros para la memoria, escrita en Rust. Por ahora solo un esqueleto pre-alfa.",
+    "pt": "Projeto em curso: uma ferramenta para ver e apagar os dados ocultos nos ficheiros (imagens, PDF, Office, vídeo: EXIF, GPS, XMP), com analisadores seguros para a memória, escrita em Rust. Por agora, apenas um esqueleto pré-alfa.",
+    "de": "Projekt in Arbeit: ein Werkzeug, das versteckte Daten in Dateien (Bilder, PDF, Office, Video: EXIF, GPS, XMP) anzeigt und entfernt, mit speichersicheren Parsern, geschrieben in Rust. Vorerst nur ein Pre-Alpha-Gerüst.",
+    "hu": "Készülő projekt: eszköz a fájlokban rejtett adatok (képek, PDF, Office, videó: EXIF, GPS, XMP) megjelenítésére és törlésére, memóriabiztos elemzőkkel, Rustban írva. Egyelőre csak egy pre-alfa váz."
+   },
+   "url": "https://chiuta.github.io/EXIF-CURAT/",
+   "readme": "https://github.com/chiuta/EXIF-CURAT#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "EXIF-CURAT/video.mp4",
+   "poster": "EXIF-CURAT/poster.jpg",
+   "duration": 40,
+   "size": 111129,
+   "vtt": {
+    "en": "EXIF-CURAT/en.vtt",
+    "ro": "EXIF-CURAT/ro.vtt",
+    "fr": "EXIF-CURAT/fr.vtt",
+    "it": "EXIF-CURAT/it.vtt",
+    "es": "EXIF-CURAT/es.vtt",
+    "pt": "EXIF-CURAT/pt.vtt",
+    "de": "EXIF-CURAT/de.vtt",
+    "hu": "EXIF-CURAT/hu.vtt",
+    "bg": "EXIF-CURAT/bg.vtt",
+    "crh": "EXIF-CURAT/crh.vtt",
+    "cs": "EXIF-CURAT/cs.vtt",
+    "el": "EXIF-CURAT/el.vtt",
+    "eo": "EXIF-CURAT/eo.vtt",
+    "hr": "EXIF-CURAT/hr.vtt",
+    "hy": "EXIF-CURAT/hy.vtt",
+    "ja": "EXIF-CURAT/ja.vtt",
+    "ko": "EXIF-CURAT/ko.vtt",
+    "la": "EXIF-CURAT/la.vtt",
+    "mk": "EXIF-CURAT/mk.vtt",
+    "pl": "EXIF-CURAT/pl.vtt",
+    "rmy": "EXIF-CURAT/rmy.vtt",
+    "ru": "EXIF-CURAT/ru.vtt",
+    "rue": "EXIF-CURAT/rue.vtt",
+    "sk": "EXIF-CURAT/sk.vtt",
+    "sq": "EXIF-CURAT/sq.vtt",
+    "sr": "EXIF-CURAT/sr.vtt",
+    "tr": "EXIF-CURAT/tr.vtt",
+    "uk": "EXIF-CURAT/uk.vtt",
+    "yi": "EXIF-CURAT/yi.vtt",
+    "zh": "EXIF-CURAT/zh.vtt"
+   },
+   "transcript": "EXIF-CURAT/transcript.json",
+   "videos": {}
+  },
+  {
+   "slug": "ecou-spectral-rs",
+   "title": "ecou-spectral-rs",
+   "section": "rust-stiinta",
+   "tags": {
+    "en": [
+     "audio",
+     "Rust"
+    ],
+    "ro": [
+     "audio",
+     "Rust"
+    ],
+    "fr": [
+     "audio",
+     "Rust"
+    ],
+    "it": [
+     "audio",
+     "Rust"
+    ],
+    "es": [
+     "audio",
+     "Rust"
+    ],
+    "pt": [
+     "áudio",
+     "Rust"
+    ],
+    "de": [
+     "Audio",
+     "Rust"
+    ],
+    "hu": [
+     "hang",
+     "Rust"
+    ]
+   },
+   "line": {
+    "en": "Work in progress: a native Rust spectrogram editor with plugins for noise reduction and voice detection. It has a code skeleton and a plugin format, but no finished feature yet.",
+    "ro": "Proiect în lucru: editor nativ de spectrogramă în Rust, cu pluginuri pentru reducerea zgomotului și detecția vocii. Are un schelet de cod și un format de plugin, dar încă nicio funcție gata.",
+    "fr": "Projet en cours : un éditeur de spectrogramme natif en Rust, avec des plugins de réduction du bruit et de détection de la voix. Il a un squelette de code et un format de plugin, mais encore aucune fonction terminée.",
+    "it": "Progetto in corso: un editor di spettrogrammi nativo in Rust, con plugin per la riduzione del rumore e il rilevamento della voce. Ha uno scheletro di codice e un formato di plugin, ma ancora nessuna funzione completa.",
+    "es": "Proyecto en curso: un editor de espectrogramas nativo en Rust, con plugins de reducción de ruido y detección de voz. Tiene un esqueleto de código y un formato de plugin, pero todavía ninguna función terminada.",
+    "pt": "Projeto em curso: um editor de espectrogramas nativo em Rust, com plugins de redução de ruído e deteção de voz. Tem um esqueleto de código e um formato de plugin, mas ainda nenhuma função concluída.",
+    "de": "In Arbeit: ein nativer Spektrogramm-Editor in Rust mit Plugins für Rauschminderung und Spracherkennung. Es gibt ein Code-Gerüst und ein Plugin-Format, aber noch keine fertige Funktion.",
+    "hu": "Készülő projekt: natív Rust spektrogramszerkesztő zajcsökkentő és hangdetektáló bővítményekkel. Van kódvázszerkezete és bővítményformátuma, de egyetlen funkció sem kész még."
+   },
+   "url": "https://chiuta.github.io/ecou-spectral-rs/",
+   "readme": "https://github.com/chiuta/ecou-spectral-rs#readme",
+   "off": "no",
+   "status": "alpha",
+   "video": "ecou-spectral-rs/video.mp4",
+   "poster": "ecou-spectral-rs/poster.jpg",
+   "duration": 32.5,
+   "size": 162151,
+   "vtt": {
+    "en": "ecou-spectral-rs/en.vtt",
+    "ro": "ecou-spectral-rs/ro.vtt",
+    "fr": "ecou-spectral-rs/fr.vtt",
+    "it": "ecou-spectral-rs/it.vtt",
+    "es": "ecou-spectral-rs/es.vtt",
+    "pt": "ecou-spectral-rs/pt.vtt",
+    "de": "ecou-spectral-rs/de.vtt",
+    "hu": "ecou-spectral-rs/hu.vtt",
+    "bg": "ecou-spectral-rs/bg.vtt",
+    "crh": "ecou-spectral-rs/crh.vtt",
+    "cs": "ecou-spectral-rs/cs.vtt",
+    "el": "ecou-spectral-rs/el.vtt",
+    "eo": "ecou-spectral-rs/eo.vtt",
+    "hr": "ecou-spectral-rs/hr.vtt",
+    "hy": "ecou-spectral-rs/hy.vtt",
+    "ja": "ecou-spectral-rs/ja.vtt",
+    "ko": "ecou-spectral-rs/ko.vtt",
+    "la": "ecou-spectral-rs/la.vtt",
+    "mk": "ecou-spectral-rs/mk.vtt",
+    "pl": "ecou-spectral-rs/pl.vtt",
+    "rmy": "ecou-spectral-rs/rmy.vtt",
+    "ru": "ecou-spectral-rs/ru.vtt",
+    "rue": "ecou-spectral-rs/rue.vtt",
+    "sk": "ecou-spectral-rs/sk.vtt",
+    "sq": "ecou-spectral-rs/sq.vtt",
+    "sr": "ecou-spectral-rs/sr.vtt",
+    "tr": "ecou-spectral-rs/tr.vtt",
+    "uk": "ecou-spectral-rs/uk.vtt",
+    "yi": "ecou-spectral-rs/yi.vtt",
+    "zh": "ecou-spectral-rs/zh.vtt"
+   },
+   "transcript": "ecou-spectral-rs/transcript.json",
+   "videos": {}
   }
  ],
  "reels": {
@@ -20193,8 +22349,8 @@
   "stiinta": {
    "video": "reels/stiinta.mp4",
    "poster": "reels/stiinta.jpg",
-   "duration": 100,
-   "size": 1766900,
+   "duration": 121,
+   "size": 2604759,
    "vtt": {
     "en": "reels/stiinta.en.vtt",
     "ro": "reels/stiinta.ro.vtt",
@@ -20269,8 +22425,8 @@
   "sunet": {
    "video": "reels/sunet.mp4",
    "poster": "reels/sunet.jpg",
-   "duration": 70,
-   "size": 1188917,
+   "duration": 80,
+   "size": 1319880,
    "vtt": {
     "en": "reels/sunet.en.vtt",
     "ro": "reels/sunet.ro.vtt",
@@ -20345,8 +22501,8 @@
   "jocuri": {
    "video": "reels/jocuri.mp4",
    "poster": "reels/jocuri.jpg",
-   "duration": 100,
-   "size": 2310964,
+   "duration": 114,
+   "size": 2574949,
    "vtt": {
     "en": "reels/jocuri.en.vtt",
     "ro": "reels/jocuri.ro.vtt",
@@ -20421,8 +22577,8 @@
   "utilitare": {
    "video": "reels/utilitare.mp4",
    "poster": "reels/utilitare.jpg",
-   "duration": 60,
-   "size": 1310326,
+   "duration": 70,
+   "size": 1411936,
    "vtt": {
     "en": "reels/utilitare.en.vtt",
     "ro": "reels/utilitare.ro.vtt",
@@ -20497,8 +22653,8 @@
   "rust": {
    "video": "reels/rust.mp4",
    "poster": "reels/rust.jpg",
-   "duration": 40,
-   "size": 403583,
+   "duration": 70,
+   "size": 593168,
    "vtt": {
     "en": "reels/rust.en.vtt",
     "ro": "reels/rust.ro.vtt",
@@ -20530,6 +22686,120 @@
     "ja": "reels/rust.ja.vtt",
     "ko": "reels/rust.ko.vtt",
     "zh": "reels/rust.zh.vtt"
+   }
+  },
+  "rust-jocuri": {
+   "video": "reels/rust-jocuri.mp4",
+   "poster": "reels/rust-jocuri.jpg",
+   "duration": 30,
+   "size": 204311,
+   "vtt": {
+    "en": "reels/rust-jocuri.en.vtt",
+    "ro": "reels/rust-jocuri.ro.vtt",
+    "fr": "reels/rust-jocuri.fr.vtt",
+    "it": "reels/rust-jocuri.it.vtt",
+    "es": "reels/rust-jocuri.es.vtt",
+    "pt": "reels/rust-jocuri.pt.vtt",
+    "de": "reels/rust-jocuri.de.vtt",
+    "hu": "reels/rust-jocuri.hu.vtt",
+    "bg": "reels/rust-jocuri.bg.vtt",
+    "crh": "reels/rust-jocuri.crh.vtt",
+    "cs": "reels/rust-jocuri.cs.vtt",
+    "el": "reels/rust-jocuri.el.vtt",
+    "eo": "reels/rust-jocuri.eo.vtt",
+    "hr": "reels/rust-jocuri.hr.vtt",
+    "hy": "reels/rust-jocuri.hy.vtt",
+    "la": "reels/rust-jocuri.la.vtt",
+    "mk": "reels/rust-jocuri.mk.vtt",
+    "pl": "reels/rust-jocuri.pl.vtt",
+    "rmy": "reels/rust-jocuri.rmy.vtt",
+    "ru": "reels/rust-jocuri.ru.vtt",
+    "rue": "reels/rust-jocuri.rue.vtt",
+    "sk": "reels/rust-jocuri.sk.vtt",
+    "sq": "reels/rust-jocuri.sq.vtt",
+    "sr": "reels/rust-jocuri.sr.vtt",
+    "tr": "reels/rust-jocuri.tr.vtt",
+    "uk": "reels/rust-jocuri.uk.vtt",
+    "yi": "reels/rust-jocuri.yi.vtt",
+    "ja": "reels/rust-jocuri.ja.vtt",
+    "ko": "reels/rust-jocuri.ko.vtt",
+    "zh": "reels/rust-jocuri.zh.vtt"
+   }
+  },
+  "mobil": {
+   "video": "reels/mobil.mp4",
+   "poster": "reels/mobil.jpg",
+   "duration": 34,
+   "size": 236394,
+   "vtt": {
+    "en": "reels/mobil.en.vtt",
+    "ro": "reels/mobil.ro.vtt",
+    "fr": "reels/mobil.fr.vtt",
+    "it": "reels/mobil.it.vtt",
+    "es": "reels/mobil.es.vtt",
+    "pt": "reels/mobil.pt.vtt",
+    "de": "reels/mobil.de.vtt",
+    "hu": "reels/mobil.hu.vtt",
+    "bg": "reels/mobil.bg.vtt",
+    "crh": "reels/mobil.crh.vtt",
+    "cs": "reels/mobil.cs.vtt",
+    "el": "reels/mobil.el.vtt",
+    "eo": "reels/mobil.eo.vtt",
+    "hr": "reels/mobil.hr.vtt",
+    "hy": "reels/mobil.hy.vtt",
+    "la": "reels/mobil.la.vtt",
+    "mk": "reels/mobil.mk.vtt",
+    "pl": "reels/mobil.pl.vtt",
+    "rmy": "reels/mobil.rmy.vtt",
+    "ru": "reels/mobil.ru.vtt",
+    "rue": "reels/mobil.rue.vtt",
+    "sk": "reels/mobil.sk.vtt",
+    "sq": "reels/mobil.sq.vtt",
+    "sr": "reels/mobil.sr.vtt",
+    "tr": "reels/mobil.tr.vtt",
+    "uk": "reels/mobil.uk.vtt",
+    "yi": "reels/mobil.yi.vtt",
+    "ja": "reels/mobil.ja.vtt",
+    "ko": "reels/mobil.ko.vtt",
+    "zh": "reels/mobil.zh.vtt"
+   }
+  },
+  "rust-stiinta": {
+   "video": "reels/rust-stiinta.mp4",
+   "poster": "reels/rust-stiinta.jpg",
+   "duration": 60,
+   "size": 279454,
+   "vtt": {
+    "en": "reels/rust-stiinta.en.vtt",
+    "ro": "reels/rust-stiinta.ro.vtt",
+    "fr": "reels/rust-stiinta.fr.vtt",
+    "it": "reels/rust-stiinta.it.vtt",
+    "es": "reels/rust-stiinta.es.vtt",
+    "pt": "reels/rust-stiinta.pt.vtt",
+    "de": "reels/rust-stiinta.de.vtt",
+    "hu": "reels/rust-stiinta.hu.vtt",
+    "bg": "reels/rust-stiinta.bg.vtt",
+    "crh": "reels/rust-stiinta.crh.vtt",
+    "cs": "reels/rust-stiinta.cs.vtt",
+    "el": "reels/rust-stiinta.el.vtt",
+    "eo": "reels/rust-stiinta.eo.vtt",
+    "hr": "reels/rust-stiinta.hr.vtt",
+    "hy": "reels/rust-stiinta.hy.vtt",
+    "la": "reels/rust-stiinta.la.vtt",
+    "mk": "reels/rust-stiinta.mk.vtt",
+    "pl": "reels/rust-stiinta.pl.vtt",
+    "rmy": "reels/rust-stiinta.rmy.vtt",
+    "ru": "reels/rust-stiinta.ru.vtt",
+    "rue": "reels/rust-stiinta.rue.vtt",
+    "sk": "reels/rust-stiinta.sk.vtt",
+    "sq": "reels/rust-stiinta.sq.vtt",
+    "sr": "reels/rust-stiinta.sr.vtt",
+    "tr": "reels/rust-stiinta.tr.vtt",
+    "uk": "reels/rust-stiinta.uk.vtt",
+    "yi": "reels/rust-stiinta.yi.vtt",
+    "ja": "reels/rust-stiinta.ja.vtt",
+    "ko": "reels/rust-stiinta.ko.vtt",
+    "zh": "reels/rust-stiinta.zh.vtt"
    }
   }
  },
@@ -20673,6 +22943,56 @@
    "pt": "Projetos escritos em Rust que não são apps HTML de um só ficheiro.",
    "de": "In Rust geschriebene Projekte, die keine Ein-Datei-HTML-Apps sind.",
    "hu": "Rustban írt projektek, amelyek nem egyfájlos HTML-alkalmazások."
+  },
+  "mobil": {
+   "ro": "Aplicații native pentru telefon (APK pentru Android, IPA nesemnat pentru iPhone, unde există): STRAJA (scut împotriva agenților AI), CUPLAJ (comunicare în teatrul imersiv) și LUSTRUM (curățenie de fișiere pe Android).",
+   "en": "Native phone apps (APK for Android, unsigned IPA for iPhone where available): STRAJA (shield against AI agents), CUPLAJ (immersive-theatre communication) and LUSTRUM (file cleaner for Android).",
+   "fr": "Applications natives pour téléphone (APK pour Android, IPA non signé pour iPhone lorsqu'il existe) : STRAJA (bouclier contre les agents d'IA), CUPLAJ (communication en théâtre immersif) et LUSTRUM (nettoyage de fichiers sur Android).",
+   "it": "App native per telefono (APK per Android, IPA non firmato per iPhone dove disponibile): STRAJA (scudo contro gli agenti IA), CUPLAJ (comunicazione nel teatro immersivo) e LUSTRUM (pulizia dei file su Android).",
+   "es": "Aplicaciones nativas para el teléfono (APK para Android, IPA sin firmar para iPhone donde existe): STRAJA (escudo contra agentes de IA), CUPLAJ (comunicación en teatro inmersivo) y LUSTRUM (limpieza de archivos en Android).",
+   "pt": "Aplicações nativas para telemóvel (APK para Android, IPA não assinado para iPhone onde existe): STRAJA (escudo contra agentes de IA), CUPLAJ (comunicação em teatro imersivo) e LUSTRUM (limpeza de ficheiros no Android).",
+   "de": "Native Smartphone-Apps (APK für Android, unsignierte IPA für das iPhone, wo vorhanden): STRAJA (Schutzschild gegen KI-Agenten), CUPLAJ (Kommunikation im immersiven Theater) und LUSTRUM (Dateibereinigung unter Android).",
+   "hu": "Natív telefonos alkalmazások (APK Androidra, aláíratlan IPA iPhone-ra, ahol van): STRAJA (pajzs az MI-ügynökök ellen), CUPLAJ (kommunikáció az immerzív színházban) és LUSTRUM (fájltisztítás Androidon)."
+  },
+  "extensii": {
+   "ro": "Extensii care funcționează direct în browser: Claritas (accesibilitate: corecție de contrast, mod de citire, citire cu voce tare), TEZAUR (asistent de cercetare pentru teză, scris în Rust, care are și extensie pentru Chrome/Firefox) și ERATA (corector offline pentru ortografie, gramatică și punctuație).",
+   "en": "Extensions that run inside the browser: Claritas (accessibility: contrast fixing, reader mode, text-to-speech), TEZAUR (thesis research assistant written in Rust, which also ships a Chrome/Firefox extension) and ERATA (offline proofreader for spelling, grammar and punctuation).",
+   "fr": "Extensions qui fonctionnent directement dans le navigateur : Claritas (accessibilité : correction du contraste, mode lecture, lecture à voix haute), TEZAUR (assistant de recherche pour la thèse, écrit en Rust, qui propose aussi une extension Chrome/Firefox) et ERATA (correcteur hors ligne pour l'orthographe, la grammaire et la ponctuation).",
+   "it": "Estensioni che funzionano direttamente nel browser: Claritas (accessibilità: correzione del contrasto, modalità lettura, lettura ad alta voce), TEZAUR (assistente di ricerca per la tesi, scritto in Rust, che offre anche un'estensione per Chrome/Firefox) ed ERATA (correttore offline per ortografia, grammatica e punteggiatura).",
+   "es": "Extensiones que funcionan directamente en el navegador: Claritas (accesibilidad: corrección de contraste, modo lectura, lectura en voz alta), TEZAUR (asistente de investigación para la tesis, escrito en Rust, que también ofrece una extensión para Chrome/Firefox) y ERATA (corrector sin conexión para ortografía, gramática y puntuación).",
+   "pt": "Extensões que funcionam diretamente no navegador: Claritas (acessibilidade: correção de contraste, modo de leitura, leitura em voz alta), TEZAUR (assistente de investigação para a tese, escrito em Rust, que também tem extensão para Chrome/Firefox) e ERATA (corretor offline para ortografia, gramática e pontuação).",
+   "de": "Erweiterungen, die direkt im Browser laufen: Claritas (Barrierefreiheit: Kontrastkorrektur, Lesemodus, Vorlesen), TEZAUR (in Rust geschriebener Recherche-Assistent für die Abschlussarbeit, der auch eine Chrome/Firefox-Erweiterung mitbringt) und ERATA (Offline-Korrekturprogramm für Rechtschreibung, Grammatik und Zeichensetzung).",
+   "hu": "A böngészőben közvetlenül futó bővítmények: Claritas (akadálymentesítés: kontrasztjavítás, olvasó mód, felolvasás), TEZAUR (Rustban írt kutatási asszisztens a szakdolgozathoz, amely Chrome/Firefox-bővítményt is kínál) és ERATA (offline helyesírás-, nyelvtan- és írásjel-ellenőrző)."
+  },
+  "rust-ai": {
+   "ro": "Programe Rust care rulează modele pe calculatorul tău: GERMEN (antrenează un GPT mic de la zero), CartaColibri (bibliotecă locală cu AI) și colibri-companion (interfață desktop pentru colibri).",
+   "en": "Rust programs that run models on your own computer: GERMEN (trains a small GPT from scratch), CartaColibri (local AI library) and colibri-companion (desktop interface for colibri).",
+   "fr": "Programmes Rust qui exécutent des modèles sur votre propre ordinateur : GERMEN (entraîne un petit GPT à partir de zéro), CartaColibri (bibliothèque locale avec IA) et colibri-companion (interface de bureau pour colibri).",
+   "it": "Programmi Rust che eseguono modelli sul tuo computer: GERMEN (addestra un piccolo GPT da zero), CartaColibri (biblioteca locale con IA) e colibri-companion (interfaccia desktop per colibri).",
+   "es": "Programas Rust que ejecutan modelos en tu propio ordenador: GERMEN (entrena un GPT pequeño desde cero), CartaColibri (biblioteca local con IA) y colibri-companion (interfaz de escritorio para colibri).",
+   "pt": "Programas Rust que executam modelos no teu próprio computador: GERMEN (treina um pequeno GPT de raiz), CartaColibri (biblioteca local com IA) e colibri-companion (interface de secretária para o colibri).",
+   "de": "Rust-Programme, die Modelle auf dem eigenen Rechner ausführen: GERMEN (trainiert ein kleines GPT von Grund auf), CartaColibri (lokale Bibliothek mit KI) und colibri-companion (Desktop-Oberfläche für colibri).",
+   "hu": "Rust programok, amelyek a saját gépeden futtatnak modelleket: GERMEN (egy kis GPT-t tanít be a semmiből), CartaColibri (helyi könyvtár MI-vel) és colibri-companion (asztali felület a colibrihez)."
+  },
+  "rust-jocuri": {
+   "ro": "Jocuri și motoare de reguli în Rust: TurboCursa (curse arcade), PolyTabletop (240 de jocuri de masă), TURNIR (turnee e-sports, cu jocul propriu DUEL) și ARBITRU (motor de reguli, în lucru).",
+   "en": "Games and rules engines in Rust: TurboCursa (arcade racing), PolyTabletop (240 tabletop games), TURNIR (e-sports tournaments, with its own game DUEL) and ARBITRU (rules engine, work in progress).",
+   "fr": "Jeux et moteurs de règles en Rust : TurboCursa (course arcade), PolyTabletop (240 jeux de société), TURNIR (tournois d'e-sport, avec son propre jeu DUEL) et ARBITRU (moteur de règles, en cours).",
+   "it": "Giochi e motori di regole in Rust: TurboCursa (corse arcade), PolyTabletop (240 giochi da tavolo), TURNIR (tornei di e-sport, con il gioco proprio DUEL) e ARBITRU (motore di regole, in corso).",
+   "es": "Juegos y motores de reglas en Rust: TurboCursa (carreras arcade), PolyTabletop (240 juegos de mesa), TURNIR (torneos de e-sports, con su propio juego DUEL) y ARBITRU (motor de reglas, en curso).",
+   "pt": "Jogos e motores de regras em Rust: TurboCursa (corridas arcade), PolyTabletop (240 jogos de tabuleiro), TURNIR (torneios de e-sports, com o jogo próprio DUEL) e ARBITRU (motor de regras, em curso).",
+   "de": "Spiele und Regel-Engines in Rust: TurboCursa (Arcade-Rennspiel), PolyTabletop (240 Brettspiele), TURNIR (E-Sport-Turniere mit dem eigenen Spiel DUEL) und ARBITRU (Regel-Engine, in Arbeit).",
+   "hu": "Játékok és szabálymotorok Rustban: TurboCursa (arcade autóverseny), PolyTabletop (240 társasjáték), TURNIR (e-sport versenyek saját DUEL játékkal) és ARBITRU (szabálymotor, készülőben)."
+  },
+  "rust-stiinta": {
+   "ro": "Unelte în Rust pentru știință, sunet, accesibilitate și cultură: CUANTOR (simulator cuantic), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL și NEAMURI; toate, în afară de CUANTOR, sunt proiecte în lucru.",
+   "en": "Rust tools for science, sound, accessibility and culture: CUANTOR (quantum simulator), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL and NEAMURI; all but CUANTOR are work in progress.",
+   "fr": "Outils Rust pour la science, le son, l'accessibilité et la culture : CUANTOR (simulateur quantique), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL et NEAMURI ; tous sauf CUANTOR sont des projets en cours.",
+   "it": "Strumenti Rust per scienza, suono, accessibilità e cultura: CUANTOR (simulatore quantistico), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL e NEAMURI; tutti tranne CUANTOR sono progetti in corso.",
+   "es": "Herramientas Rust para ciencia, sonido, accesibilidad y cultura: CUANTOR (simulador cuántico), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL y NEAMURI; todas salvo CUANTOR son proyectos en curso.",
+   "pt": "Ferramentas Rust para ciência, som, acessibilidade e cultura: CUANTOR (simulador quântico), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL e NEAMURI; todas exceto CUANTOR são projetos em curso.",
+   "de": "Rust-Werkzeuge für Wissenschaft, Klang, Barrierefreiheit und Kultur: CUANTOR (Quantensimulator), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL und NEAMURI; alle außer CUANTOR sind laufende Projekte.",
+   "hu": "Rust eszközök tudományhoz, hanghoz, akadálymentességhez és kultúrához: CUANTOR (kvantumszimulátor), ASTROLABIU, ANTENA, ECOGRAMA, ecou-spectral-rs, TACTIL és NEAMURI; a CUANTOR kivételével mind készülő projekt."
   }
  }
 }

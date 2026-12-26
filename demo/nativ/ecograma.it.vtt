@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.050
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando selftest costruisce una sinusoide con finestra e ne trova il picco nello spettro.
+
+00:00:16.903 --> 00:00:21.351
+Altre dimensioni e frequenze: il picco cade dove previsto.
+
+00:00:24.910 --> 00:00:32.634
+Un segnale vuoto viene rifiutato. L'editor di spettrogrammi e gli strumenti di riparazione non sono ancora scritti.

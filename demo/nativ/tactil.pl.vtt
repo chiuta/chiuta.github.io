@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:11.705
+Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie brf zamienia brajl ASCII (BRF) na komórki brajlowskie Unicode.
+
+00:00:16.108 --> 00:00:20.572
+Litery, cyfry i interpunkcja, jak w pliku BRF.
+
+00:00:23.686 --> 00:00:34.871
+Wynik to zwykły UTF-8, gotowy na monitor brajlowski lub drukarkę brajlowską. Formaty, monitory i wibracje nie są jeszcze napisane.

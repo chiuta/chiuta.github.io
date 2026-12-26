@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.532
+Cały program na tę chwilę: bramka szumów zastosowana do jednej ramki z trzema wartościami; wczytywanie pliku WAV i STFT oznaczono jako „good first issue”.
+
+00:00:20.360 --> 00:00:24.652
+Po uruchomieniu wartości poniżej progu są wyciszane.
+
+00:00:27.802 --> 00:00:32.995
+Format wtyczki to mały opis w JSON; wkład w projekt mile widziany.

@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.305
+Work in progress: a spectrogram editor and audio restoration: select on the spectrogram, repair, export.
+
+2
+00:00:07.805 --> 00:00:17.208
+Pre-alpha skeleton: only what you see here exists so far. The selftest command builds a windowed sine and finds its peak bin in the spectrum.
+
+3
+00:00:17.708 --> 00:00:24.317
+Other sizes and frequencies: the peak lands where expected.
+
+4
+00:00:24.817 --> 00:00:32.700
+An empty signal is refused. The spectrogram editor and the repair tools are not written yet.
+
+5
+00:00:33.200 --> 00:00:36.200
+Free and open source — chiuta.ro
+

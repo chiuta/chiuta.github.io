@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.900
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande selftest construit une sinusoïde fenêtrée et trouve son pic dans le spectre.
+
+00:00:16.903 --> 00:00:20.160
+Autres tailles et fréquences : le pic tombe là où on l'attend.
+
+00:00:24.910 --> 00:00:31.157
+Un signal vide est refusé. L'éditeur de spectrogramme et les outils de réparation ne sont pas encore écrits.

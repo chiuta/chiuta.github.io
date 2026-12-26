@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+ANTENA
+
+2
+00:00:02.300 --> 00:00:09.900
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda dipole jep gjatësinë e dipolit gjysmëvalor për një frekuencë në MHz.
+
+3
+00:00:10.100 --> 00:00:12.200
+ASTROLABIU
+
+4
+00:00:12.300 --> 00:00:19.900
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda jd e shndërron një datë kalendarike në ditë juliane; J2000.0 është 2451545.0.
+
+5
+00:00:20.100 --> 00:00:22.200
+ECOGRAMA
+
+6
+00:00:22.300 --> 00:00:29.900
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda selftest ndërton një sinusoidë me dritare dhe gjen kulmin e saj në spektër.
+
+7
+00:00:30.100 --> 00:00:32.200
+NEAMURI
+
+8
+00:00:32.300 --> 00:00:39.900
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një varg hapash (prind, fëmijë, vëlla a motër, bashkëshort) kthehet në termin e lidhjes farefisnore, këtu në rumanisht dhe anglisht.
+
+9
+00:00:40.100 --> 00:00:42.200
+TACTIL
+
+10
+00:00:42.300 --> 00:00:49.900
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda brf e shndërron brailin ASCII (BRF) në qeliza braile Unicode.
+
+11
+00:00:50.100 --> 00:00:52.200
+ecou-spectral-rs
+
+12
+00:00:52.300 --> 00:00:59.900
+I gjithë programi deri tani: një portë zhurme e zbatuar mbi një kuadër të vetëm me tri vlera; ngarkimi i një skedari WAV dhe STFT janë shënuar si „good first issue“.
+

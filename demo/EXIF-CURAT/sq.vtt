@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Në zhvillim: mjet në Rust me analizues të sigurt për memorien për të parë dhe pastruar të dhëna të fshehura në skedarë (imazhe, PDF, Office, video: EXIF, GPS, XMP).
+
+2
+00:00:11.088 --> 00:00:20.754
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda scan rendit segmentet e metadatave të një JPEG: këtu një bllok Exif prej 228 bajtësh.
+
+3
+00:00:21.254 --> 00:00:27.663
+Komanda strip shkruan një kopje pa to; skedari bëhet më i vogël.
+
+4
+00:00:28.163 --> 00:00:36.300
+Kopjes nuk i mbetet asnjë segment metadatash. Formatet e tjera, XMP dhe një auditim i plotë nuk janë shkruar ende.
+
+5
+00:00:36.800 --> 00:00:39.800
+Falas dhe me kod të hapur — chiuta.ro

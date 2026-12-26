@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Next theme“ kalon nëpër skemat e ngjyrave: e bardhë mbi të zezë, e verdhë mbi të zezë, e zezë mbi të bardhë; faqja ndryshon menjëherë.",
+   "A+ dhe A− e zmadhojnë dhe e zvogëlojnë tekstin; skeda „Text“ shton fonte dhe hapësira.",
+   "„Read aloud“ përdor zërat e instaluar në shfletues; skeda „Reading“ ka një vizore dhe një maskë.",
+   "Skeda „Tools“ e kontrollon faqen sipas WCAG dhe rendit çfarë duhet rregulluar.",
+   "„Profiles“ grupon cilësime për shikim të dobët, disleksi ose daltonizëm. Pa telemetri, pa rrjet, pa llogari."
+  ],
+  "LUSTRUM": [
+   "Pamje reale nga një emulator Android me skedarë prove. Scan: hapësira sipas llojit, skedarë të panevojshëm dhe gjendja e pajisjes.",
+   "Duplicates: skedarë identikë, foto të ngjashme dhe video të ngjashme, të grupuara për shqyrtim.",
+   "Swipe: fotot një nga një, duke filluar nga më e vjetra; asgjë nuk fshihet derisa ta konfirmoni në fund.",
+   "Schedule: pastrime të rregullta në orën që zgjidhni. Pa lejen INTERNET, kështu që asgjë nuk mund të dalë nga telefoni."
+  ],
+  "CUPLAJ": [
+   "Ilustrime të ekraneve të aplikacionit, jo pamje nga një telefon. Linja e përbashkët: disa telefona ndajnë një linjë, si te telefonat fiksë të viteve 1980; telefoni i kontrollit mund të ndërhyjë.",
+   "Sinjalet: zile, pëshpëritje (një telefon merr një sekret), errësim dhe tinguj, të dërguara te telefonat e zgjedhur.",
+   "CUPLAJ-AIR, pa asnjë rrjet: drita, tingulli i padëgjueshëm ose dridhja e çojnë sinjalin te çdo telefon.",
+   "Sondazh: publiku voton nga telefonat e vet dhe telefoni i kontrollit e sheh rezultatin drejtpërdrejt."
+  ],
+  "ANTENA": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda dipole jep gjatësinë e dipolit gjysmëvalor për një frekuencë në MHz.",
+   "Komanda gw lexon një kartë GW të NEC-2: gjatësinë e telit dhe të segmentit.",
+   "Një kartë e gabuar refuzohet me një gabim të qartë; zgjidhësi me metodën e momenteve nuk është shkruar ende."
+  ],
+  "ARBITRU": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda perft numëron vargjet e lëvizjeve në lojën X dhe O deri në një thellësi të dhënë.",
+   "Në thellësinë 9 përshkon të gjitha 255 168 lojërat e plota.",
+   "Komanda outcomes numëron lojërat e përfunduara: fitoret për secilën palë dhe barazimet. Gjuha deklarative e rregullave nuk është shkruar ende."
+  ],
+  "ASTROLABIU": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda jd e shndërron një datë kalendarike në ditë juliane; J2000.0 është 2451545.0.",
+   "Pranohet çdo datë, me ditë dhjetore: sot ose nisja e Voyager 1.",
+   "Rreth reformës së vitit 1582 kalendari ndryshon, prandaj 15 tetori vjen menjëherë pas 4 tetorit. Eklipset, lindja dhe perëndimi nuk janë shkruar ende."
+  ],
+  "ECOGRAMA": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda selftest ndërton një sinusoidë me dritare dhe gjen kulmin e saj në spektër.",
+   "Madhësi dhe frekuenca të tjera: kulmi bie aty ku pritet.",
+   "Një sinjal bosh refuzohet. Redaktori i spektrogramit dhe mjetet e riparimit nuk janë shkruar ende."
+  ],
+  "MARTOR": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një skedar i vogël HTML zë vendin e një faqeje të kapur.",
+   "Komanda sha256 shfaq hash-in e skedarit: guri i parë i themelit për një kapje të verifikueshme.",
+   "Mjeti i sistemit jep të njëjtin hash; një skedar që mungon jep gabim. WARC/WACZ, nënshkrimet dhe vulat kohore nuk janë shkruar ende."
+  ],
+  "NEAMURI": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një varg hapash (prind, fëmijë, vëlla a motër, bashkëshort) kthehet në termin e lidhjes farefisnore, këtu në rumanisht dhe anglisht.",
+   "Prind, vëlla a motër, fëmijë: një kushërirë, në formën femërore.",
+   "Funksionojnë edhe lidhjet përmes martesës, dhe një rrugë ende e pambuluar e thotë këtë. Importimi GEDCOM dhe më shumë gjuhë nuk janë shkruar ende."
+  ],
+  "TACTIL": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda brf e shndërron brailin ASCII (BRF) në qeliza braile Unicode.",
+   "Shkronja, shifra dhe shenja pikësimi, si në një skedar BRF.",
+   "Rezultati është UTF-8 i thjeshtë, gati për një ekran braile ose një printer braile. Formatet, ekranet dhe dridhja nuk janë shkruar ende."
+  ],
+  "EXIF-CURAT": [
+   "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda scan rendit segmentet e metadatave të një JPEG: këtu një bllok Exif prej 228 bajtësh.",
+   "Komanda strip shkruan një kopje pa to; skedari bëhet më i vogël.",
+   "Kopjes nuk i mbetet asnjë segment metadatash. Formatet e tjera, XMP dhe një auditim i plotë nuk janë shkruar ende."
+  ],
+  "ecou-spectral-rs": [
+   "I gjithë programi deri tani: një portë zhurme e zbatuar mbi një kuadër të vetëm me tri vlera; ngarkimi i një skedari WAV dhe STFT janë shënuar si „good first issue“.",
+   "Gjatë ekzekutimit: vlerat nën prag heshtohen.",
+   "Formati i shtojcave është një përshkrim i vogël JSON; kontributet janë të mirëpritura."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Rendit aplikacionet me qasje te njoftimet, shërbime të aksesueshmërisë, rol asistenti dhe leje për media/SMS, me një vlerësim rreziku për çdo aplikacion dhe për të gjithë telefonin.",
+   "Një kontroll periodik e krahason telefonin me një gjendje referencë dhe ju njofton për çdo qasje të re. Asgjë nuk del nga telefoni.",
+   "Hap saktësisht faqen e cilësimeve të sistemit ku revokohet një qasje; nuk ndryshon kurrë asgjë fshehurazi.",
+   "Jepni qasje për një detyrë dhe merrni një kujtesë për ta hequr pas 15 minutash, 1 ore, 4 orësh ose një dite.",
+   "Një listë me 12 pika nga artikulli, një kujtesë javore për shqyrtim, mbrojtja e ekranit në Signal dhe një mesazh për t'ua dërguar kontakteve tuaja."
+  ],
+  "CADENTA": [
+   "Melodi në raportin 1:1 · 1:6 · 1:12, me frekuenca „të dobishme“ opsionale."
+  ]
+ }
+}

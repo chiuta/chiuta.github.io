@@ -1,0 +1,42 @@
+{
+ "slug": "exif-curat",
+ "version": "exif-curat 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "exif-curat --version",
+    "out": "exif-curat 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "ls -l photo.jpg",
+    "out": "-rw-r--r-- 1 root root 5657 Dec 26 22:18 photo.jpg\n",
+    "code": 0
+   },
+   {
+    "cmd": "exif-curat scan photo.jpg",
+    "out": "photo.jpg: Exif at offset 20 (228 bytes)\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "exif-curat strip photo.jpg clean.jpg",
+    "out": "",
+    "code": 0
+   },
+   {
+    "cmd": "ls -l clean.jpg",
+    "out": "-rw-r--r-- 1 root root 5429 Dec 26 22:18 clean.jpg\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "exif-curat scan clean.jpg",
+    "out": "clean.jpg: no metadata segments\n",
+    "code": 0
+   }
+  ]
+ ]
+}

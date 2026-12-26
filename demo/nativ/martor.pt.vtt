@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.819
+Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. Um pequeno ficheiro HTML faz as vezes de uma página capturada.
+
+00:00:13.351 --> 00:00:21.265
+O comando sha256 mostra o hash do ficheiro: o primeiro tijolo de uma captura verificável.
+
+00:00:25.444 --> 00:00:35.813
+A ferramenta do sistema dá o mesmo hash; um ficheiro em falta dá erro. WARC/WACZ, assinaturas e carimbos temporais ainda não estão escritos.

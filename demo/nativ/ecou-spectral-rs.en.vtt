@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.678
+The whole program so far: a noise gate applied to one frame of three values; loading a WAV file and the STFT are marked as good first issues.
+
+00:00:20.360 --> 00:00:23.871
+Running it: the values below the threshold are silenced.
+
+00:00:27.802 --> 00:00:33.182
+The plugin format is a small JSON description; contributions are welcome.

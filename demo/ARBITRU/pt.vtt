@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.101
+Projeto em curso: um motor de regras universal para jogos de tabuleiro, de cartas, de dados e puzzles, com uma linguagem de regras declarativa.
+
+2
+00:00:08.601 --> 00:00:17.542
+Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando perft conta as sequências de jogadas do jogo do galo até uma dada profundidade.
+
+3
+00:00:18.042 --> 00:00:21.589
+Na profundidade 9, percorre todas as 255 168 partidas completas.
+
+4
+00:00:22.089 --> 00:00:32.200
+O comando outcomes conta as partidas terminadas: vitórias de cada lado e empates. A linguagem declarativa de regras ainda não está escrita.
+
+5
+00:00:32.700 --> 00:00:35.700
+Grátis e de código aberto — chiuta.ro
+

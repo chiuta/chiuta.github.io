@@ -1,0 +1,212 @@
+{
+ "en": [
+  "Work in progress: a NEC-2-compatible wire-antenna solver (method of moments) with a browser front end.",
+  "Pre-alpha skeleton: only what you see here exists so far. The dipole command gives the half-wave dipole length for a frequency in MHz.",
+  "The gw command parses a NEC-2 GW card: wire length and segment length.",
+  "A bad card is refused with a clear error; the method-of-moments solver is not written yet.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Proiect în lucru: solver de antene filare compatibil NEC-2 (metoda momentelor), cu interfață în browser.",
+  "Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda dipole dă lungimea dipolului în semiundă pentru o frecvență în MHz.",
+  "Comanda gw citește un card GW din NEC-2: lungimea firului și a segmentului.",
+  "Un card greșit e refuzat cu o eroare clară; solverul cu metoda momentelor nu e scris încă.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Projet en cours : un solveur d’antennes filaires compatible NEC-2 (méthode des moments), avec interface dans le navigateur.",
+  "Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande dipole donne la longueur d'un dipôle demi-onde pour une fréquence en MHz.",
+  "La commande gw lit une carte GW NEC-2 : longueur du fil et longueur du segment.",
+  "Une carte incorrecte est refusée avec une erreur claire ; le solveur par la méthode des moments n'est pas encore écrit.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Progetto in corso: un solver di antenne filari compatibile NEC-2 (metodo dei momenti), con interfaccia nel browser.",
+  "Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando dipole dà la lunghezza del dipolo a mezz'onda per una frequenza in MHz.",
+  "Il comando gw legge una scheda GW di NEC-2: lunghezza del filo e del segmento.",
+  "Una scheda errata viene rifiutata con un errore chiaro; il solutore con il metodo dei momenti non è ancora scritto.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Proyecto en curso: un solucionador de antenas de hilo compatible con NEC-2 (método de momentos), con interfaz en el navegador.",
+  "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando dipole da la longitud del dipolo de media onda para una frecuencia en MHz.",
+  "El comando gw lee una tarjeta GW de NEC-2: longitud del hilo y del segmento.",
+  "Una tarjeta errónea se rechaza con un error claro; el solucionador por el método de los momentos aún no está escrito.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Projeto em curso: um solucionador de antenas de fio compatível com NEC-2 (método dos momentos), com interface no navegador.",
+  "Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. O comando dipole dá o comprimento do dipolo de meia onda para uma frequência em MHz.",
+  "O comando gw lê um cartão GW do NEC-2: comprimento do fio e do segmento.",
+  "Um cartão errado é recusado com um erro claro; o algoritmo de resolução pelo método dos momentos ainda não está escrito.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "In Arbeit: ein NEC-2-kompatibler Drahtantennen-Solver (Momentenmethode) mit Browser-Oberfläche.",
+  "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl dipole liefert die Länge eines Halbwellendipols für eine Frequenz in MHz.",
+  "Der Befehl gw liest eine NEC-2-GW-Karte: Drahtlänge und Segmentlänge.",
+  "Eine fehlerhafte Karte wird mit klarer Fehlermeldung abgelehnt; der Löser nach der Momentenmethode ist noch nicht geschrieben.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Készülő projekt: NEC-2-kompatibilis huzalantenna-megoldó (momentumok módszere) böngészős felülettel.",
+  "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A dipole parancs megadja a félhullámú dipól hosszát egy MHz-ben megadott frekvenciához.",
+  "A gw parancs egy NEC-2 GW kártyát értelmez: a huzal hossza és a szegmens hossza.",
+  "A hibás kártyát egyértelmű hibaüzenettel utasítja el; a momentummódszeres megoldó még nem készült el.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "В разработка: решател за жични антени, съвместим с NEC-2 (метод на моментите), с интерфейс в браузъра.",
+  "Пре-алфа скелет: засега съществува само това, което виждате тук. Командата dipole дава дължината на полувълнов дипол за честота в MHz.",
+  "Командата gw разчита GW карта на NEC-2: дължина на проводника и дължина на сегмента.",
+  "Грешна карта се отхвърля с ясна грешка; решаващият модул по метода на моментите още не е написан.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Devam etken iş: brauzer ön yüzlü NEC-2 ile uyğun tel anten çözücisi (momentler usulı).",
+  "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. dipole emri MHz ile berilgen sıqlıq içün yarım dalğalı dipolniñ uzunlığını bere.",
+  "gw emri NEC-2 GW kartasını oquy: telniñ uzunlığı ve segment uzunlığı.",
+  "Yañlış karta açıq hata ile red etile; momentler usulınıñ çezicisi daa yazılmadı.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Ve vývoji: řešič drátových antén kompatibilní s NEC-2 (metoda momentů), s rozhraním v prohlížeči.",
+  "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz dipole udá délku půlvlnného dipólu pro frekvenci v MHz.",
+  "Příkaz gw zpracuje kartu GW formátu NEC-2: délku drátu a délku segmentu.",
+  "Chybná karta je odmítnuta se srozumitelnou chybou; řešič metodou momentů zatím není napsán.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Υπό ανάπτυξη: λύτης συρμάτινων κεραιών συμβατός με NEC-2 (μέθοδος των ροπών), με διεπαφή στον περιηγητή.",
+  "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Η εντολή dipole δίνει το μήκος του διπόλου μισού κύματος για μια συχνότητα σε MHz.",
+  "Η εντολή gw αναλύει μια κάρτα GW του NEC-2: μήκος σύρματος και μήκος τμήματος.",
+  "Μια εσφαλμένη κάρτα απορρίπτεται με σαφές σφάλμα· ο επιλύτης με τη μέθοδο των ροπών δεν έχει γραφτεί ακόμη.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Laboro en progreso: NEC-2-kongrua solvilo de dratantenoj (metodo de momentoj) kun retumila fasado.",
+  "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. La komando dipole donas la longon de duononda dipolo por frekvenco en MHz.",
+  "La komando gw analizas GW-karton de NEC-2: la longon de la drato kaj de la segmento.",
+  "Erara karto estas rifuzata kun klara erarmesaĝo; la solvilo per la metodo de momentoj ankoraŭ ne estas verkita.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "U izradi: rješavač žičanih antena kompatibilan s NEC-2 (metoda momenata), sa sučeljem u pregledniku.",
+  "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba dipole daje duljinu poluvalnog dipola za frekvenciju u MHz.",
+  "Naredba gw čita karticu GW formata NEC-2: duljinu žice i duljinu segmenta.",
+  "Neispravna kartica odbija se uz jasnu pogrešku; rješavač metodom momenata još nije napisan.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մշակման մեջ է․ NEC-2-ի հետ համատեղելի լարային ալեհավաքների լուծիչ (մոմենտների մեթոդ)՝ դիտարկիչի ինտերֆեյսով։",
+  "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ dipole հրամանը տալիս է կիսաալիքային դիպոլի երկարությունը MHz-ով տրված հաճախականության համար։",
+  "gw հրամանը վերլուծում է NEC-2-ի GW քարտը՝ լարի երկարությունը և հատվածի երկարությունը։",
+  "Սխալ քարտը մերժվում է հստակ սխալի հաղորդագրությամբ․ մոմենտների մեթոդով լուծիչը դեռ գրված չէ։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "開発中：ブラウザ画面を備えた、NEC-2互換の線状アンテナ解析ソルバー（モーメント法）です。",
+  "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。dipole コマンドは、MHz 単位の周波数から半波長ダイポールの長さを求めます。",
+  "gw コマンドは NEC-2 の GW カードを読み取り、ワイヤーの長さとセグメントの長さを示します。",
+  "不正なカードは、わかりやすいエラーで拒否されます。モーメント法ソルバーはまだ実装されていません。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "개발 중: 브라우저 프런트엔드를 갖춘 NEC-2 호환 와이어 안테나 해석기(모멘트법)입니다.",
+  "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. dipole 명령은 MHz 단위 주파수에 대한 반파장 다이폴 길이를 알려 줍니다.",
+  "gw 명령은 NEC-2 GW 카드를 해석해 도선 길이와 세그먼트 길이를 보여 줍니다.",
+  "잘못된 카드는 명확한 오류와 함께 거부됩니다. 모멘트법 해석기는 아직 작성되지 않았습니다.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Opus in progressu: solutor antennarum filarium cum NEC-2 compatibilis (methodus momentorum) cum interfacie in navigatro.",
+  "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Mandatum dipole longitudinem dipoli dimidiae undae pro frequentia in MHz praebet.",
+  "Mandatum gw chartam GW formae NEC-2 legit: longitudinem fili et longitudinem segmenti.",
+  "Charta vitiosa cum errore claro reicitur; solutor methodo momentorum nondum scriptus est.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Во изработка: решавач на жичани антени компатибилен со NEC-2 (метод на моменти), со интерфејс во прелистувач.",
+  "Пре-алфа скелет: засега постои само она што го гледате овде. Командата dipole ја дава должината на полубранов дипол за фреквенција во MHz.",
+  "Командата gw чита GW картица од NEC-2: должината на жицата и на сегментот.",
+  "Неисправна картица се одбива со јасна грешка; решавачот со методот на моменти сè уште не е напишан.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "W budowie: solwer anten drucianych zgodny z NEC-2 (metoda momentów), z interfejsem w przeglądarce.",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie dipole podaje długość dipola półfalowego dla częstotliwości w MHz.",
+  "Polecenie gw odczytuje kartę GW formatu NEC-2: długość przewodu i długość segmentu.",
+  "Błędna karta jest odrzucana z jasnym komunikatem; solver metody momentów nie jest jeszcze napisany.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Buči ande buči: jek NEC-2-kompatibilo solveri vaš antene e tarenca (metoda e momentenqiri) e browserosko front end.",
+  "Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda dipole del o lungimos e dipoloske pe dopaš valo vaš jek frekvenca ande MHz.",
+  "E komanda gw genel jek GW karta andar NEC-2: o lungimos e telesko thaj e segmentosko.",
+  "Jek došali karta na lel pes, e klaro erorosa; o solveri e momentonqe metodasa inke naj ramome.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "В разработке: решатель проволочных антенн, совместимый с NEC-2 (метод моментов), с интерфейсом в браузере.",
+  "Преальфа-каркас: пока существует только то, что вы здесь видите. Команда dipole даёт длину полуволнового диполя для частоты в МГц.",
+  "Команда gw разбирает карту GW формата NEC-2: длину провода и длину сегмента.",
+  "Неверная карта отклоняется с понятной ошибкой; решатель методом моментов ещё не написан.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Робота ся проваджать: розвязувач дротовых антен сумістный з NEC-2 (метода моментів) з веб-інтерфейсом.",
+  "Пре-алфа скелет: покы што є лем тото, што ту видите. Команда dipole дасть довжку полхвильового діполя про фреквенцію в MHz.",
+  "Команда gw росчітать карту GW з NEC-2: довжку дроту і довжку сеґменту.",
+  "Хыбна карта буде одвергнута з яснов хыбов; розвязователь методов моментів іщі не є написаный.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Vo vývoji: riešič drôtových antén kompatibilný s NEC-2 (metóda momentov), s rozhraním v prehliadači.",
+  "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Príkaz dipole udá dĺžku polvlnového dipólu pre frekvenciu v MHz.",
+  "Príkaz gw spracuje kartu GW formátu NEC-2: dĺžku drôtu a dĺžku segmentu.",
+  "Chybná karta je odmietnutá so zrozumiteľnou chybou; riešič metódou momentov zatiaľ nie je napísaný.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Në zhvillim: zgjidhës antenash me tel i përputhshëm me NEC-2 (metoda e momenteve), me ndërfaqe në shfletues.",
+  "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda dipole jep gjatësinë e dipolit gjysmëvalor për një frekuencë në MHz.",
+  "Komanda gw lexon një kartë GW të NEC-2: gjatësinë e telit dhe të segmentit.",
+  "Një kartë e gabuar refuzohet me një gabim të qartë; zgjidhësi me metodën e momenteve nuk është shkruar ende.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "У изради: решавач жичаних антена компатибилан са NEC-2 (метода момената), са интерфејсом у прегледачу.",
+  "Преалфа костур: засад постоји само оно што овде видите. Команда dipole даје дужину полуталасног дипола за фреквенцију у MHz.",
+  "Команда gw чита GW картицу формата NEC-2: дужину жице и дужину сегмента.",
+  "Неисправна картица се одбија уз јасну грешку; решавач методом момената још није написан.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Çalışma sürüyor: tarayıcı ön yüzlü, NEC-2 uyumlu bir tel anten çözücüsü (moment yöntemi).",
+  "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. dipole komutu, MHz cinsinden bir frekans için yarım dalga dipol uzunluğunu verir.",
+  "gw komutu bir NEC-2 GW kartını ayrıştırır: tel uzunluğu ve segment uzunluğu.",
+  "Hatalı kart, açık bir hata iletisiyle reddedilir; momentler yöntemi çözücüsü henüz yazılmadı.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Робота триває: розв'язувач дротових антен, сумісний з NEC-2 (метод моментів), з інтерфейсом у браузері.",
+  "Преальфа-каркас: поки що існує лише те, що ви тут бачите. Команда dipole дає довжину напівхвильового диполя для частоти в МГц.",
+  "Команда gw розбирає картку GW формату NEC-2: довжину проводу та довжину сегмента.",
+  "Хибна картка відхиляється зі зрозумілою помилкою; розв’язувач методом моментів ще не написано.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אין אַנטוויקלונג: דראָט־אַנטענע־לייזער קאָמפּאַטיבל מיט NEC-2 (מאָמענטן־מעטאָדע) מיט בראַוזער־אינטערפֿייס.",
+  "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. דער באַפֿעל dipole גיט די לענג פֿון אַ האַלב־כוואַליע־דיפּאָל פֿאַר אַ פֿרעקווענץ אין MHz.",
+  "דער באַפֿעל gw צעגלידערט אַ GW־קאַרטל פֿון NEC-2: די לענג פֿון דראָט און די לענג פֿון סעגמענט.",
+  "אַ פֿעלערהאַפֿט קאַרטל ווערט אָפּגעוואָרפֿן מיט אַ קלאָרער פֿעלער־מעלדונג; דער לייזער מיט דער מאָמענטן־מעטאָדע איז נאָך נישט געשריבן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "开发中：兼容 NEC-2 的线天线求解器（矩量法），带浏览器前端。",
+  "Pre-alpha 骨架版：目前只有这里展示的内容。dipole 命令根据以 MHz 为单位的频率给出半波偶极子天线的长度。",
+  "gw 命令解析 NEC-2 的 GW 卡片：导线长度和分段长度。",
+  "错误的卡片会被拒绝，并给出明确的报错；矩量法求解器尚未编写。",
+  "免费开源 — chiuta.ro"
+ ]
+}

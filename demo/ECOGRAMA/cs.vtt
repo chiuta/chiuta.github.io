@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.305
+Ve vývoji: editor spektrogramů a restaurování zvuku: vybírejte na spektrogramu, opravujte, exportujte.
+
+2
+00:00:07.805 --> 00:00:17.208
+Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz selftest vytvoří sinusovku s oknem a najde ve spektru její vrchol.
+
+3
+00:00:17.708 --> 00:00:24.317
+Jiné velikosti a frekvence: vrchol vyjde tam, kde se čeká.
+
+4
+00:00:24.817 --> 00:00:32.700
+Prázdný signál je odmítnut. Editor spektrogramu a nástroje pro opravy zatím nejsou napsány.
+
+5
+00:00:33.200 --> 00:00:36.200
+Zdarma a open source — chiuta.ro

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.300
+Çalışma sürüyor: gürültü azaltma ve ses algılama eklentileriyle yerel bir Rust spektrogram düzenleyici.
+
+2
+00:00:07.800 --> 00:00:17.196
+Şimdilik programın tamamı: üç değerlik tek bir çerçeveye uygulanan bir gürültü kapısı; WAV dosyası yükleme ve STFT “good first issue” olarak işaretlendi.
+
+3
+00:00:17.696 --> 00:00:21.571
+Çalıştırıldığında eşiğin altındaki değerler susturulur.
+
+4
+00:00:22.071 --> 00:00:28.800
+Eklenti biçimi küçük bir JSON açıklamasıdır; katkılarınızı bekliyoruz.
+
+5
+00:00:29.300 --> 00:00:32.300
+Ücretsiz ve açık kaynak — chiuta.ro

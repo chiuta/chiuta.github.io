@@ -1,0 +1,37 @@
+{
+ "slug": "martor",
+ "version": "martor 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "martor --version",
+    "out": "martor 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "cat evidence.html",
+    "out": "<!doctype html><title>Announcement</title><p>Published 2026-12-24 at 18:32: the price is 149 lei.</p>\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "martor sha256 evidence.html",
+    "out": "4503de2cf9d1677570dc4be2ccdf70909d4023ff31177a1735ec176b8ff37a73  evidence.html\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "sha256sum evidence.html",
+    "out": "4503de2cf9d1677570dc4be2ccdf70909d4023ff31177a1735ec176b8ff37a73  evidence.html\n",
+    "code": 0
+   },
+   {
+    "cmd": "martor sha256 missing.html",
+    "out": "missing.html: No such file or directory (os error 2)\n",
+    "code": 1
+   }
+  ]
+ ]
+}

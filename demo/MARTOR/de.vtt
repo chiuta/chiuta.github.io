@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.263
+In Arbeit: forensische Webarchivierung in WARC/WACZ mit Hashes, Signaturen und vertrauenswürdigen Zeitstempeln, offline prüfbar.
+
+2
+00:00:08.763 --> 00:00:15.890
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Eine kleine HTML-Datei steht für eine erfasste Seite.
+
+3
+00:00:16.390 --> 00:00:22.995
+Der Befehl sha256 gibt den Hash der Datei aus: der erste Baustein einer überprüfbaren Erfassung.
+
+4
+00:00:23.495 --> 00:00:33.600
+Das Systemwerkzeug liefert denselben Hash; eine fehlende Datei führt zu einem Fehler. WARC/WACZ, Signaturen und Zeitstempel sind noch nicht geschrieben.
+
+5
+00:00:34.100 --> 00:00:37.100
+Kostenlos und Open Source — chiuta.ro
+

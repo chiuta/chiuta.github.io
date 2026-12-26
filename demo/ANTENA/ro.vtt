@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.200
+Proiect în lucru: solver de antene filare compatibil NEC-2 (metoda momentelor), cu interfață în browser.
+
+2
+00:00:07.700 --> 00:00:16.684
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda dipole dă lungimea dipolului în semiundă pentru o frecvență în MHz.
+
+3
+00:00:17.184 --> 00:00:22.306
+Comanda gw citește un card GW din NEC-2: lungimea firului și a segmentului.
+
+4
+00:00:22.806 --> 00:00:31.000
+Un card greșit e refuzat cu o eroare clară; solverul cu metoda momentelor nu e scris încă.
+
+5
+00:00:31.500 --> 00:00:34.500
+Gratuit și open source — chiuta.ro
+

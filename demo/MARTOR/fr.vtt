@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.263
+Projet en cours : capture web légale en WARC/WACZ avec empreintes, signatures et horodatages de confiance, vérifiable hors ligne.
+
+2
+00:00:08.763 --> 00:00:15.890
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. Un petit fichier HTML tient lieu de page capturée.
+
+3
+00:00:16.390 --> 00:00:22.995
+La commande sha256 affiche l'empreinte du fichier : la première brique d'une capture vérifiable.
+
+4
+00:00:23.495 --> 00:00:33.600
+L'outil du système donne la même empreinte ; un fichier manquant provoque une erreur. WARC/WACZ, signatures et horodatages ne sont pas encore écrits.
+
+5
+00:00:34.100 --> 00:00:37.100
+Gratuit et open source — chiuta.ro
+

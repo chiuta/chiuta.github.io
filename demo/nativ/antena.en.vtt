@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.084
+Pre-alpha skeleton: only what you see here exists so far. The dipole command gives the half-wave dipole length for a frequency in MHz.
+
+00:00:15.054 --> 00:00:21.391
+The gw command parses a NEC-2 GW card: wire length and segment length.
+
+00:00:26.786 --> 00:00:32.626
+A bad card is refused with a clear error; the method-of-moments solver is not written yet.

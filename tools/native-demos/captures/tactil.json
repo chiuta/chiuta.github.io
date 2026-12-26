@@ -1,0 +1,37 @@
+{
+ "slug": "tactil",
+ "version": "tactil 0.1.0-alpha.1",
+ "scenes": [
+  [
+   {
+    "cmd": "tactil --version",
+    "out": "tactil 0.1.0-alpha.1\n",
+    "code": 0
+   },
+   {
+    "cmd": "tactil brf \"HELLO\"",
+    "out": "⠓⠑⠇⠇⠕\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "tactil brf \"THE QUICK BROWN FOX\"",
+    "out": "⠞⠓⠑⠀⠟⠥⠊⠉⠅⠀⠃⠗⠕⠺⠝⠀⠋⠕⠭\n",
+    "code": 0
+   },
+   {
+    "cmd": "tactil brf \"A1B2 ,X\"",
+    "out": "⠁⠂⠃⠆⠀⠠⠭\n",
+    "code": 0
+   }
+  ],
+  [
+   {
+    "cmd": "tactil brf \"abc\" | od -c | head -n 2",
+    "out": "0000000 342 240 201 342 240 203 342 240 211  \\n\n0000012\n",
+    "code": 0
+   }
+  ]
+ ]
+}

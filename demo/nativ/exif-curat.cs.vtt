@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.958
+Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Příkaz scan vypíše segmenty metadat v souboru JPEG: zde blok Exif o velikosti 228 bajtů.
+
+00:00:19.029 --> 00:00:23.279
+Příkaz strip zapíše kopii bez nich; soubor se zmenší.
+
+00:00:26.078 --> 00:00:33.916
+V kopii nezůstaly žádné segmenty metadat. Další formáty, XMP a úplný audit zatím nejsou napsány.

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.223
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. Un petit fichier HTML tient lieu de page capturée.
+
+00:00:13.351 --> 00:00:19.705
+La commande sha256 affiche l'empreinte du fichier : la première brique d'une capture vérifiable.
+
+00:00:25.444 --> 00:00:33.954
+L'outil du système donne la même empreinte ; un fichier manquant provoque une erreur. WARC/WACZ, signatures et horodatages ne sont pas encore écrits.

@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.305
+Proiect în lucru: editor de spectrogramă și restaurare audio: selectezi pe spectrogramă, repari, exporți.
+
+2
+00:00:07.805 --> 00:00:17.208
+Schelet pre-alfa: deocamdată există doar ce se vede aici. Comanda selftest construiește o sinusoidă cu fereastră și îi găsește vârful în spectru.
+
+3
+00:00:17.708 --> 00:00:24.317
+Alte mărimi și frecvențe: vârful cade unde trebuie.
+
+4
+00:00:24.817 --> 00:00:32.700
+Un semnal gol e refuzat. Editorul de spectrogramă și uneltele de reparare nu sunt scrise încă.
+
+5
+00:00:33.200 --> 00:00:36.200
+Gratuit și open source — chiuta.ro
+

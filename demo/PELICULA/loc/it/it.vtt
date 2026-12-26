@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.000
+Un registratore di schermo che taglia le pause, copre i dati sensibili, ingrandisce a ogni clic e scrive guide passo passo da ciò che hai registrato, tutto in locale.
+
+2
+00:00:07.500 --> 00:00:10.600
+Frecce, sfocatura e faro; i clic e le scorciatoie compaiono nel filmato.
+
+3
+00:00:11.100 --> 00:00:14.200
+Un link al tuo computer, con password e data di scadenza.
+
+4
+00:00:14.700 --> 00:00:17.800
+Gli spettatori guardano nel browser. Tu vedi chi ha guardato; niente lascia la tua macchina.
+
+5
+00:00:18.300 --> 00:00:22.000
+La scheda Registrazione di PELICULA
+
+6
+00:00:22.500 --> 00:00:26.200
+La scheda Impostazioni di PELICULA
+
+7
+00:00:26.700 --> 00:00:29.880
+PELICULA è un registratore dello schermo scritto in Rust con condivisione self-hosted: senza account, senza cloud e senza tracciamento.
+

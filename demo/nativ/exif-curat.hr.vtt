@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.781
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba scan navodi segmente metapodataka u JPEG datoteci: ovdje blok Exif od 228 bajtova.
+
+00:00:19.029 --> 00:00:23.467
+Naredba strip zapisuje kopiju bez njih; datoteka se smanjuje.
+
+00:00:26.078 --> 00:00:33.529
+U kopiji više nema segmenata metapodataka. Drugi formati, XMP i potpuna revizija još nisu napisani.

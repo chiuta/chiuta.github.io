@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.041
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Komanda scan rendit segmentet e metadatave të një JPEG: këtu një bllok Exif prej 228 bajtësh.
+
+00:00:19.029 --> 00:00:24.120
+Komanda strip shkruan një kopje pa to; skedari bëhet më i vogël.
+
+00:00:26.078 --> 00:00:34.856
+Kopjes nuk i mbetet asnjë segment metadatash. Formatet e tjera, XMP dhe një auditim i plotë nuk janë shkruar ende.

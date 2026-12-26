@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.426
+Progetto in corso: uno strato di output tattile: formati braille (BRF, Unicode), display, stampanti braille e vibrazione del touch screen.
+
+2
+00:00:08.926 --> 00:00:17.364
+Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Il comando brf trasforma il braille ASCII (BRF) in celle braille Unicode.
+
+3
+00:00:17.864 --> 00:00:24.493
+Lettere, cifre e punteggiatura, come in un file BRF.
+
+4
+00:00:24.993 --> 00:00:34.400
+L'output è semplice UTF-8, pronto per un display o una stampante braille. Formati, display e vibrazione non sono ancora scritti.
+
+5
+00:00:34.900 --> 00:00:37.900
+Gratuito e open source — chiuta.ro
+

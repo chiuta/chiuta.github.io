@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:13.400
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl scan listet die Metadatensegmente eines JPEG auf: hier ein Exif-Block mit 228 Bytes.
+
+00:00:19.029 --> 00:00:23.622
+Der Befehl strip schreibt eine Kopie ohne sie; die Datei wird kleiner.
+
+00:00:26.078 --> 00:00:34.680
+Die Kopie enthält keine Metadatensegmente mehr. Andere Formate, XMP und ein vollständiges Audit sind noch nicht geschrieben.

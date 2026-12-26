@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.179
+U izradi: mehanizam nebeskih događaja u čistom Rustu (vremenske skale, pomrčine, izlasci i zalasci, kalendari).
+
+2
+00:00:07.679 --> 00:00:16.741
+Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Naredba jd pretvara kalendarski datum u julijanski dan; J2000.0 je 2451545.0.
+
+3
+00:00:17.241 --> 00:00:23.653
+Radi s bilo kojim datumom, i s decimalnim danima: danas ili lansiranje Voyagera 1.
+
+4
+00:00:24.153 --> 00:00:34.600
+Oko reforme iz 1582. kalendar se mijenja, pa 15. listopada dolazi odmah nakon 4. listopada. Pomrčine, izlazak i zalazak još nisu napisani.
+
+5
+00:00:35.100 --> 00:00:38.100
+Besplatno i otvorenog koda — chiuta.ro

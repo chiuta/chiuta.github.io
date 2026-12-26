@@ -1,0 +1,272 @@
+{
+ "en": [
+  "A screen recorder that cuts pauses, covers sensitive data, zooms at every click and writes step-by-step guides from what you recorded, all locally.",
+  "Arrows, blur and a spotlight; clicks and shortcuts shown in the clip.",
+  "A link to your own computer, with a password and an expiry date.",
+  "Viewers watch in the browser. You see who watched; nothing leaves your machine.",
+  "The Record tab of PELICULA",
+  "The Settings tab of PELICULA",
+  "PELICULA is a screen recorder written in Rust with self-hosted sharing: no account, no cloud and no tracking."
+ ],
+ "ro": [
+  "Înregistrator de ecran care taie pauzele, acoperă datele sensibile, mărește la fiecare clic și scrie ghiduri pas cu pas din ce ai înregistrat, totul local.",
+  "Săgeți, estompare și reflector; clicurile și scurtăturile apar în clip.",
+  "Un link către calculatorul tău, cu parolă și dată de expirare.",
+  "Spectatorii privesc în browser. Tu vezi cine a privit; nimic nu pleacă de la tine.",
+  "Fila Înregistrare din PELICULA",
+  "Fila Setări din PELICULA",
+  "PELICULA este un program de înregistrare de ecran scris în Rust, cu partajare auto-găzduită, fără cont, fără nor și fără urmărire."
+ ],
+ "fr": [
+  "Un enregistreur d’écran qui coupe les silences, masque les données sensibles, zoome à chaque clic et écrit des guides pas à pas à partir de ce que vous avez enregistré, le tout en local.",
+  "Flèches, flou et projecteur ; les clics et raccourcis apparaissent dans le clip.",
+  "Un lien vers votre propre ordinateur, avec mot de passe et date d’expiration.",
+  "Les spectateurs regardent dans le navigateur. Vous voyez qui a regardé ; rien ne quitte votre machine.",
+  "L’onglet Enregistrement de PELICULA",
+  "L’onglet Réglages de PELICULA",
+  "PELICULA est un enregistreur d'écran écrit en Rust avec partage auto-hébergé : sans compte, sans cloud et sans suivi."
+ ],
+ "it": [
+  "Un registratore di schermo che taglia le pause, copre i dati sensibili, ingrandisce a ogni clic e scrive guide passo passo da ciò che hai registrato, tutto in locale.",
+  "Frecce, sfocatura e faro; i clic e le scorciatoie compaiono nel filmato.",
+  "Un link al tuo computer, con password e data di scadenza.",
+  "Gli spettatori guardano nel browser. Tu vedi chi ha guardato; niente lascia la tua macchina.",
+  "La scheda Registrazione di PELICULA",
+  "La scheda Impostazioni di PELICULA",
+  "PELICULA è un registratore dello schermo scritto in Rust con condivisione self-hosted: senza account, senza cloud e senza tracciamento."
+ ],
+ "es": [
+  "Un grabador de pantalla que corta las pausas, tapa los datos sensibles, amplía en cada clic y escribe guías paso a paso a partir de lo que grabaste, todo en local.",
+  "Flechas, desenfoque y foco; los clics y atajos se muestran en el clip.",
+  "Un enlace a tu propio ordenador, con contraseña y fecha de caducidad.",
+  "Los espectadores ven en el navegador. Tú ves quién lo ha visto; nada sale de tu equipo.",
+  "La pestaña Grabación de PELICULA",
+  "La pestaña Ajustes de PELICULA",
+  "PELICULA es un grabador de pantalla escrito en Rust con compartición autoalojada: sin cuenta, sin nube y sin rastreo."
+ ],
+ "pt": [
+  "Um gravador de ecrã que corta as pausas, tapa os dados sensíveis, amplia a cada clique e escreve guias passo a passo a partir do que gravou, tudo em local.",
+  "Setas, desfocagem e foco; os cliques e atalhos aparecem no clipe.",
+  "Uma ligação ao teu próprio computador, com palavra-passe e data de expiração.",
+  "Os espectadores veem no navegador. Tu vês quem viu; nada sai da tua máquina.",
+  "O separador Gravação do PELICULA",
+  "O separador Definições do PELICULA",
+  "A PELICULA é um gravador de ecrã escrito em Rust com partilha alojada por si: sem conta, sem nuvem e sem rastreio."
+ ],
+ "de": [
+  "Ein Bildschirmrekorder, der Pausen schneidet, sensible Daten verdeckt, bei jedem Klick zoomt und aus der Aufnahme Schritt-für-Schritt-Anleitungen schreibt, alles lokal.",
+  "Pfeile, Unschärfe und Spotlight; Klicks und Tastenkürzel erscheinen im Clip.",
+  "Ein Link zu deinem eigenen Rechner, mit Passwort und Ablaufdatum.",
+  "Zuschauer sehen im Browser zu. Du siehst, wer zugesehen hat; nichts verlässt deinen Rechner.",
+  "Der Tab Aufnahme von PELICULA",
+  "Der Tab Einstellungen von PELICULA",
+  "PELICULA ist ein in Rust geschriebener Bildschirmrekorder mit selbst gehostetem Teilen: kein Konto, keine Cloud und kein Tracking."
+ ],
+ "hu": [
+  "Képernyőrögzítő, amely kivágja a szüneteket, eltakarja az érzékeny adatokat, minden kattintásnál nagyít, és a felvételből lépésről lépésre útmutatót ír, mindez helyben.",
+  "Nyilak, elmosás és reflektor; a kattintások és billentyűparancsok megjelennek a klipben.",
+  "Egy hivatkozás a saját számítógépedre, jelszóval és lejárati dátummal.",
+  "A nézők a böngészőben nézik. Te látod, ki nézte; semmi sem hagyja el a gépedet.",
+  "A PELICULA Felvétel lapja",
+  "A PELICULA Beállítások lapja",
+  "A PELICULA Rustban írt képernyőfelvevő saját üzemeltetésű megosztással: nincs fiók, nincs felhő és nincs követés."
+ ],
+ "uk": [
+  "Рекордер екрана, який вирізає паузи, закриває чутливі дані, наближає при кожному кліку й пише покрокові посібники за записаним, усе локально.",
+  "Стрілки, розмиття й прожектор; кліки та скорочення клавіш видно в кліпі.",
+  "Посилання на ваш власний комп’ютер, із паролем і терміном дії.",
+  "Глядачі дивляться в браузері. Ви бачите, хто переглядав; ніщо не залишає вашого комп’ютера.",
+  "Вкладка «Запис» у PELICULA",
+  "Вкладка «Параметри» у PELICULA",
+  "PELICULA — програма для запису екрана, написана на Rust, із самостійно розміщеним поширенням: без облікового запису, без хмари й без стеження."
+ ],
+ "rmy": [
+  "Xramosardo ekranosqo so xarel e pauze, garavel e xaljarde informacie, bari kerel pe sako klik thaj ramol sikavimata rig pe rig katar so xramosardiol, sa lokalno.",
+  "Strele, pikselizipe thaj spotlight; e kliki thaj e skurtaturi dikhen ando clipo.",
+  "Jekh link ki tiri mašina, e parolasa thaj e datasa vaš našelpe.",
+  "E dikhne dikhen ando browseri. Tu dikhes ko dikhlas; ništo na džal andar tiri mašina.",
+  "I tab Zapisaripe andar PELICULA",
+  "I tab Alosaripe andar PELICULA",
+  "PELICULA si jekh zapisaripe e ekranosqo ramome ando Rust, e del avri anda peski mašina: bi kontosko, bi nor thaj bi dikhipe."
+ ],
+ "tr": [
+  "Duraklamaları kesen, hassas verileri örten, her tıklamada yakınlaştıran ve kaydedilenlerden adım adım kılavuzlar yazan bir ekran kaydedici; hepsi yerel.",
+  "Oklar, bulanıklaştırma ve spot ışığı; tıklamalar ve kısayollar klipte görünür.",
+  "Kendi bilgisayarına giden bir bağlantı; parola ve son kullanma tarihiyle.",
+  "İzleyiciler tarayıcıda izler. Kimin izlediğini sen görürsün; hiçbir şey makinenden çıkmaz.",
+  "PELICULA'nın Kayıt sekmesi",
+  "PELICULA'nın Ayarlar sekmesi",
+  "PELICULA, Rust ile yazılmış ve kendi sunucunuzdan paylaşım sunan bir ekran kaydedicidir: hesap yok, bulut yok, izleme yok."
+ ],
+ "crh": [
+  "Toqtamalarnı kesken, hassas malümatnı yapqan, er bir basuvda yaqınlaştırğan ve yazılğandan adım-adım qılavuzlar yazğan ekran yazıcısı, er şey yerli.",
+  "Oqlar, bulanıqlıq ve yoldaş; tıqlamalar ve qısqa yollar klipte körüne.",
+  "Öz kompüteriñe link, parol ve muddet bitüv tarihı ile.",
+  "Baquvcılar brauzerde baqa. Kimniñ baqqanını sen köresiñ; hiç bir şey kompüteriñden çıqmay.",
+  "PELICULA'nıñ Yazuv sekmesi",
+  "PELICULA'nıñ Eyarlar sekmesi",
+  "PELICULA — Rust'ta yazılğan, öz kompyuterden paylaşuvlı ekran kayd programıdır: hesapsız, bulutsız ve közetüvsiz."
+ ],
+ "ru": [
+  "Рекордер экрана, который вырезает паузы, закрывает чувствительные данные, приближает при каждом клике и пишет пошаговые руководства по записанному, всё локально.",
+  "Стрелки, размытие и прожектор; клики и сочетания клавиш видны в ролике.",
+  "Ссылка на ваш собственный компьютер, с паролем и сроком действия.",
+  "Зрители смотрят в браузере. Вы видите, кто смотрел; ничто не покидает ваш компьютер.",
+  "Вкладка «Запись» в PELICULA",
+  "Вкладка «Настройки» в PELICULA",
+  "PELICULA — программа для записи экрана, написанная на Rust, с публикацией на собственном сервере: без учётной записи, без облака и без слежки."
+ ],
+ "sr": [
+  "Снимач екрана који сече паузе, прекрива осетљиве податке, зумира при сваком клику и пише упутства корак по корак из снимљеног, све локално.",
+  "Стрелице, замагљивање и рефлектор; кликови и пречице се виде у клипу.",
+  "Линк ка твом рачунару, са лозинком и датумом истека.",
+  "Гледаоци гледају у прегледачу. Ти видиш ко је гледао; ништа не напушта твој рачунар.",
+  "Картица Снимање програма PELICULA",
+  "Картица Подешавања програма PELICULA",
+  "PELICULA је програм за снимање екрана написан у језику Rust, са дељењем на сопственом серверу: без налога, без облака и без праћења."
+ ],
+ "sk": [
+  "Záznamník obrazovky, ktorý strihá pauzy, zakrýva citlivé údaje, približuje pri každom kliknutí a z nahraného píše návody krok za krokom, to všetko lokálne.",
+  "Šípky, rozmazanie a reflektor; kliknutia a skratky sa zobrazia v zázname.",
+  "Odkaz na váš vlastný počítač, s heslom a dátumom vypršania.",
+  "Diváci pozerajú v prehliadači. Vidíte, kto pozeral; nič neopúšťa váš počítač.",
+  "Karta Nahrávanie v PELICULA",
+  "Karta Nastavenia v PELICULA",
+  "PELICULA je záznamník obrazovky napísaný v jazyku Rust so zdieľaním z vlastného počítača: bez účtu, bez cloudu a bez sledovania."
+ ],
+ "bg": [
+  "Рекордер на екрана, който реже паузите, закрива чувствителните данни, увеличава при всяко щракване и пише ръководства стъпка по стъпка от записаното, всичко локално.",
+  "Стрелки, размиване и прожектор; кликванията и клавишните комбинации се виждат в клипа.",
+  "Връзка към твоя компютър, с парола и срок на валидност.",
+  "Зрителите гледат в браузъра. Ти виждаш кой е гледал; нищо не напуска машината ти.",
+  "Разделът „Запис“ на PELICULA",
+  "Разделът „Настройки“ на PELICULA",
+  "PELICULA е програма за запис на екрана, написана на Rust, със самостоятелно хоствано споделяне: без акаунт, без облак и без проследяване."
+ ],
+ "hr": [
+  "Snimač zaslona koji reže stanke, prekriva osjetljive podatke, zumira pri svakom kliku i piše upute korak po korak iz onoga što je snimljeno, sve lokalno.",
+  "Strelice, zamućenje i reflektor; klikovi i prečaci prikazuju se u snimci.",
+  "Poveznica na tvoje računalo, s lozinkom i rokom isteka.",
+  "Gledatelji gledaju u pregledniku. Ti vidiš tko je gledao; ništa ne napušta tvoje računalo.",
+  "Kartica Snimanje u programu PELICULA",
+  "Kartica Postavke u programu PELICULA",
+  "PELICULA je program za snimanje zaslona napisan u Rustu, s dijeljenjem s vlastitog računala: bez računa, bez oblaka i bez praćenja."
+ ],
+ "el": [
+  "Εγγραφέας οθόνης που κόβει τις παύσεις, καλύπτει τα ευαίσθητα δεδομένα, κάνει ζουμ σε κάθε κλικ και γράφει οδηγούς βήμα προς βήμα από όσα ηχογράφησες, όλα τοπικά.",
+  "Βέλη, θόλωμα και προβολέας· τα κλικ και οι συντομεύσεις φαίνονται στο κλιπ.",
+  "Ένας σύνδεσμος προς τον δικό σου υπολογιστή, με κωδικό και ημερομηνία λήξης.",
+  "Οι θεατές βλέπουν στον περιηγητή. Εσύ βλέπεις ποιος παρακολούθησε· τίποτα δεν φεύγει από το μηχάνημά σου.",
+  "Η καρτέλα Εγγραφή του PELICULA",
+  "Η καρτέλα Ρυθμίσεις του PELICULA",
+  "Το PELICULA είναι πρόγραμμα εγγραφής οθόνης γραμμένο σε Rust με κοινή χρήση από δικό σας διακομιστή: χωρίς λογαριασμό, χωρίς cloud και χωρίς καταγραφή συμπεριφοράς."
+ ],
+ "yi": [
+  "אַן עקראַן־אויפֿנעמער וואָס שנײַדט פּויזעס, פֿאַרדעקט שפּירעוודיקע דאַטן, צופֿירט נענטער ביי יעדן קליק און שרײַבט שריט־פֿאַר־שריט פֿירער פֿון דעם אויפֿגענומענעם, אַלץ לאָקאַל.",
+  "פֿײַלן, פֿאַרשמירן און שפּאָטליכט; קליקס און קירצווענגען ווערן געוויזן אין קליפּ.",
+  "אַ לינק צו דײַן אייגענעם קאָמפּיוטער, מיט אַ פּאַראָל און אַ אויסלויף־דאַטום.",
+  "צושויער קוקן אין בראַוזער. דו זעסט ווער האָט געקוקט; גאָרנישט פֿאַרלאָזט דײַן מאַשין.",
+  "דער אויפֿנעם־שטרײַף פֿון PELICULA",
+  "דער אײַנשטעלונגען־שטרײַף פֿון PELICULA",
+  "PELICULA איז אַן אויפֿנעם־פּראָגראַם פֿאַר עקראַנען, געשריבן אין Rust, מיט אייגענער טיילונג: אָן קאָנטאָ, אָן וואָלקן און אָן נאָכשפּירן."
+ ],
+ "cs": [
+  "Záznamník obrazovky, který stříhá pauzy, zakrývá citlivé údaje, přibližuje při každém kliknutí a z nahraného píše návody krok za krokem, to vše lokálně.",
+  "Šipky, rozostření a reflektor; kliknutí a zkratky se zobrazí v klipu.",
+  "Odkaz na váš vlastní počítač, s heslem a datem vypršení.",
+  "Diváci sledují v prohlížeči. Vy vidíte, kdo se díval; nic neopouští váš počítač.",
+  "Karta Nahrávání v programu PELICULA",
+  "Karta Nastavení v programu PELICULA",
+  "PELICULA je program pro nahrávání obrazovky napsaný v jazyce Rust se sdílením na vlastním serveru: bez účtu, bez cloudu a bez sledování."
+ ],
+ "pl": [
+  "Rejestrator ekranu, który wycina pauzy, zasłania wrażliwe dane, powiększa przy każdym kliknięciu i pisze instrukcje krok po kroku z tego, co nagrałeś, wszystko lokalnie.",
+  "Strzałki, rozmycie i reflektor; kliknięcia i skróty widoczne w nagraniu.",
+  "Link do Twojego własnego komputera, z hasłem i datą wygaśnięcia.",
+  "Widzowie oglądają w przeglądarce. Ty widzisz, kto oglądał; nic nie opuszcza Twojego komputera.",
+  "Karta Nagrywanie w PELICULA",
+  "Karta Ustawienia w PELICULA",
+  "PELICULA to program do nagrywania ekranu napisany w Rust, z samodzielnie hostowanym udostępnianiem: bez konta, bez chmury i bez śledzenia."
+ ],
+ "hy": [
+  "Էկրանի ձայնագրիչ, որը կտրում է դադարները, ծածկում է զգայուն տվյալները, յուրաքանչյուր սեղմման ժամանակ մեծացնում է և ձայնագրվածից գրում է քայլ առ քայլ ուղեցույցներ, ամեն ինչ տեղում։ Գրված է Rust-ով, առանց հաշվի և առանց հեռաչափության։",
+  "Սլաքներ, պղտորում և լուսարձակ. սեղմումներն ու դյուրանցումները երևում են տեսագրության մեջ։",
+  "Հղում ձեր համակարգչին՝ գաղտնաբառով և ժամկետով։",
+  "Դիտողները դիտում են բրաուզերում։ Դուք տեսնում եք, թե ով է դիտել. ոչինչ չի լքում ձեր սարքը։",
+  "PELICULA-ի «Ձայնագրում» ներդիրը",
+  "PELICULA-ի «Կարգավորումներ» ներդիրը",
+  "PELICULA-ն Rust լեզվով գրված էկրանի տեսագրիչ է՝ սեփական սերվերից տարածմամբ. առանց հաշվի, առանց ամպի և առանց հետևման։"
+ ],
+ "rue": [
+  "Рекордер екрана, котрый выразує паузы, закрывать чутливы дата, приближує при каждым кліку і пише покроковы порадникы з записаного, вшытко локалні.",
+  "Стрілкы, затемніня і світлова пляма; клікы і скорочіня видно в кліпі.",
+  "Одкликаня на ваш компютер, з паролёв і датумом закончіня.",
+  "Глядачі позерають у проглядачі. Ты видиш, хто позерав; ничьо не выходит з твого компютера.",
+  "Карта Записованя в PELICULA",
+  "Карта Наставліня в PELICULA",
+  "PELICULA є проґрама на записованя екрана, написана в Rust, з ділїнём зо властного компютера: без конта, без хмары і без слїдованя."
+ ],
+ "sq": [
+  "Regjistrues ekrani që pret pauzat, mbulon të dhënat e ndjeshme, zmadhon në çdo klikim dhe shkruan udhëzues hap pas hapi nga ajo që regjistrove, gjithçka lokalisht.",
+  "Shigjeta, turbullim dhe reflektor; klikimet dhe shkurtoret shfaqen në klip.",
+  "Një link drejt kompjuterit tënd, me fjalëkalim dhe datë skadimi.",
+  "Shikuesit ndjekin në shfletues. Ti sheh kush ka parë; asgjë nuk del nga kompjuteri yt.",
+  "Skeda Regjistrim e PELICULA-s",
+  "Skeda Cilësime e PELICULA-s",
+  "PELICULA është një regjistrues ekrani i shkruar në Rust me ndarje të vetëstrehuar: pa llogari, pa re kompjuterike dhe pa gjurmim."
+ ],
+ "mk": [
+  "Снимач на екранот што ги сече паузите, ги покрива чувствителните податоци, зумира при секое кликнување и пишува упатства чекор по чекор од снименото, сè локално.",
+  "Стрелки, замаглување и рефлектор; кликовите и кратенките се прикажуваат во клипот.",
+  "Врска до твојот компјутер, со лозинка и рок на важност.",
+  "Гледачите гледаат во прелистувач. Ти гледаш кој гледал; ништо не го напушта твојот компјутер.",
+  "Јазичето Снимање во PELICULA",
+  "Јазичето Поставки во PELICULA",
+  "PELICULA е програма за снимање на екран напишана во Rust, со самостојно хостирано споделување: без сметка, без облак и без следење."
+ ],
+ "eo": [
+  "Ekranregistrilo, kiu tranĉas paŭzojn, kovras sentemajn datenojn, zomas ĉe ĉiu klako kaj verkas paŝ-post-paŝajn gvidilojn el la registritaĵo, ĉio loke.",
+  "Sagoj, makuligo kaj reflektoro; klakoj kaj fulmklavoj aperas en la filmeto.",
+  "Ligilo al via propra komputilo, kun pasvorto kaj limdato.",
+  "Spektantoj spektas en la retumilo. Vi vidas, kiu spektis; nenio forlasas vian maŝinon.",
+  "La langeto Registrado de PELICULA",
+  "La langeto Agordoj de PELICULA",
+  "PELICULA estas ekranregistrilo skribita en Rust kun memgastigata kunhavigo: sen konto, sen nubo kaj sen spurado."
+ ],
+ "la": [
+  "Instrumentum quod tabulam recipit, pausas secat, data sensitiva obtegit, ad omnem pulsum propius ostendit et ex recepto praecepta gradatim scribit, omnia localiter.",
+  "Sagittae, obscuratio et lumen intentum; click et breves viae in cinematographemate monstrantur.",
+  "Nexus ad computatrum tuum, cum tessera et die exspirationis.",
+  "Spectatores in navigatro spectant. Tu vides qui spectaverint; nihil a machina tua exit.",
+  "Tabula Registrationis in PELICULA",
+  "Tabula Optionum in PELICULA",
+  "PELICULA est recordator tabulae in Rust scriptus, cum communicatione a te ipso hospitata: sine ratione, sine nube, sine vestigatione."
+ ],
+ "ja": [
+  "間（ポーズ）をカットし、機密データを隠し、クリックのたびにズームし、録画内容から手順ガイドを作る画面録画ソフトです。すべて端末内で処理します。",
+  "矢印、ぼかし、スポットライト。クリックやショートカットキーも映像に表示されます。",
+  "自分のコンピューターへのリンクを、パスワードと有効期限付きで共有できます。",
+  "視聴者はブラウザーで見ます。誰が見たかを確認でき、データがあなたのマシンから出ることはありません。",
+  "PELICULA の「録画」タブ",
+  "PELICULA の「設定」タブ",
+  "PELICULA は Rust で書かれた画面録画ソフトで、共有は自分でホストします。アカウントもクラウドも追跡もありません。"
+ ],
+ "ko": [
+  "일시 정지 구간을 잘라 내고, 민감한 데이터를 가리고, 클릭할 때마다 확대하고, 녹화 내용으로 단계별 안내서를 만드는 화면 녹화기로, 모두 로컬에서 처리해요.",
+  "화살표, 흐림, 스포트라이트. 클릭과 단축키도 영상에 표시됩니다.",
+  "내 컴퓨터로 연결되는 링크에 암호와 만료일을 설정합니다.",
+  "시청자는 브라우저에서 봅니다. 누가 봤는지 확인할 수 있고, 내 컴퓨터 밖으로 아무것도 나가지 않습니다.",
+  "PELICULA의 ‘녹화’ 탭",
+  "PELICULA의 ‘설정’ 탭",
+  "PELICULA는 Rust로 작성한 화면 녹화기로, 직접 호스팅해 공유합니다. 계정도, 클라우드도, 추적도 없습니다."
+ ],
+ "zh": [
+  "一款录屏软件：剪掉停顿、遮盖敏感数据、在每次点击处放大，并根据录制内容编写分步指南，全部在本地完成。",
+  "箭头、模糊和聚光灯效果；视频中会显示鼠标点击和快捷键。",
+  "指向您自己电脑的链接，带密码和有效期。",
+  "观看者在浏览器中观看。您能看到谁看过；任何内容都不会离开您的电脑。",
+  "PELICULA 的“录制”标签页",
+  "PELICULA 的“设置”标签页",
+  "PELICULA 是用 Rust 编写的屏幕录制软件，支持自托管分享：无需账户、不用云端、没有跟踪。"
+ ]
+}

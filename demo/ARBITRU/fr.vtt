@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:08.101
+Projet en cours : un moteur de règles universel pour jeux de plateau, de cartes, de dés et casse-têtes, avec un langage de règles déclaratif.
+
+2
+00:00:08.601 --> 00:00:17.542
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande perft compte les séquences de coups du morpion jusqu'à une profondeur donnée.
+
+3
+00:00:18.042 --> 00:00:21.589
+À la profondeur 9, elle parcourt les 255 168 parties complètes.
+
+4
+00:00:22.089 --> 00:00:32.200
+La commande outcomes compte les parties terminées : victoires de chaque camp et matchs nuls. Le langage déclaratif de règles n'est pas encore écrit.
+
+5
+00:00:32.700 --> 00:00:35.700
+Gratuit et open source — chiuta.ro
+

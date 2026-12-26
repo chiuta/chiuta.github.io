@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.120
+Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një skedar i vogël HTML zë vendin e një faqeje të kapur.
+
+00:00:13.351 --> 00:00:21.960
+Komanda sha256 shfaq hash-in e skedarit: guri i parë i themelit për një kapje të verifikueshme.
+
+00:00:25.444 --> 00:00:36.208
+Mjeti i sistemit jep të njëjtin hash; një skedar që mungon jep gabim. WARC/WACZ, nënshkrimet dhe vulat kohore nuk janë shkruar ende.

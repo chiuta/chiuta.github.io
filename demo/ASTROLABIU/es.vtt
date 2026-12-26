@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:07.179
+Proyecto en curso: un motor de eventos celestes (escalas de tiempo, eclipses, salida y puesta, calendarios), en Rust puro.
+
+2
+00:00:07.679 --> 00:00:16.741
+Esqueleto prealfa: por ahora solo existe lo que se ve aquí. El comando jd convierte una fecha del calendario en día juliano; J2000.0 es 2451545.0.
+
+3
+00:00:17.241 --> 00:00:23.653
+Sirve cualquier fecha, con días decimales: hoy, o el lanzamiento de la Voyager 1.
+
+4
+00:00:24.153 --> 00:00:34.600
+Con la reforma de 1582 el calendario cambia, así que el 15 de octubre viene justo después del 4 de octubre. Los eclipses, ortos y ocasos aún no están escritos.
+
+5
+00:00:35.100 --> 00:00:38.100
+Gratis y de código abierto — chiuta.ro
+

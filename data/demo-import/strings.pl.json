@@ -1,0 +1,80 @@
+{
+ "cues": {
+  "Claritas": [
+   "„Next theme” (następny motyw) przełącza schematy kolorów: biały na czarnym, żółty na czarnym, czarny na białym; strona zmienia się od razu.",
+   "A+ i A− skalują tekst; karta Text dodaje czcionki i odstępy.",
+   "„Read aloud” (czytaj na głos) korzysta z głosów zainstalowanych w przeglądarce; karta Reading ma linijkę i maskę.",
+   "Karta Tools sprawdza stronę pod kątem WCAG i wymienia, co należy poprawić.",
+   "Profiles (profile) łączą ustawienia dla słabowzroczności, dysleksji lub daltonizmu. Bez telemetrii, bez sieci, bez konta."
+  ],
+  "LUSTRUM": [
+   "Prawdziwe zrzuty z emulatora Android z przykładowymi plikami. Scan (skanowanie): pamięć według typów, zbędne pliki i stan urządzenia.",
+   "Duplicates (duplikaty): identyczne pliki, podobne zdjęcia i podobne filmy, pogrupowane do przejrzenia.",
+   "Swipe (przesuwanie): zdjęcia jedno po drugim, od najstarszych; nic nie jest usuwane, dopóki nie potwierdzisz na końcu.",
+   "Schedule (harmonogram): regularne porządki o wybranej porze. Bez uprawnienia INTERNET, więc nic nie może opuścić telefonu."
+  ],
+  "CUPLAJ": [
+   "Ilustracje ekranów aplikacji, nie zrzuty z telefonu. Linia towarzyska: kilka telefonów dzieli jedną linię, jak w telefonach stacjonarnych z lat 80.; telefon sterujący może się wtrącić.",
+   "Sygnały: dzwonek, szept (jeden telefon dostaje sekret), wygaszenie i dźwięk, wysyłane do wybranych telefonów.",
+   "CUPLAJ-AIR, zupełnie bez sieci: światło, niesłyszalny dźwięk lub wibracja przenoszą sygnał do każdego telefonu.",
+   "Ankieta: publiczność głosuje ze swoich telefonów, a telefon sterujący widzi wynik na żywo."
+  ],
+  "ANTENA": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie dipole podaje długość dipola półfalowego dla częstotliwości w MHz.",
+   "Polecenie gw odczytuje kartę GW formatu NEC-2: długość przewodu i długość segmentu.",
+   "Błędna karta jest odrzucana z jasnym komunikatem; solver metody momentów nie jest jeszcze napisany."
+  ],
+  "ARBITRU": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie perft liczy sekwencje ruchów w kółko i krzyżyk do zadanej głębokości.",
+   "Na głębokości 9 przechodzi przez wszystkie 255 168 pełnych partii.",
+   "Polecenie outcomes liczy zakończone partie: wygrane każdej ze stron i remisy. Deklaratywny język reguł nie jest jeszcze napisany."
+  ],
+  "ASTROLABIU": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie jd zamienia datę kalendarzową na dzień juliański; J2000.0 to 2451545.0.",
+   "Działa każda data, także z ułamkami dnia: dzisiaj albo start sondy Voyager 1.",
+   "Przy reformie z 1582 roku kalendarz się zmienia, więc 15 października następuje zaraz po 4 października. Zaćmienia, wschody i zachody nie są jeszcze napisane."
+  ],
+  "ECOGRAMA": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie selftest tworzy sinusoidę z oknem i znajduje jej szczyt w widmie.",
+   "Inne rozmiary i częstotliwości: szczyt trafia tam, gdzie powinien.",
+   "Pusty sygnał jest odrzucany. Edytor spektrogramów i narzędzia naprawcze nie są jeszcze napisane."
+  ],
+  "MARTOR": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Mały plik HTML zastępuje przechwyconą stronę.",
+   "Polecenie sha256 wypisuje skrót (hash) pliku: to pierwsza cegiełka weryfikowalnego przechwycenia.",
+   "Narzędzie systemowe daje ten sam skrót; brakujący plik daje błąd. WARC/WACZ, podpisy i znaczniki czasu nie są jeszcze napisane."
+  ],
+  "NEAMURI": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Ścieżka kroków (rodzic, dziecko, rodzeństwo, małżonek) staje się nazwą pokrewieństwa, tu po rumuńsku i angielsku.",
+   "Rodzic, rodzeństwo, dziecko: kuzynka, w formie żeńskiej.",
+   "Powinowaci też są obsługiwani, a nieobsługiwana jeszcze ścieżka jest sygnalizowana. Import GEDCOM i kolejne języki nie są jeszcze napisane."
+  ],
+  "TACTIL": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie brf zamienia brajl ASCII (BRF) na komórki brajlowskie Unicode.",
+   "Litery, cyfry i interpunkcja, jak w pliku BRF.",
+   "Wynik to zwykły UTF-8, gotowy na monitor brajlowski lub drukarkę brajlowską. Formaty, monitory i wibracje nie są jeszcze napisane."
+  ],
+  "EXIF-CURAT": [
+   "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Polecenie scan wymienia segmenty metadanych pliku JPEG: tutaj blok Exif o rozmiarze 228 bajtów.",
+   "Polecenie strip zapisuje kopię bez nich; plik staje się mniejszy.",
+   "W kopii nie zostaje żaden segment metadanych. Inne formaty, XMP i pełny audyt nie są jeszcze napisane."
+  ],
+  "ecou-spectral-rs": [
+   "Cały program na tę chwilę: bramka szumów zastosowana do jednej ramki z trzema wartościami; wczytywanie pliku WAV i STFT oznaczono jako „good first issue”.",
+   "Po uruchomieniu wartości poniżej progu są wyciszane.",
+   "Format wtyczki to mały opis w JSON; wkład w projekt mile widziany."
+  ]
+ },
+ "extra": {
+  "STRAJA": [
+   "Wyświetla aplikacje z dostępem do powiadomień, usług ułatwień dostępu, roli asystenta oraz uprawnień do multimediów i SMS, z oceną ryzyka dla każdej i dla całego telefonu.",
+   "Okresowa kontrola porównuje telefon ze stanem bazowym i powiadamia o każdym nowym dostępie. Nic nie opuszcza telefonu.",
+   "Otwiera dokładnie tę stronę ustawień systemowych, na której można cofnąć dostęp; nigdy niczego nie zmienia po cichu.",
+   "Przyznaj dostęp na jedno zadanie i otrzymaj przypomnienie, by go cofnąć po 15 minutach, 1 godzinie, 4 godzinach lub dobie.",
+   "Lista kontrolna z 12 punktami z artykułu, cotygodniowe przypomnienie o przeglądzie, ochrona ekranu w Signal i wiadomość do wysłania kontaktom."
+  ],
+  "CADENTA": [
+   "Melodie w proporcji 1:1 · 1:6 · 1:12, z opcjonalnymi „korzystnymi” częstotliwościami."
+  ]
+ }
+}

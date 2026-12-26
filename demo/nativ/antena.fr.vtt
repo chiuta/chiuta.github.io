@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.640
+Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. La commande dipole donne la longueur d'un dipôle demi-onde pour une fréquence en MHz.
+
+00:00:15.054 --> 00:00:20.769
+La commande gw lit une carte GW NEC-2 : longueur du fil et longueur du segment.
+
+00:00:26.786 --> 00:00:33.245
+Une carte incorrecte est refusée avec une erreur claire ; le solveur par la méthode des moments n'est pas encore écrit.

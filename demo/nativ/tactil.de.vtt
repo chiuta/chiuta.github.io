@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.011
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl brf wandelt ASCII-Braille (BRF) in Unicode-Braillezellen um.
+
+00:00:16.108 --> 00:00:20.472
+Buchstaben, Ziffern und Satzzeichen, wie in einer BRF-Datei.
+
+00:00:23.686 --> 00:00:33.861
+Die Ausgabe ist reines UTF-8, bereit für eine Braillezeile oder einen Brailledrucker. Formate, Braillezeilen und Vibration sind noch nicht geschrieben.

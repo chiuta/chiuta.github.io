@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:09.932
+Pre-alpha skeleton: only what you see here exists so far. The perft command counts the move sequences of tic-tac-toe to a given depth.
+
+00:00:18.470 --> 00:00:25.223
+At depth 9 it walks all 255,168 complete games.
+
+00:00:28.595 --> 00:00:37.425
+The outcomes command counts the finished games: wins for each side and draws. The declarative rule language is not written yet.

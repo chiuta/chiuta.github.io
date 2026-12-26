@@ -1,0 +1,212 @@
+{
+ "en": [
+  "Work in progress: a kinship engine, from a family-tree path to the right relative term in many languages.",
+  "Pre-alpha skeleton: only what you see here exists so far. A path of steps (parent, child, sibling, spouse) becomes the kinship term, here in Romanian and English.",
+  "Parent, sibling, child: a cousin, with the feminine form.",
+  "In-laws work too, and a path not covered yet says so. GEDCOM input and more languages are not written yet.",
+  "Free and open source — chiuta.ro"
+ ],
+ "ro": [
+  "Proiect în lucru: motor de rudenie, de la un drum în arborele genealogic la termenul potrivit de rudenie, în mai multe limbi.",
+  "Schelet pre-alfa: deocamdată există doar ce se vede aici. Un drum de pași (părinte, copil, frate, soț) devine termenul de rudenie, aici în română și engleză.",
+  "Părinte, frate, copil: o verișoară, la forma feminină.",
+  "Merg și rudele prin alianță, iar un drum neacoperit încă spune asta. Citirea GEDCOM și mai multe limbi nu sunt scrise încă.",
+  "Gratuit și open source — chiuta.ro"
+ ],
+ "fr": [
+  "Projet en cours : un moteur de parenté, du chemin dans l’arbre généalogique au bon terme de parenté, en plusieurs langues.",
+  "Squelette pré-alpha : seul ce que vous voyez ici existe pour l'instant. Un chemin d'étapes (parent, enfant, frère ou sœur, conjoint) devient le terme de parenté, ici en roumain et en anglais.",
+  "Parent, frère ou sœur, enfant : un cousin, à la forme féminine.",
+  "La belle-famille fonctionne aussi, et un chemin pas encore couvert est signalé. L'import GEDCOM et d'autres langues ne sont pas encore écrits.",
+  "Gratuit et open source — chiuta.ro"
+ ],
+ "it": [
+  "Progetto in corso: un motore di parentela, dal percorso nell’albero genealogico al termine di parentela giusto, in molte lingue.",
+  "Scheletro pre-alpha: per ora esiste solo quello che vedi qui. Un percorso di passi (genitore, figlio, fratello, coniuge) diventa il termine di parentela, qui in rumeno e inglese.",
+  "Genitore, fratello, figlio: un cugino, nella forma femminile.",
+  "Funzionano anche i parenti acquisiti, e un percorso non ancora coperto viene segnalato. L'input GEDCOM e altre lingue non sono ancora scritti.",
+  "Gratuito e open source — chiuta.ro"
+ ],
+ "es": [
+  "Proyecto en curso: un motor de parentesco, del camino en el árbol genealógico al término de parentesco correcto, en muchos idiomas.",
+  "Esqueleto prealfa: por ahora solo existe lo que se ve aquí. Una ruta de pasos (progenitor, hijo, hermano, cónyuge) se convierte en el término de parentesco, aquí en rumano e inglés.",
+  "Progenitor, hermano, hijo: un primo, en su forma femenina.",
+  "También funciona con los parientes políticos, y una ruta aún no cubierta lo indica. La entrada GEDCOM y más idiomas aún no están escritos.",
+  "Gratis y de código abierto — chiuta.ro"
+ ],
+ "pt": [
+  "Projeto em curso: um motor de parentesco, do caminho na árvore genealógica ao termo de parentesco certo, em muitas línguas.",
+  "Esqueleto pré-alfa: por enquanto só existe o que se vê aqui. Um caminho de passos (progenitor, filho, irmão, cônjuge) torna-se o termo de parentesco, aqui em romeno e inglês.",
+  "Progenitor, irmão, filho: um primo, na forma feminina.",
+  "Os parentes por afinidade também funcionam, e um caminho ainda não abrangido é assinalado. A entrada GEDCOM e mais línguas ainda não estão escritas.",
+  "Grátis e de código aberto — chiuta.ro"
+ ],
+ "de": [
+  "In Arbeit: eine Verwandtschafts-Engine, vom Pfad im Stammbaum zur passenden Verwandtschaftsbezeichnung in vielen Sprachen.",
+  "Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Ein Pfad aus Schritten (Elternteil, Kind, Geschwister, Ehepartner) wird zur Verwandtschaftsbezeichnung, hier auf Rumänisch und Englisch.",
+  "Elternteil, Geschwister, Kind: eine Cousine, also die weibliche Form.",
+  "Angeheiratete funktionieren auch, und ein noch nicht abgedeckter Pfad wird gemeldet. GEDCOM-Import und weitere Sprachen sind noch nicht geschrieben.",
+  "Kostenlos und Open Source — chiuta.ro"
+ ],
+ "hu": [
+  "Készülő projekt: rokonsági motor, a családfa útvonalától a megfelelő rokonsági kifejezésig, sok nyelven.",
+  "Pre-alfa váz: egyelőre csak az létezik, amit itt lát. A lépések útvonalából (szülő, gyerek, testvér, házastárs) rokonsági elnevezés lesz, itt románul és angolul.",
+  "Szülő, testvér, gyerek: unokatestvér, nőnemű alakban.",
+  "A házassági rokonság is működik, a még nem lefedett útvonalat pedig jelzi. A GEDCOM-bevitel és a további nyelvek még nem készültek el.",
+  "Ingyenes és nyílt forráskódú — chiuta.ro"
+ ],
+ "bg": [
+  "В разработка: двигател за родство — от пътя в семейното дърво до правилния термин за родство на много езици.",
+  "Пре-алфа скелет: засега съществува само това, което виждате тук. Път от стъпки (родител, дете, брат или сестра, съпруг) се превръща в роднинско название, тук на румънски и английски.",
+  "Родител, брат или сестра, дете: братовчедка, в женски род.",
+  "Работят и роднините по брак, а за още непокрит път това се съобщава. Въвеждането от GEDCOM и още езици все още липсват.",
+  "Безплатно и с отворен код — chiuta.ro"
+ ],
+ "crh": [
+  "Devam etken iş: şecere yolundan çeşit tillerde toğru qarındaşlıq terminine qadar qarındaşlıq motorı.",
+  "Pre-alfa iskelet: şimdilik tek mında körgeniñiz bar. Adımlar yolu (ana-baba, bala, qardaş, ömür arqadaşı) soy-soplıq adına çevrile, mında rumın ve ingliz tillerinde.",
+  "Ana-baba, qardaş, bala: kuzen, qadın şeklinde.",
+  "Nikâh vastasınen aqrabalıq da çalışa, daa qaplanmağan yol ise bunı bildire. GEDCOM kirsetüvi ve daa çoq til daa yazılmadı.",
+  "Meccanen ve açıq kodlı — chiuta.ro"
+ ],
+ "cs": [
+  "Ve vývoji: engine příbuzenství — od cesty v rodinném stromě ke správnému příbuzenskému výrazu v mnoha jazycích.",
+  "Kostra ve fázi pre-alfa: zatím existuje jen to, co tu vidíte. Cesta z kroků (rodič, dítě, sourozenec, manžel) se změní na příbuzenský termín, zde v rumunštině a angličtině.",
+  "Rodič, sourozenec, dítě: sestřenice, v ženském tvaru.",
+  "Fungují i sešvagření příbuzní a zatím nepokrytá cesta to oznámí. Vstup GEDCOM a další jazyky zatím nejsou napsány.",
+  "Zdarma a open source — chiuta.ro"
+ ],
+ "el": [
+  "Υπό ανάπτυξη: μηχανή συγγένειας — από μια διαδρομή στο οικογενειακό δέντρο στον σωστό όρο συγγένειας σε πολλές γλώσσες.",
+  "Σκελετός pre-alpha: προς το παρόν υπάρχει μόνο ό,τι βλέπετε εδώ. Μια διαδρομή βημάτων (γονέας, παιδί, αδελφός, σύζυγος) γίνεται ο όρος συγγένειας, εδώ στα ρουμανικά και στα αγγλικά.",
+  "Γονέας, αδελφός, παιδί: μια ξαδέλφη, στον θηλυκό τύπο.",
+  "Λειτουργούν και οι συγγένειες εξ αγχιστείας, ενώ μια διαδρομή που δεν καλύπτεται ακόμη το δηλώνει. Η εισαγωγή GEDCOM και περισσότερες γλώσσες δεν έχουν γραφτεί ακόμη.",
+  "Δωρεάν και ανοιχτού κώδικα — chiuta.ro"
+ ],
+ "eo": [
+  "Laboro en progreso: motoro de parenceco, de vojo en genealogia arbo ĝis la ĝusta parenca termino en multaj lingvoj.",
+  "Antaŭ-alfa skeleto: ĝis nun ekzistas nur tio, kion vi vidas ĉi tie. Vojo el paŝoj (gepatro, infano, gefrato, edz(in)o) fariĝas parenceca termino, ĉi tie en la rumana kaj la angla.",
+  "Gepatro, gefrato, infano: kuzino, en la ina formo.",
+  "Ankaŭ boparencoj funkcias, kaj vojo ankoraŭ ne kovrita tion diras. Enigo de GEDCOM kaj pliaj lingvoj ankoraŭ ne estas verkitaj.",
+  "Libera kaj malfermitkoda — chiuta.ro"
+ ],
+ "hr": [
+  "U izradi: mehanizam srodstva — od puta u obiteljskom stablu do ispravnog izraza za srodstvo na mnogim jezicima.",
+  "Pre-alfa kostur: zasad postoji samo ono što ovdje vidite. Niz koraka (roditelj, dijete, brat ili sestra, supružnik) postaje naziv srodstva, ovdje na rumunjskom i engleskom.",
+  "Roditelj, brat ili sestra, dijete: sestrična, u ženskom obliku.",
+  "Rade i srodstva po tazbini, a put koji još nije pokriven to i javi. Unos GEDCOM i više jezika još nisu napisani.",
+  "Besplatno i otvorenog koda — chiuta.ro"
+ ],
+ "hy": [
+  "Մշակման մեջ է․ ազգակցության շարժիչ՝ ընտանեկան ծառի ճանապարհից մինչև ճիշտ ազգակցական տերմինը շատ լեզուներով։",
+  "Նախաալֆա կմախք․ առայժմ կա միայն այն, ինչ տեսնում եք այստեղ։ Քայլերի շղթան (ծնող, զավակ, քույր կամ եղբայր, ամուսին) դառնում է ազգակցության անվանում՝ այստեղ ռումիներեն և անգլերեն։",
+  "Ծնող, քույր կամ եղբայր, զավակ՝ զարմուհի, իգական ձևով։",
+  "Խնամիական կապերը նույնպես աշխատում են, իսկ դեռ չընդգրկված ուղու դեպքում այդ մասին ասվում է։ GEDCOM-ի ներմուծումը և ավելի շատ լեզուներ դեռ գրված չեն։",
+  "Անվճար և բաց կոդով — chiuta.ro"
+ ],
+ "ja": [
+  "開発中：家系図上の経路から、多くの言語で正しい親族呼称を導く続柄エンジンです。",
+  "プレアルファの骨組みです。ここに表示されているものが、今あるすべてです。親、子、きょうだい、配偶者という関係をたどると、続柄の呼び名になります。ここではルーマニア語と英語です。",
+  "親、きょうだい、子とたどると「いとこ」になり、女性形で表示されます。",
+  "姻戚にも対応し、未対応の経路はその旨を表示します。GEDCOM の読み込みと対応言語の追加はまだ実装されていません。",
+  "無料のオープンソース — chiuta.ro"
+ ],
+ "ko": [
+  "개발 중: 가계도상의 경로를 여러 언어의 알맞은 친족 호칭으로 바꿔 주는 친족 관계 엔진입니다.",
+  "프리알파 뼈대 버전입니다. 지금은 여기 보이는 것이 전부입니다. 관계의 단계(부모, 자녀, 형제자매, 배우자)를 이어 가면 친족 호칭이 됩니다. 여기서는 루마니아어와 영어로 표시됩니다.",
+  "부모, 형제자매, 자녀를 따라가면 사촌이 되며, 여성형으로 표시됩니다.",
+  "인척 관계도 처리하며, 아직 지원하지 않는 경로는 그렇다고 알려 줍니다. GEDCOM 입력과 추가 언어는 아직 작성되지 않았습니다.",
+  "무료 오픈 소스 — chiuta.ro"
+ ],
+ "la": [
+  "Opus in progressu: motor cognationis, a via arboris genealogicae ad rectum terminum cognati in multis linguis.",
+  "Sceletus prae-alpha: adhuc exstat solum id quod hic vides. Via graduum (parens, liber, frater vel soror, coniux) in nomen cognationis vertitur, hic Romanice et Anglice.",
+  "Parens, frater vel soror, liber: consobrina, forma feminina.",
+  "Affines quoque tractantur, et via nondum comprehensa id indicat. Lectio GEDCOM et plures linguae nondum scriptae sunt.",
+  "Liberum et apertum — chiuta.ro"
+ ],
+ "mk": [
+  "Во изработка: мотор на сродство — од патека во семејното дрво до точниот термин за сродство на многу јазици.",
+  "Пре-алфа скелет: засега постои само она што го гледате овде. Низа чекори (родител, дете, брат или сестра, брачен другар) станува роднински назив, овде на романски и англиски.",
+  "Родител, брат или сестра, дете: братучед, во женски род.",
+  "Функционираат и сродствата по брак, а ако патеката уште не е покриена, тоа се кажува. Увозот од GEDCOM и повеќе јазици сè уште не се напишани.",
+  "Бесплатно и со отворен код — chiuta.ro"
+ ],
+ "pl": [
+  "W budowie: silnik pokrewieństwa — od ścieżki w drzewie genealogicznym do właściwego określenia pokrewieństwa w wielu językach.",
+  "Szkielet pre-alfa: na razie istnieje tylko to, co tu widać. Ścieżka kroków (rodzic, dziecko, rodzeństwo, małżonek) staje się nazwą pokrewieństwa, tu po rumuńsku i angielsku.",
+  "Rodzic, rodzeństwo, dziecko: kuzynka, w formie żeńskiej.",
+  "Powinowaci też są obsługiwani, a nieobsługiwana jeszcze ścieżka jest sygnalizowana. Import GEDCOM i kolejne języki nie są jeszcze napisane.",
+  "Darmowe i open source — chiuta.ro"
+ ],
+ "rmy": [
+  "Buči ande buči: jek motoro e rodnipaskoro, katar jek drom ando familiako kašt dži ko chačo termino e rodosko ande but čhiba.",
+  "Pre-alfa skeleto: dži akana si numa so dikhes kathe. Jek drom e pasurenqo (dad vaj dej, čhavo, phral vaj phen, rom vaj romni) ačhel o nav e nămosko, kathe ande romanikani thaj anglikani čhib.",
+  "Dad vaj dej, phral vaj phen, čhavo: jek verišoara, e džuvljikani forma.",
+  "Keren buči vi e nămura pala o prandipe, thaj jek drom so inke naj učhardo phenel kodo. O genipe e GEDCOM-osko thaj maj but čhiba inke naj ramome.",
+  "Bi love thaj putardo kodo — chiuta.ro"
+ ],
+ "ru": [
+  "В разработке: движок родства — от пути в семейном древе к правильному термину родства на многих языках.",
+  "Преальфа-каркас: пока существует только то, что вы здесь видите. Цепочка шагов (родитель, ребёнок, брат или сестра, супруг или супруга) превращается в термин родства, здесь на румынском и английском.",
+  "Родитель, брат или сестра, ребёнок: двоюродная сестра, в женской форме.",
+  "Родство по браку тоже работает, а о неподдерживаемой цепочке программа сообщит. Ввод GEDCOM и другие языки ещё не реализованы.",
+  "Бесплатно и с открытым кодом — chiuta.ro"
+ ],
+ "rue": [
+  "Робота ся проваджать: двигун споріднєности, од шляху в родовидным дереві до правильного терміну родины в многых языках.",
+  "Пре-алфа скелет: покы што є лем тото, што ту видите. Дорога з кроків (родич, дїтина, брат ці сестра, муж ці жена) ся змінить на назву родины, ту по румуньскы і по анґліцкы.",
+  "Родич, брат ці сестра, дїтина: сестрїнка, в женьскій формі.",
+  "Фунґує і родина через женячку, а іщі непокрыта дорога то повість. Вступ GEDCOM і веце языків іщі не суть написаны.",
+  "Беспланно і з отвореным кодом — chiuta.ro"
+ ],
+ "sk": [
+  "Vo vývoji: engine príbuzenstva — od cesty v rodinnom strome ku správnemu príbuzenskému výrazu v mnohých jazykoch.",
+  "Kostra vo fáze pre-alfa: zatiaľ existuje len to, čo tu vidíte. Cesta z krokov (rodič, dieťa, súrodenec, manžel) sa zmení na príbuzenský výraz, tu v rumunčine a angličtine.",
+  "Rodič, súrodenec, dieťa: sesternica, v ženskom tvare.",
+  "Fungujú aj vzťahy cez manželstvo a pri zatiaľ nepokrytej ceste to nástroj oznámi. Vstup GEDCOM a ďalšie jazyky zatiaľ chýbajú.",
+  "Zadarmo a open source — chiuta.ro"
+ ],
+ "sq": [
+  "Në zhvillim: motor farefisnie — nga një rrugë në pemën e familjes te termi i saktë i farefisnisë në shumë gjuhë.",
+  "Skelet pre-alfa: deri tani ekziston vetëm ajo që shihni këtu. Një varg hapash (prind, fëmijë, vëlla a motër, bashkëshort) kthehet në termin e lidhjes farefisnore, këtu në rumanisht dhe anglisht.",
+  "Prind, vëlla a motër, fëmijë: një kushërirë, në formën femërore.",
+  "Funksionojnë edhe lidhjet përmes martesës, dhe një rrugë ende e pambuluar e thotë këtë. Importimi GEDCOM dhe më shumë gjuhë nuk janë shkruar ende.",
+  "Falas dhe me kod të hapur — chiuta.ro"
+ ],
+ "sr": [
+  "У изради: мотор сродства — од путање у породичном стаблу до исправног термина сродства на многим језицима.",
+  "Преалфа костур: засад постоји само оно што овде видите. Низ корака (родитељ, дете, брат или сестра, супружник) постаје назив сродства, овде на румунском и енглеском.",
+  "Родитељ, брат или сестра, дете: сестра од стрица, ујака или тетке, у женском роду.",
+  "Ради и за сродства по тазбини, а за још неподржан низ то и јавља. Унос GEDCOM и више језика још нису написани.",
+  "Бесплатно и отвореног кода — chiuta.ro"
+ ],
+ "tr": [
+  "Çalışma sürüyor: bir akrabalık motoru, aile ağacındaki bir yoldan birçok dilde doğru akraba terimine.",
+  "Pre-alfa iskelet: şimdilik yalnızca burada gördükleriniz var. Adımlardan oluşan bir yol (ebeveyn, çocuk, kardeş, eş) akrabalık terimine dönüşür; burada Rumence ve İngilizce.",
+  "Ebeveyn, kardeş, çocuk: dişil biçimiyle bir kuzen.",
+  "Evlilik yoluyla akrabalıklar da çalışır; henüz kapsanmayan bir yolda ise bu belirtilir. GEDCOM girişi ve başka diller henüz yazılmadı.",
+  "Ücretsiz ve açık kaynak — chiuta.ro"
+ ],
+ "uk": [
+  "Робота триває: рушій спорідненості, від шляху в родинному дереві до правильної назви родича багатьма мовами.",
+  "Преальфа-каркас: поки що існує лише те, що ви тут бачите. Ланцюжок кроків (батько/мати, дитина, брат/сестра, чоловік/дружина) стає терміном спорідненості, тут румунською та англійською.",
+  "Один із батьків, його брат або сестра, дитина: двоюрідна сестра, у жіночій формі.",
+  "Свояцтво теж підтримується, а про ще не охоплений ланцюжок буде повідомлено. Імпорт GEDCOM та інші мови ще не написано.",
+  "Вільний і відкритий код — chiuta.ro"
+ ],
+ "yi": [
+  "אין אַנטוויקלונג: קרובֿשאַפֿט־מאָטאָר: פֿון אַ משפּחה־בוים־וועג צום ריכטיקן קרובֿשאַפֿט־טערמין אין פֿיל שפּראַכן.",
+  "פּרע־אַלפֿאַ סקעלעט: דערווײַל עקזיסטירט בלויז דאָס, וואָס איר זעט דאָ. אַ וועג פֿון טריט (טאַטע־מאַמע, קינד, ברודער־שוועסטער, מאַן־ווײַב) ווערט אַ קרובֿשאַפֿט־טערמין, דאָ אויף רומעניש און ענגליש.",
+  "טאַטע־מאַמע, ברודער־שוועסטער, קינד: אַ שוועסטערקינד, אין דער ווײַבלעכער פֿאָרעם.",
+  "מחותּנים אַרבעטן אויך, און אַ וועג וואָס איז נאָך נישט אַרײַנגענומען זאָגט דאָס. GEDCOM־אַרײַנגאָב און מער שפּראַכן זענען נאָך נישט געשריבן.",
+  "פֿרײַ און אָפֿן — chiuta.ro"
+ ],
+ "zh": [
+  "开发中：亲属关系引擎，根据家谱中的路径给出多种语言中正确的亲属称谓。",
+  "Pre-alpha 骨架版：目前只有这里展示的内容。一串关系步骤（父母、子女、兄弟姐妹、配偶）会转换成亲属称谓，这里用罗马尼亚语和英语显示。",
+  "父母、兄弟姐妹、子女：即堂表亲，并使用阴性词形。",
+  "姻亲关系同样适用，尚未覆盖的路径会如实提示。GEDCOM 导入和更多语言尚未编写。",
+  "免费开源 — chiuta.ro"
+ ]
+}

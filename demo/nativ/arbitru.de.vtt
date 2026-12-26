@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:10.493
+Pre-Alpha-Gerüst: Bisher gibt es nur, was Sie hier sehen. Der Befehl perft zählt die Zugfolgen von Tic-Tac-Toe bis zu einer gegebenen Tiefe.
+
+00:00:18.470 --> 00:00:26.122
+Bei Tiefe 9 durchläuft er alle 255.168 vollständigen Partien.
+
+00:00:28.595 --> 00:00:37.776
+Der Befehl outcomes zählt die beendeten Partien: Siege jeder Seite und Unentschieden. Die deklarative Regelsprache ist noch nicht geschrieben.

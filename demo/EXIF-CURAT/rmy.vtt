@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:10.588
+Buči ande buči: jek instrumento te dikhes thaj te nikalos e garade datele ande fišuri (imaginja, PDF, Office, video: EXIF, GPS, XMP), e memoriasa siguro parseruri, ramimo ande Rust.
+
+2
+00:00:11.088 --> 00:00:20.754
+Pre-alfa skeleto: dži akana si numa so dikhes kathe. E komanda scan del lista e segmentonqi e metadaturenqe andar jek JPEG: kathe jek Exif bloko e 228 bajtenqo.
+
+3
+00:00:21.254 --> 00:00:27.663
+E komanda strip ramol jek kopia bi lenqo; o file ačhel maj cikno.
+
+4
+00:00:28.163 --> 00:00:36.300
+E kopia naj la maj nijek segmento e metadaturenqo. Aver formatura, XMP thaj jek pherdo auditi inke naj ramome.
+
+5
+00:00:36.800 --> 00:00:39.800
+Bi love thaj putardo kodo — chiuta.ro

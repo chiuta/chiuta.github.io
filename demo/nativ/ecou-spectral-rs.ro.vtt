@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:12.367
+Tot programul de până acum: o poartă de zgomot aplicată unui singur cadru cu trei valori; citirea unui WAV și STFT-ul sunt marcate ca „good first issue”.
+
+00:00:20.360 --> 00:00:24.511
+La rulare, valorile sub prag sunt reduse la tăcere.
+
+00:00:27.802 --> 00:00:33.587
+Formatul de plugin e o descriere JSON mică; contribuțiile sunt binevenite.
