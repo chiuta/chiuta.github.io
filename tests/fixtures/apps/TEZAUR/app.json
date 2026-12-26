@@ -14,7 +14,7 @@
       "de"
     ],
     "pwa": {
-      "serviceWorker": true
+      "serviceWorker": false
     }
   }
 }
