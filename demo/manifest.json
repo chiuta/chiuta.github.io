@@ -26,7 +26,10 @@
   "sr",
   "tr",
   "uk",
-  "yi"
+  "yi",
+  "ja",
+  "ko",
+  "zh"
  ],
  "sections": {
   "recomandate": {
@@ -254,7 +257,10 @@
     "sr": "AcademiSearch/sr.vtt",
     "tr": "AcademiSearch/tr.vtt",
     "uk": "AcademiSearch/uk.vtt",
-    "yi": "AcademiSearch/yi.vtt"
+    "yi": "AcademiSearch/yi.vtt",
+    "ja": "AcademiSearch/ja.vtt",
+    "ko": "AcademiSearch/ko.vtt",
+    "zh": "AcademiSearch/zh.vtt"
    },
    "transcript": "AcademiSearch/transcript.json",
    "videos": {
@@ -385,7 +391,10 @@
     "sr": "Arhiva-fara-frontiere/sr.vtt",
     "tr": "Arhiva-fara-frontiere/tr.vtt",
     "uk": "Arhiva-fara-frontiere/uk.vtt",
-    "yi": "Arhiva-fara-frontiere/yi.vtt"
+    "yi": "Arhiva-fara-frontiere/yi.vtt",
+    "ja": "Arhiva-fara-frontiere/ja.vtt",
+    "ko": "Arhiva-fara-frontiere/ko.vtt",
+    "zh": "Arhiva-fara-frontiere/zh.vtt"
    },
    "transcript": "Arhiva-fara-frontiere/transcript.json",
    "videos": {
@@ -508,7 +517,10 @@
     "sr": "DataWeave/sr.vtt",
     "tr": "DataWeave/tr.vtt",
     "uk": "DataWeave/uk.vtt",
-    "yi": "DataWeave/yi.vtt"
+    "yi": "DataWeave/yi.vtt",
+    "ja": "DataWeave/ja.vtt",
+    "ko": "DataWeave/ko.vtt",
+    "zh": "DataWeave/zh.vtt"
    },
    "transcript": "DataWeave/transcript.json",
    "videos": {
@@ -639,7 +651,10 @@
     "sr": "FreeDetect/sr.vtt",
     "tr": "FreeDetect/tr.vtt",
     "uk": "FreeDetect/uk.vtt",
-    "yi": "FreeDetect/yi.vtt"
+    "yi": "FreeDetect/yi.vtt",
+    "ja": "FreeDetect/ja.vtt",
+    "ko": "FreeDetect/ko.vtt",
+    "zh": "FreeDetect/zh.vtt"
    },
    "transcript": "FreeDetect/transcript.json",
    "videos": {
@@ -762,7 +777,10 @@
     "sr": "MarkdownAtelier/sr.vtt",
     "tr": "MarkdownAtelier/tr.vtt",
     "uk": "MarkdownAtelier/uk.vtt",
-    "yi": "MarkdownAtelier/yi.vtt"
+    "yi": "MarkdownAtelier/yi.vtt",
+    "ja": "MarkdownAtelier/ja.vtt",
+    "ko": "MarkdownAtelier/ko.vtt",
+    "zh": "MarkdownAtelier/zh.vtt"
    },
    "transcript": "MarkdownAtelier/transcript.json",
    "videos": {
@@ -885,7 +903,10 @@
     "sr": "OmniHost/sr.vtt",
     "tr": "OmniHost/tr.vtt",
     "uk": "OmniHost/uk.vtt",
-    "yi": "OmniHost/yi.vtt"
+    "yi": "OmniHost/yi.vtt",
+    "ja": "OmniHost/ja.vtt",
+    "ko": "OmniHost/ko.vtt",
+    "zh": "OmniHost/zh.vtt"
    },
    "transcript": "OmniHost/transcript.json",
    "videos": {
@@ -1016,7 +1037,10 @@
     "sr": "TranslateHub/sr.vtt",
     "tr": "TranslateHub/tr.vtt",
     "uk": "TranslateHub/uk.vtt",
-    "yi": "TranslateHub/yi.vtt"
+    "yi": "TranslateHub/yi.vtt",
+    "ja": "TranslateHub/ja.vtt",
+    "ko": "TranslateHub/ko.vtt",
+    "zh": "TranslateHub/zh.vtt"
    },
    "transcript": "TranslateHub/transcript.json",
    "videos": {
@@ -1147,7 +1171,10 @@
     "sr": "Undava/sr.vtt",
     "tr": "Undava/tr.vtt",
     "uk": "Undava/uk.vtt",
-    "yi": "Undava/yi.vtt"
+    "yi": "Undava/yi.vtt",
+    "ja": "Undava/ja.vtt",
+    "ko": "Undava/ko.vtt",
+    "zh": "Undava/zh.vtt"
    },
    "transcript": "Undava/transcript.json",
    "videos": {
@@ -1270,7 +1297,10 @@
     "sr": "Arhiva-LinkedIn/sr.vtt",
     "tr": "Arhiva-LinkedIn/tr.vtt",
     "uk": "Arhiva-LinkedIn/uk.vtt",
-    "yi": "Arhiva-LinkedIn/yi.vtt"
+    "yi": "Arhiva-LinkedIn/yi.vtt",
+    "ja": "Arhiva-LinkedIn/ja.vtt",
+    "ko": "Arhiva-LinkedIn/ko.vtt",
+    "zh": "Arhiva-LinkedIn/zh.vtt"
    },
    "transcript": "Arhiva-LinkedIn/transcript.json",
    "videos": {
@@ -1393,7 +1423,10 @@
     "sr": "Cadraj/sr.vtt",
     "tr": "Cadraj/tr.vtt",
     "uk": "Cadraj/uk.vtt",
-    "yi": "Cadraj/yi.vtt"
+    "yi": "Cadraj/yi.vtt",
+    "ja": "Cadraj/ja.vtt",
+    "ko": "Cadraj/ko.vtt",
+    "zh": "Cadraj/zh.vtt"
    },
    "transcript": "Cadraj/transcript.json",
    "videos": {
@@ -1524,7 +1557,10 @@
     "sr": "Trade-Free-Link-Guardian/sr.vtt",
     "tr": "Trade-Free-Link-Guardian/tr.vtt",
     "uk": "Trade-Free-Link-Guardian/uk.vtt",
-    "yi": "Trade-Free-Link-Guardian/yi.vtt"
+    "yi": "Trade-Free-Link-Guardian/yi.vtt",
+    "ja": "Trade-Free-Link-Guardian/ja.vtt",
+    "ko": "Trade-Free-Link-Guardian/ko.vtt",
+    "zh": "Trade-Free-Link-Guardian/zh.vtt"
    },
    "transcript": "Trade-Free-Link-Guardian/transcript.json",
    "videos": {
@@ -1647,7 +1683,10 @@
     "sr": "OUTPOST/sr.vtt",
     "tr": "OUTPOST/tr.vtt",
     "uk": "OUTPOST/uk.vtt",
-    "yi": "OUTPOST/yi.vtt"
+    "yi": "OUTPOST/yi.vtt",
+    "ja": "OUTPOST/ja.vtt",
+    "ko": "OUTPOST/ko.vtt",
+    "zh": "OUTPOST/zh.vtt"
    },
    "transcript": "OUTPOST/transcript.json",
    "videos": {
@@ -1778,7 +1817,10 @@
     "sr": "ScryVeil/sr.vtt",
     "tr": "ScryVeil/tr.vtt",
     "uk": "ScryVeil/uk.vtt",
-    "yi": "ScryVeil/yi.vtt"
+    "yi": "ScryVeil/yi.vtt",
+    "ja": "ScryVeil/ja.vtt",
+    "ko": "ScryVeil/ko.vtt",
+    "zh": "ScryVeil/zh.vtt"
    },
    "transcript": "ScryVeil/transcript.json",
    "videos": {
@@ -1909,7 +1951,10 @@
     "sr": "Surveyor/sr.vtt",
     "tr": "Surveyor/tr.vtt",
     "uk": "Surveyor/uk.vtt",
-    "yi": "Surveyor/yi.vtt"
+    "yi": "Surveyor/yi.vtt",
+    "ja": "Surveyor/ja.vtt",
+    "ko": "Surveyor/ko.vtt",
+    "zh": "Surveyor/zh.vtt"
    },
    "transcript": "Surveyor/transcript.json",
    "videos": {
@@ -2032,7 +2077,10 @@
     "sr": "Threads-fara-cont/sr.vtt",
     "tr": "Threads-fara-cont/tr.vtt",
     "uk": "Threads-fara-cont/uk.vtt",
-    "yi": "Threads-fara-cont/yi.vtt"
+    "yi": "Threads-fara-cont/yi.vtt",
+    "ja": "Threads-fara-cont/ja.vtt",
+    "ko": "Threads-fara-cont/ko.vtt",
+    "zh": "Threads-fara-cont/zh.vtt"
    },
    "transcript": "Threads-fara-cont/transcript.json",
    "videos": {
@@ -2155,7 +2203,10 @@
     "sr": "Vitrina/sr.vtt",
     "tr": "Vitrina/tr.vtt",
     "uk": "Vitrina/uk.vtt",
-    "yi": "Vitrina/yi.vtt"
+    "yi": "Vitrina/yi.vtt",
+    "ja": "Vitrina/ja.vtt",
+    "ko": "Vitrina/ko.vtt",
+    "zh": "Vitrina/zh.vtt"
    },
    "transcript": "Vitrina/transcript.json",
    "videos": {
@@ -2278,7 +2329,10 @@
     "sr": "X-fara-cont/sr.vtt",
     "tr": "X-fara-cont/tr.vtt",
     "uk": "X-fara-cont/uk.vtt",
-    "yi": "X-fara-cont/yi.vtt"
+    "yi": "X-fara-cont/yi.vtt",
+    "ja": "X-fara-cont/ja.vtt",
+    "ko": "X-fara-cont/ko.vtt",
+    "zh": "X-fara-cont/zh.vtt"
    },
    "transcript": "X-fara-cont/transcript.json",
    "videos": {
@@ -2409,7 +2463,10 @@
     "sr": "Curatitor/sr.vtt",
     "tr": "Curatitor/tr.vtt",
     "uk": "Curatitor/uk.vtt",
-    "yi": "Curatitor/yi.vtt"
+    "yi": "Curatitor/yi.vtt",
+    "ja": "Curatitor/ja.vtt",
+    "ko": "Curatitor/ko.vtt",
+    "zh": "Curatitor/zh.vtt"
    },
    "transcript": "Curatitor/transcript.json",
    "videos": {
@@ -2540,7 +2597,10 @@
     "sr": "Provenienta/sr.vtt",
     "tr": "Provenienta/tr.vtt",
     "uk": "Provenienta/uk.vtt",
-    "yi": "Provenienta/yi.vtt"
+    "yi": "Provenienta/yi.vtt",
+    "ja": "Provenienta/ja.vtt",
+    "ko": "Provenienta/ko.vtt",
+    "zh": "Provenienta/zh.vtt"
    },
    "transcript": "Provenienta/transcript.json",
    "videos": {
@@ -2663,7 +2723,10 @@
     "sr": "VaultCrypt/sr.vtt",
     "tr": "VaultCrypt/tr.vtt",
     "uk": "VaultCrypt/uk.vtt",
-    "yi": "VaultCrypt/yi.vtt"
+    "yi": "VaultCrypt/yi.vtt",
+    "ja": "VaultCrypt/ja.vtt",
+    "ko": "VaultCrypt/ko.vtt",
+    "zh": "VaultCrypt/zh.vtt"
    },
    "transcript": "VaultCrypt/transcript.json",
    "videos": {
@@ -2786,7 +2849,10 @@
     "sr": "ATINGERE/sr.vtt",
     "tr": "ATINGERE/tr.vtt",
     "uk": "ATINGERE/uk.vtt",
-    "yi": "ATINGERE/yi.vtt"
+    "yi": "ATINGERE/yi.vtt",
+    "ja": "ATINGERE/ja.vtt",
+    "ko": "ATINGERE/ko.vtt",
+    "zh": "ATINGERE/zh.vtt"
    },
    "transcript": "ATINGERE/transcript.json",
    "videos": {
@@ -2917,7 +2983,10 @@
     "sr": "Clopotel/sr.vtt",
     "tr": "Clopotel/tr.vtt",
     "uk": "Clopotel/uk.vtt",
-    "yi": "Clopotel/yi.vtt"
+    "yi": "Clopotel/yi.vtt",
+    "ja": "Clopotel/ja.vtt",
+    "ko": "Clopotel/ko.vtt",
+    "zh": "Clopotel/zh.vtt"
    },
    "transcript": "Clopotel/transcript.json",
    "videos": {
@@ -3048,7 +3117,10 @@
     "sr": "Monstrarium/sr.vtt",
     "tr": "Monstrarium/tr.vtt",
     "uk": "Monstrarium/uk.vtt",
-    "yi": "Monstrarium/yi.vtt"
+    "yi": "Monstrarium/yi.vtt",
+    "ja": "Monstrarium/ja.vtt",
+    "ko": "Monstrarium/ko.vtt",
+    "zh": "Monstrarium/zh.vtt"
    },
    "transcript": "Monstrarium/transcript.json",
    "videos": {
@@ -3179,7 +3251,10 @@
     "sr": "ETER/sr.vtt",
     "tr": "ETER/tr.vtt",
     "uk": "ETER/uk.vtt",
-    "yi": "ETER/yi.vtt"
+    "yi": "ETER/yi.vtt",
+    "ja": "ETER/ja.vtt",
+    "ko": "ETER/ko.vtt",
+    "zh": "ETER/zh.vtt"
    },
    "transcript": "ETER/transcript.json",
    "videos": {
@@ -3310,7 +3385,10 @@
     "sr": "Fabrica/sr.vtt",
     "tr": "Fabrica/tr.vtt",
     "uk": "Fabrica/uk.vtt",
-    "yi": "Fabrica/yi.vtt"
+    "yi": "Fabrica/yi.vtt",
+    "ja": "Fabrica/ja.vtt",
+    "ko": "Fabrica/ko.vtt",
+    "zh": "Fabrica/zh.vtt"
    },
    "transcript": "Fabrica/transcript.json",
    "videos": {
@@ -3433,7 +3511,10 @@
     "sr": "FASCICUL/sr.vtt",
     "tr": "FASCICUL/tr.vtt",
     "uk": "FASCICUL/uk.vtt",
-    "yi": "FASCICUL/yi.vtt"
+    "yi": "FASCICUL/yi.vtt",
+    "ja": "FASCICUL/ja.vtt",
+    "ko": "FASCICUL/ko.vtt",
+    "zh": "FASCICUL/zh.vtt"
    },
    "transcript": "FASCICUL/transcript.json",
    "videos": {
@@ -3564,7 +3645,10 @@
     "sr": "INDICATIV/sr.vtt",
     "tr": "INDICATIV/tr.vtt",
     "uk": "INDICATIV/uk.vtt",
-    "yi": "INDICATIV/yi.vtt"
+    "yi": "INDICATIV/yi.vtt",
+    "ja": "INDICATIV/ja.vtt",
+    "ko": "INDICATIV/ko.vtt",
+    "zh": "INDICATIV/zh.vtt"
    },
    "transcript": "INDICATIV/transcript.json",
    "videos": {
@@ -3695,7 +3779,10 @@
     "sr": "PULS/sr.vtt",
     "tr": "PULS/tr.vtt",
     "uk": "PULS/uk.vtt",
-    "yi": "PULS/yi.vtt"
+    "yi": "PULS/yi.vtt",
+    "ja": "PULS/ja.vtt",
+    "ko": "PULS/ko.vtt",
+    "zh": "PULS/zh.vtt"
    },
    "transcript": "PULS/transcript.json",
    "videos": {
@@ -3826,7 +3913,10 @@
     "sr": "QSO/sr.vtt",
     "tr": "QSO/tr.vtt",
     "uk": "QSO/uk.vtt",
-    "yi": "QSO/yi.vtt"
+    "yi": "QSO/yi.vtt",
+    "ja": "QSO/ja.vtt",
+    "ko": "QSO/ko.vtt",
+    "zh": "QSO/zh.vtt"
    },
    "transcript": "QSO/transcript.json",
    "videos": {
@@ -3949,7 +4039,10 @@
     "sr": "RegexLab/sr.vtt",
     "tr": "RegexLab/tr.vtt",
     "uk": "RegexLab/uk.vtt",
-    "yi": "RegexLab/yi.vtt"
+    "yi": "RegexLab/yi.vtt",
+    "ja": "RegexLab/ja.vtt",
+    "ko": "RegexLab/ko.vtt",
+    "zh": "RegexLab/zh.vtt"
    },
    "transcript": "RegexLab/transcript.json",
    "videos": {
@@ -4072,7 +4165,10 @@
     "sr": "SEOptimum/sr.vtt",
     "tr": "SEOptimum/tr.vtt",
     "uk": "SEOptimum/uk.vtt",
-    "yi": "SEOptimum/yi.vtt"
+    "yi": "SEOptimum/yi.vtt",
+    "ja": "SEOptimum/ja.vtt",
+    "ko": "SEOptimum/ko.vtt",
+    "zh": "SEOptimum/zh.vtt"
    },
    "transcript": "SEOptimum/transcript.json",
    "videos": {
@@ -4195,7 +4291,10 @@
     "sr": "SEVA/sr.vtt",
     "tr": "SEVA/tr.vtt",
     "uk": "SEVA/uk.vtt",
-    "yi": "SEVA/yi.vtt"
+    "yi": "SEVA/yi.vtt",
+    "ja": "SEVA/ja.vtt",
+    "ko": "SEVA/ko.vtt",
+    "zh": "SEVA/zh.vtt"
    },
    "transcript": "SEVA/transcript.json",
    "videos": {
@@ -4326,7 +4425,10 @@
     "sr": "MENSURA/sr.vtt",
     "tr": "MENSURA/tr.vtt",
     "uk": "MENSURA/uk.vtt",
-    "yi": "MENSURA/yi.vtt"
+    "yi": "MENSURA/yi.vtt",
+    "ja": "MENSURA/ja.vtt",
+    "ko": "MENSURA/ko.vtt",
+    "zh": "MENSURA/zh.vtt"
    },
    "transcript": "MENSURA/transcript.json",
    "videos": {
@@ -4457,7 +4559,10 @@
     "sr": "Alfabete/sr.vtt",
     "tr": "Alfabete/tr.vtt",
     "uk": "Alfabete/uk.vtt",
-    "yi": "Alfabete/yi.vtt"
+    "yi": "Alfabete/yi.vtt",
+    "ja": "Alfabete/ja.vtt",
+    "ko": "Alfabete/ko.vtt",
+    "zh": "Alfabete/zh.vtt"
    },
    "transcript": "Alfabete/transcript.json",
    "videos": {
@@ -4588,7 +4693,10 @@
     "sr": "Lexicon/sr.vtt",
     "tr": "Lexicon/tr.vtt",
     "uk": "Lexicon/uk.vtt",
-    "yi": "Lexicon/yi.vtt"
+    "yi": "Lexicon/yi.vtt",
+    "ja": "Lexicon/ja.vtt",
+    "ko": "Lexicon/ko.vtt",
+    "zh": "Lexicon/zh.vtt"
    },
    "transcript": "Lexicon/transcript.json",
    "videos": {
@@ -4711,7 +4819,10 @@
     "sr": "Limpezimea/sr.vtt",
     "tr": "Limpezimea/tr.vtt",
     "uk": "Limpezimea/uk.vtt",
-    "yi": "Limpezimea/yi.vtt"
+    "yi": "Limpezimea/yi.vtt",
+    "ja": "Limpezimea/ja.vtt",
+    "ko": "Limpezimea/ko.vtt",
+    "zh": "Limpezimea/zh.vtt"
    },
    "transcript": "Limpezimea/transcript.json",
    "videos": {
@@ -4834,7 +4945,10 @@
     "sr": "Nota-Zero/sr.vtt",
     "tr": "Nota-Zero/tr.vtt",
     "uk": "Nota-Zero/uk.vtt",
-    "yi": "Nota-Zero/yi.vtt"
+    "yi": "Nota-Zero/yi.vtt",
+    "ja": "Nota-Zero/ja.vtt",
+    "ko": "Nota-Zero/ko.vtt",
+    "zh": "Nota-Zero/zh.vtt"
    },
    "transcript": "Nota-Zero/transcript.json",
    "videos": {
@@ -4957,7 +5071,10 @@
     "sr": "Pendulul/sr.vtt",
     "tr": "Pendulul/tr.vtt",
     "uk": "Pendulul/uk.vtt",
-    "yi": "Pendulul/yi.vtt"
+    "yi": "Pendulul/yi.vtt",
+    "ja": "Pendulul/ja.vtt",
+    "ko": "Pendulul/ko.vtt",
+    "zh": "Pendulul/zh.vtt"
    },
    "transcript": "Pendulul/transcript.json",
    "videos": {}
@@ -5037,7 +5154,10 @@
     "sr": "PrintreInteligente/sr.vtt",
     "tr": "PrintreInteligente/tr.vtt",
     "uk": "PrintreInteligente/uk.vtt",
-    "yi": "PrintreInteligente/yi.vtt"
+    "yi": "PrintreInteligente/yi.vtt",
+    "ja": "PrintreInteligente/ja.vtt",
+    "ko": "PrintreInteligente/ko.vtt",
+    "zh": "PrintreInteligente/zh.vtt"
    },
    "transcript": "PrintreInteligente/transcript.json",
    "videos": {
@@ -5160,7 +5280,10 @@
     "sr": "Zicala/sr.vtt",
     "tr": "Zicala/tr.vtt",
     "uk": "Zicala/uk.vtt",
-    "yi": "Zicala/yi.vtt"
+    "yi": "Zicala/yi.vtt",
+    "ja": "Zicala/ja.vtt",
+    "ko": "Zicala/ko.vtt",
+    "zh": "Zicala/zh.vtt"
    },
    "transcript": "Zicala/transcript.json",
    "videos": {
@@ -5291,7 +5414,10 @@
     "sr": "AGORA/sr.vtt",
     "tr": "AGORA/tr.vtt",
     "uk": "AGORA/uk.vtt",
-    "yi": "AGORA/yi.vtt"
+    "yi": "AGORA/yi.vtt",
+    "ja": "AGORA/ja.vtt",
+    "ko": "AGORA/ko.vtt",
+    "zh": "AGORA/zh.vtt"
    },
    "transcript": "AGORA/transcript.json",
    "videos": {
@@ -5422,7 +5548,10 @@
     "sr": "Bolta/sr.vtt",
     "tr": "Bolta/tr.vtt",
     "uk": "Bolta/uk.vtt",
-    "yi": "Bolta/yi.vtt"
+    "yi": "Bolta/yi.vtt",
+    "ja": "Bolta/ja.vtt",
+    "ko": "Bolta/ko.vtt",
+    "zh": "Bolta/zh.vtt"
    },
    "transcript": "Bolta/transcript.json",
    "videos": {
@@ -5553,7 +5682,10 @@
     "sr": "BRAZDA/sr.vtt",
     "tr": "BRAZDA/tr.vtt",
     "uk": "BRAZDA/uk.vtt",
-    "yi": "BRAZDA/yi.vtt"
+    "yi": "BRAZDA/yi.vtt",
+    "ja": "BRAZDA/ja.vtt",
+    "ko": "BRAZDA/ko.vtt",
+    "zh": "BRAZDA/zh.vtt"
    },
    "transcript": "BRAZDA/transcript.json",
    "videos": {
@@ -5684,7 +5816,10 @@
     "sr": "Cupa-Mondiala-2026/sr.vtt",
     "tr": "Cupa-Mondiala-2026/tr.vtt",
     "uk": "Cupa-Mondiala-2026/uk.vtt",
-    "yi": "Cupa-Mondiala-2026/yi.vtt"
+    "yi": "Cupa-Mondiala-2026/yi.vtt",
+    "ja": "Cupa-Mondiala-2026/ja.vtt",
+    "ko": "Cupa-Mondiala-2026/ko.vtt",
+    "zh": "Cupa-Mondiala-2026/zh.vtt"
    },
    "transcript": "Cupa-Mondiala-2026/transcript.json",
    "videos": {
@@ -5807,7 +5942,10 @@
     "sr": "Eclipsa-2027/sr.vtt",
     "tr": "Eclipsa-2027/tr.vtt",
     "uk": "Eclipsa-2027/uk.vtt",
-    "yi": "Eclipsa-2027/yi.vtt"
+    "yi": "Eclipsa-2027/yi.vtt",
+    "ja": "Eclipsa-2027/ja.vtt",
+    "ko": "Eclipsa-2027/ko.vtt",
+    "zh": "Eclipsa-2027/zh.vtt"
    },
    "transcript": "Eclipsa-2027/transcript.json",
    "videos": {
@@ -5930,7 +6068,10 @@
     "sr": "Horizons.BeyondLimits/sr.vtt",
     "tr": "Horizons.BeyondLimits/tr.vtt",
     "uk": "Horizons.BeyondLimits/uk.vtt",
-    "yi": "Horizons.BeyondLimits/yi.vtt"
+    "yi": "Horizons.BeyondLimits/yi.vtt",
+    "ja": "Horizons.BeyondLimits/ja.vtt",
+    "ko": "Horizons.BeyondLimits/ko.vtt",
+    "zh": "Horizons.BeyondLimits/zh.vtt"
    },
    "transcript": "Horizons.BeyondLimits/transcript.json",
    "videos": {
@@ -6053,7 +6194,10 @@
     "sr": "Hyper4D/sr.vtt",
     "tr": "Hyper4D/tr.vtt",
     "uk": "Hyper4D/uk.vtt",
-    "yi": "Hyper4D/yi.vtt"
+    "yi": "Hyper4D/yi.vtt",
+    "ja": "Hyper4D/ja.vtt",
+    "ko": "Hyper4D/ko.vtt",
+    "zh": "Hyper4D/zh.vtt"
    },
    "transcript": "Hyper4D/transcript.json",
    "videos": {
@@ -6184,7 +6328,10 @@
     "sr": "IncredibleCosmos/sr.vtt",
     "tr": "IncredibleCosmos/tr.vtt",
     "uk": "IncredibleCosmos/uk.vtt",
-    "yi": "IncredibleCosmos/yi.vtt"
+    "yi": "IncredibleCosmos/yi.vtt",
+    "ja": "IncredibleCosmos/ja.vtt",
+    "ko": "IncredibleCosmos/ko.vtt",
+    "zh": "IncredibleCosmos/zh.vtt"
    },
    "transcript": "IncredibleCosmos/transcript.json",
    "videos": {
@@ -6307,7 +6454,10 @@
     "sr": "Nemurirea/sr.vtt",
     "tr": "Nemurirea/tr.vtt",
     "uk": "Nemurirea/uk.vtt",
-    "yi": "Nemurirea/yi.vtt"
+    "yi": "Nemurirea/yi.vtt",
+    "ja": "Nemurirea/ja.vtt",
+    "ko": "Nemurirea/ko.vtt",
+    "zh": "Nemurirea/zh.vtt"
    },
    "transcript": "Nemurirea/transcript.json",
    "videos": {
@@ -6438,7 +6588,10 @@
     "sr": "orarium/sr.vtt",
     "tr": "orarium/tr.vtt",
     "uk": "orarium/uk.vtt",
-    "yi": "orarium/yi.vtt"
+    "yi": "orarium/yi.vtt",
+    "ja": "orarium/ja.vtt",
+    "ko": "orarium/ko.vtt",
+    "zh": "orarium/zh.vtt"
    },
    "transcript": "orarium/transcript.json",
    "videos": {
@@ -6561,7 +6714,10 @@
     "sr": "TerRa/sr.vtt",
     "tr": "TerRa/tr.vtt",
     "uk": "TerRa/uk.vtt",
-    "yi": "TerRa/yi.vtt"
+    "yi": "TerRa/yi.vtt",
+    "ja": "TerRa/ja.vtt",
+    "ko": "TerRa/ko.vtt",
+    "zh": "TerRa/zh.vtt"
    },
    "transcript": "TerRa/transcript.json",
    "videos": {
@@ -6700,7 +6856,10 @@
     "sr": "Universul-Observabil/sr.vtt",
     "tr": "Universul-Observabil/tr.vtt",
     "uk": "Universul-Observabil/uk.vtt",
-    "yi": "Universul-Observabil/yi.vtt"
+    "yi": "Universul-Observabil/yi.vtt",
+    "ja": "Universul-Observabil/ja.vtt",
+    "ko": "Universul-Observabil/ko.vtt",
+    "zh": "Universul-Observabil/zh.vtt"
    },
    "transcript": "Universul-Observabil/transcript.json",
    "videos": {
@@ -6839,7 +6998,10 @@
     "sr": "Universul-Observabil-1D/sr.vtt",
     "tr": "Universul-Observabil-1D/tr.vtt",
     "uk": "Universul-Observabil-1D/uk.vtt",
-    "yi": "Universul-Observabil-1D/yi.vtt"
+    "yi": "Universul-Observabil-1D/yi.vtt",
+    "ja": "Universul-Observabil-1D/ja.vtt",
+    "ko": "Universul-Observabil-1D/ko.vtt",
+    "zh": "Universul-Observabil-1D/zh.vtt"
    },
    "transcript": "Universul-Observabil-1D/transcript.json",
    "videos": {
@@ -6978,7 +7140,10 @@
     "sr": "Universul-Observabil-2D/sr.vtt",
     "tr": "Universul-Observabil-2D/tr.vtt",
     "uk": "Universul-Observabil-2D/uk.vtt",
-    "yi": "Universul-Observabil-2D/yi.vtt"
+    "yi": "Universul-Observabil-2D/yi.vtt",
+    "ja": "Universul-Observabil-2D/ja.vtt",
+    "ko": "Universul-Observabil-2D/ko.vtt",
+    "zh": "Universul-Observabil-2D/zh.vtt"
    },
    "transcript": "Universul-Observabil-2D/transcript.json",
    "videos": {
@@ -7117,7 +7282,10 @@
     "sr": "Universul-Observabil-3D/sr.vtt",
     "tr": "Universul-Observabil-3D/tr.vtt",
     "uk": "Universul-Observabil-3D/uk.vtt",
-    "yi": "Universul-Observabil-3D/yi.vtt"
+    "yi": "Universul-Observabil-3D/yi.vtt",
+    "ja": "Universul-Observabil-3D/ja.vtt",
+    "ko": "Universul-Observabil-3D/ko.vtt",
+    "zh": "Universul-Observabil-3D/zh.vtt"
    },
    "transcript": "Universul-Observabil-3D/transcript.json",
    "videos": {
@@ -7240,7 +7408,10 @@
     "sr": "VietAR/sr.vtt",
     "tr": "VietAR/tr.vtt",
     "uk": "VietAR/uk.vtt",
-    "yi": "VietAR/yi.vtt"
+    "yi": "VietAR/yi.vtt",
+    "ja": "VietAR/ja.vtt",
+    "ko": "VietAR/ko.vtt",
+    "zh": "VietAR/zh.vtt"
    },
    "transcript": "VietAR/transcript.json",
    "videos": {
@@ -7371,7 +7542,10 @@
     "sr": "VOIAJOR/sr.vtt",
     "tr": "VOIAJOR/tr.vtt",
     "uk": "VOIAJOR/uk.vtt",
-    "yi": "VOIAJOR/yi.vtt"
+    "yi": "VOIAJOR/yi.vtt",
+    "ja": "VOIAJOR/ja.vtt",
+    "ko": "VOIAJOR/ko.vtt",
+    "zh": "VOIAJOR/zh.vtt"
    },
    "transcript": "VOIAJOR/transcript.json",
    "videos": {
@@ -7494,7 +7668,10 @@
     "sr": "ExploratoriiEco/sr.vtt",
     "tr": "ExploratoriiEco/tr.vtt",
     "uk": "ExploratoriiEco/uk.vtt",
-    "yi": "ExploratoriiEco/yi.vtt"
+    "yi": "ExploratoriiEco/yi.vtt",
+    "ja": "ExploratoriiEco/ja.vtt",
+    "ko": "ExploratoriiEco/ko.vtt",
+    "zh": "ExploratoriiEco/zh.vtt"
    },
    "transcript": "ExploratoriiEco/transcript.json",
    "videos": {
@@ -7617,7 +7794,10 @@
     "sr": "FieldObserver/sr.vtt",
     "tr": "FieldObserver/tr.vtt",
     "uk": "FieldObserver/uk.vtt",
-    "yi": "FieldObserver/yi.vtt"
+    "yi": "FieldObserver/yi.vtt",
+    "ja": "FieldObserver/ja.vtt",
+    "ko": "FieldObserver/ko.vtt",
+    "zh": "FieldObserver/zh.vtt"
    },
    "transcript": "FieldObserver/transcript.json",
    "videos": {
@@ -7748,7 +7928,10 @@
     "sr": "Poteca/sr.vtt",
     "tr": "Poteca/tr.vtt",
     "uk": "Poteca/uk.vtt",
-    "yi": "Poteca/yi.vtt"
+    "yi": "Poteca/yi.vtt",
+    "ja": "Poteca/ja.vtt",
+    "ko": "Poteca/ko.vtt",
+    "zh": "Poteca/zh.vtt"
    },
    "transcript": "Poteca/transcript.json",
    "videos": {
@@ -7879,7 +8062,10 @@
     "sr": "URME/sr.vtt",
     "tr": "URME/tr.vtt",
     "uk": "URME/uk.vtt",
-    "yi": "URME/yi.vtt"
+    "yi": "URME/yi.vtt",
+    "ja": "URME/ja.vtt",
+    "ko": "URME/ko.vtt",
+    "zh": "URME/zh.vtt"
    },
    "transcript": "URME/transcript.json",
    "videos": {
@@ -8002,7 +8188,10 @@
     "sr": "VATRA/sr.vtt",
     "tr": "VATRA/tr.vtt",
     "uk": "VATRA/uk.vtt",
-    "yi": "VATRA/yi.vtt"
+    "yi": "VATRA/yi.vtt",
+    "ja": "VATRA/ja.vtt",
+    "ko": "VATRA/ko.vtt",
+    "zh": "VATRA/zh.vtt"
    },
    "transcript": "VATRA/transcript.json",
    "videos": {
@@ -8125,7 +8314,10 @@
     "sr": "ASMR/sr.vtt",
     "tr": "ASMR/tr.vtt",
     "uk": "ASMR/uk.vtt",
-    "yi": "ASMR/yi.vtt"
+    "yi": "ASMR/yi.vtt",
+    "ja": "ASMR/ja.vtt",
+    "ko": "ASMR/ko.vtt",
+    "zh": "ASMR/zh.vtt"
    },
    "transcript": "ASMR/transcript.json",
    "videos": {
@@ -8248,7 +8440,10 @@
     "sr": "BorderlessMelodies/sr.vtt",
     "tr": "BorderlessMelodies/tr.vtt",
     "uk": "BorderlessMelodies/uk.vtt",
-    "yi": "BorderlessMelodies/yi.vtt"
+    "yi": "BorderlessMelodies/yi.vtt",
+    "ja": "BorderlessMelodies/ja.vtt",
+    "ko": "BorderlessMelodies/ko.vtt",
+    "zh": "BorderlessMelodies/zh.vtt"
    },
    "transcript": "BorderlessMelodies/transcript.json",
    "videos": {
@@ -8371,7 +8566,10 @@
     "sr": "CalmWaves/sr.vtt",
     "tr": "CalmWaves/tr.vtt",
     "uk": "CalmWaves/uk.vtt",
-    "yi": "CalmWaves/yi.vtt"
+    "yi": "CalmWaves/yi.vtt",
+    "ja": "CalmWaves/ja.vtt",
+    "ko": "CalmWaves/ko.vtt",
+    "zh": "CalmWaves/zh.vtt"
    },
    "transcript": "CalmWaves/transcript.json",
    "videos": {
@@ -8502,7 +8700,10 @@
     "sr": "Decibel/sr.vtt",
     "tr": "Decibel/tr.vtt",
     "uk": "Decibel/uk.vtt",
-    "yi": "Decibel/yi.vtt"
+    "yi": "Decibel/yi.vtt",
+    "ja": "Decibel/ja.vtt",
+    "ko": "Decibel/ko.vtt",
+    "zh": "Decibel/zh.vtt"
    },
    "transcript": "Decibel/transcript.json",
    "videos": {
@@ -8625,7 +8826,10 @@
     "sr": "EcoulSpectral/sr.vtt",
     "tr": "EcoulSpectral/tr.vtt",
     "uk": "EcoulSpectral/uk.vtt",
-    "yi": "EcoulSpectral/yi.vtt"
+    "yi": "EcoulSpectral/yi.vtt",
+    "ja": "EcoulSpectral/ja.vtt",
+    "ko": "EcoulSpectral/ko.vtt",
+    "zh": "EcoulSpectral/zh.vtt"
    },
    "transcript": "EcoulSpectral/transcript.json",
    "videos": {
@@ -8764,7 +8968,10 @@
     "sr": "FrequencyLaboratory/sr.vtt",
     "tr": "FrequencyLaboratory/tr.vtt",
     "uk": "FrequencyLaboratory/uk.vtt",
-    "yi": "FrequencyLaboratory/yi.vtt"
+    "yi": "FrequencyLaboratory/yi.vtt",
+    "ja": "FrequencyLaboratory/ja.vtt",
+    "ko": "FrequencyLaboratory/ko.vtt",
+    "zh": "FrequencyLaboratory/zh.vtt"
    },
    "transcript": "FrequencyLaboratory/transcript.json",
    "videos": {
@@ -8903,7 +9110,10 @@
     "sr": "generator-frecvente/sr.vtt",
     "tr": "generator-frecvente/tr.vtt",
     "uk": "generator-frecvente/uk.vtt",
-    "yi": "generator-frecvente/yi.vtt"
+    "yi": "generator-frecvente/yi.vtt",
+    "ja": "generator-frecvente/ja.vtt",
+    "ko": "generator-frecvente/ko.vtt",
+    "zh": "generator-frecvente/zh.vtt"
    },
    "transcript": "generator-frecvente/transcript.json",
    "videos": {
@@ -9026,7 +9236,10 @@
     "sr": "Akasha/sr.vtt",
     "tr": "Akasha/tr.vtt",
     "uk": "Akasha/uk.vtt",
-    "yi": "Akasha/yi.vtt"
+    "yi": "Akasha/yi.vtt",
+    "ja": "Akasha/ja.vtt",
+    "ko": "Akasha/ko.vtt",
+    "zh": "Akasha/zh.vtt"
    },
    "transcript": "Akasha/transcript.json",
    "videos": {
@@ -9157,7 +9370,10 @@
     "sr": "Arbore/sr.vtt",
     "tr": "Arbore/tr.vtt",
     "uk": "Arbore/uk.vtt",
-    "yi": "Arbore/yi.vtt"
+    "yi": "Arbore/yi.vtt",
+    "ja": "Arbore/ja.vtt",
+    "ko": "Arbore/ko.vtt",
+    "zh": "Arbore/zh.vtt"
    },
    "transcript": "Arbore/transcript.json",
    "videos": {
@@ -9280,7 +9496,10 @@
     "sr": "CLEPSIDRA/sr.vtt",
     "tr": "CLEPSIDRA/tr.vtt",
     "uk": "CLEPSIDRA/uk.vtt",
-    "yi": "CLEPSIDRA/yi.vtt"
+    "yi": "CLEPSIDRA/yi.vtt",
+    "ja": "CLEPSIDRA/ja.vtt",
+    "ko": "CLEPSIDRA/ko.vtt",
+    "zh": "CLEPSIDRA/zh.vtt"
    },
    "transcript": "CLEPSIDRA/transcript.json",
    "videos": {
@@ -9411,7 +9630,10 @@
     "sr": "Gospodar/sr.vtt",
     "tr": "Gospodar/tr.vtt",
     "uk": "Gospodar/uk.vtt",
-    "yi": "Gospodar/yi.vtt"
+    "yi": "Gospodar/yi.vtt",
+    "ja": "Gospodar/ja.vtt",
+    "ko": "Gospodar/ko.vtt",
+    "zh": "Gospodar/zh.vtt"
    },
    "transcript": "Gospodar/transcript.json",
    "videos": {
@@ -9542,7 +9764,10 @@
     "sr": "Orar/sr.vtt",
     "tr": "Orar/tr.vtt",
     "uk": "Orar/uk.vtt",
-    "yi": "Orar/yi.vtt"
+    "yi": "Orar/yi.vtt",
+    "ja": "Orar/ja.vtt",
+    "ko": "Orar/ko.vtt",
+    "zh": "Orar/zh.vtt"
    },
    "transcript": "Orar/transcript.json",
    "videos": {
@@ -9673,7 +9898,10 @@
     "sr": "Belot-fara-frontiere/sr.vtt",
     "tr": "Belot-fara-frontiere/tr.vtt",
     "uk": "Belot-fara-frontiere/uk.vtt",
-    "yi": "Belot-fara-frontiere/yi.vtt"
+    "yi": "Belot-fara-frontiere/yi.vtt",
+    "ja": "Belot-fara-frontiere/ja.vtt",
+    "ko": "Belot-fara-frontiere/ko.vtt",
+    "zh": "Belot-fara-frontiere/zh.vtt"
    },
    "transcript": "Belot-fara-frontiere/transcript.json",
    "videos": {
@@ -9796,7 +10024,10 @@
     "sr": "Carti-de-joc-fara-frontiere/sr.vtt",
     "tr": "Carti-de-joc-fara-frontiere/tr.vtt",
     "uk": "Carti-de-joc-fara-frontiere/uk.vtt",
-    "yi": "Carti-de-joc-fara-frontiere/yi.vtt"
+    "yi": "Carti-de-joc-fara-frontiere/yi.vtt",
+    "ja": "Carti-de-joc-fara-frontiere/ja.vtt",
+    "ko": "Carti-de-joc-fara-frontiere/ko.vtt",
+    "zh": "Carti-de-joc-fara-frontiere/zh.vtt"
    },
    "transcript": "Carti-de-joc-fara-frontiere/transcript.json",
    "videos": {
@@ -9919,7 +10150,10 @@
     "sr": "Dame-fara-frontiere/sr.vtt",
     "tr": "Dame-fara-frontiere/tr.vtt",
     "uk": "Dame-fara-frontiere/uk.vtt",
-    "yi": "Dame-fara-frontiere/yi.vtt"
+    "yi": "Dame-fara-frontiere/yi.vtt",
+    "ja": "Dame-fara-frontiere/ja.vtt",
+    "ko": "Dame-fara-frontiere/ko.vtt",
+    "zh": "Dame-fara-frontiere/zh.vtt"
    },
    "transcript": "Dame-fara-frontiere/transcript.json",
    "videos": {
@@ -10050,7 +10284,10 @@
     "sr": "Domino-fara-frontiere/sr.vtt",
     "tr": "Domino-fara-frontiere/tr.vtt",
     "uk": "Domino-fara-frontiere/uk.vtt",
-    "yi": "Domino-fara-frontiere/yi.vtt"
+    "yi": "Domino-fara-frontiere/yi.vtt",
+    "ja": "Domino-fara-frontiere/ja.vtt",
+    "ko": "Domino-fara-frontiere/ko.vtt",
+    "zh": "Domino-fara-frontiere/zh.vtt"
    },
    "transcript": "Domino-fara-frontiere/transcript.json",
    "videos": {
@@ -10181,7 +10418,10 @@
     "sr": "Go-fara-frontiere/sr.vtt",
     "tr": "Go-fara-frontiere/tr.vtt",
     "uk": "Go-fara-frontiere/uk.vtt",
-    "yi": "Go-fara-frontiere/yi.vtt"
+    "yi": "Go-fara-frontiere/yi.vtt",
+    "ja": "Go-fara-frontiere/ja.vtt",
+    "ko": "Go-fara-frontiere/ko.vtt",
+    "zh": "Go-fara-frontiere/zh.vtt"
    },
    "transcript": "Go-fara-frontiere/transcript.json",
    "videos": {
@@ -10312,7 +10552,10 @@
     "sr": "Mahjong-fara-frontiere/sr.vtt",
     "tr": "Mahjong-fara-frontiere/tr.vtt",
     "uk": "Mahjong-fara-frontiere/uk.vtt",
-    "yi": "Mahjong-fara-frontiere/yi.vtt"
+    "yi": "Mahjong-fara-frontiere/yi.vtt",
+    "ja": "Mahjong-fara-frontiere/ja.vtt",
+    "ko": "Mahjong-fara-frontiere/ko.vtt",
+    "zh": "Mahjong-fara-frontiere/zh.vtt"
    },
    "transcript": "Mahjong-fara-frontiere/transcript.json",
    "videos": {
@@ -10451,7 +10694,10 @@
     "sr": "Profund/sr.vtt",
     "tr": "Profund/tr.vtt",
     "uk": "Profund/uk.vtt",
-    "yi": "Profund/yi.vtt"
+    "yi": "Profund/yi.vtt",
+    "ja": "Profund/ja.vtt",
+    "ko": "Profund/ko.vtt",
+    "zh": "Profund/zh.vtt"
    },
    "transcript": "Profund/transcript.json",
    "videos": {
@@ -10574,7 +10820,10 @@
     "sr": "Remi-fara-frontiere/sr.vtt",
     "tr": "Remi-fara-frontiere/tr.vtt",
     "uk": "Remi-fara-frontiere/uk.vtt",
-    "yi": "Remi-fara-frontiere/yi.vtt"
+    "yi": "Remi-fara-frontiere/yi.vtt",
+    "ja": "Remi-fara-frontiere/ja.vtt",
+    "ko": "Remi-fara-frontiere/ko.vtt",
+    "zh": "Remi-fara-frontiere/zh.vtt"
    },
    "transcript": "Remi-fara-frontiere/transcript.json",
    "videos": {
@@ -10697,7 +10946,10 @@
     "sr": "Sah-fara-frontiere/sr.vtt",
     "tr": "Sah-fara-frontiere/tr.vtt",
     "uk": "Sah-fara-frontiere/uk.vtt",
-    "yi": "Sah-fara-frontiere/yi.vtt"
+    "yi": "Sah-fara-frontiere/yi.vtt",
+    "ja": "Sah-fara-frontiere/ja.vtt",
+    "ko": "Sah-fara-frontiere/ko.vtt",
+    "zh": "Sah-fara-frontiere/zh.vtt"
    },
    "transcript": "Sah-fara-frontiere/transcript.json",
    "videos": {
@@ -10828,7 +11080,10 @@
     "sr": "Scopone-fara-frontiere/sr.vtt",
     "tr": "Scopone-fara-frontiere/tr.vtt",
     "uk": "Scopone-fara-frontiere/uk.vtt",
-    "yi": "Scopone-fara-frontiere/yi.vtt"
+    "yi": "Scopone-fara-frontiere/yi.vtt",
+    "ja": "Scopone-fara-frontiere/ja.vtt",
+    "ko": "Scopone-fara-frontiere/ko.vtt",
+    "zh": "Scopone-fara-frontiere/zh.vtt"
    },
    "transcript": "Scopone-fara-frontiere/transcript.json",
    "videos": {
@@ -10951,7 +11206,10 @@
     "sr": "Solitaire-fara-frontiere/sr.vtt",
     "tr": "Solitaire-fara-frontiere/tr.vtt",
     "uk": "Solitaire-fara-frontiere/uk.vtt",
-    "yi": "Solitaire-fara-frontiere/yi.vtt"
+    "yi": "Solitaire-fara-frontiere/yi.vtt",
+    "ja": "Solitaire-fara-frontiere/ja.vtt",
+    "ko": "Solitaire-fara-frontiere/ko.vtt",
+    "zh": "Solitaire-fara-frontiere/zh.vtt"
    },
    "transcript": "Solitaire-fara-frontiere/transcript.json",
    "videos": {
@@ -11074,7 +11332,10 @@
     "sr": "Sudoku-fara-frontiere/sr.vtt",
     "tr": "Sudoku-fara-frontiere/tr.vtt",
     "uk": "Sudoku-fara-frontiere/uk.vtt",
-    "yi": "Sudoku-fara-frontiere/yi.vtt"
+    "yi": "Sudoku-fara-frontiere/yi.vtt",
+    "ja": "Sudoku-fara-frontiere/ja.vtt",
+    "ko": "Sudoku-fara-frontiere/ko.vtt",
+    "zh": "Sudoku-fara-frontiere/zh.vtt"
    },
    "transcript": "Sudoku-fara-frontiere/transcript.json",
    "videos": {
@@ -11197,7 +11458,10 @@
     "sr": "Table-fara-frontiere/sr.vtt",
     "tr": "Table-fara-frontiere/tr.vtt",
     "uk": "Table-fara-frontiere/uk.vtt",
-    "yi": "Table-fara-frontiere/yi.vtt"
+    "yi": "Table-fara-frontiere/yi.vtt",
+    "ja": "Table-fara-frontiere/ja.vtt",
+    "ko": "Table-fara-frontiere/ko.vtt",
+    "zh": "Table-fara-frontiere/zh.vtt"
    },
    "transcript": "Table-fara-frontiere/transcript.json",
    "videos": {
@@ -11320,7 +11584,10 @@
     "sr": "Zaruri-fara-frontiere/sr.vtt",
     "tr": "Zaruri-fara-frontiere/tr.vtt",
     "uk": "Zaruri-fara-frontiere/uk.vtt",
-    "yi": "Zaruri-fara-frontiere/yi.vtt"
+    "yi": "Zaruri-fara-frontiere/yi.vtt",
+    "ja": "Zaruri-fara-frontiere/ja.vtt",
+    "ko": "Zaruri-fara-frontiere/ko.vtt",
+    "zh": "Zaruri-fara-frontiere/zh.vtt"
    },
    "transcript": "Zaruri-fara-frontiere/transcript.json",
    "videos": {
@@ -11443,7 +11710,10 @@
     "sr": "AI-Liber/sr.vtt",
     "tr": "AI-Liber/tr.vtt",
     "uk": "AI-Liber/uk.vtt",
-    "yi": "AI-Liber/yi.vtt"
+    "yi": "AI-Liber/yi.vtt",
+    "ja": "AI-Liber/ja.vtt",
+    "ko": "AI-Liber/ko.vtt",
+    "zh": "AI-Liber/zh.vtt"
    },
    "transcript": "AI-Liber/transcript.json",
    "videos": {
@@ -11566,7 +11836,10 @@
     "sr": "ARENA/sr.vtt",
     "tr": "ARENA/tr.vtt",
     "uk": "ARENA/uk.vtt",
-    "yi": "ARENA/yi.vtt"
+    "yi": "ARENA/yi.vtt",
+    "ja": "ARENA/ja.vtt",
+    "ko": "ARENA/ko.vtt",
+    "zh": "ARENA/zh.vtt"
    },
    "transcript": "ARENA/transcript.json",
    "videos": {
@@ -11689,7 +11962,10 @@
     "sr": "LocalMind/sr.vtt",
     "tr": "LocalMind/tr.vtt",
     "uk": "LocalMind/uk.vtt",
-    "yi": "LocalMind/yi.vtt"
+    "yi": "LocalMind/yi.vtt",
+    "ja": "LocalMind/ja.vtt",
+    "ko": "LocalMind/ko.vtt",
+    "zh": "LocalMind/zh.vtt"
    },
    "transcript": "LocalMind/transcript.json",
    "videos": {
@@ -11812,7 +12088,10 @@
     "sr": "Nexus-fara-frontiere/sr.vtt",
     "tr": "Nexus-fara-frontiere/tr.vtt",
     "uk": "Nexus-fara-frontiere/uk.vtt",
-    "yi": "Nexus-fara-frontiere/yi.vtt"
+    "yi": "Nexus-fara-frontiere/yi.vtt",
+    "ja": "Nexus-fara-frontiere/ja.vtt",
+    "ko": "Nexus-fara-frontiere/ko.vtt",
+    "zh": "Nexus-fara-frontiere/zh.vtt"
    },
    "transcript": "Nexus-fara-frontiere/transcript.json",
    "videos": {
@@ -11935,7 +12214,10 @@
     "sr": "PromptVault/sr.vtt",
     "tr": "PromptVault/tr.vtt",
     "uk": "PromptVault/uk.vtt",
-    "yi": "PromptVault/yi.vtt"
+    "yi": "PromptVault/yi.vtt",
+    "ja": "PromptVault/ja.vtt",
+    "ko": "PromptVault/ko.vtt",
+    "zh": "PromptVault/zh.vtt"
    },
    "transcript": "PromptVault/transcript.json",
    "videos": {
@@ -12058,7 +12340,10 @@
     "sr": "VoiceAtelier/sr.vtt",
     "tr": "VoiceAtelier/tr.vtt",
     "uk": "VoiceAtelier/uk.vtt",
-    "yi": "VoiceAtelier/yi.vtt"
+    "yi": "VoiceAtelier/yi.vtt",
+    "ja": "VoiceAtelier/ja.vtt",
+    "ko": "VoiceAtelier/ko.vtt",
+    "zh": "VoiceAtelier/zh.vtt"
    },
    "transcript": "VoiceAtelier/transcript.json",
    "videos": {
@@ -12181,7 +12466,10 @@
     "sr": "API-fara-frontiere/sr.vtt",
     "tr": "API-fara-frontiere/tr.vtt",
     "uk": "API-fara-frontiere/uk.vtt",
-    "yi": "API-fara-frontiere/yi.vtt"
+    "yi": "API-fara-frontiere/yi.vtt",
+    "ja": "API-fara-frontiere/ja.vtt",
+    "ko": "API-fara-frontiere/ko.vtt",
+    "zh": "API-fara-frontiere/zh.vtt"
    },
    "transcript": "API-fara-frontiere/transcript.json",
    "videos": {
@@ -12304,7 +12592,10 @@
     "sr": "Constelar/sr.vtt",
     "tr": "Constelar/tr.vtt",
     "uk": "Constelar/uk.vtt",
-    "yi": "Constelar/yi.vtt"
+    "yi": "Constelar/yi.vtt",
+    "ja": "Constelar/ja.vtt",
+    "ko": "Constelar/ko.vtt",
+    "zh": "Constelar/zh.vtt"
    },
    "transcript": "Constelar/transcript.json",
    "videos": {
@@ -12427,7 +12718,10 @@
     "sr": "OAZA/sr.vtt",
     "tr": "OAZA/tr.vtt",
     "uk": "OAZA/uk.vtt",
-    "yi": "OAZA/yi.vtt"
+    "yi": "OAZA/yi.vtt",
+    "ja": "OAZA/ja.vtt",
+    "ko": "OAZA/ko.vtt",
+    "zh": "OAZA/zh.vtt"
    },
    "transcript": "OAZA/transcript.json",
    "videos": {
@@ -12550,7 +12844,10 @@
     "sr": "Origami/sr.vtt",
     "tr": "Origami/tr.vtt",
     "uk": "Origami/uk.vtt",
-    "yi": "Origami/yi.vtt"
+    "yi": "Origami/yi.vtt",
+    "ja": "Origami/ja.vtt",
+    "ko": "Origami/ko.vtt",
+    "zh": "Origami/zh.vtt"
    },
    "transcript": "Origami/transcript.json",
    "videos": {
@@ -12673,7 +12970,10 @@
     "sr": "Trusa-fara-frontiere/sr.vtt",
     "tr": "Trusa-fara-frontiere/tr.vtt",
     "uk": "Trusa-fara-frontiere/uk.vtt",
-    "yi": "Trusa-fara-frontiere/yi.vtt"
+    "yi": "Trusa-fara-frontiere/yi.vtt",
+    "ja": "Trusa-fara-frontiere/ja.vtt",
+    "ko": "Trusa-fara-frontiere/ko.vtt",
+    "zh": "Trusa-fara-frontiere/zh.vtt"
    },
    "transcript": "Trusa-fara-frontiere/transcript.json",
    "videos": {
@@ -12804,7 +13104,10 @@
     "sr": "VNTV/sr.vtt",
     "tr": "VNTV/tr.vtt",
     "uk": "VNTV/uk.vtt",
-    "yi": "VNTV/yi.vtt"
+    "yi": "VNTV/yi.vtt",
+    "ja": "VNTV/ja.vtt",
+    "ko": "VNTV/ko.vtt",
+    "zh": "VNTV/zh.vtt"
    },
    "transcript": "VNTV/transcript.json",
    "videos": {
@@ -12943,7 +13246,10 @@
     "sr": "ACORDAJ/sr.vtt",
     "tr": "ACORDAJ/tr.vtt",
     "uk": "ACORDAJ/uk.vtt",
-    "yi": "ACORDAJ/yi.vtt"
+    "yi": "ACORDAJ/yi.vtt",
+    "ja": "ACORDAJ/ja.vtt",
+    "ko": "ACORDAJ/ko.vtt",
+    "zh": "ACORDAJ/zh.vtt"
    },
    "transcript": "ACORDAJ/transcript.json",
    "videos": {
@@ -13066,7 +13372,10 @@
     "sr": "Afrodisiace-fara-frontiere/sr.vtt",
     "tr": "Afrodisiace-fara-frontiere/tr.vtt",
     "uk": "Afrodisiace-fara-frontiere/uk.vtt",
-    "yi": "Afrodisiace-fara-frontiere/yi.vtt"
+    "yi": "Afrodisiace-fara-frontiere/yi.vtt",
+    "ja": "Afrodisiace-fara-frontiere/ja.vtt",
+    "ko": "Afrodisiace-fara-frontiere/ko.vtt",
+    "zh": "Afrodisiace-fara-frontiere/zh.vtt"
    },
    "transcript": "Afrodisiace-fara-frontiere/transcript.json",
    "videos": {
@@ -13205,7 +13514,10 @@
     "sr": "Aurora/sr.vtt",
     "tr": "Aurora/tr.vtt",
     "uk": "Aurora/uk.vtt",
-    "yi": "Aurora/yi.vtt"
+    "yi": "Aurora/yi.vtt",
+    "ja": "Aurora/ja.vtt",
+    "ko": "Aurora/ko.vtt",
+    "zh": "Aurora/zh.vtt"
    },
    "transcript": "Aurora/transcript.json",
    "videos": {
@@ -13328,7 +13640,10 @@
     "sr": "Bioenergoterapie/sr.vtt",
     "tr": "Bioenergoterapie/tr.vtt",
     "uk": "Bioenergoterapie/uk.vtt",
-    "yi": "Bioenergoterapie/yi.vtt"
+    "yi": "Bioenergoterapie/yi.vtt",
+    "ja": "Bioenergoterapie/ja.vtt",
+    "ko": "Bioenergoterapie/ko.vtt",
+    "zh": "Bioenergoterapie/zh.vtt"
    },
    "transcript": "Bioenergoterapie/transcript.json",
    "videos": {
@@ -13459,7 +13774,10 @@
     "sr": "CHIROMANTIA/sr.vtt",
     "tr": "CHIROMANTIA/tr.vtt",
     "uk": "CHIROMANTIA/uk.vtt",
-    "yi": "CHIROMANTIA/yi.vtt"
+    "yi": "CHIROMANTIA/yi.vtt",
+    "ja": "CHIROMANTIA/ja.vtt",
+    "ko": "CHIROMANTIA/ko.vtt",
+    "zh": "CHIROMANTIA/zh.vtt"
    },
    "transcript": "CHIROMANTIA/transcript.json",
    "videos": {
@@ -13582,7 +13900,10 @@
     "sr": "ECLIPSA/sr.vtt",
     "tr": "ECLIPSA/tr.vtt",
     "uk": "ECLIPSA/uk.vtt",
-    "yi": "ECLIPSA/yi.vtt"
+    "yi": "ECLIPSA/yi.vtt",
+    "ja": "ECLIPSA/ja.vtt",
+    "ko": "ECLIPSA/ko.vtt",
+    "zh": "ECLIPSA/zh.vtt"
    },
    "transcript": "ECLIPSA/transcript.json",
    "videos": {
@@ -13721,7 +14042,10 @@
     "sr": "HoroScop/sr.vtt",
     "tr": "HoroScop/tr.vtt",
     "uk": "HoroScop/uk.vtt",
-    "yi": "HoroScop/yi.vtt"
+    "yi": "HoroScop/yi.vtt",
+    "ja": "HoroScop/ja.vtt",
+    "ko": "HoroScop/ko.vtt",
+    "zh": "HoroScop/zh.vtt"
    },
    "transcript": "HoroScop/transcript.json",
    "videos": {
@@ -13844,7 +14168,10 @@
     "sr": "Inforenergetica/sr.vtt",
     "tr": "Inforenergetica/tr.vtt",
     "uk": "Inforenergetica/uk.vtt",
-    "yi": "Inforenergetica/yi.vtt"
+    "yi": "Inforenergetica/yi.vtt",
+    "ja": "Inforenergetica/ja.vtt",
+    "ko": "Inforenergetica/ko.vtt",
+    "zh": "Inforenergetica/zh.vtt"
    },
    "transcript": "Inforenergetica/transcript.json",
    "videos": {
@@ -13983,7 +14310,10 @@
     "sr": "NOMIA/sr.vtt",
     "tr": "NOMIA/tr.vtt",
     "uk": "NOMIA/uk.vtt",
-    "yi": "NOMIA/yi.vtt"
+    "yi": "NOMIA/yi.vtt",
+    "ja": "NOMIA/ja.vtt",
+    "ko": "NOMIA/ko.vtt",
+    "zh": "NOMIA/zh.vtt"
    },
    "transcript": "NOMIA/transcript.json",
    "videos": {
@@ -14122,7 +14452,10 @@
     "sr": "NumeroLogIA/sr.vtt",
     "tr": "NumeroLogIA/tr.vtt",
     "uk": "NumeroLogIA/uk.vtt",
-    "yi": "NumeroLogIA/yi.vtt"
+    "yi": "NumeroLogIA/yi.vtt",
+    "ja": "NumeroLogIA/ja.vtt",
+    "ko": "NumeroLogIA/ko.vtt",
+    "zh": "NumeroLogIA/zh.vtt"
    },
    "transcript": "NumeroLogIA/transcript.json",
    "videos": {
@@ -14245,7 +14578,10 @@
     "sr": "Numerologie/sr.vtt",
     "tr": "Numerologie/tr.vtt",
     "uk": "Numerologie/uk.vtt",
-    "yi": "Numerologie/yi.vtt"
+    "yi": "Numerologie/yi.vtt",
+    "ja": "Numerologie/ja.vtt",
+    "ko": "Numerologie/ko.vtt",
+    "zh": "Numerologie/zh.vtt"
    },
    "transcript": "Numerologie/transcript.json",
    "videos": {
@@ -14376,7 +14712,10 @@
     "sr": "PUNCTUM/sr.vtt",
     "tr": "PUNCTUM/tr.vtt",
     "uk": "PUNCTUM/uk.vtt",
-    "yi": "PUNCTUM/yi.vtt"
+    "yi": "PUNCTUM/yi.vtt",
+    "ja": "PUNCTUM/ja.vtt",
+    "ko": "PUNCTUM/ko.vtt",
+    "zh": "PUNCTUM/zh.vtt"
    },
    "transcript": "PUNCTUM/transcript.json",
    "videos": {
@@ -14499,7 +14838,10 @@
     "sr": "Radiestezie/sr.vtt",
     "tr": "Radiestezie/tr.vtt",
     "uk": "Radiestezie/uk.vtt",
-    "yi": "Radiestezie/yi.vtt"
+    "yi": "Radiestezie/yi.vtt",
+    "ja": "Radiestezie/ja.vtt",
+    "ko": "Radiestezie/ko.vtt",
+    "zh": "Radiestezie/zh.vtt"
    },
    "transcript": "Radiestezie/transcript.json",
    "videos": {
@@ -14622,7 +14964,10 @@
     "sr": "Reiki/sr.vtt",
     "tr": "Reiki/tr.vtt",
     "uk": "Reiki/uk.vtt",
-    "yi": "Reiki/yi.vtt"
+    "yi": "Reiki/yi.vtt",
+    "ja": "Reiki/ja.vtt",
+    "ko": "Reiki/ko.vtt",
+    "zh": "Reiki/zh.vtt"
    },
    "transcript": "Reiki/transcript.json",
    "videos": {
@@ -14745,7 +15090,10 @@
     "sr": "Tarot/sr.vtt",
     "tr": "Tarot/tr.vtt",
     "uk": "Tarot/uk.vtt",
-    "yi": "Tarot/yi.vtt"
+    "yi": "Tarot/yi.vtt",
+    "ja": "Tarot/ja.vtt",
+    "ko": "Tarot/ko.vtt",
+    "zh": "Tarot/zh.vtt"
    },
    "transcript": "Tarot/transcript.json",
    "videos": {
@@ -14884,7 +15232,10 @@
     "sr": "ValeaPlopului1972/sr.vtt",
     "tr": "ValeaPlopului1972/tr.vtt",
     "uk": "ValeaPlopului1972/uk.vtt",
-    "yi": "ValeaPlopului1972/yi.vtt"
+    "yi": "ValeaPlopului1972/yi.vtt",
+    "ja": "ValeaPlopului1972/ja.vtt",
+    "ko": "ValeaPlopului1972/ko.vtt",
+    "zh": "ValeaPlopului1972/zh.vtt"
    },
    "transcript": "ValeaPlopului1972/transcript.json",
    "videos": {
@@ -15015,7 +15366,10 @@
     "sr": "Fenarium/sr.vtt",
     "tr": "Fenarium/tr.vtt",
     "uk": "Fenarium/uk.vtt",
-    "yi": "Fenarium/yi.vtt"
+    "yi": "Fenarium/yi.vtt",
+    "ja": "Fenarium/ja.vtt",
+    "ko": "Fenarium/ko.vtt",
+    "zh": "Fenarium/zh.vtt"
    },
    "transcript": "Fenarium/transcript.json",
    "videos": {
@@ -15146,7 +15500,10 @@
     "sr": "OSATURA/sr.vtt",
     "tr": "OSATURA/tr.vtt",
     "uk": "OSATURA/uk.vtt",
-    "yi": "OSATURA/yi.vtt"
+    "yi": "OSATURA/yi.vtt",
+    "ja": "OSATURA/ja.vtt",
+    "ko": "OSATURA/ko.vtt",
+    "zh": "OSATURA/zh.vtt"
    },
    "transcript": "OSATURA/transcript.json",
    "videos": {
@@ -15277,7 +15634,10 @@
     "sr": "VERIGA/sr.vtt",
     "tr": "VERIGA/tr.vtt",
     "uk": "VERIGA/uk.vtt",
-    "yi": "VERIGA/yi.vtt"
+    "yi": "VERIGA/yi.vtt",
+    "ja": "VERIGA/ja.vtt",
+    "ko": "VERIGA/ko.vtt",
+    "zh": "VERIGA/zh.vtt"
    },
    "transcript": "VERIGA/transcript.json",
    "videos": {
@@ -15408,7 +15768,10 @@
     "sr": "TEZAUR/sr.vtt",
     "tr": "TEZAUR/tr.vtt",
     "uk": "TEZAUR/uk.vtt",
-    "yi": "TEZAUR/yi.vtt"
+    "yi": "TEZAUR/yi.vtt",
+    "ja": "TEZAUR/ja.vtt",
+    "ko": "TEZAUR/ko.vtt",
+    "zh": "TEZAUR/zh.vtt"
    },
    "transcript": "TEZAUR/transcript.json",
    "videos": {}
@@ -15496,7 +15859,10 @@
     "sr": "LegatorOCR/sr.vtt",
     "tr": "LegatorOCR/tr.vtt",
     "uk": "LegatorOCR/uk.vtt",
-    "yi": "LegatorOCR/yi.vtt"
+    "yi": "LegatorOCR/yi.vtt",
+    "ja": "LegatorOCR/ja.vtt",
+    "ko": "LegatorOCR/ko.vtt",
+    "zh": "LegatorOCR/zh.vtt"
    },
    "transcript": "LegatorOCR/transcript.json",
    "videos": {
@@ -15627,7 +15993,10 @@
     "sr": "Cronosala/sr.vtt",
     "tr": "Cronosala/tr.vtt",
     "uk": "Cronosala/uk.vtt",
-    "yi": "Cronosala/yi.vtt"
+    "yi": "Cronosala/yi.vtt",
+    "ja": "Cronosala/ja.vtt",
+    "ko": "Cronosala/ko.vtt",
+    "zh": "Cronosala/zh.vtt"
    },
    "transcript": "Cronosala/transcript.json",
    "videos": {
@@ -15758,7 +16127,10 @@
     "sr": "REZONANTA/sr.vtt",
     "tr": "REZONANTA/tr.vtt",
     "uk": "REZONANTA/uk.vtt",
-    "yi": "REZONANTA/yi.vtt"
+    "yi": "REZONANTA/yi.vtt",
+    "ja": "REZONANTA/ja.vtt",
+    "ko": "REZONANTA/ko.vtt",
+    "zh": "REZONANTA/zh.vtt"
    },
    "transcript": "REZONANTA/transcript.json",
    "videos": {
@@ -15889,7 +16261,10 @@
     "sr": "FARFURIA/sr.vtt",
     "tr": "FARFURIA/tr.vtt",
     "uk": "FARFURIA/uk.vtt",
-    "yi": "FARFURIA/yi.vtt"
+    "yi": "FARFURIA/yi.vtt",
+    "ja": "FARFURIA/ja.vtt",
+    "ko": "FARFURIA/ko.vtt",
+    "zh": "FARFURIA/zh.vtt"
    },
    "transcript": "FARFURIA/transcript.json",
    "videos": {
@@ -16020,7 +16395,10 @@
     "sr": "VITALIS/sr.vtt",
     "tr": "VITALIS/tr.vtt",
     "uk": "VITALIS/uk.vtt",
-    "yi": "VITALIS/yi.vtt"
+    "yi": "VITALIS/yi.vtt",
+    "ja": "VITALIS/ja.vtt",
+    "ko": "VITALIS/ko.vtt",
+    "zh": "VITALIS/zh.vtt"
    },
    "transcript": "VITALIS/transcript.json",
    "videos": {
@@ -16151,7 +16529,10 @@
     "sr": "DECUPAJ/sr.vtt",
     "tr": "DECUPAJ/tr.vtt",
     "uk": "DECUPAJ/uk.vtt",
-    "yi": "DECUPAJ/yi.vtt"
+    "yi": "DECUPAJ/yi.vtt",
+    "ja": "DECUPAJ/ja.vtt",
+    "ko": "DECUPAJ/ko.vtt",
+    "zh": "DECUPAJ/zh.vtt"
    },
    "transcript": "DECUPAJ/transcript.json",
    "videos": {
@@ -16282,7 +16663,10 @@
     "sr": "LECTOR/sr.vtt",
     "tr": "LECTOR/tr.vtt",
     "uk": "LECTOR/uk.vtt",
-    "yi": "LECTOR/yi.vtt"
+    "yi": "LECTOR/yi.vtt",
+    "ja": "LECTOR/ja.vtt",
+    "ko": "LECTOR/ko.vtt",
+    "zh": "LECTOR/zh.vtt"
    },
    "transcript": "LECTOR/transcript.json",
    "videos": {
@@ -16413,7 +16797,10 @@
     "sr": "ScutSonor/sr.vtt",
     "tr": "ScutSonor/tr.vtt",
     "uk": "ScutSonor/uk.vtt",
-    "yi": "ScutSonor/yi.vtt"
+    "yi": "ScutSonor/yi.vtt",
+    "ja": "ScutSonor/ja.vtt",
+    "ko": "ScutSonor/ko.vtt",
+    "zh": "ScutSonor/zh.vtt"
    },
    "transcript": "ScutSonor/transcript.json",
    "videos": {
@@ -16544,7 +16931,10 @@
     "sr": "MIRAJ/sr.vtt",
     "tr": "MIRAJ/tr.vtt",
     "uk": "MIRAJ/uk.vtt",
-    "yi": "MIRAJ/yi.vtt"
+    "yi": "MIRAJ/yi.vtt",
+    "ja": "MIRAJ/ja.vtt",
+    "ko": "MIRAJ/ko.vtt",
+    "zh": "MIRAJ/zh.vtt"
    },
    "transcript": "MIRAJ/transcript.json",
    "videos": {
@@ -16675,7 +17065,10 @@
     "sr": "ANTROPOS/sr.vtt",
     "tr": "ANTROPOS/tr.vtt",
     "uk": "ANTROPOS/uk.vtt",
-    "yi": "ANTROPOS/yi.vtt"
+    "yi": "ANTROPOS/yi.vtt",
+    "ja": "ANTROPOS/ja.vtt",
+    "ko": "ANTROPOS/ko.vtt",
+    "zh": "ANTROPOS/zh.vtt"
    },
    "transcript": "ANTROPOS/transcript.json",
    "videos": {
@@ -16806,7 +17199,10 @@
     "sr": "Index-fara-frontiere/sr.vtt",
     "tr": "Index-fara-frontiere/tr.vtt",
     "uk": "Index-fara-frontiere/uk.vtt",
-    "yi": "Index-fara-frontiere/yi.vtt"
+    "yi": "Index-fara-frontiere/yi.vtt",
+    "ja": "Index-fara-frontiere/ja.vtt",
+    "ko": "Index-fara-frontiere/ko.vtt",
+    "zh": "Index-fara-frontiere/zh.vtt"
    },
    "transcript": "Index-fara-frontiere/transcript.json",
    "videos": {
@@ -16937,7 +17333,10 @@
     "sr": "DESCANTAR/sr.vtt",
     "tr": "DESCANTAR/tr.vtt",
     "uk": "DESCANTAR/uk.vtt",
-    "yi": "DESCANTAR/yi.vtt"
+    "yi": "DESCANTAR/yi.vtt",
+    "ja": "DESCANTAR/ja.vtt",
+    "ko": "DESCANTAR/ko.vtt",
+    "zh": "DESCANTAR/zh.vtt"
    },
    "transcript": "DESCANTAR/transcript.json",
    "videos": {
@@ -17068,7 +17467,10 @@
     "sr": "PatruZeci/sr.vtt",
     "tr": "PatruZeci/tr.vtt",
     "uk": "PatruZeci/uk.vtt",
-    "yi": "PatruZeci/yi.vtt"
+    "yi": "PatruZeci/yi.vtt",
+    "ja": "PatruZeci/ja.vtt",
+    "ko": "PatruZeci/ko.vtt",
+    "zh": "PatruZeci/zh.vtt"
    },
    "transcript": "PatruZeci/transcript.json",
    "videos": {
@@ -17207,7 +17609,10 @@
     "sr": "atelier-verificare/sr.vtt",
     "tr": "atelier-verificare/tr.vtt",
     "uk": "atelier-verificare/uk.vtt",
-    "yi": "atelier-verificare/yi.vtt"
+    "yi": "atelier-verificare/yi.vtt",
+    "ja": "atelier-verificare/ja.vtt",
+    "ko": "atelier-verificare/ko.vtt",
+    "zh": "atelier-verificare/zh.vtt"
    },
    "transcript": "atelier-verificare/transcript.json",
    "videos": {
@@ -17338,7 +17743,10 @@
     "sr": "balanta/sr.vtt",
     "tr": "balanta/tr.vtt",
     "uk": "balanta/uk.vtt",
-    "yi": "balanta/yi.vtt"
+    "yi": "balanta/yi.vtt",
+    "ja": "balanta/ja.vtt",
+    "ko": "balanta/ko.vtt",
+    "zh": "balanta/zh.vtt"
    },
    "transcript": "balanta/transcript.json",
    "videos": {
@@ -17469,7 +17877,10 @@
     "sr": "calendarium/sr.vtt",
     "tr": "calendarium/tr.vtt",
     "uk": "calendarium/uk.vtt",
-    "yi": "calendarium/yi.vtt"
+    "yi": "calendarium/yi.vtt",
+    "ja": "calendarium/ja.vtt",
+    "ko": "calendarium/ko.vtt",
+    "zh": "calendarium/zh.vtt"
    },
    "transcript": "calendarium/transcript.json",
    "videos": {
@@ -17600,7 +18011,10 @@
     "sr": "glosar/sr.vtt",
     "tr": "glosar/tr.vtt",
     "uk": "glosar/uk.vtt",
-    "yi": "glosar/yi.vtt"
+    "yi": "glosar/yi.vtt",
+    "ja": "glosar/ja.vtt",
+    "ko": "glosar/ko.vtt",
+    "zh": "glosar/zh.vtt"
    },
    "transcript": "glosar/transcript.json",
    "videos": {
@@ -17731,7 +18145,10 @@
     "sr": "graiul/sr.vtt",
     "tr": "graiul/tr.vtt",
     "uk": "graiul/uk.vtt",
-    "yi": "graiul/yi.vtt"
+    "yi": "graiul/yi.vtt",
+    "ja": "graiul/ja.vtt",
+    "ko": "graiul/ko.vtt",
+    "zh": "graiul/zh.vtt"
    },
    "transcript": "graiul/transcript.json",
    "videos": {
@@ -17862,7 +18279,10 @@
     "sr": "indicativ-international/sr.vtt",
     "tr": "indicativ-international/tr.vtt",
     "uk": "indicativ-international/uk.vtt",
-    "yi": "indicativ-international/yi.vtt"
+    "yi": "indicativ-international/yi.vtt",
+    "ja": "indicativ-international/ja.vtt",
+    "ko": "indicativ-international/ko.vtt",
+    "zh": "indicativ-international/zh.vtt"
    },
    "transcript": "indicativ-international/transcript.json",
    "videos": {
@@ -18001,7 +18421,10 @@
     "sr": "proiector-fara-frontiere/sr.vtt",
     "tr": "proiector-fara-frontiere/tr.vtt",
     "uk": "proiector-fara-frontiere/uk.vtt",
-    "yi": "proiector-fara-frontiere/yi.vtt"
+    "yi": "proiector-fara-frontiere/yi.vtt",
+    "ja": "proiector-fara-frontiere/ja.vtt",
+    "ko": "proiector-fara-frontiere/ko.vtt",
+    "zh": "proiector-fara-frontiere/zh.vtt"
    },
    "transcript": "proiector-fara-frontiere/transcript.json",
    "videos": {
@@ -18132,7 +18555,10 @@
     "sr": "regula/sr.vtt",
     "tr": "regula/tr.vtt",
     "uk": "regula/uk.vtt",
-    "yi": "regula/yi.vtt"
+    "yi": "regula/yi.vtt",
+    "ja": "regula/ja.vtt",
+    "ko": "regula/ko.vtt",
+    "zh": "regula/zh.vtt"
    },
    "transcript": "regula/transcript.json",
    "videos": {
@@ -18263,7 +18689,10 @@
     "sr": "vietar-packs/sr.vtt",
     "tr": "vietar-packs/tr.vtt",
     "uk": "vietar-packs/uk.vtt",
-    "yi": "vietar-packs/yi.vtt"
+    "yi": "vietar-packs/yi.vtt",
+    "ja": "vietar-packs/ja.vtt",
+    "ko": "vietar-packs/ko.vtt",
+    "zh": "vietar-packs/zh.vtt"
    },
    "transcript": "vietar-packs/transcript.json",
    "videos": {
@@ -18394,7 +18823,10 @@
     "sr": "ERATA/sr.vtt",
     "tr": "ERATA/tr.vtt",
     "uk": "ERATA/uk.vtt",
-    "yi": "ERATA/yi.vtt"
+    "yi": "ERATA/yi.vtt",
+    "ja": "ERATA/ja.vtt",
+    "ko": "ERATA/ko.vtt",
+    "zh": "ERATA/zh.vtt"
    },
    "transcript": "ERATA/transcript.json",
    "videos": {}
@@ -18482,7 +18914,10 @@
     "sr": "CUANTOR/sr.vtt",
     "tr": "CUANTOR/tr.vtt",
     "uk": "CUANTOR/uk.vtt",
-    "yi": "CUANTOR/yi.vtt"
+    "yi": "CUANTOR/yi.vtt",
+    "ja": "CUANTOR/ja.vtt",
+    "ko": "CUANTOR/ko.vtt",
+    "zh": "CUANTOR/zh.vtt"
    },
    "transcript": "CUANTOR/transcript.json",
    "videos": {}
@@ -18570,7 +19005,10 @@
     "sr": "GERMEN/sr.vtt",
     "tr": "GERMEN/tr.vtt",
     "uk": "GERMEN/uk.vtt",
-    "yi": "GERMEN/yi.vtt"
+    "yi": "GERMEN/yi.vtt",
+    "ja": "GERMEN/ja.vtt",
+    "ko": "GERMEN/ko.vtt",
+    "zh": "GERMEN/zh.vtt"
    },
    "transcript": "GERMEN/transcript.json",
    "videos": {}
@@ -18658,7 +19096,10 @@
     "sr": "PolyTabletop/sr.vtt",
     "tr": "PolyTabletop/tr.vtt",
     "uk": "PolyTabletop/uk.vtt",
-    "yi": "PolyTabletop/yi.vtt"
+    "yi": "PolyTabletop/yi.vtt",
+    "ja": "PolyTabletop/ja.vtt",
+    "ko": "PolyTabletop/ko.vtt",
+    "zh": "PolyTabletop/zh.vtt"
    },
    "transcript": "PolyTabletop/transcript.json",
    "videos": {}
@@ -18746,7 +19187,10 @@
     "sr": "PORUMBEL/sr.vtt",
     "tr": "PORUMBEL/tr.vtt",
     "uk": "PORUMBEL/uk.vtt",
-    "yi": "PORUMBEL/yi.vtt"
+    "yi": "PORUMBEL/yi.vtt",
+    "ja": "PORUMBEL/ja.vtt",
+    "ko": "PORUMBEL/ko.vtt",
+    "zh": "PORUMBEL/zh.vtt"
    },
    "transcript": "PORUMBEL/transcript.json",
    "videos": {}
@@ -18834,7 +19278,10 @@
     "sr": "TurboCursa/sr.vtt",
     "tr": "TurboCursa/tr.vtt",
     "uk": "TurboCursa/uk.vtt",
-    "yi": "TurboCursa/yi.vtt"
+    "yi": "TurboCursa/yi.vtt",
+    "ja": "TurboCursa/ja.vtt",
+    "ko": "TurboCursa/ko.vtt",
+    "zh": "TurboCursa/zh.vtt"
    },
    "transcript": "TurboCursa/transcript.json",
    "videos": {}
@@ -18893,7 +19340,7 @@
    "status": "alpha",
    "video": "CartaColibri/video.mp4",
    "poster": "CartaColibri/poster.jpg",
-   "duration": 69.0,
+   "duration": 69,
    "size": 196656,
    "vtt": {
     "ro": "CartaColibri/ro.vtt",
@@ -18922,7 +19369,10 @@
     "sr": "CartaColibri/sr.vtt",
     "tr": "CartaColibri/tr.vtt",
     "uk": "CartaColibri/uk.vtt",
-    "yi": "CartaColibri/yi.vtt"
+    "yi": "CartaColibri/yi.vtt",
+    "ja": "CartaColibri/ja.vtt",
+    "ko": "CartaColibri/ko.vtt",
+    "zh": "CartaColibri/zh.vtt"
    },
    "transcript": "CartaColibri/transcript.json",
    "videos": {}
@@ -18961,7 +19411,10 @@
     "sr": "reels/recomandate.sr.vtt",
     "tr": "reels/recomandate.tr.vtt",
     "uk": "reels/recomandate.uk.vtt",
-    "yi": "reels/recomandate.yi.vtt"
+    "yi": "reels/recomandate.yi.vtt",
+    "ja": "reels/recomandate.ja.vtt",
+    "ko": "reels/recomandate.ko.vtt",
+    "zh": "reels/recomandate.zh.vtt"
    }
   },
   "verificare": {
@@ -18996,7 +19449,10 @@
     "sr": "reels/verificare.sr.vtt",
     "tr": "reels/verificare.tr.vtt",
     "uk": "reels/verificare.uk.vtt",
-    "yi": "reels/verificare.yi.vtt"
+    "yi": "reels/verificare.yi.vtt",
+    "ja": "reels/verificare.ja.vtt",
+    "ko": "reels/verificare.ko.vtt",
+    "zh": "reels/verificare.zh.vtt"
    }
   },
   "confidentialitate": {
@@ -19031,7 +19487,10 @@
     "sr": "reels/confidentialitate.sr.vtt",
     "tr": "reels/confidentialitate.tr.vtt",
     "uk": "reels/confidentialitate.uk.vtt",
-    "yi": "reels/confidentialitate.yi.vtt"
+    "yi": "reels/confidentialitate.yi.vtt",
+    "ja": "reels/confidentialitate.ja.vtt",
+    "ko": "reels/confidentialitate.ko.vtt",
+    "zh": "reels/confidentialitate.zh.vtt"
    }
   },
   "educatie": {
@@ -19066,7 +19525,10 @@
     "sr": "reels/educatie.sr.vtt",
     "tr": "reels/educatie.tr.vtt",
     "uk": "reels/educatie.uk.vtt",
-    "yi": "reels/educatie.yi.vtt"
+    "yi": "reels/educatie.yi.vtt",
+    "ja": "reels/educatie.ja.vtt",
+    "ko": "reels/educatie.ko.vtt",
+    "zh": "reels/educatie.zh.vtt"
    }
   },
   "literatura": {
@@ -19101,7 +19563,10 @@
     "sr": "reels/literatura.sr.vtt",
     "tr": "reels/literatura.tr.vtt",
     "uk": "reels/literatura.uk.vtt",
-    "yi": "reels/literatura.yi.vtt"
+    "yi": "reels/literatura.yi.vtt",
+    "ja": "reels/literatura.ja.vtt",
+    "ko": "reels/literatura.ko.vtt",
+    "zh": "reels/literatura.zh.vtt"
    }
   },
   "stiinta": {
@@ -19136,7 +19601,10 @@
     "sr": "reels/stiinta.sr.vtt",
     "tr": "reels/stiinta.tr.vtt",
     "uk": "reels/stiinta.uk.vtt",
-    "yi": "reels/stiinta.yi.vtt"
+    "yi": "reels/stiinta.yi.vtt",
+    "ja": "reels/stiinta.ja.vtt",
+    "ko": "reels/stiinta.ko.vtt",
+    "zh": "reels/stiinta.zh.vtt"
    }
   },
   "teren": {
@@ -19171,7 +19639,10 @@
     "sr": "reels/teren.sr.vtt",
     "tr": "reels/teren.tr.vtt",
     "uk": "reels/teren.uk.vtt",
-    "yi": "reels/teren.yi.vtt"
+    "yi": "reels/teren.yi.vtt",
+    "ja": "reels/teren.ja.vtt",
+    "ko": "reels/teren.ko.vtt",
+    "zh": "reels/teren.zh.vtt"
    }
   },
   "sunet": {
@@ -19206,7 +19677,10 @@
     "sr": "reels/sunet.sr.vtt",
     "tr": "reels/sunet.tr.vtt",
     "uk": "reels/sunet.uk.vtt",
-    "yi": "reels/sunet.yi.vtt"
+    "yi": "reels/sunet.yi.vtt",
+    "ja": "reels/sunet.ja.vtt",
+    "ko": "reels/sunet.ko.vtt",
+    "zh": "reels/sunet.zh.vtt"
    }
   },
   "gospodarie": {
@@ -19241,7 +19715,10 @@
     "sr": "reels/gospodarie.sr.vtt",
     "tr": "reels/gospodarie.tr.vtt",
     "uk": "reels/gospodarie.uk.vtt",
-    "yi": "reels/gospodarie.yi.vtt"
+    "yi": "reels/gospodarie.yi.vtt",
+    "ja": "reels/gospodarie.ja.vtt",
+    "ko": "reels/gospodarie.ko.vtt",
+    "zh": "reels/gospodarie.zh.vtt"
    }
   },
   "jocuri": {
@@ -19276,7 +19753,10 @@
     "sr": "reels/jocuri.sr.vtt",
     "tr": "reels/jocuri.tr.vtt",
     "uk": "reels/jocuri.uk.vtt",
-    "yi": "reels/jocuri.yi.vtt"
+    "yi": "reels/jocuri.yi.vtt",
+    "ja": "reels/jocuri.ja.vtt",
+    "ko": "reels/jocuri.ko.vtt",
+    "zh": "reels/jocuri.zh.vtt"
    }
   },
   "ai": {
@@ -19311,7 +19791,10 @@
     "sr": "reels/ai.sr.vtt",
     "tr": "reels/ai.tr.vtt",
     "uk": "reels/ai.uk.vtt",
-    "yi": "reels/ai.yi.vtt"
+    "yi": "reels/ai.yi.vtt",
+    "ja": "reels/ai.ja.vtt",
+    "ko": "reels/ai.ko.vtt",
+    "zh": "reels/ai.zh.vtt"
    }
   },
   "utilitare": {
@@ -19346,7 +19829,10 @@
     "sr": "reels/utilitare.sr.vtt",
     "tr": "reels/utilitare.tr.vtt",
     "uk": "reels/utilitare.uk.vtt",
-    "yi": "reels/utilitare.yi.vtt"
+    "yi": "reels/utilitare.yi.vtt",
+    "ja": "reels/utilitare.ja.vtt",
+    "ko": "reels/utilitare.ko.vtt",
+    "zh": "reels/utilitare.zh.vtt"
    }
   },
   "cultura": {
@@ -19381,7 +19867,10 @@
     "sr": "reels/cultura.sr.vtt",
     "tr": "reels/cultura.tr.vtt",
     "uk": "reels/cultura.uk.vtt",
-    "yi": "reels/cultura.yi.vtt"
+    "yi": "reels/cultura.yi.vtt",
+    "ja": "reels/cultura.ja.vtt",
+    "ko": "reels/cultura.ko.vtt",
+    "zh": "reels/cultura.zh.vtt"
    }
   },
   "rust": {
@@ -19416,7 +19905,10 @@
     "sr": "reels/rust.sr.vtt",
     "tr": "reels/rust.tr.vtt",
     "uk": "reels/rust.uk.vtt",
-    "yi": "reels/rust.yi.vtt"
+    "yi": "reels/rust.yi.vtt",
+    "ja": "reels/rust.ja.vtt",
+    "ko": "reels/rust.ko.vtt",
+    "zh": "reels/rust.zh.vtt"
    }
   }
  },

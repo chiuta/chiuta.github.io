@@ -77,7 +77,7 @@
  },
  "ui": {
   "title": "Programe vendase: demonstrime në terminal",
-  "lead": "Seanca reale terminali mbi të dhëna të vogla demonstruese, me nëntitra në 27 gjuhë dhe zë sintetik opsional. Pa zë si parazgjedhje, pa gjurmim, të pritura këtu.",
+  "lead": "Seanca reale terminali mbi të dhëna të vogla demonstruese, me nëntitra në 30 gjuhë dhe zë sintetik opsional. Pa zë si parazgjedhje, pa gjurmim, të pritura këtu.",
   "play": "Luaj",
   "pause": "Pauzë",
   "restart": "Rifillo",
@@ -90,7 +90,7 @@
   "offline": "Faqe offline",
   "video": "Video MP4",
   "transcript": "Transkript",
-  "tts": "Zëri sintetizohet lokalisht me espeak-ng (GPL-3.0); tingëllon mekanik dhe disponohet në 23 nga 27 gjuhët (të tjerat kanë vetëm nëntitra).",
+  "tts": "Zëri sintetizohet lokalisht me espeak-ng (GPL-3.0); tingëllon mekanik dhe disponohet në 23 nga 30 gjuhët (të tjerat kanë vetëm nëntitra).",
   "note": "Ritmi është montuar që të ndiqet; teksti në ekran është dalja reale e programeve, dhe shtigjet absolute shkurtohen në /home/demo.",
   "back": "Kthehu te demonstrimet",
   "term": "Terminali (regjistrim)",

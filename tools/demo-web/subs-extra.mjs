@@ -28,11 +28,12 @@ function conv(l, vtt) {
 }
 let n = 0;
 for (const it of man.items) {
-  if (langs.every(l => it.vtt[l])) continue; // subtitrări deja complete (ex. demo-urile native, scrise direct în toate limbile)
+  const todo = langs.filter(l => !it.vtt[l]); // doar limbile lipsă (demo-urile native au unele subtitrări scrise direct)
+  if (!todo.length) continue;
   const d = path.join(root, 'demo', it.slug);
   const en = fs.readFileSync(path.join(d, 'en.vtt'), 'utf8');
   const tp = path.join(d, 'transcript.json'); const tj = JSON.parse(fs.readFileSync(tp, 'utf8'));
-  for (const l of langs) {
+  for (const l of todo) {
     fs.writeFileSync(path.join(d, l + '.vtt'), conv(l, en)); n++;
     tj[l] = tj.en.map(s => t(l, s));
     it.vtt[l] = it.slug + '/' + l + '.vtt';
@@ -43,11 +44,11 @@ for (const sec of Object.keys(man.reels)) {
   const r = man.reels[sec];
   const f = path.join(root, 'demo/reels', sec + '.en.vtt'); if (!fs.existsSync(f)) continue;
   const en = fs.readFileSync(f, 'utf8');
-  for (const l of langs) {
+  for (const l of langs.filter(x => !(r.vtt && r.vtt[x]))) {
     fs.writeFileSync(path.join(root, 'demo/reels', sec + '.' + l + '.vtt'), conv(l, en)); n++;
     if (r.vtt) r.vtt[l] = 'reels/' + sec + '.' + l + '.vtt';
   }
 }
 man.langs = [...new Set([...man.langs, ...langs])];
-fs.writeFileSync(path.join(root, 'demo/manifest.json'), JSON.stringify(man));
+fs.writeFileSync(path.join(root, 'demo/manifest.json'), JSON.stringify(man, null, 1) + '\n');
 console.log('subtitrări scrise:', n, 'limbi:', langs.join(','));

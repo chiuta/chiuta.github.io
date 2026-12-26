@@ -48,6 +48,7 @@ jobs:
           node tests/anthropic-audit.test.mjs
           node tools/anthropic-audit.mjs
           node tools/build-discover.mjs --check
+          node tools/tv/build.mjs --check
           node tools/cname-inventory.mjs --check --root tests/fixtures/apps
           node fff-kit/build.mjs fixcsp index.html | tee /tmp/fixcsp.txt
           grep -q "neschimbat" /tmp/fixcsp.txt

@@ -77,7 +77,7 @@
  },
  "ui": {
   "title": "Nativní programy: ukázky z terminálu",
-  "lead": "Skutečné relace terminálu na malých ukázkových datech, s titulky ve 27 jazycích a volitelným syntetickým hlasem. Ve výchozím stavu němé, bez sledování, hostováno zde.",
+  "lead": "Skutečné relace terminálu na malých ukázkových datech, s titulky ve 30 jazycích a volitelným syntetickým hlasem. Ve výchozím stavu němé, bez sledování, hostováno zde.",
   "play": "Přehrát",
   "pause": "Pozastavit",
   "restart": "Znovu",
@@ -90,7 +90,7 @@
   "offline": "Offline stránka",
   "video": "Video MP4",
   "transcript": "Přepis",
-  "tts": "Hlas se syntetizuje lokálně pomocí espeak-ng (GPL-3.0); zní mechanicky a je dostupný ve 23 z 27 jazyků (ostatní mají jen titulky).",
+  "tts": "Hlas se syntetizuje lokálně pomocí espeak-ng (GPL-3.0); zní mechanicky a je dostupný ve 23 z 30 jazyků (ostatní mají jen titulky).",
   "note": "Tempo je upraveno, aby šlo sledovat; text na obrazovce je skutečný výstup programů a absolutní cesty jsou zkráceny na /home/demo.",
   "back": "Zpět na ukázky",
   "term": "Terminál (záznam)",

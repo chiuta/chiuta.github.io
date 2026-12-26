@@ -2284,7 +2284,7 @@
   ]
  },
  "health": {
-  "date": "2026-12-19",
+  "date": "2026-12-23",
   "apps": 173,
   "relations": {
    "withRelation": 147,
@@ -2348,12 +2348,12 @@
    ]
   },
   "age": {
-   "ref": "2026-12-19",
-   "fresh7": 97,
-   "fresh30": 172,
-   "stale30": 1,
+   "ref": "2026-12-23",
+   "fresh7": 13,
+   "fresh30": 148,
+   "stale30": 25,
    "stale90": 0,
-   "oldest": "OSATURA (39)"
+   "oldest": "OSATURA (43)"
   },
   "sources": {
    "total": 30,

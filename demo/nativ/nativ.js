@@ -4,8 +4,8 @@
 (function () {
   'use strict';
   var D = window.NATIV; if (!D) return;
-  var LANGS = {ro: 'Română', en: 'English', fr: 'Français', it: 'Italiano', es: 'Español', pt: 'Português', de: 'Deutsch', hu: 'Magyar', ru: 'Русский', uk: 'Українська', pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hr: 'Hrvatski', tr: 'Türkçe', bg: 'Български', mk: 'Македонски', sq: 'Shqip', sr: 'Српски', el: 'Ελληνικά', hy: 'Հայերեն', yi: 'ייִדיש', rue: 'Русиньскый', rmy: 'Romani', crh: 'Qırımtatarca', eo: 'Esperanto', la: 'Latina'};
-  var ORDER = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'de', 'hu', 'ru', 'uk', 'pl', 'cs', 'sk', 'hr', 'tr', 'bg', 'mk', 'sq', 'sr', 'el', 'hy', 'yi', 'rue', 'rmy', 'crh', 'eo', 'la'];
+  var LANGS = {ro: 'Română', en: 'English', fr: 'Français', it: 'Italiano', es: 'Español', pt: 'Português', de: 'Deutsch', hu: 'Magyar', ru: 'Русский', uk: 'Українська', pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hr: 'Hrvatski', tr: 'Türkçe', bg: 'Български', mk: 'Македонски', sq: 'Shqip', sr: 'Српски', el: 'Ελληνικά', hy: 'Հայերեն', yi: 'ייִדיש', rue: 'Русиньскый', rmy: 'Romani', crh: 'Qırımtatarca', eo: 'Esperanto', la: 'Latina', ja: '日本語', ko: '한국어', zh: '简体中文'};
+  var ORDER = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'de', 'hu', 'ru', 'uk', 'pl', 'cs', 'sk', 'hr', 'tr', 'bg', 'mk', 'sq', 'sr', 'el', 'hy', 'yi', 'rue', 'rmy', 'crh', 'eo', 'la', 'ja', 'ko', 'zh'];
   var COLS = D.cols, ROWS = D.rows;
   var FG = {30: '0', 31: '1', 32: '2', 33: '3', 34: '4', 35: '5', 36: '6', 37: '7', 90: '8', 97: '9'};
 

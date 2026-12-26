@@ -77,7 +77,7 @@
  },
  "ui": {
   "title": "Nativone programi: terminalo demonstracie",
-  "lead": "Čače terminalone sesie pe cine demo datura, e podnaslovenca ande 27 čhiba thaj opcionalo sintetikano glaso. Bi zvuko pe default, bi lingipe, thode adaj.",
+  "lead": "Čače terminalone sesie pe cine demo datura, e podnaslovenca ande 30 čhiba thaj opcionalo sintetikano glaso. Bi zvuko pe default, bi lingipe, thode adaj.",
   "play": "Khel",
   "pause": "Pauza",
   "restart": "Pale",
@@ -90,7 +90,7 @@
   "offline": "Offline pagina",
   "video": "Video MP4",
   "transcript": "Transkripto",
-  "tts": "O glaso si kerdo lokalo e espeak-ng (GPL-3.0); bolel mehanikano thaj si ande 23 katar e 27 čhiba (e aver si le numa podnaslovi).",
+  "tts": "O glaso si kerdo lokalo e espeak-ng (GPL-3.0); bolel mehanikano thaj si ande 23 katar e 30 čhiba (e aver si le numa podnaslovi).",
   "note": "O ritmo si paruvdo te šaj te ažutines les; o teksto pe ekrano si o čačo rezultato e programenqo, thaj e kompletne droma si cinikerde ande /home/demo.",
   "back": "Pale ko demo",
   "term": "Terminali (snimipe)",

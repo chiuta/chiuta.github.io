@@ -25,7 +25,7 @@ const NEW = reg.order.filter((l) => !CORE.includes(l));
 // ---------- validare ----------
 const PH = /\{[a-z]+\}/g;
 const BRANDS = ['OSATURA', 'VERIGA', 'TEZAUR', 'LegatorOCR', 'Alexandru-Ionuț Chiuță', 'README', 'SemVer', 'MAJOR.MINOR.PATCH', 'GitHub'];
-const SCRIPT = {Cyrl: /[Ѐ-ӿ]/g, Grek: /[Ͱ-Ͽἀ-῿]/g, Armn: /[԰-֏]/g, Hebr: /[֐-׿]/g, Latn: /[A-Za-zÀ-ɏ]/g};
+const SCRIPT = {Cyrl: /[Ѐ-ӿ]/g, Grek: /[Ͱ-Ͽἀ-῿]/g, Armn: /[԰-֏]/g, Hebr: /[֐-׿]/g, Latn: /[A-Za-zÀ-ɏ]/g, Jpan: /[぀-ヿ㐀-鿿ｦ-ﾟ]/g, Kore: /[가-힯ᄀ-ᇿ㄰-㆏]/g, Hans: /[㐀-鿿]/g};
 const LATIN_LETTER = /[A-Za-zÀ-ɏ]/g;
 const KEEP_LATIN = [...BRANDS, 'ro, en, fr, it, es, pt, de, hu', '-alpha', 'GPS', 'API', 'PDF', 'HTML', 'Rust', 'Belot', 'RO', 'OCR', 'Offline-First', 'Single-file', 'Alexio', 'ENIC'].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
 const stripLatin = (t) => t.replace(new RegExp(KEEP_LATIN.join('|'), 'g'), '');
@@ -53,7 +53,8 @@ function checkLang(l) {
         if (r > 2.6 || r < 0.35) warns.push(`${name}.${k}: lungime ${r.toFixed(2)}× față de engleză`);
         if (meta.script !== 'Latn') {
           const u = stripLatin(t), sc = (u.match(SCRIPT[meta.script]) || []).length, lat = (u.match(LATIN_LETTER) || []).length;
-          if (sc < lat) errors.push(`${name}.${k}: puține litere ${meta.script} (${sc}) față de latine (${lat})`);
+          // un caracter CJK poartă cât vreo trei litere latine, iar numele de programe rămân latine
+          if (sc * (/^(Jpan|Kore|Hans)$/.test(meta.script) ? 3 : 1) < lat) errors.push(`${name}.${k}: puține litere ${meta.script} (${sc}) față de latine (${lat})`);
         } else if (t === s) errors.push(`${name}.${k}: identic cu engleza`);
       }
     }
@@ -82,8 +83,8 @@ function checkLang(l) {
 }
 
 // ---------- aplicare în index.html ----------
-const FLAG = {uk: '🇺🇦', tr: '🇹🇷', ru: '🇷🇺', sr: '🇷🇸', sk: '🇸🇰', bg: '🇧🇬', hr: '🇭🇷', el: '🇬🇷', cs: '🇨🇿', pl: '🇵🇱', hy: '🇦🇲', sq: '🇦🇱', mk: '🇲🇰', rmy: '🌐', crh: '🌐', yi: '🌐', rue: '🌐', eo: '🌐', la: '🌐'};
-const LOCALE = {uk: 'uk-UA', tr: 'tr-TR', ru: 'ru-RU', sr: 'sr-Cyrl-RS', sk: 'sk-SK', bg: 'bg-BG', hr: 'hr-HR', el: 'el-GR', cs: 'cs-CZ', pl: 'pl-PL', hy: 'hy-AM', sq: 'sq-AL', mk: 'mk-MK', yi: 'yi', rmy: 'en-GB', crh: 'tr-TR', rue: 'uk-UA', eo: 'eo', la: 'la'};
+const FLAG = {ja: '🇯🇵', ko: '🇰🇷', zh: '🇨🇳', uk: '🇺🇦', tr: '🇹🇷', ru: '🇷🇺', sr: '🇷🇸', sk: '🇸🇰', bg: '🇧🇬', hr: '🇭🇷', el: '🇬🇷', cs: '🇨🇿', pl: '🇵🇱', hy: '🇦🇲', sq: '🇦🇱', mk: '🇲🇰', rmy: '🌐', crh: '🌐', yi: '🌐', rue: '🌐', eo: '🌐', la: '🌐'};
+const LOCALE = {ja: 'ja-JP', ko: 'ko-KR', zh: 'zh-CN', uk: 'uk-UA', tr: 'tr-TR', ru: 'ru-RU', sr: 'sr-Cyrl-RS', sk: 'sk-SK', bg: 'bg-BG', hr: 'hr-HR', el: 'el-GR', cs: 'cs-CZ', pl: 'pl-PL', hy: 'hy-AM', sq: 'sq-AL', mk: 'mk-MK', yi: 'yi', rmy: 'en-GB', crh: 'tr-TR', rue: 'uk-UA', eo: 'eo', la: 'la'};
 const BEGIN = '/*i18n25:begin*/', END = '/*i18n25:end*/', UBEGIN = '/*i18n25:ui:begin*/', UEND = '/*i18n25:ui:end*/';
 
 function replaceOnce(s, from, to, label) {

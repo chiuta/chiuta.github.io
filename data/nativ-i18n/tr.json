@@ -77,7 +77,7 @@
  },
  "ui": {
   "title": "Yerel programlar: terminal demoları",
-  "lead": "Küçük demo verileriyle çalıştırılan gerçek terminal oturumları, 27 dilde altyazılı ve isteğe bağlı sentetik sesli. Varsayılan olarak sessiz, izleme yok, burada barındırılır.",
+  "lead": "Küçük demo verileriyle çalıştırılan gerçek terminal oturumları, 30 dilde altyazılı ve isteğe bağlı sentetik sesli. Varsayılan olarak sessiz, izleme yok, burada barındırılır.",
   "play": "Oynat",
   "pause": "Duraklat",
   "restart": "Yeniden başlat",
@@ -90,7 +90,7 @@
   "offline": "Çevrimdışı sayfa",
   "video": "Video MP4",
   "transcript": "Döküm",
-  "tts": "Ses yerel olarak espeak-ng (GPL-3.0) ile sentezlenir; mekanik duyulur ve 27 dilin 23'ünde bulunur (diğerlerinde yalnızca altyazı vardır).",
+  "tts": "Ses yerel olarak espeak-ng (GPL-3.0) ile sentezlenir; mekanik duyulur ve 30 dilin 23'ünde bulunur (diğerlerinde yalnızca altyazı vardır).",
   "note": "Hız, takip edilebilir olması için düzenlenmiştir; ekrandaki metin programların gerçek çıktısıdır ve mutlak yollar /home/demo olarak kısaltılmıştır.",
   "back": "Demolara dön",
   "term": "Terminal (kayıt)",

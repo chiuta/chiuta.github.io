@@ -1,0 +1,250 @@
+{
+ "lang": "zh",
+ "T": {
+  "themeLbl": "主题",
+  "langLbl": "语言",
+  "modeLbl": "模式",
+  "colorLbl": "颜色",
+  "dark": "深色",
+  "light": "浅色",
+  "taglineStrong": "开放的教育与核查工具",
+  "taglineRest": " — 单文件、大多可离线使用、无需账号。每个应用都说明自身的局限。",
+  "noteTxt": "由一位作者开发的个人项目，并非官方服务。仅供教育用途：此处任何内容均不构成医疗、法律或财务建议。每个应用的 README 都列出了它向第三方发出的请求。",
+  "searchPh": "名称、主题或关键词…",
+  "noRes": "没有项目符合这些筛选条件。",
+  "badgeLocation": "罗马尼亚布加勒斯特",
+  "badgeOffline": "◈ 离线优先",
+  "badgeVanilla": "⬡ 单文件",
+  "badgeTelemetry": "⌀ 本页面无遥测",
+  "statRepos": "应用",
+  "statModules": "板块",
+  "statLangs": "语言",
+  "statSent": "已发送",
+  "projects": "项目",
+  "loading": "正在从 GitHub 获取…",
+  "darkThemes": "深色主题",
+  "lightThemes": "浅色主题",
+  "fSearch": "搜索",
+  "fCat": "类别",
+  "fCatAll": "所有类别",
+  "fLang": "应用语言",
+  "fLangAll": "任意语言",
+  "fOff": "离线使用",
+  "fOffAny": "不限",
+  "fOffFull": "完全离线可用",
+  "fOffPart": "可离线使用，部分功能需要联网",
+  "fOffNo": "不支持离线",
+  "fReset": "重置筛选",
+  "fForm": "筛选目录",
+  "demoHead": "演示视频",
+  "demoLead": "各应用的无声短录屏，配有 30 种语言的字幕。本站托管，不使用第三方播放器。",
+  "demoAll": "全部演示视频 →",
+  "demoSec": "▶ 板块合集",
+  "demoLink": "演示视频",
+  "transpLink": "透明度",
+  "aboutLine": "Alexandru-Ionuț Chiuță（Alexio）：罗马尼亚工程师、科幻作家。独立的个人项目——并非任何机构的服务，也不是官方信息来源。如有问题、更正或删除请求，请联系：",
+  "copyright": "© 2026 Alexandru-Ionuț Chiuță · 更新于 {d}",
+  "dataUpd": "数据更新于 {d}",
+  "dataAsOf": "数据由作者于 {d} 核对",
+  "dataUnk": "数据日期未确认",
+  "dataSrc": "来源",
+  "bdStale": "已过时",
+  "staleTip": "距上次更新的时间已超过来源更新周期（{c}）的两倍。",
+  "fData": "数据来源",
+  "cadFrozen": "冻结",
+  "cadSlow": "每月",
+  "cadLive": "每周",
+  "stInv": "不自动检查",
+  "fStatus": "状态",
+  "fChain": "串联使用…",
+  "flowNext": "下一步",
+  "flowPrev": "上一步",
+  "fStatusAny": "不限",
+  "stStable": "稳定版",
+  "stExperimental": "实验性",
+  "stAlpha": "alpha 版",
+  "fisaBtn": "说明卡",
+  "fCe": "详细介绍",
+  "fPentru": "适用人群",
+  "fLimite": "局限",
+  "fVersiune": "版本",
+  "fSubst": "最近一次实质性更改",
+  "fSubstNone": "未记录",
+  "fSync": "目录同步",
+  "bdOffFull": "完全离线",
+  "bdOffPart": "部分离线 · 需要联网",
+  "bdOffNo": "不支持离线",
+  "fRelated": "相关应用",
+  "fVariants": "变体",
+  "fShot": "截图",
+  "fOnlyRoEn": "说明卡内容仅有罗马尼亚语和英语版本；此处显示英语。",
+  "stLab": "实验室",
+  "fAudit": "内部审核",
+  "fMeasured": "实测审核",
+  "fCifre": "数据与来源",
+  "legendLab": "实验室。可以运行，但在修复之前不建议日常使用。该状态在目录中明确声明，而非根据评分计算；实验室应用绝不会出现在“推荐”中。",
+  "platWeb": "网页版",
+  "platNative": "可安装",
+  "fCov": "覆盖范围",
+  "fPlat": "平台",
+  "platWebLong": "在浏览器中运行（单个 HTML 文件）",
+  "platNativeLong": "可安装的原生程序，不是网页",
+  "fEvid": "证据",
+  "evTitle": "该实践所宣称内容的证据等级（0–4）",
+  "ev0": "传统 / 文化价值",
+  "ev1": "零散的报告和观察",
+  "ev2": "系统性观察、小型或初步研究",
+  "ev3": "对照研究",
+  "ev4": "已验证（可重复、有共识）",
+  "evMode": "历史 / 文化模式：作为传统呈现，而非既定事实。该等级评价的是实践本身的宣称，而不是软件。",
+  "bdHealth": "不能替代医生",
+  "fHealth": "健康",
+  "healthNote": "仅供参考。不能替代医生或其他医疗专业人员；如有健康问题请咨询专业人员，紧急情况请拨打 112。",
+  "bdFragile": "脆弱",
+  "fFragile": "脆弱性",
+  "fragileNote": "依赖可能更改或阻止访问的第三方网站或服务；可能在没有通知的情况下停止工作。",
+  "fChecked": "最近检查",
+  "legendCov": "覆盖范围。每张卡片上的标签给出界面语言（共 8 种：ro、en、fr、it、es、pt、de、hu）和平台：网页版（在浏览器中运行的文件）或可安装（原生程序）。评分 0–4 取决于语言数量。",
+  "legendEvid": "证据。宣称有某种功效的实践类卡片（占星、能量疗法、探测术、“治疗”频率、放松）会显示 0–4 级指示条：0 传统 / 文化价值，1 零散报告，2 小型或初步研究，3 对照研究，4 已验证。它评价的是实践本身的宣称，而不是软件；0–1 表示“历史 / 文化模式”。",
+  "legendHealth": "“不能替代医生”：显示在含健康相关内容的应用上。",
+  "legendFragile": "“脆弱”：该应用依赖第三方网站或服务（抓取、非官方嵌入、公共 API），可能在没有通知的情况下停止工作。",
+  "evModeShort": "历史 / 文化模式",
+  "legendTitle": "如何阅读卡片",
+  "legendStatus": "状态。稳定版：版本 1.0.0 或更高，且 README 中未声明为实验性；实验性：README 中如此声明；alpha 版：版本 0.x 或带 -alpha 后缀。按规则推导，并非逐一评估。",
+  "legendVer": "版本号遵循 MAJOR.MINOR.PATCH（SemVer），以各应用自行声明为准。",
+  "legendSubst": "版本号旁的日期是最近一次实质性更改的日期；没有日期表示未记录（目录同步日期见说明卡）。",
+  "tvTitle": "应用换台浏览",
+  "tvLead": "无声短视频介绍，一个应用接一个应用播放。选择频道、随时暂停，或打开你喜欢的应用。",
+  "tvStart": "开始换台",
+  "tvPlay": "播放",
+  "tvPause": "暂停",
+  "tvPrev": "上一频道",
+  "tvNext": "下一频道",
+  "tvShuffle": "随机播放",
+  "tvChannel": "频道 {n} / {m}",
+  "tvOpen": "打开应用",
+  "tvReadme": "了解更多",
+  "tvCat": "类别",
+  "tvAll": "所有类别",
+  "tvFull": "全屏",
+  "tvExitFull": "退出全屏",
+  "tvDwell": "每个应用停留时间",
+  "tvSecs": "{n} 秒",
+  "tvWhole": "完整视频",
+  "tvCC": "字幕",
+  "tvGuide": "频道指南",
+  "tvManual": "为尊重你的动态效果或流量设置，自动换台已关闭。按“播放”开始。",
+  "tvKeys": "按键：← → 切换频道 · 空格键 暂停 · F 全屏",
+  "tvError": "无法加载此视频。正在跳到下一频道。"
+ },
+ "tpl": {
+  "nProjects": "{n} 个项目",
+  "nShown": "{n} / {m} 个项目",
+  "labNote": "实验室：内部审核评分 {s}/10，低于 5 分的门槛。可以运行，但在修复之前不建议日常使用。",
+  "covLangs": "{n} 种语言",
+  "covOnly": "仅 {l}",
+  "covPart": "8 种语言中的 {n} 种",
+  "covScore": "评分 {n}/4",
+  "statAppsTip": "单文件应用：{n} 个（列表中的 {l} 张卡片 + “可观测宇宙”中心卡片内的 {v} 个变体）。",
+  "statSecTip": "{n} 个目录板块，包括单独的 Rust 板块。"
+ },
+ "CTRL": {
+  "animPlay": "播放背景动画",
+  "animPause": "暂停背景动画",
+  "toDark": "切换到深色模式",
+  "toLight": "切换到浅色模式",
+  "theme": "主题",
+  "lang": "语言",
+  "skip": "跳到正文"
+ },
+ "sections": {
+  "rust": {
+   "title": "Rust：原生引擎与工具",
+   "intro": "用 Rust 编写的程序，而非 HTML 文件：OSATURA（2D 动画引擎，alpha 版）、VERIGA（链接检查器）、LegatorOCR（扫描件 → 可搜索 PDF，版本 0.x）、PORUMBEL（手机照片传到电脑），以及开发中的 MARTOR 和 EXIF-CURAT。"
+  },
+  "verificare": {
+   "title": "核查、来源与网络痕迹",
+   "intro": "用于查证信息出处、发布后有何变化、链接是否仍然有效的工具。每个工具都在 README 中声明它向第三方发出哪些请求。"
+  },
+  "educatie": {
+   "title": "教育与专业工具",
+   "intro": "面向业余无线电、无障碍、活动组织以及文本和数据处理的学习资料与实用工具。均为非官方工具：不能替代任何主管机构。"
+  },
+  "stiinta": {
+   "title": "科学、自然与野外工作",
+   "intro": "基于公开数据构建的可视化与百科。数据为近似值时，应用会予以说明。"
+  },
+  "jocuri": {
+   "title": "策略游戏与规则图鉴",
+   "intro": "每款游戏都有独立于界面的引擎、无法获取隐藏信息的启发式 AI 对手，以及自己的测试套件（例如 Belot：超过 450,000 项自动检查）。"
+  },
+  "ai": {
+   "title": "由用户掌控的 AI",
+   "intro": "让用户决定哪些数据发出、发往何处的界面。API 密钥保存在浏览器中，仅做“混淆”处理而未加密：使用前请阅读 README。"
+  },
+  "utilitare": {
+   "title": "实用工具与创意项目",
+   "intro": "经久耐用的小工具：一个文件，无需账号。"
+  },
+  "cultura": {
+   "title": "文化、实践与信仰：一项描述性研究",
+   "intro": "这些应用将缺乏科学功效证据的实践（占星、塔罗、数字命理、灵气、探测术等）作为文化研究对象加以描述，而非推荐。它们不能替代医疗、法律或财务建议。"
+  },
+  "recomandate": {
+   "title": "推荐",
+   "intro": "入门精选：来源核查、翻译、学习和工作工具。"
+  },
+  "confidentialitate": {
+   "title": "隐私与真实性",
+   "intro": "清除文件元数据、本地加密、检查来源凭证。未经独立审计：对于真正敏感的数据，不要把它们当作唯一的保护手段。"
+  },
+  "literatura": {
+   "title": "文学与语言",
+   "intro": "词典、字母与代码、谚语和原创小说：面向词语、写作与阅读的工具。它们是教学辅助工具，而非规范性参考。"
+  },
+  "teren": {
+   "title": "野外与步道",
+   "intro": "GPS 轨迹、野外日志、徒步与生存指南。一切在本地运行；任何内容都不能替代地图、向导或当地主管部门，这里也没有任何导航或安全设备。"
+  },
+  "sunet": {
+   "title": "声音",
+   "intro": "测量、生成和分析声音，以及在浏览器中生成的音乐和环境音。声级计和听力测试仅供参考，并非经认证的设备或医疗器械。"
+  },
+  "gospodarie": {
+   "title": "家庭与整理",
+   "intro": "日历、预算、家谱、笔记和时间：处理日常事务的工具，数据保存在本浏览器中，无需账号。不构成财务、法律或税务建议。"
+  },
+  "mobil": {
+   "title": "手机应用：Android 和 iPhone",
+   "intro": "原生手机应用（Android 版 APK；iPhone 版在提供时为未签名 IPA）：STRAJA（抵御 AI 代理的防护盾）、CUPLAJ（沉浸式戏剧通信）和 LUSTRUM（Android 文件清理工具）。"
+  },
+  "extensii": {
+   "title": "浏览器扩展",
+   "intro": "在浏览器内运行的扩展：Claritas（无障碍：对比度修复、阅读模式、文字转语音）、TEZAUR（用 Rust 编写的论文研究助手，同时提供 Chrome/Firefox 扩展）和 ERATA（离线校对拼写、语法和标点）。"
+  },
+  "rust-ai": {
+   "title": "Rust：本地 AI",
+   "intro": "在你自己电脑上运行模型的 Rust 程序：GERMEN（从零训练小型 GPT）、CartaColibri（本地 AI 图书馆）和 colibri-companion（colibri 的桌面界面）。"
+  },
+  "rust-jocuri": {
+   "title": "Rust：游戏",
+   "intro": "用 Rust 编写的游戏和规则引擎：TurboCursa（街机赛车）、PolyTabletop（240 款桌面游戏）、TURNIR（电子竞技赛事，自带游戏 DUEL）和 ARBITRU（规则引擎，开发中）。"
+  },
+  "rust-stiinta": {
+   "title": "Rust：科学、声音与文化",
+   "intro": "面向科学、声音、无障碍和文化的 Rust 工具：CUANTOR（量子模拟器）、ASTROLABIU、ANTENA、ECOGRAMA、ecou-spectral-rs、TACTIL 和 NEAMURI；除 CUANTOR 外均在开发中。"
+  }
+ },
+ "misc": {
+  "donateLabel": "支持",
+  "donateHide": "隐藏",
+  "donateTitle": "支持作者",
+  "donateCbLabel": "隐藏支持栏",
+  "cultureNote": "请先阅读。内容是对未经科学验证的实践的描述，不是治疗或决策建议。",
+  "introLabel": "简介",
+  "github": "GitHub",
+  "live": "在线版",
+  "open": "打开",
+  "nativeDemo": "终端演示"
+ }
+}

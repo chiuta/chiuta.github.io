@@ -34,6 +34,7 @@ ESPEAK = {'ro': 'ro', 'en': 'en-us', 'fr': 'fr', 'it': 'it', 'es': 'es', 'pt': '
 # fără voce în espeak-ng (yi, rue, rmy, crh): doar subtitrări; durata de citire se estimează din lungimea textului
 SILENT = [l for l in LANGS if l not in ESPEAK]
 TTS_RATE = 150
+CJK = ('ja', 'ko', 'zh')
 NO_VIDEO = '--no-video' in sys.argv
 ONLY = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
 NO_AUDIO = '--no-audio' in sys.argv
@@ -140,7 +141,20 @@ def load_prog(slug):
     cap = json.loads((HERE / 'captures' / (slug + '.json')).read_text(encoding='utf8'))
     assert len(D['scenes']) == len(cap['scenes']), (slug, 'captura nu mai corespunde construcției existente: rulează fără --only')
     scenes = [{**sc, 'cmds': [c['cmd'] for c in cp], 'outs': [c['out'] for c in cp]} for sc, cp in zip(D['scenes'], cap['scenes'])]
-    return {'slug': slug, 'name': D['name'], 'desc': D['desc'], 'version': D['version'], 'dur': D['dur'], 'events': D['events'], 'scenes': scenes, 'cues': D['cues']}
+    # limbi adăugate ulterior, fără reconstruirea video/audio: narațiunea vine din narration.py, timpii din construcția existentă
+    new = [l for l in LANGS if l not in D['cues']]
+    desc, cues = dict(D['desc']), dict(D['cues'])
+    for l in new:
+        desc[l] = TITLES[slug][1][l]
+        cues[l] = []
+        for i, s in enumerate(scenes):
+            tx = s['narr'][l] = NARR[slug][i][l]
+            est = max(2.0, len(tx) / (7.0 if l in CJK else 14.0))  # scrierile CJK se citesc la mai puține caractere pe secundă
+            a = round(s['t0'] + 0.4, 3)
+            cues[l].append([a, round(max(a + 1.0, min(a + est + 0.25, s['t1'] - 0.05)), 3), tx])
+    p = {'slug': slug, 'name': D['name'], 'desc': desc, 'version': D['version'], 'dur': D['dur'], 'events': D['events'], 'scenes': scenes, 'cues': cues}
+    if new: write_vtt(p, new)
+    return p
 
 def vtt_time(x):
     ms = int(round(x * 1000)); return '%02d:%02d:%02d.%03d' % (ms // 3600000, ms // 60000 % 60, ms // 1000 % 60, ms % 1000)
@@ -151,8 +165,8 @@ def write_cast(p):
     lines = [json.dumps(hdr, ensure_ascii=False)] + [json.dumps(e, ensure_ascii=False, separators=(',', ':')) for e in p['events']]
     (OUT / (p['slug'] + '.cast')).write_text('\n'.join(lines) + '\n', encoding='utf8')
 
-def write_vtt(p):
-    for l in LANGS:
+def write_vtt(p, langs=None):
+    for l in langs or LANGS:
         out = ['WEBVTT', '']
         for a, b, tx in p['cues'][l]: out += [f'{vtt_time(a)} --> {vtt_time(b)}', tx, '']
         (OUT / f"{p['slug']}.{l}.vtt").write_text('\n'.join(out), encoding='utf8')
@@ -253,6 +267,7 @@ def page_html(progs, offline_slug=None, css='', js='', data_js='', hashes=None, 
            if not offline_slug else
            "default-src 'none'; img-src data:; media-src data:; style-src " + ' '.join(f"'sha256-{h}'" for h in hashes['style']) + "; script-src " + ' '.join(f"'sha256-{h}'" for h in hashes['script']) + "; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
     head_assets = (f'<style>{css}</style>' if offline_slug else '<link rel="stylesheet" href="../demo.css"><link rel="stylesheet" href="nativ.css"><script src="../../tools/fff-frameguard.js"></script>')
+    canonical = '' if offline_slug else '<link rel="canonical" href="https://chiuta.ro/demo/nativ/">\n'
     tail = (f'<script>{data_js}</script><script>{js}</script>' if offline_slug else '<script src="nativ-data.js"></script><script src="nativ.js"></script>')
     back = '' if offline_slug else f'<a class="brand" href="../">chiuta.ro</a>'
     nav = (f'{back}' if back else '<span class="brand">chiuta.ro</span>')
@@ -263,7 +278,7 @@ def page_html(progs, offline_slug=None, css='', js='', data_js='', hashes=None, 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(U["title"])} — chiuta.ro</title>
-<meta name="description" content="{esc(U["lead"])}">
+{canonical}<meta name="description" content="{esc(U["lead"])}">
 <meta name="color-scheme" content="dark light">
 <meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="robots" content="index, follow">

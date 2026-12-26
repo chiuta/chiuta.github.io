@@ -77,7 +77,7 @@
  },
  "ui": {
   "title": "Programy natywne: demonstracje w terminalu",
-  "lead": "Prawdziwe sesje terminala na małych danych demonstracyjnych, z napisami w 27 językach i opcjonalnym głosem syntetycznym. Domyślnie ciche, bez śledzenia, hostowane tutaj.",
+  "lead": "Prawdziwe sesje terminala na małych danych demonstracyjnych, z napisami w 30 językach i opcjonalnym głosem syntetycznym. Domyślnie ciche, bez śledzenia, hostowane tutaj.",
   "play": "Odtwórz",
   "pause": "Pauza",
   "restart": "Od początku",
@@ -90,7 +90,7 @@
   "offline": "Strona offline",
   "video": "Wideo MP4",
   "transcript": "Transkrypcja",
-  "tts": "Głos jest syntezowany lokalnie przez espeak-ng (GPL-3.0); brzmi mechanicznie i jest dostępny w 23 z 27 języków (pozostałe mają tylko napisy).",
+  "tts": "Głos jest syntezowany lokalnie przez espeak-ng (GPL-3.0); brzmi mechanicznie i jest dostępny w 23 z 30 języków (pozostałe mają tylko napisy).",
   "note": "Tempo jest zmontowane tak, by dało się śledzić; tekst na ekranie to prawdziwe wyjście programów, a ścieżki bezwzględne skrócono do /home/demo.",
   "back": "Wróć do demonstracji",
   "term": "Terminal (nagranie)",
