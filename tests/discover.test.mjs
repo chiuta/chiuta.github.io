@@ -270,6 +270,8 @@ else for (const [vn, vp] of [['desktop', DESK], ['mobil', MOB]]) {
     for (const l of LANGS) {
       await page.evaluate((x) => applyLang(x), l);
       await page.click('#daynight-btn');  // alternează tema zi/noapte la fiecare limbă (ambele moduri sunt verificate)
+      // body/text au tranziții de .3s și paleta e aleatorie la fiecare vizită: axe citea culori la jumătatea tranziției (text deja întunecat pe fundal încă deschis) → așteptăm sfârșitul tranzițiilor
+      await page.evaluate(() => Promise.all(document.getAnimations().filter((a) => a instanceof CSSTransition).map((a) => a.finished.catch(() => {}))));
       await page.fill('#ask-q', Q[l][0][0]); await page.press('#ask-q', 'Enter');
       const v = await axeRun(page, '#discover'); if (v.length) bad.push(l + ' #discover: ' + v.join(' ; '));
       await page.click('#cs-open'); await page.waitForSelector('#cs-dlg[open]');

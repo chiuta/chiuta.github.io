@@ -22,6 +22,8 @@ node fff-kit/build.mjs info <dir>           # scrie app.json din pagină (permis
 
 Kitul adaugă dialogul „Transparență” (clic pe versiune), copia de siguranță `.fff.json`, `meta application-version`, `last-updated` și `#app-version`. La fiecare modificare: `build.mjs release <dir> --bump patch` (versiune + README-uri + `app.json`), apoi `fixcsp`, `info`, `check`. Constantele de versiune din codul tău (`const VERSION = …`) NU le schimbă `release`: aliniază-le de mână (în Etapa 7 s-au găsit patru aplicații rămase în urmă; testul de pornire trebuie să compare versiunea afișată cu `app.json`).
 
+**Actualizarea automată (bara „versiune nouă”, v2 din 26 decembrie 2026).** Aplicațiile cu `sw.js` poartă blocul `<script id="fff-upd">`: când browserul găsește un `sw.js` diferit, worker-ul nou se instalează și **așteaptă** (fără `skipWaiting` la instalare), iar pagina arată bara „Este disponibilă o versiune nouă” în limba interfeței (8 limbi), cu „Actualizează” (activează worker-ul și reîncarcă) și „Mai târziu”; verificarea se face la deschidere și la fiecare revenire în filă. Cheia de cache din `sw.js` conține hash-ul paginii (`.u<8 hex>`), deci **orice** republicare e detectată, nu doar schimbarea numărului de versiune. De aceea ordinea este: `node tools/upgrade-upd.mjs <dir>` (adaugă/aduce blocul la v2 și rulează `fixcsp`) → `release` (bump, kit, `fixcsp`, `info`, `check`) → **din nou** `node tools/upgrade-upd.mjs <dir>` (hash-ul paginii finale în `sw.js`); un `sw.js` cu hash vechi lasă vizitatorii pe versiunea veche. `upgrade-upd` acceptă `sw.js` generat de `fff-kit/pwa` (cu sau fără sufix) și worker-e proprii cu `const CACHE = '<nume>.u…'`; pe orice altă formă se oprește, ca să nu strice un worker necunoscut. Lansarea pe tot catalogul: `node tools/rollout-upd.mjs <apps> [--only a,b] [--skip a,b] [--date AAAA-LL-ZZ] [--report f.json] [--dry-run]` (`pwa apply` unde lipsește `sw.js`, `upgrade-upd`, `release --bump minor`, intrare în `CHANGELOG.md`, verificări; nu face commit). Proba de capăt la capăt (pornire fără erori, worker înregistrat, republicare simulată ⇒ bară în limba paginii ⇒ „Actualizează” aduce pagina nouă) este `tests/upd-smoke.mjs <dir>`.
+
 ## 2. Conectarea la plic (`.fff.json`)
 
 Plicul e formatul prin care aplicațiile își dau rezultate fără server. Specificația: [FFF-ENVELOPE.md](FFF-ENVELOPE.md).
@@ -131,8 +133,11 @@ Dacă build-ul, axe sau testele nu au putut fi rulate (timeout, lipsă), scorul 
 ## 9. Lista de verificare înainte de push
 
 ```
+node tools/upgrade-upd.mjs <dir>                  # bara „versiune nouă” v2 (înainte de release, ca `info` să vadă pagina finală)
 node fff-kit/build.mjs release <dir> --bump patch --no-tests ; node fff-kit/build.mjs fixcsp <dir> ; node fff-kit/build.mjs info <dir>
 node fff-kit/build.mjs check <dir>
+node tools/upgrade-upd.mjs <dir>                  # ULTIMUL pas care atinge sw.js: hash-ul paginii finale în cheia de cache
+node tests/upd-smoke.mjs <dir>                    # pornire, worker, republicare simulată ⇒ bară ⇒ pagina nouă
 node fff-kit/ci/axe-check.mjs <dir>
 node tools/compat/audit.mjs --root <apps> --only <Nume> --gate    # sintaxă ES2017 + strat fff-compat (hub)
 node tools/compat/smoke.mjs --root <apps> --only <Nume>           # motor vechi simulat
