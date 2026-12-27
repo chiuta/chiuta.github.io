@@ -1,6 +1,6 @@
 # fff-kit
 
-**Versiune:** 1.8.4 (+ modul quality) · **Ultima actualizare:** 27 decembrie 2026
+**Versiune:** 1.8.5 (+ modul quality) · **Ultima actualizare:** 27 decembrie 2026
 
 Module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build. Aplicația rămâne un fișier care funcționează descărcat, offline, fără server. Nimic din kit nu face cereri de rețea.
 
@@ -106,6 +106,10 @@ LC_ALL=C sed -E 's/data-fff-hash="[0-9a-f]*"/data-fff-hash=""/g; s/"sha256":"[0-
 ```
 
 `sizeBytes` este dimensiunea fișierului final; build-ul găsește prin iterație punctul fix (cifrele lui apar în fișier).
+
+## Novități în 1.8.5 (27 decembrie 2026)
+
+* `FFF.view`: bara de zoom nu mai acoperă controale. Rămâne pe dreapta, la mijloc; dacă locul e ocupat, trece la cea mai apropiată înălțime liberă, la nevoie pe stânga.
 
 ## Novități în 1.8.4 (27 decembrie 2026)
 

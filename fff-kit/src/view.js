@@ -262,6 +262,32 @@
     side = 'r';
     root.className = root.className.replace(/\bfff-view-(r|l|c)\b/g, '').replace(/\s+/g, ' ').trim() + ' fff-view-' + side;
     root.style.top = '';
+    var rs = ctrlRects(), x = doc.querySelector('.fff-exit');
+    if (x) rs.push(x.getBoundingClientRect());
+    var best = null;                                                             // dreapta la mijloc; altfel cea mai apropiată înălțime liberă, la nevoie pe stânga
+    ['r', 'l'].forEach(function (sd) {
+      if (best && !best.n) return;
+      setSide(sd);
+      var b = root.getBoundingClientRect();
+      if (!b.height) return;
+      for (var k = 0; k <= 20; k++) {
+        var d = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * innerHeight * 0.04, top = b.top + d, n = 0;
+        if (k && (top < 4 || top + b.height > innerHeight - 4)) continue;
+        for (var i = 0; i < rs.length; i++) {
+          var r = rs[i];
+          if (r.right > b.left && r.left < b.right && r.bottom > top && r.top < top + b.height) n++;
+        }
+        if (!best || n < best.n) best = {n: n, side: sd, d: d, mid: b.top + b.height / 2};
+        if (!n) break;
+      }
+    });
+    if (!best) return;
+    setSide(best.side);
+    if (best.d) root.style.top = Math.round(best.mid + best.d) + 'px';
+  }
+  function setSide(sd) {
+    side = sd;
+    root.className = root.className.replace(/\bfff-view-(r|l|c)\b/g, '').replace(/\s+/g, ' ').trim() + ' fff-view-' + sd;
   }
   function icon(kind) {
     var NS = 'http://www.w3.org/2000/svg', s = doc.createElementNS(NS, 'svg');
