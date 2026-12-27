@@ -387,8 +387,15 @@
                 if (k.indexOf('fff.') !== 0) F.store.remember(k);
               });
             } catch (e) {
-              undo.forEach(function (v, k) { try { if (v == null) F.store.raw.remove(k); else F.store.raw.set(k, v); } catch (e2) { /* ignorat */ } });
-              throw BErr('quota');
+              // Două treceri: întâi se scot toate cheile scrise, apoi se rescriu valorile vechi (starea veche încăpea).
+              var lost = Object.create(null), nLost = 0;
+              Array.from(undo.keys()).reverse().forEach(function (k) { try { F.store.raw.remove(k); } catch (e2) { /* ignorat */ } });
+              undo.forEach(function (v, k) { if (v == null) return; try { F.store.raw.set(k, v); } catch (e3) { lost[k] = v; nLost++; } });
+              if (!nLost) throw BErr('quota');
+              var names = Object.keys(lost);
+              F.download(slug + '-recuperare-' + stamp() + '.fff.json', JSON.stringify({format: 'fff-bundle', schema: SCHEMA, app: slug, version: F.app.version || '', exported: new Date().toISOString(), data: lost}, null, 1), 'application/json');
+              var err = BErr('quota_lost', {list: keyList(names)}); err.keys = names; err.data = lost;
+              throw err;
             }
             if (opt.reload === true) F.store.freeze();   // înainte de reload: handlerele pagehide/beforeunload ale aplicației nu mai pot suprascrie importul
             F.bus.emit('bundle:imported', {keys: keys.length, file: fname, unknown: unknown});

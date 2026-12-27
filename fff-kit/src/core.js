@@ -273,9 +273,23 @@
   }
   F.mtime = function (k) { return loadMt()[String(k)] || 0; };
   F.mtimeClear = function () { mt = Object.create(null); clearTimeout(mtTimer); mtTimer = 0; try { if (LS && origRem) origRem.call(LS, MT_KEY); } catch (e) { /* ignorat */ } };
+  /* chei ale ALTEI aplicații de pe aceeași origine, declarate în fff-info `foreignKeys` („prefix*” = prefix): nu intră în index, export sau ștergere */
+  var foreignList = null;
+  function isForeign(k) {
+    if (!foreignList) {
+      var el = doc.getElementById('fff-info');
+      if (!el) return false;   // încă neparsat: se reîncearcă
+      try { foreignList = [].concat(JSON.parse(el.textContent || '{}').foreignKeys || []); } catch (e) { foreignList = []; }
+    }
+    return foreignList.some(function (p) { p = String(p); return p.charAt(p.length - 1) === '*' ? k.indexOf(p.slice(0, -1)) === 0 : k === p; });
+  }
+  /* momentul unei scrieri contează la sincronizare doar după prima acțiune a omului (altfel valorile implicite de la pornire par „mai noi”) */
+  var acted = false;
+  ['pointerdown', 'keydown'].forEach(function (t) { doc.addEventListener(t, function () { acted = true; }, true); });
+  function userActed() { return acted || !!(navigator.userActivation && navigator.userActivation.hasBeenActive); }
   function track(k) {
     k = String(k);
-    if (k.indexOf('fff.') === 0) return;
+    if (k.indexOf('fff.') === 0 || isForeign(k)) return;
     var s = loadIdx();
     if (!s.has(k)) { s.add(k); saveIdx(); }
   }
@@ -293,8 +307,10 @@
         return v;
       };
       P.setItem = function setItem(k, v) {
+        var old = null;
+        if (this === LS) { try { old = origGet.call(this, k); } catch (e) { /* idem */ } }
         var r = origSet.apply(this, arguments);
-        if (this === LS) { try { track(k); touch(k); } catch (e) { /* idem */ } }
+        if (this === LS) { try { track(k); if (old !== String(v) && userActed()) touch(k); } catch (e) { /* idem */ } }
         return r;
       };
       P.removeItem = function removeItem(k) {
@@ -349,7 +365,7 @@
       var out = new Set();
       var present = Object.create(null);
       try { if (LS) for (var i = 0; i < LS.length; i++) present[LS.key(i)] = 1; } catch (e) { /* ignorat */ }
-      loadIdx().forEach(function (k) { if (present[k]) out.add(k); });
+      loadIdx().forEach(function (k) { if (present[k] && !isForeign(k)) out.add(k); });
       Object.keys(present).forEach(function (n) { if (n.indexOf(PFX) === 0 && n !== INDEX_KEY && n !== MT_KEY) out.add(n); });
       return Array.from(out).sort();
     },
