@@ -78,7 +78,8 @@
         var a = F.app;
         var env = {format: 'fff-bundle', schema: F.bundle.schema, app: a.slug, version: a.version || '', updated: a.updated || '', exported: new Date().toISOString(), data: dd};
         var file = new File([JSON.stringify(env)], 'sync.fff.json', {type: 'application/json'});
-        F.bundle.import(file, {confirm: opt.confirm, reload: opt.reload !== false}).then(function (r) {
+        var snap = F.history && F.history.snapshot ? F.history.snapshot('before-sync', {force: true}).catch(function () { /* ignorat */ }) : Promise.resolve();
+        snap.then(function () { return F.bundle.import(file, {confirm: opt.confirm, reload: opt.reload !== false}); }).then(function (r) {
           ok({adopted: r && r.cancelled ? 0 : keys.length, cancelled: !!(r && r.cancelled), conflicts: planR.conflicts.length, same: planR.same, sent: sentN});
         }, fail);
       }

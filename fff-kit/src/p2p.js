@@ -149,7 +149,7 @@
 
   /* ---------- sesiune ---------- */
   function createSession(role, pc, opts) {
-    const hs = {}, hb = Object.assign({interval: 2000, timeout: 9000, giveUp: 30000, connect: 30000}, opts.heartbeat || {});
+    const hs = {}, hb = Object.assign({interval: 2000, timeout: 9000, giveUp: 30000, connect: 30000, guestWait: 600000}, opts.heartbeat || {});
     let dc = null, state = 'new', closed = false, hbTimer = 0, connTimer = 0, lastSeen = 0, lostSince = 0, rtt = null, sent = 0, received = 0;
     // Oaspetele primește canalul deja deschis, gazda îl vede deschis abia după confirmarea lui (DCEP). Chrome ARUNCĂ mesajele care ajung la gazdă înainte de acel moment
     // (~5 % din conexiuni, verificat cu `onmessage` brut), deci un mesaj trimis de oaspete în «open» s-ar pierde fără semn. De aceea oaspetele își ține mesajele
@@ -242,12 +242,14 @@
       ch.onerror = () => { /* detaliile vin prin starea conexiunii */ };
       if (ch.readyState === 'open') ch.onopen();
     };
-    s._armConnect = function () {
+    s._armConnect = function (waitHost) {
       clearTimeout(connTimer);
-      connTimer = setTimeout(() => { if (!closed && state !== 'open') { emit('error', coded('timeout', 'failed')); finish('timeout'); } }, hb.connect);
+      connTimer = setTimeout(() => { if (!closed && state !== 'open') { emit('error', coded('timeout', 'failed')); finish('timeout'); } }, waitHost ? hb.guestWait : hb.connect);
     };
     pc.onconnectionstatechange = () => {
       const c = pc.connectionState;
+      if (role === 'guest' && c === 'connected' && state === 'connecting') s._armConnect();   // gazda a introdus răspunsul
+      if (c === 'failed' && role === 'guest' && !dc && state === 'connecting') return;   // gazda încă nu are răspunsul: se așteaptă (guestWait)
       if (c === 'failed') { emit('error', coded('ice-failed', 'failed')); finish('failed'); }
       else if (c === 'disconnected' && state === 'open') { lostSince = Date.now(); set('lost'); emit('lost'); }
       else if (c === 'connected' && state === 'lost') { set('open'); emit('recovered'); }
@@ -301,7 +303,7 @@
       await pc.setLocalDescription(await pc.createAnswer());
       s.answer = await encodeSignal('answer', await gather(pc, opts, gp), opts);
     } catch (e) { try { pc.close(); } catch (er) { /* ignorat */ } throw e; }
-    s._setState('connecting'); s._armConnect();
+    s._setState('connecting'); s._armConnect(true);
     return s;
   }
 
