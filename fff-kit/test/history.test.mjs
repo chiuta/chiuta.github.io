@@ -37,6 +37,16 @@ await p.evaluate(async () => { await FFF.bundle.wipe({confirm: false, reload: fa
 await p.waitForTimeout(300);
 const afterWipe = await p.evaluate(async () => (await FFF.history.list()).length);
 ok(afterWipe === 0, 'după „Șterge datele” istoricul e gol', afterWipe);
+// cazul din butonul kitului (reload: true): freeze() nu trebuie să blocheze golirea istoricului
+await p.evaluate(async () => { localStorage.setItem('a', 'PROBA'); await FFF.history.snapshot('w', {force: true}); });
+await Promise.all([p.waitForNavigation(), p.evaluate(() => { FFF.bundle.wipe({confirm: false, reload: true, delay: 100}); })]);
+await p.waitForFunction(() => window.FFF && FFF.history);
+const left = await p.evaluate(async () => (await FFF.history.list()).length);
+ok(left === 0, 'ștergere cu reîncărcare: istoricul e gol', left);
+// rămășițe dintr-o ștergere veche (fără chei, dar cu instantanee) se pot șterge
+await p.evaluate(async () => { localStorage.setItem('a', 'PROBA'); await FFF.history.snapshot('v', {force: true}); for (const k of FFF.store.indexKeys()) { localStorage.removeItem(k); FFF.store.forget(k); } await FFF.bundle.wipe({confirm: false, reload: false}); });
+const rest = await p.evaluate(async () => (await FFF.history.list()).length);
+ok(rest === 0, 'fără chei, dar cu istoric: se golește', rest);
 // UI
 await p.click('#app-version'); await p.waitForSelector('dialog');
 ok(await p.locator('dialog button', {hasText: 'Istoric (mașina timpului)'}).count() === 1, 'buton Istoric în dialogul kitului');

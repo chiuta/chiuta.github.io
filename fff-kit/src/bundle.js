@@ -401,17 +401,28 @@
     /** Șterge DOAR cheile indexate ale aplicației (și cele fff.<slug>.*). */
     wipe: function (opt) {
       opt = opt || {};
-      var keys = F.store.indexKeys();
-      if (!keys.length) return Promise.resolve({keys: 0, cancelled: false});
-      return ask(T('confirm_wipe', {n: keys.length}), opt.confirm, {danger: true, yes: T('wipe_yes')}).then(function (ok) {
-        if (!ok) return {keys: 0, cancelled: true};
-        keys.forEach(function (k) { try { F.store.raw.remove(k); } catch (e) { /* ignorat */ } F.store.forget(k); });
-        try { F.store.raw.remove(F.store.indexKey); } catch (e) { /* ignorat */ }
-        try { if (F.mtimeClear) F.mtimeClear(); } catch (e) { /* ignorat */ }
-        if (opt.reload === true) F.store.freeze();
-        F.bus.emit('bundle:wiped', {keys: keys.length});
-        if (opt.reload === true) setTimeout(function () { location.reload(); }, opt.delay == null ? 900 : opt.delay);
-        return {keys: keys.length, cancelled: false};
+      var H = F.history;
+      // Fără chei pot rămâne totuși instantanee în istoric (ștergeri făcute cu versiuni mai vechi): și ele se șterg.
+      var old = !F.store.indexKeys().length && H && H.list ? H.list().catch(function () { return []; }) : Promise.resolve([]);
+      return old.then(function (snaps) {
+        var n = F.store.indexKeys().length || (snaps.length ? snaps[0].keys : 0);
+        if (!n) return {keys: 0, cancelled: false};
+        return ask(T('confirm_wipe', {n: n}), opt.confirm, {danger: true, yes: T('wipe_yes')}).then(function (ok) {
+          if (!ok) return {keys: 0, cancelled: true};
+          // Istoricul se golește ÎNAINTE de freeze() (care blochează și scrierile din IndexedDB); cheile se șterg apoi sincron.
+          if (H && H.auto) H.auto(false);
+          var cleared = H && H.clear ? H.clear().catch(function () { /* ignorat */ }) : Promise.resolve();
+          return cleared.then(function () {
+            var keys = F.store.indexKeys();
+            keys.forEach(function (k) { try { F.store.raw.remove(k); } catch (e) { /* ignorat */ } F.store.forget(k); });
+            try { F.store.raw.remove(F.store.indexKey); } catch (e) { /* ignorat */ }
+            try { if (F.mtimeClear) F.mtimeClear(); } catch (e) { /* ignorat */ }
+            if (opt.reload === true) F.store.freeze();
+            F.bus.emit('bundle:wiped', {keys: keys.length});
+            if (opt.reload === true) setTimeout(function () { location.reload(); }, opt.delay == null ? 900 : opt.delay);
+            return {keys: keys.length, cancelled: false};
+          });
+        });
       });
     }
   };

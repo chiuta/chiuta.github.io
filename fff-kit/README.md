@@ -1,6 +1,6 @@
 # fff-kit
 
-**Versiune:** 1.8.3 (+ modul quality) · **Ultima actualizare:** 13 decembrie 2026
+**Versiune:** 1.8.4 (+ modul quality) · **Ultima actualizare:** 27 decembrie 2026
 
 Module comune pentru aplicațiile „fără frontiere”, **lipite în fiecare `index.html`** de un pas de build. Aplicația rămâne un fișier care funcționează descărcat, offline, fără server. Nimic din kit nu face cereri de rețea.
 
@@ -106,6 +106,10 @@ LC_ALL=C sed -E 's/data-fff-hash="[0-9a-f]*"/data-fff-hash=""/g; s/"sha256":"[0-
 ```
 
 `sizeBytes` este dimensiunea fișierului final; build-ul găsește prin iterație punctul fix (cifrele lui apar în fișier).
+
+## Novități în 1.8.4 (27 decembrie 2026)
+
+* **«Șterge datele aplicației» golește și istoricul.** La ștergerea cu reîncărcare (butonul din dialogul «Transparență»), `freeze()` bloca golirea asincronă a bazei `fffhist.<slug>`, iar instantaneele — cu datele „șterse” — rămâneau. Acum istoricul se golește înainte de blocarea scrierilor. Rămășițele unor ștergeri anterioare se curăță la următoarea apăsare a butonului, chiar dacă nu mai există chei. Test: `test/history.test.mjs`.
 
 ## Novități în 1.8.3 (13 decembrie 2026)
 
