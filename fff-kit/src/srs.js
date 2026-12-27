@@ -42,13 +42,21 @@
     this.id = id; this.d = load(id); this._map = null; this._idx();
   }
   Deck.prototype._idx = function () { this._map = {}; for (var i = 0; i < this.d.cards.length; i++) this._map[this.d.cards[i].id] = this.d.cards[i]; };
+  /* altă filă poate fi scris între timp: se pornește de la revizia mai nouă din stocare, apoi se aplică operația curentă */
+  Deck.prototype._fresh = function () {
+    var s = load(this.id);
+    if ((s.r | 0) <= (this.d.r | 0)) return false;
+    this.d = s; this._idx(); return true;
+  };
   Deck.prototype.save = function () {
+    this.d.r = (this.d.r | 0) + 1;
     F.store.set(key(this.id), this.d);
     var r = registry(); if (r.indexOf(this.id) < 0) { r.push(this.id); F.store.set('srs.__decks', r); }
   };
-  Deck.prototype.setNewPerDay = function (n) { this.d.newPerDay = Math.max(0, n | 0); this.save(); };
+  Deck.prototype.setNewPerDay = function (n) { this._fresh(); this.d.newPerDay = Math.max(0, n | 0); this.save(); };
   Deck.prototype.get = function (id) { var c = this._map[id]; return c ? Object.assign({}, c) : null; };
   Deck.prototype.add = function (items) {
+    this._fresh();
     var added = 0, self = this;
     (items || []).forEach(function (it) {
       if (typeof it === 'string') { var p = it.split('\t'); it = { front: p[0], back: p.slice(1).join('\t') }; }
@@ -62,6 +70,7 @@
     return added;
   };
   Deck.prototype.remove = function (id) {
+    this._fresh();
     var n = this.d.cards.length;
     this.d.cards = this.d.cards.filter(function (c) { return c.id !== id; }); this._idx();
     if (this.d.cards.length !== n) this.save();
@@ -82,6 +91,7 @@
     return c ? Object.assign({}, c, { front: c.f, back: c.b, isNew: c.rev === 0 }) : null;
   };
   Deck.prototype.grade = function (id, quality, now) {
+    this._fresh();
     var c = this._map[id]; if (!c) throw new Error('srs: card necunoscut ' + id);
     var today = dayOf(now), wasNew = c.rev === 0;
     var r = sm2({ ef: c.ef, n: c.n, i: c.i }, quality);
@@ -118,6 +128,7 @@
   Deck.prototype.import = function (obj, opts) {
     if (typeof obj === 'string') obj = JSON.parse(obj);
     if (!obj || obj.format !== 'fff-srs-deck' || obj.schema !== SCHEMA || !Array.isArray(obj.cards)) throw new Error('srs: format invalid');
+    this._fresh();
     var replace = opts && opts.replace, merge = opts && opts.merge, n = 0, self = this;
     obj.cards.forEach(function (c) {
       if (!c || c.id == null || c.f == null) return;
@@ -133,7 +144,7 @@
     if (obj.log && replace) this.d.log = { rev: obj.log.rev | 0, ok: obj.log.ok | 0 };
     this.save(); return n;
   };
-  Deck.prototype.reset = function () { this.d.cards.forEach(function (c) { c.ef = 2.5; c.n = 0; c.i = 0; c.due = 0; c.rev = 0; c.lap = 0; c.ok = 0; c.last = 0; }); this.d.log = { rev: 0, ok: 0 }; this.d.intro = { day: -1, n: 0 }; this.save(); };
+  Deck.prototype.reset = function () { this._fresh(); this.d.cards.forEach(function (c) { c.ef = 2.5; c.n = 0; c.i = 0; c.due = 0; c.rev = 0; c.lap = 0; c.ok = 0; c.last = 0; }); this.d.log = { rev: 0, ok: 0 }; this.d.intro = { day: -1, n: 0 }; this.save(); };
 
   function create(deckId, opts) {
     deckId = String(deckId || 'default');
@@ -231,6 +242,11 @@
         var n = dk.import(t, { merge: 'progress' }); msg.textContent = T('imported', { n: n }); render();
       }).catch(function (e) { if (e && e.message !== 'cancel') msg.textContent = T('import_err'); });
     });
+    function onStore(e) {
+      if (!root.isConnected) return window.removeEventListener('storage', onStore);
+      if (e.key === F.store.prefix + key(dk.id) && dk._fresh()) render();
+    }
+    window.addEventListener('storage', onStore);
     render();
     return { deck: dk, refresh: render, reveal: reveal, grade: doGrade, el: root, destroy: function () { root.remove(); } };
   }
