@@ -23,6 +23,7 @@ import {recomputeCspHashes} from '../fff-kit/lib/csp.mjs';
 import {ensureCompat} from './compat/layer.mjs';
 import {inlineBlock} from './texturi-hub/inline.mjs';   // texturi fractale (fff-texturi) în pagina generată
 import {computeHealth, healthProblems} from './portfolio-health.mjs';
+import {repoDir} from './catalog-meta-lib.mjs';
 import {EXTERNAL} from './catalog-meta-lib.mjs';   // lista comună cu sync-catalog și make-fixtures (o singură sursă)
 
 const HUB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -54,14 +55,18 @@ function liveAndApps(byName) {
     const langs = ((c.match(/data-langs="([^"]*)"/) || [])[1] || '').split(',').filter(Boolean);
     // Intrări externe (ex. OSATURA, motor Rust): nu fac parte din audituri și nu intră în cifrele agregate; rând marcat `ext`.
     if (EXTERNAL.has(key)) { apps.push({key, ver, off, langs: langs.length, hosts: 0, score: null, hm: null, l: null, ext: true}); continue; }
-    let app = null, swFile = false;
-    for (const d of [path.join(ROOT, key), path.join(ROOT, key, 'docs'), path.join(HUB, 'apps', key)]) {
+    let app = null, swFile = false, found = false;
+    const repo = repoDir(ROOT, key);   // clonele pot diferi de card doar prin majuscule
+    for (const d of [repo, path.join(repo, 'docs'), path.join(HUB, 'apps', key)]) {
       if (!fs.existsSync(path.join(d, 'index.html'))) continue;
+      found = true;
       swFile = fs.existsSync(path.join(d, 'sw.js'));
-      for (const e of [d, path.dirname(d) === ROOT ? d : d, path.join(ROOT, key)]) { try { app = JSON.parse(read(path.join(e, 'app.json'))); break; } catch { /* fără app.json */ } }
+      for (const e of [d, repo]) { try { app = JSON.parse(read(path.join(e, 'app.json'))); break; } catch { /* fără app.json */ } }
       break;
     }
-    if (fs.existsSync(path.join(ROOT, key, 'CNAME'))) live.cnames++;
+    // fără clonă cifrele publicate ar fi false (totul „fără service worker”, 0 gazde): se oprește, nu se ghicește
+    if (!found && !app) throw new Error(`nu găsesc aplicația ${key} în ${ROOT} sau în apps/: clonează depozitele ori dă --root <dir>; nu scriu nimic`);
+    if (fs.existsSync(path.join(repo, 'CNAME'))) live.cnames++;
     else if (fs.existsSync(path.join(HUB, 'apps', key, 'index.html'))) live.shared++;
     const hosts = app ? (app.egress || []).map((e) => (typeof e === 'string' ? e : e.host)).filter((h) => !(app.cspSelfTest && app.cspSelfTest.intentional && app.cspSelfTest.host === h)) : [];
     live.apps++;
@@ -459,6 +464,11 @@ else if (cmd === 'build' || cmd === 'check') {
     const live = new Set(data.apps.map((a) => a.key)), idx = read(path.join(HUB, 'index.html'));
     const cards = [...idx.matchAll(/data-c="apps\|([^|"]+)\|title"/g)].map((m) => m[1]);
     for (const k of cards) if (!live.has(k)) problems.push(`aplicația ${k} din catalog lipsește din data/transparenta.json (rulează collect + build)`);
+    // invarianți între carduri și rânduri: o colectare fără clone sare în ochi aici
+    const own = data.apps.filter((a) => !a.ext);
+    for (const a of own) if (a.off === 'part' && !a.hosts) problems.push(`${a.key}: offline parțial, dar 0 gazde externe`);
+    if (data.live.sw < own.filter((a) => a.off !== 'no').length) problems.push(`live.sw=${data.live.sw} e sub numărul aplicațiilor marcate offline`);
+    if (!data.live.syncOk) problems.push('live.syncOk este fals (catalog nesincronizat la colectare)');
     for (const m of healthProblems(data.health, computeHealth(HUB))) problems.push(m);
     if (/[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(JSON.stringify(data))) problems.push('date personale (adresă de e-mail) în data/transparenta.json');
     if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

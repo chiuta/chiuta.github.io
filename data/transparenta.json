@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "snapshot": "2026-12-11",
+ "snapshot": "2026-12-27",
  "a1": {
   "date": "2026-10-21",
   "apps": 110,
@@ -135,16 +135,16 @@
  },
  "live": {
   "apps": 133,
-  "sw": 12,
-  "noSw": 121,
+  "sw": 132,
+  "noSw": 1,
   "fakeSw": 0,
-  "emptyI18n": 0,
-  "badHost": 0,
-  "kitGe114": 0,
-  "kitCount": 0,
-  "cnames": 0,
-  "shared": 12,
-  "syncOk": false
+  "emptyI18n": 1,
+  "badHost": 19,
+  "kitGe114": 133,
+  "kitCount": 133,
+  "cnames": 133,
+  "shared": 0,
+  "syncOk": true
  },
  "apps": [
   {
@@ -152,7 +152,7 @@
    "ver": "5.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 14,
    "score": 7.6,
    "hm": 2,
    "l": 4
@@ -192,7 +192,7 @@
    "ver": "2.5.2",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 16,
    "score": 9.1,
    "hm": 0,
    "l": 4
@@ -231,7 +231,7 @@
   {
    "key": "ANTROPOS",
    "ver": "1.3.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -243,7 +243,7 @@
    "ver": "2.2.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 67,
    "score": 8.8,
    "hm": 0,
    "l": 5
@@ -274,7 +274,7 @@
    "ver": "2.4.2",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.2,
    "hm": 0,
    "l": 3
@@ -284,7 +284,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.1,
    "hm": 0,
    "l": 3
@@ -294,7 +294,7 @@
    "ver": "2.5.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 8.8,
    "hm": 0,
    "l": 4
@@ -325,7 +325,7 @@
    "ver": "0.3.0",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": null,
    "hm": null,
    "l": null
@@ -335,7 +335,7 @@
    "ver": "1.7.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 5,
    "score": 8.8,
    "hm": 0,
    "l": 3
@@ -427,7 +427,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 9.1,
    "hm": 0,
    "l": 3
@@ -542,7 +542,7 @@
    "ver": "2.3.2",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 6.7,
    "hm": 1,
    "l": 5
@@ -550,7 +550,7 @@
   {
    "key": "Cronosala",
    "ver": "3.3.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -634,7 +634,7 @@
    "ver": "15.2.0",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 12,
    "score": null,
    "hm": null,
    "l": null
@@ -642,7 +642,7 @@
   {
    "key": "DESCANTAR",
    "ver": "1.5.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -766,7 +766,7 @@
   {
    "key": "FARFURIA",
    "ver": "1.2.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -778,7 +778,7 @@
    "ver": "2.3.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 8.8,
    "hm": 0,
    "l": 4
@@ -809,7 +809,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 8.3,
    "hm": 0,
    "l": 6
@@ -939,7 +939,7 @@
   {
    "key": "Index-fara-frontiere",
    "ver": "1.3.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -991,7 +991,7 @@
    "ver": "14.2.0",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 8,
    "score": null,
    "hm": null,
    "l": null
@@ -1032,7 +1032,7 @@
    "ver": "2.5.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 7,
    "score": 3.6,
    "hm": 3,
    "l": 7
@@ -1093,7 +1093,7 @@
   {
    "key": "MIRAJ",
    "ver": "1.3.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -1136,7 +1136,7 @@
    "ver": "2.4.2",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 5,
    "score": 8.5,
    "hm": 0,
    "l": 5
@@ -1166,7 +1166,7 @@
    "ver": "2.2.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 8.5,
    "hm": 0,
    "l": 6
@@ -1207,7 +1207,7 @@
    "ver": "2.5.1",
    "off": "no",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 4,
    "score": 2.6,
    "hm": 3,
    "l": 10
@@ -1258,7 +1258,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 9.2,
    "hm": 0,
    "l": 4
@@ -1332,7 +1332,7 @@
    "ver": "2.5.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": null,
    "hm": null,
    "l": null
@@ -1342,7 +1342,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 4,
    "score": 6.1,
    "hm": 1,
    "l": 9
@@ -1471,7 +1471,7 @@
   {
    "key": "REZONANTA",
    "ver": "1.3.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -1503,7 +1503,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 7,
    "score": 8.9,
    "hm": 0,
    "l": 4
@@ -1511,7 +1511,7 @@
   {
    "key": "ScutSonor",
    "ver": "2.3.0",
-   "off": "no",
+   "off": "full",
    "langs": 8,
    "hosts": 0,
    "score": null,
@@ -1523,7 +1523,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 8.5,
    "hm": 0,
    "l": 5
@@ -1585,7 +1585,7 @@
    "ver": "2.5.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.5,
    "hm": 0,
    "l": 2
@@ -1626,7 +1626,7 @@
    "ver": "2.4.3",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 7.5,
    "hm": 0,
    "l": 5
@@ -1647,7 +1647,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 5,
    "score": 9.1,
    "hm": 0,
    "l": 3
@@ -1667,7 +1667,7 @@
    "ver": "2.4.2",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 7.3,
    "hm": 2,
    "l": 5
@@ -1821,7 +1821,7 @@
    "ver": "20.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 10,
    "score": 8.3,
    "hm": 0,
    "l": 7
@@ -1851,7 +1851,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 9.5,
    "hm": 0,
    "l": 2
@@ -1861,7 +1861,7 @@
    "ver": "3.2.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 2,
    "score": 8.9,
    "hm": 0,
    "l": 4
@@ -1882,7 +1882,7 @@
    "ver": "2.3.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 1,
    "score": 8.5,
    "hm": 0,
    "l": 5
@@ -1892,7 +1892,7 @@
    "ver": "2.4.1",
    "off": "part",
    "langs": 8,
-   "hosts": 0,
+   "hosts": 3,
    "score": 9.5,
    "hm": 0,
    "l": 2
