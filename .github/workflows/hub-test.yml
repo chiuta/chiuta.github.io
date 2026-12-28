@@ -35,6 +35,7 @@ jobs:
           node tools/style-csp.mjs --check
           node tools/sitemap-lastmod.mjs --check
           node tools/buget.mjs
+          node tools/feed.mjs --check
           node tests/envelope.test.mjs
           node tests/relations.test.mjs
           node tests/retro.test.mjs

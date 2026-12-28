@@ -15,7 +15,7 @@ T('fluxurile sunt coerente cu cardurile și tipurile (0 probleme)', prob.length 
 T('4 fluxuri: sursa, ab, repro, jurnal', flows.flows.map((f) => f.id).join() === 'sursa,ab,repro,jurnal');
 const by = flowsByApp(flows);
 T('LegatorOCR → TEZAUR → VERIGA → AcademiSearch în graf', by.LegatorOCR.next[0].app === 'TEZAUR' && by.TEZAUR.next.some((x) => x.app === 'VERIGA') && by.VERIGA.next[0].app === 'AcademiSearch' && by.AcademiSearch.prev.some((x) => x.app === 'VERIGA'));
-T('fiecare card din flux apare cu „înlănțuie cu…” în blocul încorporat', ((html.match(/id="catalog-meta">([\s\S]*?)<\/script>/) || [])[1] || '').includes('"byApp"'));
+T('fiecare card din flux apare cu „înlănțuie cu…” în blocul încorporat', ((fs.readFileSync(path.join(HUB, 'catalog-meta.js'), 'utf8').match(/__catalogMeta=([\s\S]*);/) || [])[1] || '').includes('"byApp"'));
 const bad1 = validateFlows({flows: [{id: 'x', name: {}, summary: {}, nodes: {A: {mode: 'web', produces: ['t/a']}, B: {mode: 'web', accepts: ['t/b']}}, edges: [['A', 'B', 't/a']]}]}, ['A']);
 T('validatorul prinde: nod fără card, tip neacceptat, limbi lipsă', bad1.some((m) => /nu are card/.test(m)) && bad1.some((m) => /nu acceptă/.test(m)) && bad1.some((m) => /nu are limba/.test(m)), bad1);
 

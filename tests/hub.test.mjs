@@ -99,7 +99,10 @@ await T('catalog: căutare text (inclusiv în altă limbă, fără diacritice), 
   await page.waitForSelector('#apps-grid .app-card:not([data-variant-of])');
   const N = await total(page);
   ok(N >= 100, 'prea puține carduri: ' + N);
-  ok((await shown(page)) === N, 'la început trebuie toate cardurile');
+  const C = await page.evaluate(() => document.querySelectorAll('#apps-grid .app-card[data-cat="cultura"]:not([data-variant-of])').length);
+  ok(C > 0 && (await shown(page)) === N - C, 'la început „Cultură și practici” trebuie pliată');
+  await page.click('#cultura-btn');
+  ok((await shown(page)) === N, 'după deschidere trebuie toate cardurile');
   await page.fill('#q', 'calendar');
   await page.waitForFunction((N) => [...document.querySelectorAll('#apps-grid .app-card:not([data-variant-of])')].filter((c) => !c.hidden).length < N, N);
   const s1 = await shown(page); ok(s1 >= 1 && s1 < N, 'căutarea „calendar” a dat ' + s1);
@@ -133,7 +136,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
   await page.waitForSelector(LIVE);
   const info = await page.evaluate(() => {
     const all = [...document.querySelectorAll('#apps-grid .app-card')];
-    const meta = JSON.parse(document.getElementById('catalog-meta').textContent);
+    const meta = window.__catalogMeta;
     const key = (c) => c.querySelector('[data-c^="apps|"]').dataset.c.split('|')[1];
     const live = all.filter((c) => !c.hasAttribute('data-variant-of'));
     const os = all.find((c) => key(c) === 'OSATURA');
@@ -220,7 +223,7 @@ await T('catalog: contoare derivate, stare, offline, fișă, variante Universul 
 });
 
 await T('catalog: acoperire pe toate cardurile, contor de dovezi, avertisment de sănătate, marcaj „fragil”, în cele 8 limbi', async () => {
-  const meta = JSON.parse(fs.readFileSync(path.join(HUB, 'index.html'), 'utf8').match(/<script type="application\/json" id="catalog-meta">([\s\S]*?)<\/script>/)[1]);
+  const meta = JSON.parse(fs.readFileSync(path.join(HUB, 'catalog-meta.js'), 'utf8').match(/__catalogMeta=([\s\S]*);/)[1]);
   const EVID7 = ['HoroScop', 'Bioenergoterapie', 'Afrodisiace-fara-frontiere', 'FrequencyLaboratory', 'ASMR', 'Inforenergetica', 'Radiestezie'];
   for (const l of LANGS) {
     const {ctx, page, errors, external} = await open(l);

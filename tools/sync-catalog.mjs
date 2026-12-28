@@ -64,6 +64,7 @@ const orig = html;
 const cm = html.match(/const CONTENT=(\{[\s\S]*?\});\nfunction applyContent/);
 if (!cm) throw new Error('nu găsesc `const CONTENT=` în index.html');
 const CONTENT = vm.runInNewContext('(' + cm[1] + ')');
+for (const f of fs.readdirSync(path.join(HUB, 'i18n')).filter((n) => /^hub-content\.[a-z]+\.js$/.test(n))) vm.runInNewContext(read(path.join(HUB, 'i18n', f)), {__hubContent: (l, c) => { CONTENT[l] = c; }});
 
 /* ---- surse de adevăr per aplicație ---- */
 function metaOf(h, name) {
@@ -212,6 +213,7 @@ problems.push(...validateRelations(EVID, keys, {topics: meta.topics}));
 }
 for (const [k, v] of Object.entries(meta.apps)) if (v.screenshot && !fs.existsSync(path.join(HUB, v.screenshot))) problems.push(`catalog-meta: ${k}: captura ${v.screenshot} nu există în hub`);
 // Contor „aplicații” = aplicații single-file (inclusiv variantele ascunse în fișa hub-ului); proiectele de alt tip (OSATURA, VERIGA, TEZAUR) sunt în secțiunea lor.
+html = html.replace(/(id="stat-native">)\d+(<)/, (m, a, b) => `${a}${cnt.installable}${b}`);
 html = html.replace(/(id="stat-repos">)\d+(<)/, (m, a, b) => { if (m !== `${a}${cnt.singleFile}${b}`) changes.push(`contor aplicații → ${cnt.singleFile}`); return `${a}${cnt.singleFile}${b}`; });
 html = html.replace(/(id="stat-sections">)\d+(<)/, (m, a, b) => { if (m !== `${a}${nSections}${b}`) changes.push(`contor secțiuni → ${nSections}`); return `${a}${nSections}${b}`; });
 {
@@ -222,10 +224,9 @@ html = html.replace(/(id="stat-sections">)\d+(<)/, (m, a, b) => { if (m !== `${a
     for (const f of ['fisa', 'substantive', 'screenshot', 'screenshotAlt', 'score', 'measured', 'evidence', 'health', 'fragile', 'checked']) if (v[f]) o[f] = v[f];
     if (Object.keys(o).length) emb.apps[k] = o;
   }
-  const block = `<script type="application/json" id="catalog-meta">${JSON.stringify(emb).replace(/</g, '\\u003c')}</script>`;
-  const re = /<script type="application\/json" id="catalog-meta">[\s\S]*?<\/script>/;
-  if (!re.test(html)) problems.push('index.html nu are blocul #catalog-meta');
-  else html = html.replace(re, (m) => { if (m !== block) changes.push('catalog-meta încorporat actualizat'); return block; });
+  const block = `window.__catalogMeta=${JSON.stringify(emb).replace(/</g, '\\u003c')};\n`;
+  const mp2 = path.join(HUB, 'catalog-meta.js');
+  if (!fs.existsSync(mp2) || read(mp2) !== block) { changes.push('catalog-meta.js actualizat'); if (!opt.check) fs.writeFileSync(mp2, block); }
 }
 // Cifrele scrise în <meta name="description"> și în manifest vin din același contor; og:updated_time urmează cea mai nouă dată din carduri.
 const setCounts = (t) => t.replace(/\d+( free, open,? single-file)/g, `${cnt.singleFile}$1`).replace(/plus \d+ installable programs/g, `plus ${cnt.installable} installable programs`);
@@ -255,7 +256,7 @@ function swSource(version) {
 var VERSION = ${JSON.stringify(version)};
 var PREFIX = 'fff-chiuta-hub-', CACHE = PREFIX + VERSION;
 var SCOPE = new URL(self.registration.scope);
-var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'].concat(${JSON.stringify(fs.readdirSync(path.join(HUB, 'fonts')).filter((f) => f.endsWith('.woff2')).sort().map((f) => './fonts/' + f))});
+var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './catalog-meta.js', './i18n/hub-ui.js', './i18n/hub-content.fr.js', './i18n/hub-content.it.js', './i18n/hub-content.es.js', './i18n/hub-content.pt.js', './i18n/hub-content.de.js', './i18n/hub-content.hu.js'].concat(${JSON.stringify(fs.readdirSync(path.join(HUB, 'fonts')).filter((f) => f.endsWith('.woff2')).sort().map((f) => './fonts/' + f))});
 var OWN = SHELL.map(function (u) { return new URL(u, SCOPE).pathname; });
 OWN.push(new URL('./index.html', SCOPE).pathname);
 

@@ -148,10 +148,20 @@ function applyPage() {
   }
   const pal = {};
   for (const l of ok) { const f = path.join(DIR, 'pal', `${l}.json`); if (fs.existsSync(f)) pal[l] = JSON.parse(fs.readFileSync(f, 'utf8')); }
+  fs.writeFileSync(path.join(outDir, 'hub-ui.js'), `/* generat de tools/i18n25/hub-i18n.mjs — nu edita de mână */\n__hubUI(${JSON.stringify(data).replace(/</g, '\\u003c')},${JSON.stringify(pal).replace(/</g, '\\u003c')});\n`);
   const block = `${BEGIN}
 (function(){
-  window.__palNames=${JSON.stringify(pal)};
-  var N=${JSON.stringify(data)};
+  var M=${JSON.stringify(Object.fromEntries(ok.map((l) => [l, [data[l].label, data[l].flag, data[l].name]])))};
+  var N=null, waiting=false;
+  Object.keys(M).forEach(function(l){ LANG_META.push({id:l,label:M[l][0],flag:M[l][1],name:M[l][2]}); });
+  /* dicționarele limbilor noi: i18n/hub-ui.js, cerut doar când e aleasă una dintre ele */
+  window.__hubUI=function(data,pal){ N=data; window.__palNames=pal; register(); try{ applyLang(curLang); }catch(_){} };
+  var baseLang=applyLang;
+  applyLang=function(lang){
+    if(M[lang]&&!N){ curLang=lang; lsSet('lang',lang); if(!waiting){ waiting=true; var s=document.createElement('script'); s.src='i18n/hub-ui.js'; document.head.appendChild(s); } return; }
+    baseLang(lang);
+  };
+  function register(){
   function rep(s,m){ return String(s).replace(/\\{([a-z]+)\\}/g,function(x,k){ return m[k]!==undefined?m[k]:x; }); }
   function en(){ var c=T.en.copyright||'', m=/(\\d+) (\\w+) (\\d{4})/.exec(c); return m?new Date(m[2]+' '+m[1]+', '+m[3]+' 12:00:00 UTC'):null; }
   function fmt(x){ var d=en(); if(!d||isNaN(d)) return ''; if(x.dateFmt) return rep(x.dateFmt,{d:d.getUTCDate(),n:d.getUTCMonth()+1,y:d.getUTCFullYear(),m:x.months?x.months[d.getUTCMonth()]:''}); try{ return d.toLocaleDateString(x.loc,{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}); }catch(e){ return d.toISOString().slice(0,10); } }
@@ -168,15 +178,15 @@ function applyPage() {
     t.statAppsTip=function(n,a,v){ return rep(p.statAppsTip,{n:n,l:a,v:v}); };
     t.statSecTip=function(n){ return rep(p.statSecTip,{n:n}); };
     T[l]=t; CTRL[l]=x.CTRL; CONTENT[l]={sections:x.sections,misc:x.misc};
-    LANG_META.push({id:l,label:x.label,flag:x.flag,name:x.name});
   });
+  }
   /* descrierile aplicațiilor pentru limbile noi: fișiere separate (i18n/hub-apps.<limbă>.js), încărcate ca <script> doar la cerere
      (CSP: script-src 'self'; connect-src rămâne 'none'). Până sosesc, și pentru orice cheie lipsă, rămâne engleza. */
   var AV=${JSON.stringify(appLangs)}, asked={}, base=applyContent;
-  window.__hubApps=function(l,apps){ if(N[l]&&CONTENT[l]){ CONTENT[l].apps=apps; if(curLang===l){ try{ base(l); }catch(_){} } } };
+  window.__hubApps=function(l,apps){ if(CONTENT[l]){ CONTENT[l].apps=apps; if(curLang===l){ try{ base(l); }catch(_){} } } };
   applyContent=function(lang){
     base(lang);
-    if(AV.indexOf(lang)>-1&&!CONTENT[lang].apps&&!asked[lang]){ asked[lang]=1; var s=document.createElement('script'); s.src='i18n/hub-apps.'+lang+'.js'; s.async=true; document.head.appendChild(s); }
+    if(AV.indexOf(lang)>-1&&CONTENT[lang]&&!CONTENT[lang].apps&&!asked[lang]){ asked[lang]=1; var s=document.createElement('script'); s.src='i18n/hub-apps.'+lang+'.js'; s.async=true; document.head.appendChild(s); }
   };
 })();
 ${END}
