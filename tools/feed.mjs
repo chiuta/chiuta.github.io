@@ -16,8 +16,40 @@ const EXC = {FreeDetect: 'https://alexio.tf/freedetect/', AcademiSearch: 'https:
 for (const c of cards) c.url = EXC[c.name] || c.url.replace(/^https:\/\/chiuta\.github\.io\/([^/]+)\/.*$/, (m, n) => `https://${n.toLowerCase().replace(/[._]/g, '-')}.chiuta.ro/`);
 const canon = (u) => u;
 const dated = cards.filter((c) => c.date).sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name));
+// pagini statice pe secțiuni (s/<id>.html): intrări pentru căutare, fără JavaScript
+const page = (title, desc, url, body) => `<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
+<title>${title}</title>
+<meta name="description" content="${desc}">
+<link rel="canonical" href="${url}">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../demo/demo.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../">chiuta.ro</a></div></header>
+<main class="wrap">
+${body}
+</main>
+</body>
+</html>
+`;
+const sections = {};
+for (const part of html.split('<div class="sec-head" id="').slice(1)) {
+  const id = part.slice(0, part.indexOf('"'));
+  const title = (part.match(/class="sec-title"[^>]*>([^<]*)</) || [])[1] || id;
+  const intro = (part.match(/class="sec-intro"[^>]*>([^<]*)</) || [])[1] || title;
+  const names = new Set([...part.matchAll(/data-c="apps\|([^|"]+)\|line"/g)].map((m) => m[1]));
+  const list = cards.filter((c) => names.has(c.name));
+  if (!list.length) continue;
+  const url = `https://chiuta.ro/s/${id}.html`;
+  sections[url] = page(`${title} — chiuta.ro`, intro.replace(/"/g, '&quot;'), url, `<h1>${title}</h1>\n<p>${intro}</p>\n<ul>\n${list.map((c) => `<li><a href="${c.url}">${c.name}</a> — ${c.line}</li>`).join('\n')}\n</ul>`);
+}
 // sitemap separat pentru subdomenii: trimiterea încrucișată cere o proprietate de tip „Domeniu” în Search Console
-const subs = [...new Set(cards.map((c) => c.url).filter((u) => /^https:\/\/([a-z0-9-]+\.)?chiuta\.ro\//.test(u)))].sort();
+const subs = [...new Set([...cards.map((c) => c.url), ...Object.keys(sections)].filter((u) => /^https:\/\/([a-z0-9-]+\.)?chiuta\.ro\//.test(u)))].sort();
 const out = {
   'sitemap-apps.xml': `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${subs.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`,
   'feed.xml': `<?xml version="1.0" encoding="UTF-8"?>
@@ -31,6 +63,8 @@ ${dated.slice(0, 40).map((c) => `<entry><title>${x(c.name)} (${c.date})</title><
 `,
   'llms.txt': `# chiuta.ro\n\n> Aplicații „fără frontiere” într-un singur fișier HTML și programe instalabile: gratuite, Apache-2.0, fără cont, fără telemetrie.\n\n## Aplicații\n\n${cards.map((c) => `- [${c.name}](${canon(c.url)}): ${c.line}`).join('\n')}\n`,
 };
+for (const [u, s] of Object.entries(sections)) out[u.replace('https://chiuta.ro/', '')] = s;
+if (!process.argv.includes('--check')) fs.mkdirSync(new URL('s/', root), {recursive: true});
 let stale = 0;
 for (const [f, s] of Object.entries(out)) {
   const p = new URL(f, root), cur = fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : '';

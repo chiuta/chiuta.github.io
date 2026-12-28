@@ -1,0 +1,28 @@
+# Test public săptămânal: ce gazde străine contactează fiecare pagină din catalog la încărcare.
+name: net-audit
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - run: |
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw"
+          echo '{"name":"ci-pw","private":true}' > package.json
+          npm install --no-audit --no-fund playwright@1.65.1
+          npx playwright install --with-deps chromium
+          echo "FFF_NODE_TOOLS=$RUNNER_TEMP/pw/package.json" >> "$GITHUB_ENV"
+      - run: node tools/net-audit.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: net-audit
+          path: net-audit.json
