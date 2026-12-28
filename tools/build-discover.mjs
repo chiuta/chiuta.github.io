@@ -33,8 +33,10 @@ const css = `/*DISC:CSS:START*/\n${rd('discover.css')}\n/*DISC:CSS:END*/`;
 }
 region('SECTION', /<div class="apps-header">/, 'before', rd('discover.html'));
 region('DIALOG', /<dialog id="vlight"/, 'before', rd('dialog.html'));
-region('JS', /<\/body>/, 'before', `<script>\n${js}\n</script>`);
-if (check) { const cur = fs.readFileSync(file, 'utf8'); if (cur !== html) { console.error('index.html nu e la zi cu tools/discover/ (rulează node tools/build-discover.mjs)'); process.exit(1); } console.log('discover: la zi'); process.exit(0); }
+region('JS', /<\/body>/, 'before', '<script src="discover.js"></script>');
+const jsFile = path.join(HUB, 'discover.js'), jsOut = js + '\n';
+if (check) { const cur = fs.readFileSync(file, 'utf8'); if (cur !== html || !fs.existsSync(jsFile) || fs.readFileSync(jsFile, 'utf8') !== jsOut) { console.error('index.html nu e la zi cu tools/discover/ (rulează node tools/build-discover.mjs)'); process.exit(1); } console.log('discover: la zi'); process.exit(0); }
 fs.writeFileSync(file, html);
+fs.writeFileSync(jsFile, jsOut);
 execFileSync('node', [path.join(HUB, 'fff-kit', 'build.mjs'), 'fixcsp', file], {stdio: 'inherit'});
 console.log('discover: inserat în index.html');

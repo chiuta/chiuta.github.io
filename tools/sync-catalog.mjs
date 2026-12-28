@@ -256,7 +256,7 @@ function swSource(version) {
 var VERSION = ${JSON.stringify(version)};
 var PREFIX = 'fff-chiuta-hub-', CACHE = PREFIX + VERSION;
 var SCOPE = new URL(self.registration.scope);
-var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './catalog-meta.js', './i18n/hub-ui.js', './i18n/hub-content.fr.js', './i18n/hub-content.it.js', './i18n/hub-content.es.js', './i18n/hub-content.pt.js', './i18n/hub-content.de.js', './i18n/hub-content.hu.js'].concat(${JSON.stringify(fs.readdirSync(path.join(HUB, 'fonts')).filter((f) => f.endsWith('.woff2')).sort().map((f) => './fonts/' + f))});
+var SHELL = ['./', './index.html', './transparenta.html', './confidentialitate.html', './licente.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './catalog-meta.js', './discover.js', './i18n/hub-ui.js', './i18n/hub-content.fr.js', './i18n/hub-content.it.js', './i18n/hub-content.es.js', './i18n/hub-content.pt.js', './i18n/hub-content.de.js', './i18n/hub-content.hu.js'].concat(${JSON.stringify(fs.readdirSync(path.join(HUB, 'fonts')).filter((f) => f.endsWith('.woff2')).sort().map((f) => './fonts/' + f))});
 var OWN = SHELL.map(function (u) { return new URL(u, SCOPE).pathname; });
 OWN.push(new URL('./index.html', SCOPE).pathname);
 
