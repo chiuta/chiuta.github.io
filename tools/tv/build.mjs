@@ -27,6 +27,10 @@ for (const it of manifest.items) {
 const text = '/* generat de tools/tv/build.mjs din demo/manifest.json; nu edita manual. [slug, durată (s), limbi cu video localizat, limbi fără subtitrare] */\n' +
   'window.TVCH={v:1,items:[\n' + items.map((r) => JSON.stringify(r)).join(',\n') + '\n]};\n';
 
+// preîncărcarea din index.html trebuie să fie cadrul primului canal (elementul LCP)
+const hub = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+if (!hub.includes(`<link rel="preload" as="image" href="demo/${items[0][0]}/poster.jpg"`)) { console.error(`index.html: preload-ul trebuie să indice demo/${items[0][0]}/poster.jpg`); process.exit(1); }
+
 if (process.argv.includes('--check')) {
   const cur = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : '';
   if (cur !== text) {
