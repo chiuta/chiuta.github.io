@@ -1919,7 +1919,7 @@
   }
  ],
  "a8": {
-  "date": "2026-12-28",
+  "date": "2027-01-01",
   "sources": [
    {
     "id": "ACORDAJ",
@@ -2131,7 +2131,7 @@
     "cad": "înghețat",
     "st": "ok",
     "active": true,
-    "lastOk": "2026-11-03",
+    "lastOk": "2027-01-01",
     "lastFail": null,
     "err": null,
     "recs": null,
@@ -2365,7 +2365,7 @@
    "failingApps": [
     "Nexus-fara-frontiere"
    ],
-   "healthFile": "2026-12-28"
+   "healthFile": "2027-01-01"
   },
   "versions": {
    "cards": 173,

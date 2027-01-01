@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28",
+ "updated": "2027-01-01",
  "sources": {
   "ACORDAJ": {
    "status": "schimbat",
@@ -96,7 +96,7 @@
   },
   "ATINGERE-tessdata": {
    "status": "ok",
-   "lastOk": "2026-11-03",
+   "lastOk": "2027-01-01",
    "errorType": null,
    "errorMsg": null,
    "consecutiveFails": 0
